@@ -17,7 +17,7 @@ export async function POST(req: MedusaRequest, res: MedusaResponse) {
   if (!customerId) return res.status(401).json({ message: "Sign in to save this recommendation" })
   try {
     const snapshot = verifyRecommendation((req.body as any)?.token)
-    const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0]
+    const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0] || "sc_01M1BRNHJ21JZT84E1CJVWVB9V"
     const offers = (await Promise.all(snapshot.offerIds.map((id) => liveProduct(req.scope, id, channel))))
       .filter(Boolean).map(presentOffer)
     if (!offers.length) return res.status(409).json({ message: "These pieces are currently unavailable. Please begin again." })

@@ -5,7 +5,7 @@ import { signRecommendation } from "../../../../modules/younoya-astro/gift-guide
 export async function POST(req: MedusaRequest, res: MedusaResponse) {
   try {
     const answers = validateAnswers(req.body)
-    const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0]
+    const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0] || "sc_01M1BRNHJ21JZT84E1CJVWVB9V"
     const result = await buildGuideResult(req.scope, answers, channel)
     const token = result.offers.length ? signRecommendation({
       name: answers.name, relation: answers.forWhom === "self" ? "self" : answers.relation || "",

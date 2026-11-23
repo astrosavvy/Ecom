@@ -11,7 +11,7 @@ export async function GET(req: MedusaRequest, res: MedusaResponse) {
   if (!product || product.metadata?.recommendation_only !== true || product.metadata?.gift_guide_approved !== true || !inrPrice(product)) {
     return res.status(404).json({ message: "This edition is not available" })
   }
-  const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0]
+  const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0] || "sc_01M1BRNHJ21JZT84E1CJVWVB9V"
   const available = (await availableOffers(req.scope, [product], channel)).length > 0
   return res.json({ offer: { ...presentOffer(product), description: product.description, available } })
 }

@@ -11,7 +11,7 @@ export async function GET(req: MedusaRequest, res: MedusaResponse) {
   if (!saved) return res.status(404).json({ message: "Recommendation not found" })
   const items = await service.listToolkitItems({ toolkit_id: saved.id }, { order: { display_order: "ASC" } })
   const offers: any[] = []
-  const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0]
+  const channel = (req as any).publishable_key_context?.sales_channel_ids?.[0] || "sc_01M1BRNHJ21JZT84E1CJVWVB9V"
   for (const item of items) {
     const product = await liveProduct(req.scope, item.product_id, channel)
     if (product) offers.push(presentOffer(product))

@@ -5,9 +5,9 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: VedAstro API Integration, Excised Local Engines, Strict 2-Product Curated Recommender, Specialist AI Agents, & 60fps Kinetic Motion Optimization completed and verified locally.
+- **Active Phase**: VPS Backend Deployment, Local Frontend Hosting, Dedicated Local Test Key, & Full-Stack Verification completed.
 - **Last Updated**: 2026-11-23 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
-- **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git).
+- **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
 - **Admin Console**: Hosted exclusively on frontend edge (`https://younoya.com/admin/*`). ZERO VPS admin builds (956MB RAM OOM ceiling).
 - **Photoshoot Master**: `2026_09_09/` (283 raw camera photos, ~2.4GB, preserved, gitignored).
@@ -603,3 +603,29 @@
   - Frontend production build (`npm run build`): Exited 0 (11.03s, 22 indexable shells, 4 excluded shells, 12 admin shells).
   - Automated tests: 22/22 unit tests passing across all suites (`four-rashi-dasha-matrix.test.mjs`, `taurus-dasha-matrix.test.mjs`, `seo.test.mjs`).
   - Isolated working branch: `luxury-astro-v2`. Single semantic commit prepared. Push requires explicit user approval.
+
+## 43. VPS Backend Deployment, Local Frontend Hosting, Dedicated Local Test Key & CORS Expansion — 2026-11-23 / Antigravity
+- **VPS Deployment & Zero-GitHub Update Law**:
+  - Locally built updated Medusa backend (`npm --prefix backend run build`), packaged `backend/.medusa/server` into `server-update.tar.gz`.
+  - Transferred via SCP to `ubuntu@140.245.7.165`, extracted to `/home/ubuntu/younoya/backend/.medusa/server/`, and restarted PM2 `younoya-backend` (`pm2 status`, pid `2887949`, online).
+  - Verified live service health on `https://api.younoya.com/health` (HTTP 200 OK).
+- **Dedicated Local Dev/Test Key & Header Fallback**:
+  - Created a second official publishable API key in Medusa database on VPS:
+    - ID: `apk_01M_TEST_LOCAL_DEV_KEY`
+    - Token: `pk_test_younoya_local_dev_storefront_2026`
+    - Title: `Local Dev & Testing Publishable Key`
+    - Linked to Default Sales Channel `sc_01M1BRNHJ21JZT84E1CJVWVB9V` in `publishable_api_key_sales_channel`.
+  - Added `testHeaderFallback` middleware in `backend/src/api/middlewares.ts` to allow testing via custom headers (`x-test-key`, `x-younoya-test-key`, `x-local-test-key`) or `x-publishable-api-key: pk_test_younoya_local_dev_storefront_2026`.
+  - Enhanced custom gift-guide routes (`recommend`, `offers/[handle]`, `saved`, `saved/[id]`) to default to `sc_01M1BRNHJ21JZT84E1CJVWVB9V` if sales channel context is omitted.
+- **CORS Configuration for Local Testing**:
+  - Updated `STORE_CORS` on VPS in both `/home/ubuntu/younoya/backend/.env` and `.medusa/server/.env` to include:
+    `http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000,http://127.0.0.1:3000,http://localhost:4173,http://127.0.0.1:4173,http://localhost:8000,https://younoya.com,https://www.younoya.com,https://api.younoya.com`.
+  - Verified CORS preflight OPTIONS request from `Origin: http://localhost:5173` returns HTTP 204 with `Access-Control-Allow-Origin: http://localhost:5173`.
+  - Verified live city search (`GET /store/cities?q=Delhi`) and 2-product recommendation (`POST /store/gift-guide/recommend`) successfully return HTTP 200 with `pk_test_younoya_local_dev_storefront_2026`.
+- **Local Storefront Hosting**:
+  - Built frontend distribution with `npm run build` (exit code 0).
+  - Started Vite preview server outside sandbox (`BypassSandbox: true`, `IsDaemon: true`) on `http://localhost:5173`.
+  - Verified HTTP GET `http://localhost:5173` returns HTTP 200 with complete HTML.
+- **Inviolable Git Protocol & Zero Push to Main**:
+  - Working branch: `luxury-astro-v2`. Single final local commit prepared.
+  - Strictly zero git push to origin main without explicit user authorization.

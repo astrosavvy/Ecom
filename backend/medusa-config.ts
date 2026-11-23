@@ -18,7 +18,7 @@ module.exports = defineConfig({
       },
     },
     http: {
-      storeCors: process.env.STORE_CORS || 'http://localhost:5173,http://127.0.0.1:5173,http://localhost:5175,http://127.0.0.1:5175,https://younoya.com,https://www.younoya.com,https://api.younoya.com',
+      storeCors: process.env.STORE_CORS || 'http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000,http://127.0.0.1:3000,http://localhost:4173,http://127.0.0.1:4173,http://localhost:5175,http://127.0.0.1:5175,https://younoya.com,https://www.younoya.com,https://api.younoya.com',
       adminCors: process.env.ADMIN_CORS || 'http://localhost:5173,http://localhost:9000,https://api.younoya.com,https://younoya.com',
       authCors: process.env.AUTH_CORS || 'http://localhost:5173,http://127.0.0.1:5173,http://localhost:5175,http://127.0.0.1:5175,https://younoya.com,https://www.younoya.com,https://api.younoya.com',
       jwtSecret: authSecret('JWT_SECRET'),

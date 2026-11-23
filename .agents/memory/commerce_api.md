@@ -17,6 +17,12 @@
 - Mobile channels default disabled and require complete configuration plus controlled live verification before activation. Production ignores mock mode. Development mock uses six digits but never returns the code in API responses.
 - Protocol, environment placeholders, migration/testing and rollout: backend/OTP_LOGIN.md. As of 2026-10-07 the backend is migrated/deployed, public health/config pass and only email is enabled.
 
+## Storefront Keys & Local Testing Authentication (2026-11-23)
+- **Production Publishable Key**: `pk_d4577228b532cf8c81a5b63e898652da2dbaf9730acd3f8f449ccda1f8482c75` (linked to `sc_01M1BRNHJ21JZT84E1CJVWVB9V`).
+- **Local Dev / Testing Publishable Key**: `pk_test_younoya_local_dev_storefront_2026` (linked to default sales channel `sc_01M1BRNHJ21JZT84E1CJVWVB9V`).
+- **Test Header Fallback**: The backend accepts `x-test-key`, `x-younoya-test-key`, and `x-local-test-key`. When present without `x-publishable-api-key`, the backend automatically resolves the test publishable key and links requests to the default sales channel.
+- **Store CORS Allowed Origins**: Includes `http://localhost:5173`, `http://127.0.0.1:5173`, `http://localhost:3000`, `http://127.0.0.1:3000`, `http://localhost:4173`, `http://127.0.0.1:4173`, `http://localhost:8000`, `https://younoya.com`, `https://www.younoya.com`, and `https://api.younoya.com`.
+
 ## Custom modules
 - younoya-otp: challenge, secure delivery, verification and atomic limits.
 - younoya-mobile-auth: verified contact ticket to Medusa auth identity.
