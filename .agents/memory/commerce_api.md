@@ -26,6 +26,15 @@
 - younoya-recipients: recipient profiles/addresses.
 - younoya-astro: Vedic calculation and recommendations.
 
+## Astrological Recommender & IST Standard (Updated 2026-11)
+- **Timezone**: All birth calculations strictly operate in **Indian Standard Time (IST, UTC+05:30)**. UTC conversion of birth times is strictly prohibited.
+- **Calculation Source**: High-precision planetary longitudes, Moon Rashi, Nakshatras, and Dashas are resolved via the external Vedic astrology API.
+- **Two-Product Output Law**: The recommender returns strictly TWO products:
+  1. `primary`: The core consecrated heirloom matching their Moon Rashi and ruling Dasha.
+  2. `secondary`: The single complementary harmonic element or talisman.
+  - The legacy 4-product recommendation system (`main + 3 suggestions`) is completely excised and invalid.
+
+
 ## Navratri catalogue and guest checkout (2026-10-08)
 - Medusa 2 uses rupees, not paise. Catalogue/cart/order/admin amount unit is `inr-major-v2`; Razorpay converts once to paise, Shiprocket receives rupees. Reviewed historical records use `inr-paise-v1`; unknown records block financial processing. Superseded paise statements in historical milestones are not current implementation guidance.
 - `/store/navratri` exposes verified sale availability only when launch readiness, product approval/publication, real inventory and price match pass. Static preview is available while the backend product stays draft.

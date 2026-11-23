@@ -87,19 +87,61 @@ The Toolkit Flow is Younoya's flagship interactive discovery engine:
 
 ---
 
-## 5. Authentic Taurus Moon 9-Dasha Ensembles (Vedic Astrology Guide)
+## 5. Authentic 4-Rashi 9-Dasha Ensembles (Aries, Taurus, Libra, Scorpio)
 
+Decoupled into modular JSON matrices under `younoya-web/src/data/dashaMatrices/` and `backend/.../data/dashaMatrices/`:
+
+### ♈ ARIES MOON (9 Dashas)
+| Dasha | Collection Title | Curated Keepsake | Daily Sensory Ritual | Vastu Direction |
+|:---|:---|:---|:---|:---|
+| **Ketu** | The Art of Renewal Set | Red Phoenix Brooch | Selenite Tower Glass Bottle | Northeast |
+| **Venus** | The Art of Affection Set | Red Flamingo Brooch | Rose Quartz Crystal Attar | Southwest / Dressing area |
+| **Sun** | The Art of Self-Belief Set | Lotus Elephant Brooch | Heart-Shaped Bismuth Bowl | East |
+| **Moon** | The Art of Inner Harmony Set | Crystal Cat Brooch | Scented Candle | Southwest |
+| **Mars** | The Art of Courage Set | Metallic Toucan Brooch | Heart-Shaped Bismuth Bowl | South |
+| **Rahu** | The Art of Ambition Set | Running Jaguar Brooch | Tiger Eye Tower Bottle | North |
+| **Jupiter** | The Art of Prosperity Set | Golden Flying Eagle Brooch | Citrine Brass Cup | Northeast |
+| **Saturn** | The Art of Resilience Set | Black Stone Walking Lion Brooch | Amethyst Attar | West |
+| **Mercury** | The Art of Possibility Set | Green Phoenix Brooch | Moon-Shaped Bismuth Sculpture | North |
+
+### ♉ TAURUS MOON (9 Dashas)
 | Dasha | Collection Title | Curated Keepsake | Daily Sensory Ritual | Vastu Placement |
 |:---|:---|:---|:---|:---|
-| **Ketu** | The Beauty of Enough Set | Golden 7 Running Horses on Rose Quartz (Selenite border) | Pink Scented Candle | Northeast (Console, shelf or desk) |
-| **Venus** | The Art of Adoration Set | Multicoloured Crystal Cufflinks | Rose Quartz Crystal-Infused Itr | Dressing sanctuary / Wardrobe |
-| **Sun** | The Dignity & Protection Set | Rose Quartz Hamsa Hand (Engraved Evil Eye) | Black Walking Lion Brooch | East (Living room or study; NE for reflection) |
-| **Moon** | The Belonging & Serenity Set | Rose Quartz Hamsa with Pair of Ducks | Selenite Tower Glass Bottle | Southwest (Bedroom/living; NE for bottle) |
-| **Mars** | The Courage & Transformation Set | Crescent Bismuth Crystal Sculpture | White Perfume-Bottle Scented Candle | South (Study or workspace; NE for candle) |
-| **Rahu** | The Instinct & Tactical Ambition Set | Crocodile Pocket Brooch | Garnet Crystal-Infused Attar | North (Wardrobe or dressing space) |
-| **Jupiter** | The Wisdom & New Horizons Set | Turquoise Hamsa with Aura Quartz Oyster Shell | White Perfume-Bottle Scented Candle | Northeast (Study, living or reflection space) |
-| **Saturn** | The Endurance & Abundance Set | Amethyst Crystal Brass Cup | Blue Perfume-Bottle Scented Candle | North (Study or workspace for prosperity) |
-| **Mercury** | The Focus & Time Wisdom Set | Seven-Chakra Crystal Clock | Rare Sun-Moonstone Crystal-Infused Attar | North or Northeast (Study or workspace) |
+| **Ketu** | The Beauty of Enough Set | Golden 7 Running Horses on Rose Quartz | Pink Scented Candle | Northeast |
+| **Venus** | The Art of Adoration Set | Multicoloured Crystal Cufflinks | Rose Quartz Crystal-Infused Itr | Dressing sanctuary |
+| **Sun** | The Dignity & Protection Set | Rose Quartz Hamsa Hand | Black Walking Lion Brooch | East |
+| **Moon** | The Belonging & Serenity Set | Rose Quartz Hamsa with Ducks | Selenite Tower Glass Bottle | Southwest |
+| **Mars** | The Courage & Transformation Set | Crescent Bismuth Sculpture | White Scented Candle | South |
+| **Rahu** | The Instinct & Tactical Ambition Set | Crocodile Pocket Brooch | Garnet Crystal-Infused Attar | North |
+| **Jupiter** | The Wisdom & New Horizons Set | Turquoise Hamsa with Oyster Shell | White Scented Candle | Northeast |
+| **Saturn** | The Endurance & Abundance Set | Amethyst Crystal Brass Cup | Blue Scented Candle | North |
+| **Mercury** | The Focus & Time Wisdom Set | Seven-Chakra Crystal Clock | Sun-Moonstone Crystal Attar | North or Northeast |
+
+### ♎ LIBRA MOON (9 Dashas)
+| Dasha | Collection Title | Curated Keepsake | Daily Sensory Ritual | Vastu Direction |
+|:---|:---|:---|:---|:---|
+| **Ketu** | The Art of Clarity Set | Clear Quartz Tower Bottle | Fluorite-Infused Itr | Northeast |
+| **Venus** | The Art of Charm Set | Round Crystal Cufflinks | Apple-Aroma Candle | Southwest / Dressing area |
+| **Sun** | The Art of Presence Set | Golden Striding Lion Brooch | Rose Quartz Hamsa Hand | Southwest / East |
+| **Moon** | The Art of Togetherness Set | Pair of Rose Quartz Ducks | Selenite Tower Glass Bottle | Southwest |
+| **Mars** | The Art of Equilibrium Set | Moon-Shaped Bismuth Keepsake | Soft White Candle | Northeast / South |
+| **Rahu** | The Art of Strategy Set | Metallic Crocodile Brooch | Garnet Itr | North |
+| **Jupiter** | The Art of Elevation Set | Aura Quartz Prosperity Tortoise | Turquoise Hamsa Hand | North / Northeast |
+| **Saturn** | The Art of Poise Set | Amethyst Cluster Brass Cup | Soft Blue Candle | West / Northeast |
+| **Mercury** | The Art of Intellect Set | Green Elephant Face Brooch | Sun Moonstone Itr | North |
+
+### ♏ SCORPIO MOON (9 Dashas)
+| Dasha | Collection Title | Curated Keepsake | Daily Sensory Ritual | Vastu Direction |
+|:---|:---|:---|:---|:---|
+| **Ketu** | The Art of Rebirth Set | Red Phoenix Brooch | Scented Candle | Northeast |
+| **Venus** | The Art of Devotion Set | Red Flamingo Brooch | Rose Quartz Hamsa with Lotus | Southwest |
+| **Sun** | The Art of Distinction Set | Lotus Elephant Brooch | Amethyst Brass Cup | East |
+| **Moon** | The Art of Harmony Set | Crystal Cat Brooch | Clear Quartz Tower Bottle | Northeast / Southwest |
+| **Mars** | The Art of Purpose Set | Toucan Brooch | Scented Candle | Southeast / South |
+| **Rahu** | The Art of Instinct Set | Running Jaguar Brooch | Tiger Eye Protection Bracelet | North |
+| **Jupiter** | The Art of Vision Set | Golden Flying Eagle Brooch | Citrine Brass Cup | North / Northeast |
+| **Saturn** | The Art of Perseverance Set | Striding Lion Brooch | Garnet Crystal Itr | West |
+| **Mercury** | The Art of Discovery Set | Green Phoenix Brooch | Green Aventurine Tower Bottle | North |
 
 > [!NOTE]
-> All 9 Dashas are strictly scoped to **Taurus Moon (`TAURUS`)**. Other signs retain their canonical Mercury and Ketu matrices.
+> All 9 Dashas are strictly scoped to **Aries, Taurus, Libra, and Scorpio Moon**. Other signs retain their canonical Mercury and Ketu matrices. Hamper price is strictly **₹5,499**. Local calculation fallback guarantees 100% calculation uptime without external API dependency.

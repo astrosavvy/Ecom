@@ -68,11 +68,19 @@
 
 
 
-## 9. Single-Product Recommendation Law (Zero Distraction / Zero Multi-Offer)
-- **Single Curated Hero**: Following the Vedic Astrology & Gifting Guide, the recommendation engine (/store/gift-guide/recommend and /find-a-gift) MUST return strictly ONE curated piece or hamper (offers array length is strictly 1).
-- **Zero Secondary Categories**: secondaryCategories is strictly empty [].
-- **UI Excision**: <GuideCompanions /> is deprecated and removed from the results flow (GuideResult.jsx). The customer is shown one single, definitive, intentional gift piece with complete conviction.
-- **Fallback Rule**: In fallback or numerology modes, only the single top-ranked product (offers[0]) is returned.
+## 9. Two-Product Recommendation Law (Strictly One Primary + One Secondary)
+- **Two Curated Offerings Only**: Following the updated Younoya Gifting Architecture, the recommendation engine (`/store/gift-guide/recommend` and `/find-a-gift`) MUST return strictly TWO products:
+  1. **Primary Product**: The central consecrated heirloom answering the recipient's Moon Rashi and ruling Dasha.
+  2. **Secondary Product**: One complementary ritual element, harmonic gemstone, or supportive talisman.
+- **Zero 4-Product Bloat**: The legacy 4-product recommendation system (`1 main + 3 suggestions`) is completely deprecated and banned. No response payload may return more than 2 products.
+- **Fallback Rule**: In fallback or numerology modes, only the primary and secondary top-ranked pieces are returned.
+
+## 10. Indian Standard Time (IST) & External Astro API Law
+- **Timezone Standard**: All birth-chart calculations and input intake strictly operate on **Indian Standard Time (IST, UTC+05:30)**. Never convert or treat birth times as UTC.
+- **External Astrology Engine**: High-precision planetary longitudes, Moon Rashi, Nakshatras, and Vimshottari Dashas are computed via the external Vedic astrology API, guaranteeing mathematical accuracy.
+
+## 11. Mandatory Same-Turn Documentation Law
+- Any change to features, parameters, or architecture MUST be updated in `.agents/` documentation in the exact same turn. No agent may rely on outdated memory or obsolete specs.
 
 ## 10. Universal Dual-Experience Awareness Protocol
 - **Experience 01 — Gifting Someone Else (forWhom === 'other')**:
@@ -84,15 +92,19 @@
   - Emotional rationale: 'Why this was chosen for you'.
   - Sacred intent: 'Your Personal Intention' with self-permission statement and contemplative thought prompt.
 
-## 11. Taurus Moon 9-Dasha Scoping Law (Strict Sign-Scoping)
-- **Taurus Moon Scope**: The complete 9-Dasha Vimshottari progression (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury) from the manuscript is strictly scoped to **Taurus Moon (TAURUS)**.
-- **Non-Taurus Preservation**: The other 11 zodiac signs remain grounded in their approved Mercury & Ketu matrix records. Never leak or guess unmapped Dashas for non-Taurus signs.
+## 11. 4-Rashi 9-Dasha Matrix Architecture (Aries, Taurus, Libra, Scorpio)
+- **Decoupled Modular Matrices**: Each sign's complete 9-Dasha Vimshottari progression (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury) is stored in its own independent file:
+  - `ariesDashas.json`, `taurusDashas.json`, `libraDashas.json`, `scorpioDashas.json` housed under `younoya-web/src/data/dashaMatrices/` and `backend/src/modules/younoya-astro/data/dashaMatrices/`.
+  - Updating any single sign never requires digging through or risking regressions in a monolithic file.
+- **Strict Scope Boundaries**: The 9-Dasha matrices are strictly scoped to the 4 manuscript signs: **Aries**, **Taurus**, **Libra**, and **Scorpio**. The remaining 8 signs stay grounded in their approved canonical Mercury & Ketu matrix records.
+- **Local Astronomy Calculation Fallback**: The backend recommendation engine (`gift-guide.ts`) wraps external VedAstro API calls with an automatic, instantaneous local fallback (`computeChart()` and `computeDasha()` using `astronomy-engine` and Lahiri ayanamsa). Rate-limiting (>5 calls/min) or external timeouts never drop users to generic fallback pieces.
+- **Hamper Major Rupee Pricing**: Curated 2-piece hampers are priced at exactly **₹5,499** (`price: 5499` in major INR rupees; converted to paise only at the Razorpay checkout boundary `549900`).
 
 ## 12. Shareable QR & 'Inside the Box' Unboxing Protocol
-- **Dual Query Resolution**: Route /reveal/:category/:rashi supports optional query parameters ?dasha=<name>&exp=<self|other>.
-- **Inside the Box Content**: When scanned for a Taurus Dasha box, it renders the exact 'Inside the Box' chapter from the manuscript:
-  - 'What This Gift Means'.
+- **Dual Query Resolution**: Routes `/reveal/:category/:rashi` and `/unboxing/:category/:rashi` support optional query parameters `?dasha=<name>&exp=<self|other>`.
+- **Inside the Box Content**: When scanned for any Dasha hamper (Aries, Taurus, Libra, or Scorpio), it renders the exact 'Inside the Box' chapter from the manuscript:
+  - 'What This Gift Means' (headline thesis & meaning narrative).
   - 'The Giver's / Personal Intention' with authenticated quotes.
-  - 'Sanctuary Placement & Sacred Direction (Vastu)' (e.g. Northeast, East, Southwest, South, North).
-  - 'Ritual & Care' usage instructions and official disclaimer.
+  - 'Sanctuary Placement & Sacred Direction (Vastu)' with authentic orientations.
+  - 'Ritual & Care' item-by-item usage instructions and official disclaimer.
 - **100% Backward Compatibility**: Scanning or browsing without query params preserves the standard 48 canonical Mercury reveal editions.

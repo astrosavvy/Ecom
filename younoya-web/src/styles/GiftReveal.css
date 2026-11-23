@@ -26,6 +26,32 @@
 .gift-reveal__identity {
   margin:28px 0 32px
 }
+.gift-reveal__collection-badge {
+  display:block;
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#8c6a24;
+  margin-bottom:8px
+}
+.gift-reveal__keywords {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:14px 0 10px
+}
+.gift-reveal__keyword-pill {
+  display:inline-flex;
+  align-items:center;
+  padding:4px 10px;
+  font-size:11px;
+  letter-spacing:.03em;
+  color:#655b50;
+  background:rgba(140,106,36,.08);
+  border:1px solid rgba(140,106,36,.18);
+  border-radius:999px
+}
 .gift-reveal__sign {
   font-size:14px;
   color:var(--reveal-muted)

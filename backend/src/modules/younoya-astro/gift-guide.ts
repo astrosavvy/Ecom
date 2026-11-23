@@ -1,5 +1,6 @@
 import { ContainerRegistrationKeys } from "@medusajs/framework/utils"
-import { elementForSignIndex, WESTERN_SIGNS } from "./utils/chart"
+import { computeChart, birthInstant, elementForSignIndex, WESTERN_SIGNS } from "./utils/chart"
+import { computeDasha } from "./utils/dasha"
 import { resolvePlace } from "./utils/geocoding"
 import { fetchVedAstroAstrology } from "./utils/vedastro"
 import matrix from "./data/matrix.json"
@@ -70,7 +71,17 @@ export function numerology(dob: string, now = new Date()) {
 }
 
 import combinations from "./data/combinations.json"
-import taurusDashas from "./data/taurusDashas.json"
+import ariesDashas from "./data/dashaMatrices/ariesDashas.json"
+import taurusDashas from "./data/dashaMatrices/taurusDashas.json"
+import libraDashas from "./data/dashaMatrices/libraDashas.json"
+import scorpioDashas from "./data/dashaMatrices/scorpioDashas.json"
+
+const SIGN_DASHAS: Record<string, Record<string, any>> = {
+  aries: ariesDashas,
+  taurus: taurusDashas,
+  libra: libraDashas,
+  scorpio: scorpioDashas,
+}
 
 export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?: string) {
   const answers = validateAnswers(raw)
@@ -80,21 +91,42 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
 
   if (answers.dob && answers.tob && answers.placeId) {
     const place = await resolvePlace(answers.placeId)
-    const vedAstro = await fetchVedAstroAstrology({
-      dob: answers.dob,
-      tob: answers.tob,
-      lat: place.lat,
-      lng: place.lng,
-      timezone: place.timezone,
-      offsetString: place.offsetString,
-      placeName: place.name,
-    })
-    const signIndex = WESTERN_SIGNS.findIndex((s) => s.toLowerCase() === vedAstro.moonSign.toLowerCase())
+    let vedAstro: { moonSign: string; antardasha: string; mahadasha?: string } | null = null
+    try {
+      vedAstro = await fetchVedAstroAstrology({
+        dob: answers.dob,
+        tob: answers.tob,
+        lat: place.lat,
+        lng: place.lng,
+        timezone: place.timezone,
+        offsetString: place.offsetString,
+        placeName: place.name,
+      })
+    } catch (vedAstroErr) {
+      console.warn("VedAstro API rate-limit or network timeout, falling back to local Lahiri calculation:", vedAstroErr)
+      const tz = place.timezone || place.offsetString || "+05:30"
+      const chart = computeChart({
+        dob: answers.dob,
+        tob: answers.tob || null,
+        pob_lat: place.lat,
+        pob_lng: place.lng,
+        pob_tz: tz,
+      })
+      const utc = birthInstant(answers.dob, answers.tob || "12:00", tz)
+      const dashaRes = computeDasha(chart.nakshatra_index, chart.moon_longitude_sidereal, utc)
+      vedAstro = {
+        moonSign: WESTERN_SIGNS[chart.moon_sign_index],
+        antardasha: dashaRes.antardasha,
+        mahadasha: dashaRes.mahadasha,
+      }
+    }
+
+    const signIndex = WESTERN_SIGNS.findIndex((s) => s.toLowerCase() === vedAstro!.moonSign.toLowerCase())
     const element = signIndex >= 0 ? elementForSignIndex(signIndex) : undefined
     astrologyData = {
-      moonSign: vedAstro.moonSign,
-      antardasha: vedAstro.antardasha,
-      mahadasha: vedAstro.mahadasha,
+      moonSign: vedAstro!.moonSign,
+      antardasha: vedAstro!.antardasha,
+      mahadasha: vedAstro!.mahadasha,
       element,
     }
     method = "astrology"
@@ -103,25 +135,25 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
     method = "numerology"
   }
 
-  // Strict Dasha Gate: 9 Dashas strictly for Taurus Moon; other signs are Mercury and Ketu
-  const isTaurus = astrologyData?.moonSign?.toLowerCase() === "taurus"
-  const TAURUS_DASHAS = ["Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"]
-  const isSupportedDasha = astrologyData
-    ? (isTaurus ? TAURUS_DASHAS.includes(astrologyData.antardasha) : (astrologyData.antardasha === "Mercury" || astrologyData.antardasha === "Ketu"))
-    : true
+  const rawMoonSign = astrologyData?.moonSign?.toLowerCase() || ""
+  const signMatrix = SIGN_DASHAS[rawMoonSign] || null
 
   const matrixKey = astrologyData ? `${astrologyData.moonSign.toUpperCase()}-${astrologyData.antardasha}-${answers.intention}` : ""
   let combination = (matrixKey && Object.prototype.hasOwnProperty.call(combinations, matrixKey))
     ? (combinations as Record<string, any>)[matrixKey]
     : null
 
-  if (isTaurus && astrologyData?.antardasha) {
-    const dashaKey = `TAURUS-${astrologyData.antardasha}-${answers.intention}`
+  if (signMatrix && astrologyData?.antardasha) {
+    const signUpper = astrologyData.moonSign.toUpperCase()
+    const dashaKey = `${signUpper}-${astrologyData.antardasha}-${answers.intention}`
     const baseKey = astrologyData.antardasha
-    if (Object.prototype.hasOwnProperty.call(taurusDashas, dashaKey)) {
-      combination = (taurusDashas as Record<string, any>)[dashaKey]
-    } else if (Object.prototype.hasOwnProperty.call(taurusDashas, baseKey)) {
-      combination = (taurusDashas as Record<string, any>)[baseKey]
+    const lowerKey = astrologyData.antardasha.toLowerCase()
+    if (Object.prototype.hasOwnProperty.call(signMatrix, dashaKey)) {
+      combination = signMatrix[dashaKey]
+    } else if (Object.prototype.hasOwnProperty.call(signMatrix, baseKey)) {
+      combination = signMatrix[baseKey]
+    } else if (Object.prototype.hasOwnProperty.call(signMatrix, lowerKey)) {
+      combination = signMatrix[lowerKey]
     }
   }
 
@@ -201,9 +233,11 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
       combinationId: combination.combinationId,
       handle: `hamper-${combination.combinationId.toLowerCase()}`,
       title: combination.setTitle,
+      collection: combination.collection,
+      keywords: combination.keywords || [],
       tagline: activeExp.headline || combination.tagline,
       story: activeExp.chapterText || combination.story,
-      price: 549900, // ₹5,499 in paise
+      price: 5499, // ₹5,499 in major INR rupees
       currency: "inr",
       privateOffer: true,
       keepsake: combination.keepsake,
@@ -230,9 +264,11 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
       combinationId: combination.combinationId,
       handle: `hamper-${combination.combinationId.toLowerCase()}`,
       title: combination.setTitle,
+      collection: combination.collection,
+      keywords: combination.keywords || [],
       tagline: combination.tagline,
       story: combination.story,
-      price: 549900, // ₹5,499 in paise
+      price: 5499, // ₹5,499 in major INR rupees
       currency: "inr",
       privateOffer: true,
       keepsake: combination.keepsake,
@@ -295,6 +331,8 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
     whyChosen: narrative.whyChosen,
     explanation: narrative.explanation,
     setTitle: primaryOffer?.title || null,
+    collection: combination?.collection || null,
+    keywords: combination?.keywords || [],
     combination: combination || null,
     vastuPlacement: combination?.vastuPlacement || null,
     intentionHeading: activeExp?.intentionHeading || null,

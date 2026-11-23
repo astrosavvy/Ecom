@@ -4,11 +4,26 @@ import { generateProphecy } from '../../lib/prophecyGenerator'
 import SocialShareModal from './SocialShareModal'
 import '../../styles/SocialShareCard.css'
 
+const ZODIAC_SYMBOLS = {
+  Aries: '♈',
+  Taurus: '♉',
+  Gemini: '♊',
+  Cancer: '♋',
+  Leo: '♌',
+  Virgo: '♍',
+  Libra: '♎',
+  Scorpio: '♏',
+  Sagittarius: '♐',
+  Capricorn: '♑',
+  Aquarius: '♒',
+  Pisces: '♓',
+}
+
 export default function SocialShareCard({ values, result }) {
   const [modalOpen, setModalOpen] = useState(false)
 
   const sign = result?.guide?.moonSign || result?.combination?.sign || 'Aries'
-  const signSymbol = result?.combination?.signSymbol || '♈'
+  const signSymbol = result?.combination?.signSymbol || ZODIAC_SYMBOLS[sign] || '♈'
   const name = values?.name || 'You'
   const category = values?.intention || result?.primaryCategory?.intention || 'career'
   const chapterName = result?.primaryCategory?.categoryName || 'Career & Confidence'

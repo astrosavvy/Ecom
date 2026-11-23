@@ -2,7 +2,17 @@ import { CATEGORIES, RASHIS } from './categoryMapping.js'
 import { REVEAL_EDITION_BINDINGS } from '../data/giftRevealBindings.js'
 import { REVEAL_EDITION_NOTES } from '../data/giftRevealEditions.js'
 import { GIFT_REVEAL_ITEMS } from '../data/giftRevealItems.js'
-import taurusDashas from '../data/taurusDashas.json' with { type: 'json' }
+import ariesDashas from '../data/dashaMatrices/ariesDashas.json' with { type: 'json' }
+import taurusDashas from '../data/dashaMatrices/taurusDashas.json' with { type: 'json' }
+import libraDashas from '../data/dashaMatrices/libraDashas.json' with { type: 'json' }
+import scorpioDashas from '../data/dashaMatrices/scorpioDashas.json' with { type: 'json' }
+
+const SIGN_MATRICES = {
+  aries: ariesDashas,
+  taurus: taurusDashas,
+  libra: libraDashas,
+  scorpio: scorpioDashas,
+}
 
 const normalise = value => typeof value === 'string' ? value.trim().toLowerCase() : ''
 
@@ -13,14 +23,15 @@ export function getRevealEdition(categoryInput, rashiInput, options = {}) {
   const rashi = RASHIS.find(r => [r.slug, r.vedic, r.name.toLowerCase(), r.sanskrit.toLowerCase()].includes(rashiKey))
   if (!category || !rashi) return { status: 'unavailable' }
 
-  // Check if this is a Taurus Dasha unboxing request
-  if (rashi.slug === 'taurus' && options?.dasha) {
+  // Check if this is a Dasha unboxing request for a supported Moon sign (Aries, Taurus, Libra, Scorpio)
+  const signMatrix = SIGN_MATRICES[rashi.slug]
+  if (signMatrix && options?.dasha) {
     const rawDasha = normalise(options.dasha)
     const validDashas = ['ketu', 'venus', 'sun', 'moon', 'mars', 'rahu', 'jupiter', 'saturn', 'mercury']
     const matchedDasha = validDashas.find(d => d === rawDasha)
     if (matchedDasha) {
       const dashaTitle = matchedDasha.charAt(0).toUpperCase() + matchedDasha.slice(1)
-      const comb = taurusDashas[matchedDasha] || taurusDashas[dashaTitle]
+      const comb = signMatrix[matchedDasha] || signMatrix[dashaTitle]
       if (comb && comb.experiences) {
         const isSelf = options.experience === 'self'
         const expKey = isSelf ? 'buying_for_myself' : 'gifting_someone_else'
@@ -30,13 +41,13 @@ export function getRevealEdition(categoryInput, rashiInput, options = {}) {
           {
             id: 'keepsake',
             name: comb.keepsake.name,
-            description: comb.keepsake.description,
+            description: comb.keepsake.description || comb.keepsake.symbolism || comb.productsSummary,
             role: comb.keepsake.role || 'KEEPSAKE',
           },
           {
             id: 'ritual',
             name: comb.ritual.name,
-            description: comb.ritual.description,
+            description: comb.ritual.description || comb.ritual.symbolism || comb.productsSummary,
             role: comb.ritual.role || 'RITUAL',
           }
         ]
@@ -55,6 +66,8 @@ export function getRevealEdition(categoryInput, rashiInput, options = {}) {
           dasha: dashaTitle,
           editionId: comb.combinationId,
           title: comb.setTitle,
+          collection: comb.collection,
+          keywords: comb.keywords || [],
           productsSummary: comb.productsSummary,
           heading: exp.headline,
           intro: exp.subtitle,

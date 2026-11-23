@@ -41,11 +41,19 @@ export default function GiftReveal() {
   if (edition.isDashaEdition) {
     return <article className="gift-reveal gift-reveal--dasha" aria-labelledby="gift-edition-title" data-edition={edition.key}>
       <div className="gift-reveal__container">
-        <p className="gift-reveal__eyebrow">The gift editions <span aria-hidden="true">/</span> Taurus Moon · {edition.dasha} Dasha</p>
+        <p className="gift-reveal__eyebrow">The gift editions <span aria-hidden="true">/</span> {edition.rashi.name} Moon · {edition.dasha} Dasha</p>
         <div className="gift-reveal__hero">
           <header className="gift-reveal__identity">
+            {edition.collection && <span className="gift-reveal__collection-badge">{edition.collection}</span>}
             <p className="gift-reveal__sign">{edition.rashi.name} <span aria-hidden="true">·</span> {edition.rashi.sanskrit} · {edition.dasha} Chapter</p>
             <h1 id="gift-edition-title">{edition.title}</h1>
+            {edition.keywords?.length > 0 && (
+              <div className="gift-reveal__keywords">
+                {edition.keywords.map((kw, i) => (
+                  <span key={i} className="gift-reveal__keyword-pill">{kw}</span>
+                ))}
+              </div>
+            )}
             {edition.productsSummary && <p className="gift-reveal__edition-note">{edition.productsSummary}</p>}
           </header>
           {edition.heroItem && <ObjectImage key={edition.heroItem?.media?.src} item={edition.heroItem} hero />}

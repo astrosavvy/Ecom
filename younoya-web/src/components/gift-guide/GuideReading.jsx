@@ -40,13 +40,23 @@ export default function GuideReading({ values, result, lead, hasProducts }) {
   return <div className="guide-result__message guide-reading">
     <header className="guide-reading__intro">
       <span className="guide-eyebrow"><img src="/favicon.png" alt="" /> Aster · {result.previewOnly ? 'Collection preview' : 'Your personal curation'}</span>
+      {combination?.collection && (
+        <span className="guide-reading__collection-badge">{combination.collection}</span>
+      )}
       <h1 id="guide-result-title">{lead?.isHamper && combination?.setTitle ? <em>{combination.setTitle}</em> : <>Your personal <em>gifting edit.</em></>}</h1>
+      {combination?.keywords?.length > 0 && (
+        <div className="guide-reading__keywords">
+          {combination.keywords.map((kw, i) => (
+            <span key={i} className="guide-reading__keyword-pill">{kw}</span>
+          ))}
+        </div>
+      )}
       {lead ? <a className="guide-reading__preview" href="#guide-selected-piece">
         {image(lead) && <img src={image(lead)} alt="" />}
         <span><small>{intention ? `Chosen for ${intention}` : 'Your chosen selection'}</small><strong>{title(lead.title)}</strong></span>
         <ArrowDown size={16} aria-hidden="true" />
       </a> : intention && <p className="guide-reading__intention">Chosen for <span>{intention}</span></p>}
-      {combination?.tagline && <p className="guide-result__tagline">{combination.tagline}</p>}
+      {(lead?.tagline || combination?.tagline) && <p className="guide-result__tagline">{lead?.tagline || combination?.tagline}</p>}
     </header>
     <ReadingSection number="01" heading={chapterHeading} subtitle={chapterSubtitle} text={experience} />
     <ReadingSection number="02" heading={rationaleHeading} subtitle="Your intentional keepsakes & rituals" text={rationale} />

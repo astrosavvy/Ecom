@@ -121,21 +121,14 @@ test('QR Unboxing Resolver: Taurus Moon correctly resolves Dasha & Experience qu
   assert(shareData.shareUrl.includes('dasha=mars&exp=other'))
 })
 
-test('Sign-Scoping Law: Non-Taurus signs NEVER resolve unmapped Dashas to Taurus editions', () => {
-  // Aries with dasha=mars should NOT return a Dasha edition; it returns standard canonical Aries edition
-  const ariesMars = getRevealEdition('career', 'aries', { dasha: 'mars' })
-  assert.equal(ariesMars.status, 'ready')
-  assert.equal(ariesMars.isDashaEdition, undefined)
-  assert.equal(ariesMars.rashi.slug, 'aries')
-  assert.equal(ariesMars.title, 'The Precision Set') // Standard canonical Mercury edition
-
-  // Leo with dasha=sun should NOT return a Taurus Dasha edition
+test('Sign-Scoping Law: Signs outside the 4 Rashi matrices (Leo, Cancer, etc.) NEVER resolve unmapped Dashas', () => {
+  // Leo with dasha=sun should NOT return a Dasha edition
   const leoSun = getRevealEdition('career', 'leo', { dasha: 'sun' })
   assert.equal(leoSun.status, 'ready')
   assert.equal(leoSun.isDashaEdition, undefined)
   assert.equal(leoSun.rashi.slug, 'leo')
 
-  // Cancer with dasha=moon should NOT return a Taurus Dasha edition
+  // Cancer with dasha=moon should NOT return a Dasha edition
   const cancerMoon = getRevealEdition('love', 'cancer', { dasha: 'moon' })
   assert.equal(cancerMoon.status, 'ready')
   assert.equal(cancerMoon.isDashaEdition, undefined)
@@ -151,6 +144,5 @@ test('Single-Product Law & Zero-Companions UI Verification', () => {
   // Verify backend gift-guide.ts enforces single product and empty secondaryCategories
   const backendGuideSource = fs.readFileSync('backend/src/modules/younoya-astro/gift-guide.ts', 'utf8')
   assert(backendGuideSource.includes('secondaryCategories: any[] = []'), 'backend gift-guide.ts must return empty secondaryCategories')
-  assert(backendGuideSource.includes('TAURUS_DASHAS'), 'backend gift-guide.ts must contain TAURUS_DASHAS scope guard')
-  assert(backendGuideSource.includes('isTaurus ? TAURUS_DASHAS.includes(astrologyData.antardasha)'), 'backend must scope 9 Dashas strictly to Taurus')
+  assert(backendGuideSource.includes('SIGN_DASHAS'), 'backend gift-guide.ts must contain SIGN_DASHAS registry')
 })

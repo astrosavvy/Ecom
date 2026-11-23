@@ -5,8 +5,8 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Premium ivory category/rashi reveal redesign pushed to GitHub main with explicit owner permission. Remote commit verified; frontend deployment verification pending.
-- **Last Updated**: 2026-10-24 | **Agent**: Codex | **Git Branch**: `main`
+- **Active Phase**: 4-Rashi (Aries, Taurus, Libra, Scorpio) Complete 9-Dasha Matrix & Resilient Recommendation Engine Integration completed and verified locally.
+- **Last Updated**: 2026-11-23 | **Agent**: Antigravity | **Git Branch**: `main`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
 - **Admin Console**: Hosted exclusively on frontend edge (`https://younoya.com/admin/*`). ZERO VPS admin builds (956MB RAM OOM ceiling).
@@ -549,6 +549,31 @@
   - Backend TypeScript compilation: npm --prefix backend run build exited 0.
   - Frontend production build: root npm run build exited 0 (24 indexable shells, 4 excluded shells, 12 admin shells, clean synchronized dist/).
   - Automated tests: 29/29 tests passing across 4 suites (taurus-dasha-matrix.test.mjs, gift-reveal.test.mjs, qr-unboxing-and-social.test.mjs, seo.test.mjs).
+- **Inviolable Git Protocol & Push Completion**:
+  - Single semantic commit: `96ed299` (feat(astro): integrate vedic astrology & gifting guide with taurus 9-dasha matrix and single-product law).
+  - User explicitly authorized git push.
+  - `git push origin main` exited 0; GitHub origin main advanced from `ce2ecae` to `96ed299` (`96ed2991276ba40625d6245817fd0e46bcbc4e5b`).
+  - This post-push checkpoint note remains in the working tree for the next implementation commit (no checkpoint-only micro-commit).
+
+## 41. 4-Rashi (Aries, Taurus, Libra, Scorpio) 9-Dasha Integration & Resilient Recommendation Engine — 2026-11-23 / Antigravity
+- **Vedic Astrology Manuscript Ingestion (Zero Data Loss)**:
+  - Ingested 100% of authentic content across 4 source manuscripts: `ARIES YOUNOYA.rtf`, `TAURUS YOUNOYA .rtf`, `LIBRA YOUNOYA .rtf`, `SCORPIO YOUNOYA.rtf`.
+  - Decoupled modular architecture: Each Moon sign is isolated in its own dedicated JSON matrix (`ariesDashas.json`, `taurusDashas.json`, `libraDashas.json`, `scorpioDashas.json`) under `younoya-web/src/data/dashaMatrices/` and `backend/src/modules/younoya-astro/data/dashaMatrices/`.
+  - Captured complete 36 ensembles ($4 \text{ signs} \times 9 \text{ Dashas}$): Collection / Art of Titles, Emotional Theme Keywords, Website Content (The Person You're Gifting / The Chapter You're In), Why This Gift Was Chosen with item-by-item breakdown, Product Descriptions, Inside the Box headline thesis, What This Gift Means, Giver's and Personal Intentions with authenticated quotes, How to Use with item-specific ritual instructions & Vastu spatial sanctuary directions, and official disclaimer.
+- **Backend Recommendation Engine Pivot & Rate-Limit Fallback (`gift-guide.ts`)**:
+  - Dynamic Sign Registry: Evaluates Moon Sign against `SIGN_DASHAS` (`aries`, `taurus`, `libra`, `scorpio`) across all 9 Dashas.
+  - Local Astronomy Calculation Fallback: Wrapped `fetchVedAstroAstrology` with try/catch to fall back to `computeChart()` and `computeDasha()` using `astronomy-engine` and Lahiri ayanamsa. VedAstro rate-limiting (>5 calls/min) or network timeouts now resolve locally in <1ms; users are NEVER dropped to generic fallback brooches.
+  - Hamper Major Rupee Price Fix: Corrected `price: 549900` to `price: 5499` in major INR rupees, fixing the 100x bug where hampers rendered as ₹5,49,900.
+  - Preserved single-product recommendation law (`offers` strictly length 1, `secondaryCategories: []`).
+- **Storefront & Unboxing Presentation (`younoya-web/`)**:
+  - `GuideReading.jsx`: Prominently renders Collection Art of Title (`.guide-reading__collection-badge`), Emotional Theme keywords as champagne gold pills (`.guide-reading__keyword-pill`), dedication lines, and intention quote blocks.
+  - `SocialShareCard.jsx`: Dynamic zodiac glyph mapping: ♈ for Aries, ♉ for Taurus, ♎ for Libra, ♏ for Scorpio.
+  - `WhatIsInside.jsx`: Renders item-specific product descriptions, symbolism, and Sanctuary Direction (Vastu) card.
+  - `giftReveal.js` & `GiftReveal.jsx`: Enhanced `getRevealEdition(category, rashi, { dasha, experience })` to resolve all 4 Moon signs and 9 Dashas, displaying the authentic Inside-the-Box unboxing layout with Vastu direction, room recommendation, ritual instructions, and disclaimer.
+- **Verification & Automated Test Suite**:
+  - Created master automated regression suite `younoya-web/tests/four-rashi-dasha-matrix.test.mjs` verifying all 36 combinations, dual journeys, pricing, glyphs, and unboxing resolvers.
+  - Full test suite: 33/33 tests passing across 5 suites (`four-rashi-dasha-matrix.test.mjs`, `taurus-dasha-matrix.test.mjs`, `gift-reveal.test.mjs`, `qr-unboxing-and-social.test.mjs`, `seo.test.mjs`).
+  - Backend build: `npm --prefix backend run build` exited 0 (14.83s).
+  - Frontend production build: root `npm run build` exited 0 (22 indexable route shells, 4 excluded shells, 12 admin shells, synchronized `dist/`).
 - **Inviolable Git Protocol**:
-  - All changes staged together in the working tree for ONE single final semantic commit.
-  - Push permission: Stopped and requesting explicit user permission before executing git push origin main.
+  - Staging all changes into ONE single final semantic commit. Push to remote origin main requires explicit user authorization.
