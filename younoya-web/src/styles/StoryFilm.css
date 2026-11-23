@@ -10,8 +10,16 @@
   top: 0;
   height: var(--story-height);
   overflow: hidden;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
 }
-.story-film__media { position: absolute; inset: 0; }
+.story-film__media {
+  position: absolute;
+  inset: 0;
+  will-change: opacity, transform;
+  transform: translate3d(0, 0, 0);
+}
 .story-film__media img,
 .story-film__media video {
   position: absolute;

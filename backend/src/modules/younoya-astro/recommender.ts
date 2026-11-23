@@ -115,8 +115,8 @@ export function scoreProduct(
 }
 
 export type Recommendation = {
-  main: (ProductAstro & { score: number; reasons: string[] }) | null
-  suggestions: Array<ProductAstro & { score: number; reasons: string[] }>
+  primary: (ProductAstro & { score: number; reasons: string[] }) | null
+  secondary: (ProductAstro & { score: number; reasons: string[] }) | null
   subject: SubjectChart
   synergy_note: string | null
 }
@@ -130,23 +130,16 @@ export function recommend(
     .map((p) => ({ ...p, ...scoreProduct(p, subject, opts) }))
     .sort((a, b) => b.score - a.score)
 
-  const [main, ...rest] = scored
+  const primary = scored[0] || null
 
-  // pick 3 suggestions preferring variety (different top element/tag)
-  const suggestions: typeof scored = []
-  const usedTags = new Set<string>()
-  for (const p of rest) {
-    const tag = p.astrology_elements?.[0] || p.handle
-    if (!usedTags.has(tag) || suggestions.length >= 2) {
-      suggestions.push(p)
-      usedTags.add(tag)
+  // Strictly pick one secondary product (different item, complementary element or variety)
+  let secondary: (ProductAstro & { score: number; reasons: string[] }) | null = null
+  for (let i = 1; i < scored.length; i++) {
+    const candidate = scored[i]
+    if (candidate.id !== primary?.id) {
+      secondary = candidate
+      break
     }
-    if (suggestions.length === 3) break
-  }
-  while (suggestions.length < 3 && rest.length > suggestions.length) {
-    const p = rest[suggestions.length]
-    if (!suggestions.includes(p)) suggestions.push(p)
-    else break
   }
 
   let synergy_note: string | null = null
@@ -158,8 +151,8 @@ export function recommend(
   }
 
   return {
-    main: main ?? null,
-    suggestions: suggestions.slice(0, 3),
+    primary,
+    secondary,
     subject,
     synergy_note,
   }

@@ -118,13 +118,11 @@ export async function fetchVedAstroAstrology(input: VedAstroBirthInput): Promise
 
   const stdTime = `${input.tob} ${day}/${month}/${year} ${offset}`
   const baseUrl = process.env.VEDASTRO_API_URL || "https://api.vedastro.org/api"
-  const apiKey = process.env.VEDASTRO_API_KEY || ""
+  const apiKey = process.env.VEDASTRO_API_KEY || "FreeAPIKey"
 
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
-  }
-  if (apiKey) {
-    headers["x-api-key"] = apiKey
+    "x-api-key": apiKey,
   }
 
   const location = {
@@ -176,8 +174,8 @@ export async function fetchVedAstroAstrology(input: VedAstroBirthInput): Promise
     source: "vedastro",
   }
 
-  // Cache for 24 hours
-  calcCache.set(cacheKey, { until: Date.now() + 24 * 3600_000, result })
+  // Cache for 30 days (birth chart positions are immutable)
+  calcCache.set(cacheKey, { until: Date.now() + 30 * 24 * 3600_000, result })
   if (calcCache.size > 2000) {
     const firstKey = calcCache.keys().next().value
     if (firstKey) calcCache.delete(firstKey)

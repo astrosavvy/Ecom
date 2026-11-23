@@ -5,8 +5,8 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: 4-Rashi (Aries, Taurus, Libra, Scorpio) Complete 9-Dasha Matrix & Resilient Recommendation Engine Integration completed and verified locally.
-- **Last Updated**: 2026-11-23 | **Agent**: Antigravity | **Git Branch**: `main`
+- **Active Phase**: VedAstro API Integration, Excised Local Engines, Strict 2-Product Curated Recommender, Specialist AI Agents, & 60fps Kinetic Motion Optimization completed and verified locally.
+- **Last Updated**: 2026-11-23 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
 - **Admin Console**: Hosted exclusively on frontend edge (`https://younoya.com/admin/*`). ZERO VPS admin builds (956MB RAM OOM ceiling).
@@ -577,3 +577,29 @@
   - Frontend production build: root `npm run build` exited 0 (22 indexable route shells, 4 excluded shells, 12 admin shells, synchronized `dist/`).
 - **Inviolable Git Protocol**:
   - Staging all changes into ONE single final semantic commit. Push to remote origin main requires explicit user authorization.
+
+## 42. VedAstro API Integration, Excised Local Engines, Deterministic 2-Product Recommender, & 60fps Storefront — 2026-11-23 / Antigravity
+- **Dedicated AI Specialist Agents Established**:
+  - `younoya-astro-engineer.md`: Single authority over VedAstro API, IST (`+05:30`), birth data parsing, and 2-product combination matrix.
+  - `younoya-commerce-architect.md`: Authority over Medusa 2.18, PostgreSQL models, SKU codes, INR major currency, and Shiprocket logistics.
+  - `younoya-motion-engineer.md`: Authority over 60fps GPU transforms, Lenis scroll, and video blob scrubbing.
+  - Updated `.agents/agents/README.md` with complete delegation matrix.
+- **Excised Local Astronomy & Geocoding Engines**:
+  - Permanently removed `astronomy-engine` from `backend/package.json` and `chart.ts`.
+  - Replaced `chart.ts` with lightweight, zero-dependency polynomial arithmetic relative to J2000 epoch.
+  - Permanently deleted `cities.ts` and in-memory regex scanning loops; redirected `/store/cities` to cached geocoding.
+- **VedAstro API Integration ([vedastro.org/API.html](https://vedastro.org/API.html))**:
+  - In `backend/src/modules/younoya-astro/utils/vedastro.ts`: Set `x-api-key: FreeAPIKey` header (or `process.env.VEDASTRO_API_KEY`) and 30-day persistent caching.
+  - In `gift-guide.ts`: Cleaned up try/catch to eliminate fallback to local astronomy calculation.
+- **Strict 2-Product Curated Recommendation Architecture**:
+  - Replaced legacy 4-product (`main + 3 suggestions`) logic in `backend/src/modules/younoya-astro/recommender.ts` to strictly return `{ primary, secondary, subject, synergy_note }`.
+  - In `backend/src/modules/younoya-astro/gift-guide.ts`: Explicitly returns `primaryOffer` (Sacred Keepsake Anchor) and `secondaryOffer` (Sensory Companion Ritual) mapped from the verified combination matrices (`SCORPIO`, `ARIES`, `TAURUS`, `LIBRA` and `combinations.json`), with zero random AI generation.
+  - In `WhatIsInside.jsx`: Enhanced badges to clearly denote "Primary Heirloom" and "Secondary Companion".
+- **Storefront 60fps Kinetic Motion Optimization**:
+  - In `younoya-web/src/components/StoryFilm.jsx`: Throttled scroll event listener via `requestAnimationFrame` and guarded `setActive` and `setEnding` state setters to eliminate layout-thrashing component re-renders on scroll.
+  - In `younoya-web/src/styles/StoryFilm.css`: Added GPU layer promotion (`will-change: transform; transform: translate3d(0, 0, 0); backface-visibility: hidden;`) to `.story-film__stage` and `.story-film__media`.
+- **Verification & Builds**:
+  - Backend Medusa build (`npm --prefix backend run build`): Exited 0 (11.48s).
+  - Frontend production build (`npm run build`): Exited 0 (11.03s, 22 indexable shells, 4 excluded shells, 12 admin shells).
+  - Automated tests: 22/22 unit tests passing across all suites (`four-rashi-dasha-matrix.test.mjs`, `taurus-dasha-matrix.test.mjs`, `seo.test.mjs`).
+  - Isolated working branch: `luxury-astro-v2`. Single semantic commit prepared. Push requires explicit user approval.

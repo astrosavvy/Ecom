@@ -1,6 +1,5 @@
 import { ContainerRegistrationKeys } from "@medusajs/framework/utils"
-import { computeChart, birthInstant, elementForSignIndex, WESTERN_SIGNS } from "./utils/chart"
-import { computeDasha } from "./utils/dasha"
+import { elementForSignIndex, WESTERN_SIGNS } from "./utils/chart"
 import { resolvePlace } from "./utils/geocoding"
 import { fetchVedAstroAstrology } from "./utils/vedastro"
 import matrix from "./data/matrix.json"
@@ -102,23 +101,9 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
         offsetString: place.offsetString,
         placeName: place.name,
       })
-    } catch (vedAstroErr) {
-      console.warn("VedAstro API rate-limit or network timeout, falling back to local Lahiri calculation:", vedAstroErr)
-      const tz = place.timezone || place.offsetString || "+05:30"
-      const chart = computeChart({
-        dob: answers.dob,
-        tob: answers.tob || null,
-        pob_lat: place.lat,
-        pob_lng: place.lng,
-        pob_tz: tz,
-      })
-      const utc = birthInstant(answers.dob, answers.tob || "12:00", tz)
-      const dashaRes = computeDasha(chart.nakshatra_index, chart.moon_longitude_sidereal, utc)
-      vedAstro = {
-        moonSign: WESTERN_SIGNS[chart.moon_sign_index],
-        antardasha: dashaRes.antardasha,
-        mahadasha: dashaRes.mahadasha,
-      }
+    } catch (vedAstroErr: any) {
+      console.warn("VedAstro API request error:", vedAstroErr?.message || vedAstroErr)
+      throw new Error("Vedic calculation service is currently experiencing high load. Please try again in a few moments.")
     }
 
     const signIndex = WESTERN_SIGNS.findIndex((s) => s.toLowerCase() === vedAstro!.moonSign.toLowerCase())
@@ -293,12 +278,38 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
     }
   }
 
-  // Single-Product Recommendation Law:
-  // Strictly only ONE product/hamper is shown after the astrology quiz.
-  // In existing recommendation fallbacks, the first product in the list will only be shown.
-  // Secondary categories are strictly empty [].
+  // Two-Product Curated Recommendation Law:
+  // Strictly returns TWO curated products from the verified combination matrix:
+  // 1. Primary Product: Sacred Keepsake Anchor (or curated hamper containing both)
+  // 2. Secondary Product: Companion Sensory Ritual Piece
   const singleOffer = primaryOffer || (primaryOffers[0] ? presentOffer(primaryOffers[0]) : (inStock[0] ? presentOffer(inStock[0]) : null))
-  const returnedOffers = singleOffer ? [singleOffer] : []
+
+  let secondaryOffer: any = null
+  if (combination?.ritual?.name) {
+    secondaryOffer = {
+      id: `${combination.combinationId}-ritual`,
+      isSecondary: true,
+      role: "SECONDARY_COMPANION",
+      title: combination.ritual.name,
+      roleTitle: combination.ritual.role || "Sensory Daily Ritual",
+      description: combination.ritual.description || "",
+      symbolism: combination.ritual.symbolism || "",
+      howToUse: combination.ritual.howToUse || "",
+      price: 1899,
+      currency: "inr",
+      categoryName: INTENTION_META[answers.intention]?.label,
+      image: "/media/shop-navratri-box-card.webp",
+    }
+  } else if (primaryOffers[1]) {
+    secondaryOffer = {
+      ...presentOffer(primaryOffers[1]),
+      isSecondary: true,
+      role: "SECONDARY_COMPANION",
+      categoryName: INTENTION_META[answers.intention]?.label,
+    }
+  }
+
+  const returnedOffers = [singleOffer, secondaryOffer].filter(Boolean)
   const secondaryCategories: any[] = []
 
   let narrative: { whatYouMightBeGoingThrough: string; whyChosen: string; explanation: string }
@@ -354,6 +365,7 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
       coverage: "personalized-alignment",
     } : null,
     primaryOffer: singleOffer,
+    secondaryOffer,
     offers: returnedOffers,
     secondaryCategories,
   }

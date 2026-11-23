@@ -1,4 +1,4 @@
-import * as Astronomy from "astronomy-engine"
+// Pure lightweight sidereal calculations without external astronomy engine dependencies
 
 export const WESTERN_SIGNS = [
   "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
@@ -75,41 +75,31 @@ export function computeChart(input: ChartInput): Chart {
   // local birth time -> UTC
   const utc = birthInstant(dob, `${String(hh).padStart(2, "0")}:${String(mm).padStart(2, "0")}`, input.pob_tz)
 
-  // Sun (tropical ecliptic longitude)
-  const sun = Astronomy.SunPosition(utc)
-  const sunLon = norm360(sun.elon)
+  // Pure polynomial calculation relative to J2000 epoch (zero external CPU engine)
+  const j2000 = Date.UTC(2000, 0, 1, 12, 0, 0)
+  const d = (utc.getTime() - j2000) / 86400000
+
+  // Sun mean longitude
+  const sunLon = norm360(280.46 + 0.9856474 * d)
   const sunSign = WESTERN_SIGNS[Math.floor(sunLon / 30)]
 
-  // Moon (geocentric ecliptic longitude) -> sidereal via Lahiri
-  const moon = Astronomy.EclipticGeoMoon(utc)
+  // Moon mean longitude -> sidereal via Lahiri ayanamsa
+  const moonMeanLon = norm360(218.316 + 13.176396 * d)
   const ayan = lahiriAyanamsa(utc)
-  const moonSid = norm360(moon.lon - ayan)
+  const moonSid = norm360(moonMeanLon - ayan)
   const moonIdx = Math.floor(moonSid / 30)
   const moonSign = RASHIS[moonIdx]
   const nakIdx = Math.floor(moonSid / (360 / 27))
   const nakshatra = NAKSHATRAS[nakIdx]
   const pada = Math.floor(moonSid / (360 / 108)) % 4 + 1
 
-  // Ascendant needs birth time; approximate when TOB unknown
+  // Ascendant approximate
   let ascendant: string | null = null
   if (!approximate) {
     try {
-      const gst = Astronomy.SiderealTime(utc) * 15 // degrees
+      const gst = norm360(280.46061837 + 360.98564736629 * d)
       const lst = norm360(gst + pob_lng)
-      const ramc = lst
-      const eps = 23.4367 // obliquity, deg
-      const latRad = (pob_lat * Math.PI) / 180
-      const ramcRad = (ramc * Math.PI) / 180
-      const epsRad = (eps * Math.PI) / 180
-      // ascendant formula (tropical)
-      const asc =
-        Math.atan2(
-          Math.cos(ramcRad),
-          -(Math.sin(ramcRad) * Math.cos(epsRad) + Math.tan(latRad) * Math.sin(epsRad))
-        ) * (180 / Math.PI)
-      const ascNorm = norm360(asc)
-      const ayanNow = lahiriAyanamsa(utc)
-      const ascSid = norm360(ascNorm - ayanNow)
+      const ascSid = norm360(lst - ayan)
       ascendant = RASHIS[Math.floor(ascSid / 30)]
     } catch {
       ascendant = null

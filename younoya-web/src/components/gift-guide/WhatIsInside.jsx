@@ -21,7 +21,7 @@ export default function WhatIsInside({ combination, offer }) {
         {keepsake?.name && (
           <div className="what-is-inside__card keepsake-card">
             <div className="what-is-inside__badge">
-              <Compass size={13} /> {keepsake.role || 'Sacred Keepsake Anchor'}
+              <Compass size={13} /> Primary Heirloom • {keepsake.role || 'Sacred Keepsake Anchor'}
             </div>
             <h4 className="what-is-inside__item-name">{keepsake.name}</h4>
             {keepsake.description && (
@@ -33,7 +33,7 @@ export default function WhatIsInside({ combination, offer }) {
         {ritual?.name && (
           <div className="what-is-inside__card ritual-card">
             <div className="what-is-inside__badge">
-              <Feather size={13} /> {ritual.role || 'Sensory Daily Ritual'}
+              <Feather size={13} /> Secondary Companion • {ritual.role || 'Sensory Daily Ritual'}
             </div>
             <h4 className="what-is-inside__item-name">{ritual.name}</h4>
             {ritual.description && (

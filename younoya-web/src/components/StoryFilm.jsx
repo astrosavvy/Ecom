@@ -70,10 +70,20 @@ export default function StoryFilm() {
   const [failed, setFailed] = useState(false)
   const [active, setActive] = useState(0)
   const [ending, setEnding] = useState(false)
+  const activeRef = useRef(0)
+  const endingRef = useRef(false)
   const still = useStillExperience()
   const variant = useFilmVariant()
   const film = FILMS[variant]
   const readySource = source?.variant === variant ? source.url : undefined
+
+  useEffect(() => {
+    activeRef.current = active
+  }, [active])
+
+  useEffect(() => {
+    endingRef.current = ending
+  }, [ending])
 
   useEffect(() => {
     if (still) return undefined
@@ -139,9 +149,16 @@ export default function StoryFilm() {
       const filmProgress = progress
       const duration = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : film.duration
       const time = filmProgress * duration
-      setEnding(time >= duration - 2.5)
+      const isEnding = time >= duration - 2.5
+      if (endingRef.current !== isEnding) {
+        endingRef.current = isEnding
+        setEnding(isEnding)
+      }
       const chapterIndex = film.chapterTimes.findLastIndex(start => time >= start)
-      setActive(chapterIndex)
+      if (activeRef.current !== chapterIndex && chapterIndex >= 0) {
+        activeRef.current = chapterIndex
+        setActive(chapterIndex)
+      }
       const fadeIn = chapterIndex === 0 ? 1 : Math.min(1, (time - film.chapterTimes[chapterIndex]) / 0.8)
       const fadeOut = chapterIndex === CHAPTERS.length - 1 ? 1 : Math.min(1, (film.chapterTimes[chapterIndex + 1] - time) / 0.8)
       section.style.setProperty('--caption-opacity', Math.max(0, Math.min(fadeIn, fadeOut)))
@@ -156,7 +173,17 @@ export default function StoryFilm() {
       primed = true
       video.play()?.then(() => { video.pause(); if (!disposed) { update(); markPainted() } }).catch(() => { primed = false })
     }
-    window.addEventListener('scroll', update, { passive: true })
+    let scrollTicking = false
+    const onScroll = () => {
+      if (!scrollTicking && !disposed) {
+        scrollTicking = true
+        requestAnimationFrame(() => {
+          scrollTicking = false
+          if (!disposed) update()
+        })
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
     window.addEventListener('resize', resize, { passive: true })
     section.addEventListener('pointerdown', prime, { passive: true })
     video.addEventListener('loadedmetadata', update)
@@ -168,7 +195,7 @@ export default function StoryFilm() {
       disposed = true
       cancelAnimationFrame(frame)
       window.clearTimeout(retry)
-      window.removeEventListener('scroll', update)
+      window.removeEventListener('scroll', onScroll)
       window.removeEventListener('resize', resize)
       section.removeEventListener('pointerdown', prime)
       video.removeEventListener('loadedmetadata', update)
