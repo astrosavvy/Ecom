@@ -13,12 +13,18 @@ const json = (value, status = 200) => Response.json(value, { status })
 const env = { ASSETS: { fetch: async () => new Response(template, { headers: { 'Content-Type': 'text/html' } }) } }
 
 test('public pages index; home, Q&A and private routes stay excluded', () => {
-  for (const route of ['/shop', '/blog', '/product/navratri-shringaar-box', '/terms-and-conditions', '/privacy-policy', '/shipping-policy', '/contact', '/cancellation-and-refunds']) assert.equal(Boolean(getSeo(route).noindex), false, route)
+  for (const route of ['/shop', '/founder', '/blog', '/product/navratri-shringaar-box', '/terms-and-conditions', '/privacy-policy', '/shipping-policy', '/contact', '/cancellation-and-refunds']) assert.equal(Boolean(getSeo(route).noindex), false, route)
   for (const route of ['/', '/find-a-gift', '/checkout', '/account/orders', '/account/orders/order_1', '/admin', '/admin/orders', '/offer/private', '/missing']) assert.equal(getSeo(route).noindex, true, route)
   const routes = indexableRoutes([post])
+  assert(routes.includes('/founder'))
   assert(routes.includes('/blog/navratri-shringaar-box'))
   assert(!routes.includes('/'))
   assert(!routes.includes('/find-a-gift'))
+  const founderSeo = getSeo('/founder')
+  assert.equal(founderSeo.path, '/founder')
+  assert.equal(founderSeo.schema[0]['@type'], 'AboutPage')
+  assert.equal(founderSeo.schema[1]['@type'], 'Person')
+  assert.equal(founderSeo.schema[1].name, 'Dr. Savvy Singh')
 })
 
 test('an admin-published slug receives article metadata without a hard-coded allowlist', () => {

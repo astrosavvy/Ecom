@@ -7,14 +7,15 @@ export default function Navbar() {
   const { pathname } = useLocation()
   const { totalItems, setIsOpen } = useCart()
   const isReveal = pathname.startsWith('/reveal') || pathname.startsWith('/unboxing')
-  const light = !pathname.startsWith('/admin')
+  const dark = pathname === '/founder'
+  const light = !dark && !pathname.startsWith('/admin')
   const shop = pathname === '/shop' || pathname === '/'
   const guide = pathname === '/find-a-gift'
   const checkout = pathname === '/checkout'
   const fullNavigation = !guide && !checkout && !isReveal
 
   return (
-    <header className={`navbar${light ? ' navbar--light' : ''}${isReveal ? ' navbar--reveal' : ''}${shop ? ' navbar--shop' : ''}${guide ? ' navbar--guide' : ''}${checkout ? ' navbar--checkout' : ''}`}>
+    <header className={`navbar${dark ? ' navbar--dark' : ''}${light ? ' navbar--light' : ''}${isReveal ? ' navbar--reveal' : ''}${shop ? ' navbar--shop' : ''}${guide ? ' navbar--guide' : ''}${checkout ? ' navbar--checkout' : ''}`}>
       <div className="navbar__left">
         <Link className="navbar__brand" to="/" aria-label="Younoya home">
           <img src="/brand-legacy.webp" alt="Younoya" />
@@ -27,6 +28,9 @@ export default function Navbar() {
           <Link to="/shop#pieces" className={`navbar__nav-link ${pathname === '/shop' ? 'is-active' : ''}`}>Shop</Link>
           <Link to="/find-a-gift" className={`navbar__nav-link ${pathname === '/find-a-gift' ? 'is-active' : ''}`}>
             Gift guide
+          </Link>
+          <Link to="/founder" className={`navbar__nav-link ${pathname === '/founder' ? 'is-active' : ''}`}>
+            Founder
           </Link>
           <Link to="/blog" className={`navbar__nav-link ${pathname.startsWith('/blog') ? 'is-active' : ''}`}>
             Journal

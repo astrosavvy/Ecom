@@ -9,6 +9,7 @@ import SmoothScroll from './components/SmoothScroll'
 import Navbar from './components/Navbar'
 import CartDrawer from './components/CartDrawer'
 import Home from './pages/Home'
+import Founder from './pages/Founder'
 import ProductDetail from './pages/ProductDetail'
 import Shop from './pages/Shop'
 import GiftFinder from './pages/GiftFinder'
@@ -49,7 +50,7 @@ function StoreNavigation() {
   const { pathname } = useLocation()
   const { storefrontMode, loading } = useSiteConfig()
   const comingSoon = pathname === '/' && (loading || storefrontMode === 'coming-soon')
-  const lightStorefront = !comingSoon && !pathname.startsWith('/admin')
+  const lightStorefront = !comingSoon && !pathname.startsWith('/admin') && pathname !== '/founder'
   useEffect(() => {
     document.documentElement.classList.toggle('store-light', lightStorefront)
     return () => document.documentElement.classList.remove('store-light')
@@ -71,6 +72,9 @@ export default function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/shop" element={<Shop />} />
+              <Route path="/founder" element={<Founder />} />
+              <Route path="/about" element={<Navigate to="/founder" replace />} />
+              <Route path="/about-founder" element={<Navigate to="/founder" replace />} />
               <Route path="/find-a-gift" element={<GiftFinder />} />
               <Route path="/reveal/:category/:rashi" element={<GiftReveal />} />
               <Route path="/unboxing/:category/:rashi" element={<GiftReveal />} />

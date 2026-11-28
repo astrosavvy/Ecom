@@ -1,5 +1,6 @@
 import { PRODUCTS } from '../data/products.js'
 import { POLICY_ROUTES } from '../data/policies.js'
+import { FOUNDER_AWARDS, FOUNDER_CONNECT, FOUNDER_PHOTOS, FOUNDER_PROFILE } from '../data/founder.js'
 import { getBlogSeo } from './blog.js'
 import { SITE_URL } from './site.js'
 
@@ -65,6 +66,36 @@ export function getSeo(pathname, storefrontMode = 'coming-soon', posts = KNOWN_P
         })),
       },
     },
+  }
+
+  if (path === '/founder' || path === '/about' || path === '/about-founder') return {
+    path: '/founder',
+    title: 'Dr. Savvy Singh (Astro Vaastu Savvy) — Founder | Younoya',
+    description: 'Meet Dr. Savvy Singh (Astro Vaastu Savvy), Celebrity Astrologer, medal-winning Scientific Vaastu Expert & Founder of Younoya. Global advisory across India, Dubai, USA, UK, Finland, Estonia & Canada.',
+    image: FOUNDER_PHOTOS.heroPortrait.src1200,
+    schema: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'AboutPage',
+        name: 'About Dr. Savvy Singh — Founder of Younoya',
+        url: absolute('/founder'),
+        description: FOUNDER_PROFILE.summary,
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        name: 'Dr. Savvy Singh',
+        alternateName: 'Astro Vaastu Savvy',
+        jobTitle: 'Founder, Celebrity Astrologer & Scientific Vaastu Strategist',
+        description: FOUNDER_PROFILE.summary,
+        image: absolute(FOUNDER_PHOTOS.heroPortrait.src1200),
+        url: absolute('/founder'),
+        worksFor: { '@type': 'Organization', name: 'Younoya', url: SITE_URL },
+        knowsAbout: ['Astro Vaastu', 'Vedic Astrology', 'Kundali Vishleshan', 'Numerology', 'Space Strategy'],
+        award: FOUNDER_AWARDS.map(a => `${a.title} (${a.venue}, ${a.year})`),
+        sameAs: [FOUNDER_CONNECT.consultationUrl, FOUNDER_CONNECT.instagramUrl, FOUNDER_CONNECT.youtubeUrl],
+      },
+    ],
   }
 
   if (path === '/find-a-gift') return {
@@ -172,6 +203,7 @@ export function getSeo(pathname, storefrontMode = 'coming-soon', posts = KNOWN_P
 export function indexableRoutes(posts = KNOWN_POSTS) {
   return [
     '/shop',
+    '/founder',
     '/blog',
     ...Object.keys(POLICY_ROUTES),
     ...posts.map(post => `/blog/${post.slug}`),

@@ -5,8 +5,8 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: VPS Backend Deployment, Local Frontend Hosting, Dedicated Local Test Key, & Full-Stack Verification completed.
-- **Last Updated**: 2026-11-23 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
+- **Active Phase**: Founder's Page (`/founder` — Dr. Savvy Singh / Astro Vaastu Savvy) built, verified across desktop/mobile, and locally hosted on `http://localhost:5173/founder`.
+- **Last Updated**: 2026-11-28 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
 - **Admin Console**: Hosted exclusively on frontend edge (`https://younoya.com/admin/*`). ZERO VPS admin builds (956MB RAM OOM ceiling).
@@ -629,3 +629,21 @@
 - **Inviolable Git Protocol & Zero Push to Main**:
   - Working branch: `luxury-astro-v2`. Single final local commit prepared.
   - Strictly zero git push to origin main without explicit user authorization.
+
+## 44. Founder's Page (`/founder` — Dr. Savvy Singh / Astro Vaastu Savvy) — 2026-11-28 / Antigravity
+- **Architecture & Theme Direction**:
+  - Created `younoya-web/src/pages/Founder.jsx`, `younoya-web/src/styles/Founder.css`, and pure-ESM `younoya-web/src/data/founder.js` on Younoya's Obsidian Celestial Dark Canvas (`#050403` / `#080B14`) paired with champagne gold accents (`#D6B06A`, `#F0D08F`), plum Aurora glow (`#2D1429`), and `.navbar--dark` frosted obsidian navigation.
+  - Combines MotionSites.ai & Awwwards patterns: cursor-tracked spring Aurora (`useMotionValue` + `useSpring`), mouse-tracking radial gold Bento spotlights (`useMotionTemplate`), accessible GPU-composited marquee with WCAG 2.2.2 Pause/Play toggle, CSS Scroll-Driven reveal animations (`@supports ((animation-timeline: view()) and (animation-range: entry))`) nested in `@media (prefers-reduced-motion: no-preference)`, interactive year-filtered Honours Ledger (11 awards, 2021–2025), Broadcast Spotlight (`“2024 की कुंडली”` on JKL 24×7 News & Gulistan + Zee Media, NDTV, Sadhna TV, Network 10), and dark-scoped `ShopFooter`.
+- **Verified Authentic Media & Contact Channels**:
+  - Processed 9 curated photographs from `F:\Savvy_Ecom\personal_pic\` into responsive `600w` / `1200w` WebP files inside `younoya-web/public/media/founder/`; added `personal_pic/` to `.gitignore`.
+  - Wired verified consultation and social channels from `astrosavvysingh.com`: `https://astrosavvysingh.com/contact`, WhatsApp (`https://wa.me/917303014789`, `+91 7303014789`), Direct Line (`+91 9217766359`), Instagram (`https://www.instagram.com/astrovaastusavvy`), YouTube (`https://www.youtube.com/@AstroVaastuSavvy`), and `mailto:support@younoya.com`.
+- **Routing, Navigation & SEO**:
+  - Registered `/founder` and redirects `/about` & `/about-founder` → `/founder` in `younoya-web/src/App.jsx`, excluded `/founder` from `.store-light`.
+  - Added `Founder` link to `Navbar.jsx` center navigation and `The founder` link to `ShopFooter.jsx`.
+  - Added `AboutPage` + `Person` Schema.org JSON-LD (`metadata.js`), static semantic `<noscript>` shell generation (`dist/founder/index.html`, `sitemap.xml`, `llms.txt`, `llm.txt` via `generate-seo.mjs` for 23 indexable pages), and regression assertions in `younoya-web/tests/seo.test.mjs`.
+- **Verification**:
+  - Automated unit suites: 22/22 passing (`seo.test.mjs` 13/13, `four-rashi-dasha-matrix.test.mjs` 4/4, `taurus-dasha-matrix.test.mjs` 5/5).
+  - Monorepo production build (`npm run build`): Exited 0 with zero CSS minifier warnings (eliminated named timeline-range keyframe warning by pairing `from`/`to` keyframes with `animation-range`), 23 indexable shells synced to `F:\Savvy_Ecom\dist`.
+  - Browser QA on `http://localhost:5173/founder` (`1440×900` desktop & `390×844` mobile) verified zero console errors, zero failed network requests, zero horizontal overflow (`375.2px` content width in `390px` viewport), all 9 founder WebPs rendered cleanly, working `Pause`/`Play` ticker button, working `2023` (`3` awards) ↔ `All Years (11)` (`11` awards) filter pills, verified external contact links, and `/about` → `/founder` redirect.
+- **Inviolable Git Protocol & Zero Push to Main**:
+  - Batched all changes into ONE single final commit on `luxury-astro-v2`; push to `origin/main` requires explicit user authorization.

@@ -62,6 +62,10 @@
   border-color: #E6C87C;
 }
 
+.navbar--dark .navbar__brand img {
+  filter: brightness(1.38);
+}
+
 .navbar__left,
 .navbar__center,
 .navbar__right {

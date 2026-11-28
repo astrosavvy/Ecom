@@ -35,7 +35,7 @@ export default function ShopFooter() {
           </div>
           <nav aria-label="Shop footer navigation" className="atelier-footer__links">
             <div><h3>Shop</h3><Link to="/shop#pieces">The collection</Link><Link to="/shop?saved=1#pieces">Saved pieces</Link><Link to="/find-a-gift">Find your piece</Link></div>
-            <div><h3>Explore</h3><Link to="/blog">The journal</Link><Link to="/find-a-gift">Gift guide</Link><a href="#shop-top">Back to top</a></div>
+            <div><h3>Explore</h3><Link to="/founder">The founder</Link><Link to="/blog">The journal</Link><Link to="/find-a-gift">Gift guide</Link><a href="#shop-top">Back to top</a></div>
             <div className="atelier-footer__care">
               <h3>Here to help</h3>
               <Link to="/account/orders">Your orders</Link>
