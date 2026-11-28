@@ -1,30 +1,411 @@
-.shop-editions { margin: 0 0 48px; padding-top: calc(var(--mobile-header-height,72px) + 28px); touch-action: pan-y; }
-.shop-editions__stage { display: grid; min-width: 0; }
-.shop-editions__slide { grid-area: 1/1; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(32px,4.5vw,72px); min-width: 0; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .6s ease, visibility .6s; }
-.shop-editions__slide.is-active { opacity: 1; visibility: visible; pointer-events: auto; }
-.shop-editions__copy { min-width: 0; padding: 28px 0; }
-.shop-editions__copy h1 { font-family: var(--font-serif); font-weight: 400; font-size: clamp(36px,4.15vw,61px); line-height: 1.12; letter-spacing: -.035em; margin: 20px 0 24px; padding-bottom: 4px; }
-.shop-editions__copy em { color: #8c6a24; }
-.shop-editions__copy p { max-width: 40ch; font-size: 15px; line-height: 1.85; margin: 0 0 28px; color: #625448; }
-.shop-editions__copy .livora-btn { min-height: 50px; gap: 18px; }
-.shop-editions__detail { display: block; margin-top: 24px; font-size: 12px; line-height: 1.8; color: #73675c; }
-.shop-editions__image { display: block; width: 100%; aspect-ratio: 1.12; border-radius: 24px; overflow: hidden; background: #f2ece2; }
-.shop-editions__image img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: center; transition: transform .6s cubic-bezier(.22,1,.36,1); }
-.shop-editions__image:hover img { transform: scale(1.025); }
-.shop-editions__controls { display: flex; align-items: center; justify-content: space-between; margin-top: 18px; }
-.shop-editions__indicators,.shop-editions__arrows { display: flex; align-items: center; gap: 8px; }
-.shop-editions__controls button { display: grid; place-items: center; min-width: 44px; height: 44px; border: 1px solid #d8c9b3; border-radius: 50%; color: #795d36; background: transparent; cursor: pointer; }
-.shop-editions__indicators button { border: 0; width: 44px; }
-.shop-editions__indicators span { width: 22px; height: 3px; background: #d8c9b3; border-radius: 2px; transition: background .2s; }
-.shop-editions__indicators [aria-pressed=true] span { background: #8c6a24; }
-.shop-editions :is(a,button):focus-visible { outline: 2px solid #926f3d; outline-offset: 4px; }
-@media (max-width:959px) {
-  .shop-editions { margin-top: 0; margin-bottom: 32px; padding-top: calc(var(--mobile-header-height,72px) + 20px); }
-  .shop-editions__slide { grid-template-columns: 1fr; gap: 24px; align-content: start; }
-  .shop-editions__copy { padding: 8px 0 0; }
-  .shop-editions__copy h1 { font-size: clamp(34px,8.5vw,54px); margin: 16px 0; }
-  .shop-editions__copy p { font-size: 14px; margin-bottom: 22px; }
-  .shop-editions__detail { margin-top: 16px; font-size: 11px; }
-  .shop-editions__image { aspect-ratio: 1.2; border-radius: 20px; }
+/* ── YOUNOYA Soft Mint Atelier Hero (Reelmark Curved Cylinder Architecture) ── */
+
+.rm-hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding-top: var(--header-height, 76px);
+  background: linear-gradient(180deg, #F5F8EF 0%, #F5F8EF 90%, #FAF7F2 100%);
+  color: #101410;
+  font-family: 'Inter', var(--font-sans);
+  -webkit-font-smoothing: antialiased;
 }
-@media (prefers-reduced-motion:reduce) { .shop-editions__slide,.shop-editions__indicators span { transition: none; } }
+
+.rm-hero__stage {
+  --u: min(calc(100vw / 1440), calc(max(480px, 100dvh - var(--header-height, 76px)) / 1004));
+  position: relative;
+  width: calc(1440 * var(--u));
+  height: calc(1004 * var(--u));
+  margin-inline: auto;
+  overflow: hidden;
+}
+
+.rm-hero__copy {
+  position: relative;
+  z-index: 6;
+  pointer-events: none;
+}
+
+/* Mint Pill Badge: ~292x37 centered at top 39u relative to navbar bottom */
+.rm-hero__badge {
+  position: absolute;
+  top: calc(39 * var(--u));
+  inset-inline: 0;
+  margin-inline: auto;
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(292 * var(--u));
+  height: calc(37 * var(--u));
+  padding: 0 calc(20 * var(--u));
+  border-radius: 9999px;
+  background: #DAE7C7;
+  color: #08482D;
+  font-family: 'Inter', var(--font-sans);
+  font-size: calc(16.6 * var(--u));
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: auto;
+}
+
+/* Bold Centered Display Headline (Inter Tight 700, 88u / 92u line) */
+.rm-hero__title {
+  position: absolute;
+  top: calc(100 * var(--u));
+  inset-inline: 0;
+  margin: 0 auto;
+  width: calc(1120 * var(--u));
+  text-align: center;
+  color: #101410;
+  font-family: 'Inter Tight', 'Inter', var(--font-sans);
+  font-size: calc(88 * var(--u));
+  font-weight: 700;
+  line-height: calc(92 * var(--u));
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.rm-hero__line {
+  display: block;
+}
+
+.rm-hero__line--2 {
+  letter-spacing: -0.022em;
+}
+
+/* 3-Line Subline */
+.rm-hero__subline {
+  position: absolute;
+  top: calc(318 * var(--u));
+  inset-inline: 0;
+  margin: 0 auto;
+  width: calc(740 * var(--u));
+  text-align: center;
+  color: #5E5E61;
+  font-family: 'Inter', var(--font-sans);
+  font-size: calc(20.8 * var(--u));
+  font-weight: 400;
+  line-height: calc(32 * var(--u));
+}
+
+/* Hand-Drawn Caveat Notes & Self-Drawing Forest-Green Strokes */
+.rm-doodles {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  pointer-events: none;
+}
+
+.rm-doodle-slashes {
+  position: absolute;
+  left: calc(263 * var(--u));
+  top: calc(301 * var(--u));
+  width: calc(42 * var(--u));
+  height: calc(42 * var(--u));
+}
+
+.rm-note__text {
+  display: block;
+  font-family: 'Caveat', cursive;
+  font-size: calc(30 * var(--u));
+  font-weight: 600;
+  line-height: 0.94;
+  color: #08482D;
+}
+
+.rm-note--right {
+  position: absolute;
+  left: calc(1200 * var(--u));
+  top: calc(230 * var(--u));
+  transform: rotate(16deg);
+  transform-origin: top left;
+  text-align: center;
+}
+
+.rm-note__arrow-right {
+  display: block;
+  width: calc(110 * var(--u));
+  height: calc(132 * var(--u));
+  margin: calc(6 * var(--u)) auto 0;
+  transform: rotate(-16deg);
+}
+
+.rm-note--cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(6 * var(--u));
+  pointer-events: none;
+}
+
+.rm-note--cta .rm-note__text {
+  transform: rotate(-14deg);
+}
+
+.rm-note__arrow-cta {
+  width: calc(72 * var(--u));
+  height: calc(42 * var(--u));
+  margin-top: calc(4 * var(--u));
+}
+
+.rm-hero__bottom {
+  position: absolute;
+  inset-inline: 0;
+  top: calc(825 * var(--u));
+  margin-inline: auto;
+  width: fit-content;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rm-hero__bottom .rm-note--cta {
+  position: absolute;
+  right: calc(100% + 14 * var(--u));
+  white-space: nowrap;
+}
+
+/* Curved Cylindrical Carousel */
+.rm-carousel {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.rm-carousel.is-dragging {
+  cursor: grabbing;
+}
+
+.rm-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0;
+  border: 0;
+  background: #DAE7C7;
+  cursor: inherit;
+  overflow: hidden;
+  will-change: transform, clip-path;
+}
+
+.rm-card:focus-visible {
+  outline: 2px solid #08482D;
+  outline-offset: -4px;
+}
+
+.rm-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 0.35s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.rm-card img.is-loaded {
+  opacity: 1;
+}
+
+.rm-card:hover img.is-loaded {
+  transform: scale(1.07);
+}
+
+.rm-card__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 58%, rgba(8, 72, 45, 0.22) 100%);
+  pointer-events: none;
+}
+
+.rm-card__badge {
+  position: absolute;
+  left: calc(14 * var(--u));
+  bottom: calc(14 * var(--u));
+  width: calc(28 * var(--u));
+  height: calc(28 * var(--u));
+  border-radius: 9999px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #08482D;
+  pointer-events: none;
+}
+
+/* Bottom CTA Pill (172x58) inside Dashed Forest Green Outline Ring (190x74) */
+.rm-hero__cta-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: calc(190 * var(--u));
+  height: calc(74 * var(--u));
+  padding: calc(7 * var(--u));
+  border: 1.5px dashed rgba(8, 72, 45, 0.55);
+  border-radius: 9999px;
+  background: rgba(245, 248, 239, 0.65);
+}
+
+.rm-hero__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(8 * var(--u));
+  min-width: calc(172 * var(--u));
+  height: calc(58 * var(--u));
+  padding: 0 calc(24 * var(--u));
+  border: 0;
+  border-radius: 9999px;
+  background: #08482D;
+  color: #F5F8EF;
+  font-family: 'Inter', var(--font-sans);
+  font-size: calc(16 * var(--u));
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.rm-hero__cta:hover {
+  background: #063822;
+  transform: scale(1.02);
+}
+
+.rm-hero__cta:focus-visible {
+  outline: 2px solid #08482D;
+  outline-offset: 4px;
+}
+
+/* ── Phones & Narrow Viewports (<= 820px) ── */
+@media (max-width: 820px) {
+  .rm-hero {
+    padding-top: calc(var(--header-height, 76px) + 18px);
+    padding-bottom: 36px;
+  }
+
+  .rm-hero__stage {
+    --u: calc(100vw / 640);
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: visible;
+  }
+
+  .rm-hero__copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-inline: 20px;
+    text-align: center;
+  }
+
+  .rm-hero__badge {
+    position: static;
+    transform: none;
+    min-width: 0;
+    height: auto;
+    padding: 9px 18px;
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .rm-hero__title {
+    position: static;
+    transform: none;
+    width: auto;
+    font-size: clamp(38px, 10vw, 56px);
+    line-height: 1.03;
+    letter-spacing: -0.03em;
+    margin-bottom: 14px;
+  }
+
+  .rm-hero__subline {
+    position: static;
+    transform: none;
+    width: auto;
+    max-width: 38ch;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .rm-hero__subline br {
+    display: none;
+  }
+
+  .rm-doodles {
+    display: none;
+  }
+
+  .rm-carousel {
+    position: relative;
+    width: 100%;
+    height: 265px;
+    margin-block: 16px 14px;
+    overflow: hidden;
+  }
+
+  .rm-card__badge {
+    left: 10px;
+    bottom: 10px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .rm-hero__bottom {
+    position: static;
+    transform: none;
+    flex-direction: column-reverse;
+    gap: 10px;
+    margin-top: 6px;
+  }
+
+  .rm-hero__bottom .rm-note--cta {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .rm-hero__bottom .rm-note__text {
+    font-size: 22px;
+    transform: rotate(-4deg);
+  }
+
+  .rm-hero__bottom .rm-note__arrow-cta {
+    width: 34px;
+    height: 22px;
+    transform: rotate(-72deg);
+  }
+
+  .rm-hero__cta-ring {
+    min-width: 0;
+    height: auto;
+    padding: 6px;
+    border-width: 1.5px;
+  }
+
+  .rm-hero__cta {
+    min-width: 180px;
+    height: 48px;
+    padding: 0 24px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rm-card img {
+    transition: none;
+    transform: none;
+  }
+}

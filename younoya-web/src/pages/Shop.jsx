@@ -65,8 +65,8 @@ export default function Shop() {
 
   return (
     <div className="livora-shop" id="shop-top">
+      <ShopHero />
       <div className="livora-shop__shell">
-        <ShopHero />
         <ShopDualFeatureTiles />
         <ShopCatalog 
           filters={FILTERS}
