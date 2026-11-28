@@ -657,7 +657,7 @@
   position: absolute;
   inset: -8px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(142, 75, 243, 0.35) 0%, rgba(142, 75, 243, 0) 70%);
+  background: radial-gradient(circle, rgba(200, 168, 120, 0.34) 0%, rgba(200, 168, 120, 0) 70%);
   animation: glowAura 2.6s ease-in-out infinite;
 }
 
@@ -671,11 +671,12 @@
   width: 62px;
   height: 62px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #8E4BF3 0%, #7033E0 100%);
-  box-shadow: 0 8px 24px rgba(112, 51, 224, 0.35);
+  background: linear-gradient(135deg, #2C231D 0%, #1E1A17 100%);
+  border: 1px solid rgba(200, 168, 120, 0.55);
+  box-shadow: 0 8px 24px rgba(30, 26, 23, 0.22);
   display: grid;
   place-items: center;
-  color: #FFFFFF;
+  color: #E8D5B5;
 }
 
 .celebration-check-icon {
@@ -707,14 +708,14 @@
   box-shadow: 0 4px 28px rgba(44, 34, 28, 0.04);
 }
 
-/* Top Banner with Tint */
+/* Top Banner with Champagne Tint */
 .receipt-banner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 18px 26px;
-  background: #F4EBFB; /* Soft purple/champagne tint from Image 2 */
-  border-bottom: 1px solid #EAE0F5;
+  background: #F4EDE0;
+  border-bottom: 1px solid rgba(200, 168, 120, 0.28);
 }
 
 .receipt-banner__left {
@@ -908,10 +909,10 @@
   top: 10px;
   left: 20px;
   height: 3px;
-  background: linear-gradient(90deg, #8E4BF3 0%, #A46DF8 100%);
+  background: linear-gradient(90deg, #9A784A 0%, #C8A878 100%);
   border-radius: 999px;
   z-index: 2;
-  transition: width 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .milestone-nodes {
@@ -947,23 +948,24 @@
 }
 
 .milestone-node.is-completed .milestone-dot {
-  background: #8E4BF3;
-  border-color: #8E4BF3;
-  box-shadow: 0 2px 8px rgba(142, 75, 243, 0.35);
+  background: #1E1A17;
+  border-color: #C8A878;
+  color: #E8D5B5;
+  box-shadow: 0 2px 8px rgba(30, 26, 23, 0.22);
 }
 
 .milestone-node.is-current .milestone-dot {
-  background: #FFFFFF;
-  border-color: #8E4BF3;
+  background: #FAF6EE;
+  border-color: #9A784A;
   border-width: 2.5px;
-  box-shadow: 0 0 0 4px rgba(142, 75, 243, 0.16);
+  box-shadow: 0 0 0 4px rgba(200, 168, 120, 0.2);
 }
 
 .milestone-dot-inner {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #8E4BF3;
+  background: #9A784A;
   animation: milestonePulse 2s ease-in-out infinite;
 }
 
@@ -981,12 +983,12 @@
 }
 
 .milestone-node.is-completed .milestone-label {
-  color: #1E1C1A;
+  color: #1E1A17;
   font-weight: 700;
 }
 
 .milestone-node.is-current .milestone-label {
-  color: #8E4BF3;
+  color: #7D5E34;
   font-weight: 700;
 }
 
@@ -1011,8 +1013,8 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #F3EFE9;
-  color: #8E4BF3;
+  background: #F4EDE0;
+  color: #7D5E34;
   display: grid;
   place-items: center;
   flex-shrink: 0;
@@ -1049,17 +1051,17 @@
   min-height: 48px;
   padding: 0 26px;
   border-radius: 999px;
-  background: #8E4BF3; /* Image 2 purple button */
-  color: #FFFFFF;
+  background: #1E1A17;
+  color: #FAF6EE;
   font-size: 13px;
   font-weight: 600;
-  border: 0;
+  border: 1px solid rgba(200, 168, 120, 0.35);
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
 .celebration-btn-primary:hover {
-  background: #7735DA;
+  background: #332B24;
 }
 
 .celebration-btn-secondary {
@@ -1070,17 +1072,17 @@
   min-height: 48px;
   padding: 0 26px;
   border-radius: 999px;
-  background: #FFFFFF;
-  color: #8E4BF3;
+  background: transparent;
+  color: #1E1A17;
   font-size: 13px;
   font-weight: 600;
-  border: 1.5px solid #8E4BF3;
+  border: 1px solid #C8A878;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .celebration-btn-secondary:hover {
-  background: #F7F2FD;
+  background: #F4EDE0;
 }
 
 /* --------------------------------------------------------------------------

@@ -1,0 +1,161 @@
+/* Shared Atelier Storefront Primitives (Buttons, Kickers, Breadcrumbs) */
+
+.livora-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold, #A37B24);
+}
+
+.livora-kicker--gold {
+  color: #E6C575;
+}
+
+.livora-crumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 20px 0 8px;
+  font-size: 13px;
+  color: var(--muted, #73675C);
+}
+
+.livora-crumb a {
+  color: var(--ink-soft, #42382F);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.livora-crumb a:hover {
+  color: var(--ink, #1F1914);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.livora-crumb__current {
+  color: var(--ink, #1F1914);
+  font-weight: 600;
+}
+
+.livora-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0.85rem 1.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.livora-btn--dark {
+  background: var(--ink, #1F1914);
+  color: #FAF7F2;
+  border: 1px solid var(--ink, #1F1914);
+}
+
+.livora-btn--dark:hover {
+  background: #332B24;
+  border-color: #332B24;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(31, 25, 20, 0.12);
+}
+
+.livora-btn--outline {
+  background: transparent;
+  color: var(--ink, #1F1914);
+  border: 1px solid var(--ink, #1F1914);
+}
+
+.livora-btn--outline:hover {
+  background: rgba(31, 25, 20, 0.04);
+  transform: translateY(-2px);
+}
+
+.livora-btn--gold {
+  background: #C8A878;
+  color: #1E1A17;
+  border: 1px solid #C8A878;
+}
+
+.livora-btn--gold:hover {
+  background: #D6B98D;
+  border-color: #D6B98D;
+  transform: translateY(-2px);
+}
+
+/* ── Shared Reviews Section ── */
+.livora-reviews { padding: 56px 0 72px; }
+.livora-reviews__header { margin-bottom: 32px; }
+.livora-reviews__header h2,
+.livora-reviews__lead h2 {
+  margin: 10px 0 20px;
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 3.6vw, 3.1rem);
+  font-weight: 400;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.livora-reviews__header h2 em,
+.livora-reviews__lead h2 em { font-style: italic; color: #8C6A24; }
+.livora-reviews__split {
+  display: grid;
+  grid-template-columns: 0.85fr 2.15fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: flex-start;
+}
+.livora-reviews__lead .livora-link-more { margin-top: 8px; }
+.livora-reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.livora-review-card {
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 1.5rem;
+  border: 1px solid #F0ECE4;
+  display: flex;
+  flex-direction: column;
+}
+.livora-review-card__stars { display: flex; gap: 3px; margin-bottom: 16px; }
+.livora-review-card__quote {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: #42382F;
+  margin: 0 0 24px;
+  flex: 1;
+}
+.livora-review-card__author { display: flex; align-items: center; gap: 12px; }
+.livora-review-card__avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #F4EFE8;
+  color: #A37B24;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+.livora-review-card__author strong { display: block; font-size: 0.875rem; color: #1F1914; }
+.livora-review-card__author small { display: block; font-size: 0.75rem; color: #73675C; }
+
+@media (max-width: 900px) {
+  .livora-reviews__split { grid-template-columns: 1fr; gap: 32px; }
+  .livora-reviews__grid { grid-template-columns: 1fr; }
+}
+

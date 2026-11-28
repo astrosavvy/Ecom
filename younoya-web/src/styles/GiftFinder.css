@@ -4,22 +4,23 @@
    ========================================================================== */
 
 .guide-page {
-  --guide-ink: #FAF6F0;
-  --guide-champagne: #D5C7B8;
-  --guide-gold: #D4AF37;
-  --guide-gold-light: #F3DEB0;
-  --guide-gold-glow: rgba(212, 175, 55, 0.3);
-  --guide-dark-card: #181411;
-  --guide-dark-border: rgba(212, 175, 55, 0.28);
+  --guide-ink: #F3EDE3;
+  --guide-champagne: #CCC2B3;
+  --guide-gold: #C8A878;
+  --guide-gold-light: #E8D5B5;
+  --guide-gold-glow: rgba(200, 168, 120, 0.24);
+  --guide-dark-card: #141210;
+  --guide-dark-border: rgba(200, 168, 120, 0.24);
   position: relative;
   isolation: isolate;
-  height: 100dvh;
-  min-height: 540px;
-  overflow: hidden;
-  padding: 72px 24px 18px;
-  background: #0E0C0A;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  padding: calc(var(--header-height, 76px) + 12px) 24px 0;
+  background: var(--bg-obsidian, #0C0B0A);
   color: var(--guide-ink);
-  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-family: var(--font-sans);
 }
 
 .guide-page:before {

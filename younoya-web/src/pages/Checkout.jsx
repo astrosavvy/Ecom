@@ -11,6 +11,7 @@ import CheckoutFields from '../components/checkout/CheckoutFields'
 import CheckoutSummary, { money } from '../components/checkout/CheckoutSummary'
 import PolicyConsent from '../components/checkout/PolicyConsent'
 import OrderSuccessCelebration from '../components/checkout/OrderSuccessCelebration'
+import SiteFooter from '../components/SiteFooter'
 import '../styles/Policies.css'
 import '../styles/Checkout.css'
 
@@ -217,13 +218,17 @@ export default function Checkout() {
 
   if (order) {
     return (
+      <>
       <section className="checkout-page checkout-success">
         <OrderSuccessCelebration order={order} />
       </section>
+      <SiteFooter variant="minimal" />
+      </>
     )
   }
 
   return (
+    <>
     <section className="checkout-page">
       <div className="checkout-top">
         <button type="button" onClick={() => setIsOpen(true)}>
@@ -315,5 +320,7 @@ export default function Checkout() {
         />
       </div>
     </section>
+    <SiteFooter variant="minimal" />
+    </>
   )
 }

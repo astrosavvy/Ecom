@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useParams, Link, useNavigate } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Calendar, Clock } from 'lucide-react'
 import { fetchBlogPostBySlug, getOptimizedImageUrl } from '../lib/api'
+import SiteFooter from '../components/SiteFooter'
 import '../styles/Blog.css'
 
 /**
@@ -301,17 +302,8 @@ export default function BlogPost() {
             </Link>
           </div>
         </aside>
-
-        {/* Footer Navigation */}
-        <footer className="journal-footer-links" style={{ marginTop: '40px' }}>
-          <Link to="/blog">
-            <ArrowLeft size={14} /> Back to all stories
-          </Link>
-          <Link to="/shop">
-            The Collection <ArrowUpRight size={14} />
-          </Link>
-        </footer>
       </div>
+      <SiteFooter variant="full" />
     </article>
   )
 }

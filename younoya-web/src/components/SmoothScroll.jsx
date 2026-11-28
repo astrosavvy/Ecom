@@ -46,6 +46,6 @@ export default function SmoothScroll({ children }) {
       delete window.__lenis
       lenis?.destroy()
     }
-  }, [])
+  }, [pathname])
   return <>{children}</>
 }

@@ -5,13 +5,13 @@
 
 /* ── Container & Global Page Canvas ── */
 .journal-page {
-  background-color: var(--color-bg, #FAF6EE);
-  color: var(--color-ink, #080B14);
-  min-height: 100vh;
-  padding-top: clamp(84px, 12vh, 120px);
-  padding-bottom: clamp(64px, 10vh, 120px);
+  background-color: var(--bg-ivory, #F7F3EB);
+  color: var(--text-charcoal, #1E1A17);
+  min-height: 100dvh;
+  padding-top: calc(var(--header-height, 76px) + clamp(32px, 5vh, 56px));
+  padding-bottom: 0;
   position: relative;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .journal-container {
@@ -40,13 +40,14 @@
 }
 
 .journal-header__title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: var(--font-serif);
   font-size: clamp(34px, 5.5vw, 62px);
   font-weight: 300;
   line-height: 1.12;
   letter-spacing: -0.015em;
+  text-wrap: balance;
   margin: 0 0 18px;
-  color: var(--color-ink, #080B14);
+  color: var(--text-charcoal, #1E1A17);
 }
 
 .journal-header__title em {

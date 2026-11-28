@@ -3,6 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { ArrowDown, ArrowRight, Share2, Compass, Sparkles } from 'lucide-react'
 import { getRevealEdition, getRevealShareData } from '../lib/giftReveal.js'
 import SocialShareModal from '../components/gift-guide/SocialShareModal'
+import SiteFooter from '../components/SiteFooter'
 import '../styles/GiftReveal.css'
 
 function ObjectImage({ item, hero = false }) {
@@ -159,17 +160,7 @@ export default function GiftReveal() {
             <Link className="gift-reveal__text-link" to="/find-a-gift?utm_source=unboxing_qr&utm_medium=box_label&utm_campaign=gift_reveal">Choose a gift <ArrowRight size={17} /></Link>
           </div>
         </section>
-        <footer className="gift-reveal__footer">
-          <p>YOUNOYA <span>For every chapter.</span></p>
-          <nav aria-label="Gift guide footer">
-            <Link to="/shop">Collection</Link>
-            <Link to="/contact">Contact</Link>
-            <Link to="/terms-and-conditions">Terms</Link>
-            <Link to="/privacy-policy">Privacy</Link>
-            <Link to="/shipping-policy">Shipping</Link>
-            <Link to="/cancellation-and-refunds">Cancellations & refunds</Link>
-          </nav>
-        </footer>
+        <SiteFooter variant="minimal" />
       </div>
       {sharing && <SocialShareModal data={getRevealShareData(edition)} presentation="gift" onClose={() => setSharing(false)} />}
     </article>
@@ -209,7 +200,7 @@ export default function GiftReveal() {
         <div><p className="gift-reveal__eyebrow">Keep the note</p><h2 id="gift-closing-title">A thought to return to.</h2><p>Keep this edition close, or share the intention behind it.</p></div>
         <div className="gift-reveal__actions"><button type="button" onClick={() => setSharing(true)}><Share2 size={17} />Share this gift</button><Link className="gift-reveal__text-link" to="/find-a-gift?utm_source=unboxing_qr&utm_medium=box_label&utm_campaign=gift_reveal">Choose a gift <ArrowRight size={17} /></Link></div>
       </section>
-      <footer className="gift-reveal__footer"><p>YOUNOYA <span>For every chapter.</span></p><nav aria-label="Gift guide footer"><Link to="/shop">Collection</Link><Link to="/contact">Contact</Link><Link to="/terms-and-conditions">Terms</Link><Link to="/privacy-policy">Privacy</Link><Link to="/shipping-policy">Shipping</Link><Link to="/cancellation-and-refunds">Cancellations & refunds</Link></nav></footer>
+      <SiteFooter variant="minimal" />
     </div>
     {sharing && <SocialShareModal data={getRevealShareData(edition)} presentation="gift" onClose={() => setSharing(false)} />}
   </article>

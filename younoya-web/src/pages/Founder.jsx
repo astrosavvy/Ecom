@@ -14,8 +14,6 @@ import {
   Globe2,
   Mail,
   MessageCircle,
-  Pause,
-  Play,
   Phone,
   Sparkles,
   Tv,
@@ -49,8 +47,7 @@ import {
   FOUNDER_PROFILE,
   FOUNDER_STATS,
 } from '../data/founder'
-import ShopFooter from '../components/shop/ShopFooter'
-import '../styles/ShopFooter.css'
+import SiteFooter from '../components/SiteFooter'
 import '../styles/Founder.css'
 
 const AWARD_YEARS = ['All', '2025', '2024', '2023', '2022', '2021']
@@ -179,7 +176,6 @@ function ExpertiseBentoCard({ item, index, isFinePointer }) {
 export default function Founder() {
   const reducedMotion = useReducedMotion()
   const [selectedYear, setSelectedYear] = useState('All')
-  const [marqueePaused, setMarqueePaused] = useState(false)
   const [isFinePointer, setIsFinePointer] = useState(false)
 
   const cursorX = useMotionValue(0)
@@ -305,16 +301,8 @@ export default function Founder() {
       <section className="founder-marquee-band" aria-label="Broadcast networks and international forums">
         <div className="founder-marquee-band__bar">
           <span className="founder-marquee-band__tag">FEATURED ACROSS GLOBAL FORUMS &amp; NATIONAL BROADCAST</span>
-          <button
-            type="button"
-            className="founder-marquee-band__toggle"
-            onClick={() => setMarqueePaused((prev) => !prev)}
-          >
-            {marqueePaused ? <Play size={13} aria-hidden="true" /> : <Pause size={13} aria-hidden="true" />}
-            <span>{marqueePaused ? 'Play' : 'Pause'}</span>
-          </button>
         </div>
-        <div className={`founder-marquee${marqueePaused ? ' is-paused' : ''}`}>
+        <div className="founder-marquee">
           <div className="founder-marquee__track">
             {[0, 1].map((dupIndex) => (
               <div className="founder-marquee__group" key={dupIndex} aria-hidden={dupIndex === 1}>
@@ -624,9 +612,7 @@ export default function Founder() {
         </div>
       </section>
 
-      <div className="founder-footer-dark">
-        <ShopFooter />
-      </div>
+      <SiteFooter variant="full" theme="dark" />
     </div>
   )
 }

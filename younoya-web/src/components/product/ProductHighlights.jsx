@@ -1,14 +1,17 @@
 import { Package, Scroll, ShieldCheck, Sparkles } from 'lucide-react'
 
-export default function ProductHighlights() {
+export default function ProductHighlights({ product }) {
+  const finish = product?.specs?.color || 'Artisan Metalwork & Crystal Pavé'
+  const proportion = [product?.specs?.dimensions, product?.specs?.weight].filter(Boolean).join(' · ') || 'Balanced heirloom proportion'
+
   return (
     <section className="livora-highlights">
       <div className="livora-highlights__box">
         <div className="livora-highlights__item">
           <ShieldCheck size={20} />
           <div>
-            <strong>24K Gold Electroplated</strong>
-            <small>High-density solid jewelers brass</small>
+            <strong>{finish}</strong>
+            <small>{proportion}</small>
           </div>
         </div>
         <div className="livora-highlights__item">

@@ -10,7 +10,6 @@ import ProductDeliveryNote from '../components/ProductDeliveryNote'
 import ShopFooter from '../components/shop/ShopFooter'
 import '../styles/Navratri.css'
 import '../styles/Kalash.css'
-import '../styles/ShopFooter.css'
 
 export default function MoneyAmplifierDetail({ product }) {
   const { addToCart, setIsOpen } = useCart()

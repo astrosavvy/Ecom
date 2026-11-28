@@ -8,6 +8,7 @@ import GuideResult from '../components/gift-guide/GuideResult'
 import GuideLogin from '../components/gift-guide/GuideLogin'
 import AsterDivinationCeremony from '../components/gift-guide/AsterDivinationCeremony'
 import useGuideLayout from '../components/gift-guide/useGuideLayout'
+import SiteFooter from '../components/SiteFooter'
 import '../styles/GiftFinder.css'
 import '../styles/GuideConversation.css'
 
@@ -120,5 +121,6 @@ export default function GiftFinder() {
       {error && savedList && <p className="guide-error" role="alert">{error}</p>}
     </div>
     {loginFor && <GuideLogin purpose={loginFor} onCancel={() => { setLoginFor(''); setPendingOffer(null) }} onSuccess={loggedIn} />}
+    <SiteFooter variant="minimal" theme="dark" />
   </section>
 }

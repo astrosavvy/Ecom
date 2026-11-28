@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { Sparkles, Check } from 'lucide-react'
 import '../styles/ComingSoon.css'
 function BubblyRepelButton({ to, children }) {
@@ -55,7 +55,7 @@ export default function ComingSoon() {
   }
 
   return (
-    <main className="coming-soon">
+    <div className="coming-soon">
       {/* Background Boutique Facade Imagery with Responsive Picture */}
       <div className="coming-soon__media" aria-hidden="true">
         <picture>
@@ -120,6 +120,6 @@ export default function ComingSoon() {
           </BubblyRepelButton>
         </motion.div>
       </div>
-    </main>
+    </div>
   )
 }

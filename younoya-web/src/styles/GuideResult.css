@@ -37,7 +37,7 @@
 .guide-result--fluid .guide-selection .guide-result__copy { padding:0; }
 .guide-result--fluid .guide-selection h2 { margin:12px 0; font-size:clamp(28px,3vw,36px); color:var(--reading-text); }
 .guide-result--fluid .guide-selection .guide-hamper-story { color:var(--reading-muted); }
-.guide-result--fluid .guide-result__price { display:block; margin:14px 0 18px; color:var(--reading-text); font-family:Arial,Helvetica,sans-serif; font-size:19px; font-weight:500; font-variant-numeric:tabular-nums; }
+.guide-result--fluid .guide-result__price { display:block; margin:14px 0 18px; color:var(--reading-text); font-family:var(--font-sans); font-size:19px; font-weight:600; font-variant-numeric:tabular-nums; }
 .guide-result--fluid .guide-lead-cta { min-height:48px; padding:12px 16px; border:1px solid #cfb68a; background:#cfb68a; color:#211b14; box-shadow:none; font-size:12px; gap:8px; }
 .guide-result--fluid .guide-lead-cta:hover:not(:disabled) { background:#e1cba5; box-shadow:none; }
 .guide-result--fluid .guide-lead-cta:disabled { opacity:.45; }

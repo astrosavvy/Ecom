@@ -2,7 +2,7 @@
    YOUNOYA ATELIER CONSOLE — Luxury Spatial Design System
    Source of Truth: Cartier-grade Luxury Aesthetic
    ============================================================ */
-:root, .ad, .ad-login {
+.ad, .ad-login {
   --ad-gold: #C5A880;
   --ad-gold-strong: #9E7B4E;
   --ad-gold-light: rgba(197, 168, 128, 0.12);

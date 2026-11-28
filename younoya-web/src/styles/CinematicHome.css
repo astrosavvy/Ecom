@@ -1,7 +1,7 @@
 .cinematic-home { --cream: #f5ead7; --muted: #a99b8b; --gold: #d5ae63; --ruby: #b7271e; overflow: clip; background: #050403; color: var(--cream); }
 .cinematic-home em { font-family: var(--font-serif); font-weight: 400; }
 
-.cursor-dot, .cursor-ring { position: fixed; z-index: 1000; left: 0; top: 0; pointer-events: none; border-radius: 50%; will-change: transform; }
+.cursor-dot, .cursor-ring { position: fixed; z-index: var(--z-cursor, 350); left: 0; top: 0; pointer-events: none; border-radius: 50%; will-change: transform; }
 .cursor-dot { width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; background: #f0d08f; box-shadow: 0 0 14px rgba(240,208,143,.55); }
 .cursor-ring { width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 1px solid rgba(238,203,132,.46); transition: width .28s, height .28s, margin .28s, background .28s; }
 .cursor-ring.is-active { width: 52px; height: 52px; margin: -26px 0 0 -26px; background: rgba(211,172,96,.1); }

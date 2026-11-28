@@ -20,7 +20,7 @@ export const NAVRATRI_DAYS = [
 export const NAVRATRI_PRODUCT = {
   id: 'navratri-shringaar-box', handle: 'navratri-shringaar-box', sku: 'YN-NAVRATRI-9D-001', kind: 'ritual-box',
   name: '9 Days Navratri Shringaar Box', shopName: 'NAVRATRI SHRINGAAR BOX', chapter: 'Navratri', badge: 'NINE DAYS, ONE BOX',
-  displayName: 'YOUNOYA 9 Kit Shringaar Kit', displaySubtitle: 'Special Navratri Pooja Shringaar Set',
+  displayName: '9 Days Navratri Shringaar Kit', displaySubtitle: 'Special Navratri Pooja Shringaar Set',
   seoTitle: '9 Kit Shringaar Kit for Navratri | Younoya',
   seoDescription: 'Celebrate Navratri with nine daily shringaar kits for Maa Durga: chunaris, bindi and bangles, clay diyas, pooja dhoop and devotional offerings. ₹1,499.',
   subtitle: 'Nine daily kits · one complete set', tagline: 'Nine days of colour, devotion and ritual', motif: 'Navratri daily rituals',

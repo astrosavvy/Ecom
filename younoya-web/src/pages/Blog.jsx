@@ -1,11 +1,13 @@
 import { useEffect, useState, useMemo } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import { ArrowRight, ArrowUpRight, Sparkles, Calendar, Clock } from 'lucide-react'
 import { fetchBlogPosts, getOptimizedImageUrl } from '../lib/api'
+import SiteFooter from '../components/SiteFooter'
 import '../styles/Blog.css'
 
 export default function Blog() {
+  const reducedMotion = useReducedMotion()
   const [posts, setPosts] = useState([])
   const [loading, setLoading] = useState(true)
   const [activeCategory, setActiveCategory] = useState('All')
@@ -86,7 +88,7 @@ export default function Blog() {
             {featuredPost && (
               <motion.article
                 className="journal-lead"
-                initial={{ opacity: 0, y: 16 }}
+                initial={reducedMotion ? false : { opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
               >
@@ -176,19 +178,10 @@ export default function Blog() {
                 Let Younoya Choose <ArrowRight size={16} />
               </Link>
             </aside>
-
-            {/* Editorial Footer Navigation */}
-            <footer className="journal-footer-links">
-              <span>YOUNOYA / FOR EVERY CHAPTER</span>
-              <div>
-                <Link to="/shop">
-                  The Collection <ArrowUpRight size={13} />
-                </Link>
-              </div>
-            </footer>
           </>
         )}
       </div>
+      <SiteFooter variant="full" />
     </section>
   )
 }

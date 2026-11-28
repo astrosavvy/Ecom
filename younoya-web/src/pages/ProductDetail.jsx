@@ -15,12 +15,25 @@ import ProductTabs from '../components/product/ProductTabs'
 import ProductReviews from '../components/product/ProductReviews'
 import ProductRelated from '../components/product/ProductRelated'
 import ProductStickyBar from '../components/product/ProductStickyBar'
+import SiteFooter from '../components/SiteFooter'
+import '../styles/StorefrontPrimitives.css'
 import '../styles/ProductDetail.css'
+
+const SAVED_KEY = 'younoya-saved-pieces'
+
+function readSavedIds() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SAVED_KEY) || '[]')
+    return Array.isArray(raw) ? raw : []
+  } catch {
+    return []
+  }
+}
 
 export default function ProductDetail() {
   const { handle } = useParams()
   const product = getProductByHandle(handle)
-  const { addToCart } = useCart()
+  const { addToCart, setIsOpen } = useCart()
   const reducedMotion = useReducedMotion()
 
   const [activeImage, setActiveImage] = useState(0)
@@ -29,7 +42,9 @@ export default function ProductDetail() {
   const [message, setMessage] = useState('')
   const [quantity, setQuantity] = useState(1)
   const [added, setAdded] = useState(false)
-  const [isWishlisted, setIsWishlisted] = useState(false)
+  const [isWishlisted, setIsWishlisted] = useState(() => (
+    product ? readSavedIds().includes(product.id) : false
+  ))
   const personalSectionRef = useRef(null)
 
   useEffect(() => {
@@ -38,8 +53,8 @@ export default function ProductDetail() {
     setRecipient('')
     setMessage('')
     setQuantity(1)
-    window.scrollTo({ top: 0, behavior: 'instant' })
-  }, [handle])
+    setIsWishlisted(product ? readSavedIds().includes(product.id) : false)
+  }, [handle, product])
 
   if (!product) return <NotFound />
   if (product.kind === 'kalash') return <KalashDetail product={product} />
@@ -74,7 +89,19 @@ export default function ProductDetail() {
 
     setPersonalizing(false)
     setAdded(true)
+    setIsOpen(true)
     setTimeout(() => setAdded(false), 2200)
+  }
+
+  function toggleWishlist() {
+    const current = readSavedIds()
+    const next = isWishlisted
+      ? current.filter((id) => id !== product.id)
+      : [...new Set([...current, product.id])]
+    try {
+      localStorage.setItem(SAVED_KEY, JSON.stringify(next))
+    } catch {}
+    setIsWishlisted(!isWishlisted)
   }
 
   function shiftImage(direction) {
@@ -111,7 +138,7 @@ export default function ProductDetail() {
             personalizing={personalizing}
             onTogglePersonalizing={() => setPersonalizing(!personalizing)}
             isWishlisted={isWishlisted}
-            onToggleWishlist={() => setIsWishlisted(!isWishlisted)}
+            onToggleWishlist={toggleWishlist}
             personalSectionRef={personalSectionRef}
             recipient={recipient}
             onRecipientChange={setRecipient}
@@ -122,7 +149,7 @@ export default function ProductDetail() {
           />
         </div>
 
-        <ProductHighlights />
+        <ProductHighlights product={product} />
         <ProductTabs product={product} />
 
         <section className="livora-philosophy-banner">
@@ -130,7 +157,7 @@ export default function ProductDetail() {
             <div>
               <span className="livora-kicker">✧ THE YOUNOYA PROMISE</span>
               <h2>Astrology-backed gifting, curated for what matters.</h2>
-              <p>Every piece is chosen with intention and guided by astrological insight, combining Cartier-level spatial beauty with ancestral Vedic reverence.</p>
+              <p>Every piece is chosen with intention and guided by astrological insight, combining quiet architectural poise with ancestral Vedic reverence.</p>
             </div>
             <Link to="/find-a-gift" className="livora-btn livora-btn--dark">
               Consult Aster for Guidance <ArrowRight size={15} />
@@ -142,6 +169,7 @@ export default function ProductDetail() {
         <ProductRelated related={related} />
       </div>
 
+      <SiteFooter variant="full" />
       <ProductStickyBar product={product} onAdd={addPiece} added={added} />
     </div>
   )

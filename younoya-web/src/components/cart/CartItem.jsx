@@ -45,16 +45,17 @@ export default function CartItem({ item, onUpdateQuantity, onRemove }) {
             >
               <Minus size={12} />
             </button>
-            <span>{item.quantity}</span>
+            <span className="tabular-nums">{item.quantity}</span>
             <button
               type="button"
               onClick={() => onUpdateQuantity(item.id, 1)}
+              disabled={item.quantity >= 10}
               aria-label="Increase quantity"
             >
               <Plus size={12} />
             </button>
           </div>
-          <span className="cart-item__price">₹{lineTotal}</span>
+          <span className="cart-item__price tabular-nums">₹{lineTotal}</span>
         </div>
       </div>
     </div>

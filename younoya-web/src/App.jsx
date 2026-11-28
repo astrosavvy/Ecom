@@ -50,7 +50,8 @@ function StoreNavigation() {
   const { pathname } = useLocation()
   const { storefrontMode, loading } = useSiteConfig()
   const comingSoon = pathname === '/' && (loading || storefrontMode === 'coming-soon')
-  const lightStorefront = !comingSoon && !pathname.startsWith('/admin') && pathname !== '/founder'
+  const darkSurface = comingSoon || pathname === '/founder' || pathname === '/find-a-gift'
+  const lightStorefront = !darkSurface && !pathname.startsWith('/admin')
   useEffect(() => {
     document.documentElement.classList.toggle('store-light', lightStorefront)
     return () => document.documentElement.classList.remove('store-light')
@@ -67,8 +68,9 @@ export default function App() {
           <ScrollToTop />
           <SeoHead />
           <NavratriPixel />
+          <a href="#main-content" className="skip-link">Skip to main content</a>
           <StoreNavigation />
-          <main>
+          <main id="main-content" tabIndex={-1}>
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/shop" element={<Shop />} />

@@ -1,49 +1,99 @@
-/* ── YOUNOYA Luxury Design Tokens ── */
+/* ── YOUNOYA Unified Dual-Polarity Luxury Design System ── */
 :root {
-  /* Brand Gold Spectrum (from logo-gold.svg) */
-  --gold-0: #FFF6D6;
-  --gold-100: #F9E498;
-  --gold-200: #EAD078;
-  --gold-300: #D4AF37;
-  --gold-400: #C9A84C;
-  --gold-500: #B8860B;
-  --gold-600: #9B7008;
-  --gold-700: #7A5A14;
-  --gold-800: #5C430E;
-  --gold-gradient: linear-gradient(135deg, #F4D99D 0%, #D6B06A 32%, #A97124 72%, #7A4A12 100%);
-  --gold-gradient-soft: linear-gradient(135deg, rgba(249, 228, 152, 0.15) 0%, rgba(212, 175, 55, 0.05) 100%);
-  --gold-glow: 0 0 35px rgba(212, 175, 55, 0.25);
-  --gold-glow-strong: 0 0 60px rgba(212, 175, 55, 0.45);
+  /* Satin Champagne & Heritage Gold Spectrum */
+  --gold-0: #FFF8EB;
+  --gold-100: #EFE0C1;
+  --gold-200: #DFC59A;
+  --gold-300: #C8A878;
+  --gold-400: #B5925E;
+  --gold-500: #9C7A47;
+  --gold-600: #8E6D3B;
+  --gold-700: #6F532A;
+  --gold-800: #523C1D;
+  --gold-satin: #C8A878;
+  --gold-light: #DFC59A;
+  --gold-ink: #8E6D3B;
+  --gold-gradient: linear-gradient(135deg, #DFC59A 0%, #C8A878 48%, #9C7A47 100%);
+  --gold-gradient-soft: linear-gradient(135deg, rgba(223, 197, 154, 0.14) 0%, rgba(200, 168, 120, 0.04) 100%);
+  --gold-glow: 0 0 28px rgba(200, 168, 120, 0.16);
+  --gold-glow-strong: 0 0 44px rgba(200, 168, 120, 0.24);
 
-  /* Deep Space & Velvet Obsidian Palette */
-  --bg-deep: #050403;
-  --bg-obsidian: #080604;
-  --bg-surface: #100B07;
-  --bg-surface-elevated: #17100B;
-  --bg-surface-hover: #21150D;
-  --bg-velvet: #230B09;
+  /* Editorial Obsidian Polarity (Dark Mode — Calm Satin Contrast) */
+  --bg-obsidian: #0C0B0A;
+  --bg-deep: #0C0B0A;
+  --bg-surface: #141210;
+  --bg-surface-elevated: #1C1916;
+  --bg-surface-hover: #24201C;
+  --bg-velvet: #1B1314;
 
-  /* Borders & Dividers */
-  --border-subtle: rgba(212, 175, 55, 0.12);
-  --border-medium: rgba(212, 175, 55, 0.28);
-  --border-bright: rgba(249, 228, 152, 0.5);
+  /* Alabaster Storefront Polarity (Light Mode) */
+  --bg-ivory: #F7F3EB;
+  --bg-ivory-soft: #EFE9DF;
+  --bg-pearl: #FFFFFF;
+  --ink-primary: #1E1A17;
+  --ink-secondary: #574E46;
+  --ink-muted: #766B61;
+  --border-ivory: rgba(30, 26, 23, 0.12);
+  --border-ivory-strong: rgba(30, 26, 23, 0.22);
 
-  /* Typography */
-  --text-primary: #F5EEE2;
-  --text-secondary: #C0B4A3;
-  --text-muted: #817568;
-  --text-gold: #D6B06A;
+  /* Dark Mode Typography & Hairlines */
+  --text-chalk: #F3EDE3;
+  --text-linen: #CCC2B3;
+  --text-taupe: #A39889;
+  --text-primary: #F3EDE3;
+  --text-secondary: #CCC2B3;
+  --text-muted: #A39889;
+  --text-gold: #C8A878;
+  --border-subtle: rgba(232, 213, 181, 0.12);
+  --border-medium: rgba(200, 168, 120, 0.26);
+  --border-bright: rgba(223, 197, 154, 0.45);
 
-  /* Font Families */
-  --font-serif: 'Cormorant Garamond', 'Instrument Serif', Georgia, serif;
+  /* Heritage Accents */
+  --ruby-signal: #A41517;
+
+  /* Typography Tokens (Consistent Across Storefront) */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-display: 'Cinzel', 'Playfair Display', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-numeric: var(--font-sans);
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
 
-  /* Layout & Spacing */
+  /* Legacy Variable Aliases (Prevent Silent Fallbacks) */
+  --font-accent: var(--font-serif);
+  --font-body: var(--font-sans);
+  --font-label: var(--font-sans);
+  --bg-section: var(--bg-surface);
+  --bg-card: var(--bg-surface-elevated);
+  --gold: var(--gold-300);
+  --gold-dark: var(--gold-600);
+  --ease-out-expo: var(--ease-expo);
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;      /* 12px min floor */
+  --text-sm: 0.8125rem;    /* 13px */
+  --text-base: 0.9375rem;  /* 15px */
+  --text-md: 1.0625rem;    /* 17px */
+  --text-lg: clamp(1.125rem, 1.3vw, 1.375rem);
+  --text-h3: clamp(1.375rem, 1.8vw, 1.875rem);
+  --text-h2: clamp(1.875rem, 3.2vw, 3rem);
+  --text-h1: clamp(2.35rem, 4.8vw, 4.75rem);
+
+  /* Layout, Header & Container Rhythm */
+  --header-height: 76px;
+  --container-wide: 1360px;
   --container-max: 1320px;
-  --container-pad: clamp(1.25rem, 5vw, 4rem);
-  --section-pad: clamp(5rem, 12vw, 10rem);
+  --container-editorial: 1200px;
+  --container-prose: 65ch;
+  --container-pad: clamp(1.25rem, 4vw, 3.5rem);
+  --section-pad: clamp(4.5rem, 9vw, 8.5rem);
+
+  /* Standardized Z-Index Scale */
+  --z-base: 1;
+  --z-sticky-bar: 80;
+  --z-scroll-progress: 90;
+  --z-navbar: 400;
+  --z-drawer: 600;
+  --z-modal: 800;
 
   /* Easing */
   --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);

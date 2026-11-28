@@ -10,7 +10,6 @@ import NavratriGallery from '../components/NavratriGallery'
 import NavratriDescription from '../components/NavratriDescription'
 import ProductDeliveryNote from '../components/ProductDeliveryNote'
 import '../styles/Navratri.css'
-import '../styles/ShopFooter.css'
 
 export default function NavratriDetail({ product }) {
   const { addToCart, setIsOpen } = useCart()

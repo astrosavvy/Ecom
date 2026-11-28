@@ -16,12 +16,13 @@
   --radius-xl: 2rem;       /* 32px */
   --radius-full: 9999px;   /* Pills */
 
-  min-height: 100vh;
+  min-height: 100dvh;
   background-color: var(--bg-page);
   color: var(--ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
-  padding-bottom: 80px;
+  padding-top: var(--header-height, 76px);
+  padding-bottom: 0;
 }
 
 .livora-detail__shell {
