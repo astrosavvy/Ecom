@@ -21,7 +21,6 @@ import BlogPost from './pages/BlogPost'
 import NotFound from './pages/NotFound'
 import AdminApp from './admin/AdminApp'
 import SeoHead from './seo/SeoHead'
-import NavratriPixel from './components/NavratriPixel'
 import './styles/global.css'
 import './styles/MobileLayout.css'
 
@@ -67,7 +66,6 @@ export default function App() {
         <SmoothScroll>
           <ScrollToTop />
           <SeoHead />
-          <NavratriPixel />
           <a href="#main-content" className="skip-link">Skip to main content</a>
           <StoreNavigation />
           <main id="main-content" tabIndex={-1}>
@@ -92,6 +90,7 @@ export default function App() {
               <Route path="/journal" element={<Navigate to="/blog" replace />} />
               <Route path="/journal/:slug" element={<JournalRedirect />} />
               <Route path="/product/solar-embrace" element={<Navigate to="/product/wild-poise" replace />} />
+              <Route path="/product/navratri-shringaar-box" element={<Navigate to="/shop" replace />} />
               <Route path="/product/:handle" element={<ProductDetail />} />
               <Route path="/admin/*" element={<AdminApp />} />
               <Route path="*" element={<NotFound />} />

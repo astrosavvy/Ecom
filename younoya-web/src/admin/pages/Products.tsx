@@ -37,6 +37,13 @@ const HEIRLOOM_METADATA: Record<string, { chapter: string; motif: string; intent
   "flamingo-aura": { chapter: "08", motif: "Flamingo", intention: "vitality-balance", element: "Water" },
   "cats-eye": { chapter: "09", motif: "Cat", intention: "protection", element: "Air" },
   "the-inner-kingdom": { chapter: "10", motif: "Leopard Pair", intention: "wealth-prosperity", element: "Earth" },
+  "all-seeing-eye": { chapter: "11", motif: "Surrealist Eye", intention: "vitality-balance", element: "Air" },
+  "roaring-legacy": { chapter: "12", motif: "Roaring Lion", intention: "confidence-power", element: "Fire" },
+  "royal-harmony": { chapter: "13", motif: "Elephant & Lotus", intention: "wealth-prosperity", element: "Earth" },
+  "ruby-red-squirrel": { chapter: "14", motif: "Ruby Squirrel", intention: "wealth-prosperity", element: "Fire" },
+  "silver-edge": { chapter: "15", motif: "Silver Alligator", intention: "protection", element: "Water" },
+  "guardian-gaze": { chapter: "16", motif: "Emerald Eye", intention: "protection", element: "Earth" },
+  "wings-of-glory": { chapter: "17", motif: "Golden Eagle", intention: "confidence-power", element: "Air" },
 }
 
 export default function Products() {
@@ -55,7 +62,7 @@ export default function Products() {
 
   const loadProducts = () => {
     setBusy(true)
-    api<{ products: Product[] }>(`/admin/products?limit=50${q.trim() ? `&q=${encodeURIComponent(q.trim())}` : ""}`)
+    api<{ products: Product[] }>(`/admin/products?limit=200${q.trim() ? `&q=${encodeURIComponent(q.trim())}` : ""}`)
       .then((d) => {
         setRows(d.products ?? [])
         setError(null)

@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, ArrowUpRight, Check, Compass, Heart, Minus, Plus, Scroll, Sparkles, Star } from 'lucide-react'
+import { BROOCH_PRODUCTS } from '../../data/products'
 import ProductPersonalization from './ProductPersonalization'
 import ProductDeliveryNote from '../ProductDeliveryNote'
 
@@ -9,11 +10,12 @@ export default function ProductBuyBox({
   personalSectionRef, recipient, onRecipientChange, message, onMessageChange,
   personalizedNote, reducedMotion
 }) {
+  const editionTotal = String(BROOCH_PRODUCTS.length).padStart(2, '0')
   return (
     <article className="livora-buybox">
       <div className="livora-buybox__kicker">
         <span className="livora-kicker">
-          <Sparkles size={13} /> CONSECRATION NO. {product.chapter} / 10
+          <Sparkles size={13} /> EDITION {product.chapter} / {editionTotal}
         </span>
         <button 
           type="button" 
@@ -39,8 +41,8 @@ export default function ProductBuyBox({
 
       <div className="livora-buybox__price-box">
         <div className="livora-buybox__price-row">
-          <strong className="livora-buybox__price">{product.price}</strong>
-          <span className="livora-buybox__badge">Consecrated Brooch</span>
+          <strong className="livora-buybox__price tabular-nums">{product.price}</strong>
+          <span className="livora-buybox__badge">Statement Brooch</span>
         </div>
         <small className="livora-buybox__delivery-note">
           Free shipping within India

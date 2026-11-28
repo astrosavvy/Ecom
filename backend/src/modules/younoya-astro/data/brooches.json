@@ -147,5 +147,130 @@
       "/media/products/the-inner-kingdom-02.webp",
       "/media/products/the-inner-kingdom-03.webp"
     ]
+  },
+  {
+    "handle": "all-seeing-eye",
+    "title": "THE ALL-SEEING EYE",
+    "subtitle": "Surrealist Triple-Motif Eye, Nose & Sunburst Brooch",
+    "description": "A little surreal. A little mysterious. Impossible to overlook.\n\nAn artistic expression of individuality, intuition and the beauty of seeing the world differently. Three vertically articulated motifs — a captive ivory-toned eye with charcoal-grey iris, a sculptural golden nose and a radiant sunburst charm — move together like wearable surrealist art.",
+    "price": 2499,
+    "intention": "vitality-balance",
+    "element": "air",
+    "thumbnail": "/media/products/all-seeing-eye-01.webp",
+    "images": [
+      "/media/products/all-seeing-eye-01.webp",
+      "/media/products/all-seeing-eye-02.webp",
+      "/media/products/all-seeing-eye-03.webp",
+      "/media/products/all-seeing-eye-04.webp"
+    ]
+  },
+  {
+    "handle": "roaring-legacy",
+    "title": "ROARING LEGACY",
+    "subtitle": "Antique Gold Crystal-Studded Lion Brooch",
+    "description": "Fearless spirit. Unshakable confidence. Timeless authority.\n\nInspired by the lion’s commanding presence, Roaring Legacy celebrates individuals who lead with conviction, remain courageous through uncertainty and refuse to let circumstances define their worth.",
+    "price": 2199,
+    "intention": "confidence-power",
+    "element": "fire",
+    "thumbnail": "/media/products/roaring-legacy-01.webp",
+    "images": [
+      "/media/products/roaring-legacy-01.webp",
+      "/media/products/roaring-legacy-02.webp",
+      "/media/products/roaring-legacy-03.webp",
+      "/media/products/roaring-legacy-04.webp",
+      "/media/products/roaring-legacy-05.webp",
+      "/media/products/roaring-legacy-06.webp"
+    ]
+  },
+  {
+    "handle": "royal-harmony",
+    "title": "ROYAL HARMONY",
+    "subtitle": "Elephant & Lotus Statement Brooch",
+    "description": "Royal Harmony pairs two symmetrical antique-gold elephants above an engraved blooming lotus — an heirloom emblem of wisdom, shared prosperity and balanced beginnings.",
+    "price": 2499,
+    "intention": "wealth-prosperity",
+    "element": "earth",
+    "thumbnail": "/media/products/royal-harmony-01.webp",
+    "images": [
+      "/media/products/royal-harmony-01.webp",
+      "/media/products/royal-harmony-02.webp",
+      "/media/products/royal-harmony-03.webp",
+      "/media/products/royal-harmony-04.webp",
+      "/media/products/royal-harmony-05.webp"
+    ]
+  },
+  {
+    "handle": "ruby-red-squirrel",
+    "title": "SCARLET WHIMSY — RUBY RED SQUIRREL",
+    "subtitle": "Scarlet Enamel & Ruby Crystal Squirrel Brooch",
+    "description": "Playful by nature. Unapologetically expressive.\n\nDressed in brilliant ruby-red crystals and crimson enamel bands along a sweeping curled tail, Scarlet Whimsy transforms the agile squirrel into a jewel-like piece of wearable art.",
+    "price": 2250,
+    "intention": "wealth-prosperity",
+    "element": "fire",
+    "thumbnail": "/media/products/ruby-red-squirrel-01.webp",
+    "images": [
+      "/media/products/ruby-red-squirrel-01.webp",
+      "/media/products/ruby-red-squirrel-02.webp",
+      "/media/products/ruby-red-squirrel-03.webp",
+      "/media/products/ruby-red-squirrel-04.webp",
+      "/media/products/ruby-red-squirrel-05.webp",
+      "/media/products/ruby-red-squirrel-06.webp"
+    ]
+  },
+  {
+    "handle": "silver-edge",
+    "title": "SILVER EDGE",
+    "subtitle": "Silver Metallic Alligator Pocket Square Brooch",
+    "description": "Quiet strength. Sharp instincts. Unmistakable presence.\n\nCrafted in a sleek silver-tone silhouette with scaled texture and dual hanging metallic charms, Silver Edge brings sharp composure to modern pocket tailoring.",
+    "price": 1999,
+    "intention": "protection",
+    "element": "water",
+    "thumbnail": "/media/products/silver-edge-01.webp",
+    "images": [
+      "/media/products/silver-edge-01.webp",
+      "/media/products/silver-edge-02.webp",
+      "/media/products/silver-edge-03.webp",
+      "/media/products/silver-edge-04.webp",
+      "/media/products/silver-edge-05.webp"
+    ]
+  },
+  {
+    "handle": "guardian-gaze",
+    "title": "THE GUARDIAN GAZE",
+    "subtitle": "Emerald Eye & Crystal-Ray Gold Brooch",
+    "description": "A watchful eye. A symbol of protection. A statement of individuality.\n\nAn ivory enamel eye with a vibrant emerald-green iris rests inside a textured golden halo tipped with shimmering stones — a luminous talisman of intuition and awareness.",
+    "price": 2499,
+    "intention": "protection",
+    "element": "earth",
+    "thumbnail": "/media/products/guardian-gaze-01.webp",
+    "images": [
+      "/media/products/guardian-gaze-01.webp",
+      "/media/products/guardian-gaze-02.webp",
+      "/media/products/guardian-gaze-03.webp",
+      "/media/products/guardian-gaze-04.webp",
+      "/media/products/guardian-gaze-05.webp",
+      "/media/products/guardian-gaze-06.webp",
+      "/media/products/guardian-gaze-07.webp",
+      "/media/products/guardian-gaze-08.webp"
+    ]
+  },
+  {
+    "handle": "wings-of-glory",
+    "title": "WINGS OF GLORY",
+    "subtitle": "Antique Gold Eagle with Champagne Teardrop & Marquise Stones",
+    "description": "A symbol of courage, ambition and the freedom to rise.\n\nInspired by the majestic eagle with fully spread wings, sculpted feathers and a faceted champagne teardrop heart, Wings of Glory honours bold vision and steady ascent.",
+    "price": 2199,
+    "intention": "confidence-power",
+    "element": "air",
+    "thumbnail": "/media/products/wings-of-glory-01.webp",
+    "images": [
+      "/media/products/wings-of-glory-01.webp",
+      "/media/products/wings-of-glory-02.webp",
+      "/media/products/wings-of-glory-03.webp",
+      "/media/products/wings-of-glory-04.webp",
+      "/media/products/wings-of-glory-05.webp",
+      "/media/products/wings-of-glory-06.webp",
+      "/media/products/wings-of-glory-07.webp"
+    ]
   }
 ]

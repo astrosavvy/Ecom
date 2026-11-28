@@ -48,14 +48,13 @@ test('uses an existing Meta loader without inserting another script', async () =
   }
 })
 
-test('built no-JavaScript tracking image appears only in the Navratri route shell', async () => {
+test('built route shells contain zero retired Navratri pixel tags', async () => {
   const files = (await readdir(new URL('../dist/', import.meta.url), { recursive: true })).filter(file => file.endsWith('.html'))
   assert.ok(files.length > 20)
   for (const file of files) {
     const html = await readFile(new URL(`../dist/${file.replaceAll('\\', '/')}`, import.meta.url), 'utf8')
     const pixel = /<img[^>]+src="https:\/\/www\.facebook\.com\/tr\?id=1812138199833737[^>]+>/g
     const matches = [...html.matchAll(pixel)]
-    assert.equal(matches.length, file.replaceAll('\\', '/') === 'product/navratri-shringaar-box/index.html' ? 1 : 0, file)
-    if (matches.length) assert.match(html, /<noscript>[\s\S]*facebook\.com\/tr\?id=1812138199833737[\s\S]*<\/noscript>/)
+    assert.equal(matches.length, 0, file)
   }
 })

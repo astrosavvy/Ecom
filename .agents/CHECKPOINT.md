@@ -5,7 +5,7 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Full-bleed edge-to-end widescreen desktop layout (`100%` container rhythm with `--container-pad` gutters across storefront pages and `13`-card full-viewport cylindrical carousel in `ShopEditions`), verified at `1920×1080` & mobile `390×844` on `http://localhost:5173`.
+- **Active Phase**: Archived `navratri-shringaar-box` (`DRAFT` on Medusa + `-> /shop` redirect on edge/SPA), added 7 new brooches from `New_Products/` (`all-seeing-eye`, `roaring-legacy`, `royal-harmony`, `ruby-red-squirrel`, `silver-edge`, `guardian-gaze`, `wings-of-glory`) with restyled warm travertine primary hero images & 48 WebP assets, standardized clickable 4-tab Product Page headings (`What It Symbolises`, `A Closer Look`, `Make It Yours`, `The YOUNOYA Expression`) across all 17 brooches, and deployed updated catalog/parcels (50 initial stock, HSN `7117`) to live Medusa backend `ubuntu@140.245.7.165` via SCP.
 - **Last Updated**: 2026-11-28 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).

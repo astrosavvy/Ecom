@@ -622,6 +622,10 @@
   gap: 24px;
 }
 
+.livora-specs-grid--details {
+  margin: 24px 0 28px;
+}
+
 .livora-specs-grid div {
   padding-bottom: 14px;
   border-bottom: 1px solid var(--line-light);

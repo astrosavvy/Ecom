@@ -2,7 +2,7 @@ import { Package, Scroll, ShieldCheck, Sparkles } from 'lucide-react'
 
 export default function ProductHighlights({ product }) {
   const finish = product?.specs?.color || 'Artisan Metalwork & Crystal Pavé'
-  const proportion = [product?.specs?.dimensions, product?.specs?.weight].filter(Boolean).join(' · ') || 'Balanced heirloom proportion'
+  const proportion = [product?.specs?.dimensions, product?.specs?.weight].filter(Boolean).join(' · ') || product?.specs?.pack || 'Signature Statement Size'
 
   return (
     <section className="livora-highlights">
@@ -17,22 +17,22 @@ export default function ProductHighlights({ product }) {
         <div className="livora-highlights__item">
           <Sparkles size={20} />
           <div>
-            <strong>108× Gayatri Consecration</strong>
-            <small>Shukla Paksha muhurta ritual</small>
+            <strong>Intentional Craft</strong>
+            <small>Symbolism backed by curation</small>
           </div>
         </div>
         <div className="livora-highlights__item">
           <Package size={20} />
           <div>
-            <strong>Rigid Obsidian Box</strong>
-            <small>Plum silk velvet protective pouch</small>
+            <strong>Signature Gift Box</strong>
+            <small>Protective satin &amp; floating frame</small>
           </div>
         </div>
         <div className="livora-highlights__item">
           <Scroll size={20} />
           <div>
-            <strong>Numbered Certificate</strong>
-            <small>Astrological attunement scroll</small>
+            <strong>Gift-Ready Enclosure</strong>
+            <small>Optional personalized note card</small>
           </div>
         </div>
       </div>

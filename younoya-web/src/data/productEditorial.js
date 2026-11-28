@@ -129,5 +129,149 @@ export default {
     "color": "Silver Metal with Green Crystal Embellishments",
     "priceNum": 1500,
     "pack": "1 Brooch"
+  },
+  "all-seeing-eye": {
+    "subtitle": "Surrealist Triple-Motif Eye, Nose & Sunburst Brooch",
+    "intro": "A little surreal. A little mysterious. Impossible to overlook.\n\nAn artistic expression of individuality, intuition and the beauty of seeing the world differently. Three vertically articulated motifs — a captive ivory-toned eye with charcoal-grey iris, a sculptural golden nose and a radiant sunburst charm — move together like wearable surrealist art.",
+    "symbol": "The eye has long been associated with awareness, intuition and protection across different artistic and cultural traditions. The radiant sun evokes clarity, vitality and illumination, while the unexpected combination of facial features introduces a distinctly surrealist character.\n\nTogether, these elements create a statement about individuality — a reminder that there is always more than one way to see the world.",
+    "closerLook": "The All-Seeing Eye Brooch brings together three striking motifs in an unconventional vertical silhouette: a captivating ivory-toned eye with a charcoal-grey iris, a sculptural golden nose, and a radiant sunburst charm featuring a miniature eye at its centre.\n\nCrafted in a polished gold-tone finish, each element is delicately connected to create a playful, movement-inspired design inspired by the visual language of surrealism.",
+    "designDetails": [
+      ["Colour Palette", "Luminous gold, soft ivory, charcoal grey and subtle black detailing."],
+      ["Design", "Three vertically suspended motifs — an almond-shaped eye, a sculptural nose and a radiant sunburst with an eye at its centre."],
+      ["Finish", "Polished gold-tone metal with contrasting enamel-like detailing."],
+      ["Style", "Surrealist, artistic, contemporary and unconventional."],
+      ["Silhouette", "Elongated, articulated vertical silhouette combining sculptural forms with delicate dangling elements."]
+    ],
+    "intention": "Perception · Intuition · Clarity · Individuality · Curiosity\n\nInspired by the timeless symbolism of the watchful eye, this statement accessory celebrates awareness, imagination and the quiet confidence of seeing beyond the surface.",
+    "wear": "Pin it to the lapel of a sharply tailored blazer, the collar of a crisp white shirt, or a structured evening jacket. Its luminous gold finish pairs particularly well with black, ivory, burgundy and midnight blue.\n\nWear it as a singular statement piece, allowing its unusual silhouette and artistic details to command attention.",
+    "expression": "For those who don’t simply follow the ordinary — they see beyond it.",
+    "dimensions": null,
+    "weight": null,
+    "color": "Polished Gold-Tone Metal with Enamel Detailing",
+    "priceNum": 2499,
+    "pack": "1 Brooch"
+  },
+  "roaring-legacy": {
+    "subtitle": "Antique Gold Crystal-Studded Lion Brooch",
+    "intro": "Fearless spirit. Unshakable confidence. Timeless authority.\n\nInspired by the lion’s commanding presence, Roaring Legacy celebrates individuals who lead with conviction, remain courageous through uncertainty and refuse to let circumstances define their worth.",
+    "symbol": "A symbol of courage, leadership and self-belief. The lion represents the strength to stand your ground, protect what matters and face life’s challenges with confidence.\n\nA statement piece for those who believe true leadership begins with character, resilience and the courage to be themselves.",
+    "closerLook": "Roaring Legacy features a majestic lion captured in a powerful walking stance, finished in a rich antique gold tone.\n\nIts sculpted head showcases a detailed, flowing mane, an open roaring mouth and defined facial features that bring the lion’s commanding expression to life.\n\nThe body is embellished with closely arranged, shimmering clear crystals, creating an elegant contrast against the textured metallic finish. Strong, sculpted paws and a long, upward-curving tail complete the silhouette.",
+    "designDetails": [
+      ["Design", "Majestic roaring lion in a powerful stride with detailed flowing mane and upward-curving tail."],
+      ["Finish", "Rich antique gold tone with textured metalwork contrast."],
+      ["Embellishments", "Closely set shimmering clear crystals across the torso."],
+      ["Mood", "Regal, decisive and anchored."]
+    ],
+    "intention": "Courage · Leadership · Resilience · Conviction · Authority\n\nFor those who carry quiet determination into every room they enter and lead from self-belief.",
+    "wear": "Pin it onto a blazer lapel, tailored jacket, formal coat or structured shirt for a confident, distinctive look.\n\nIts antique gold finish and crystal detailing pair beautifully with black, navy blue, ivory, emerald green and burgundy ensembles.",
+    "expression": "For those who have faced challenges, stood their ground and emerged stronger, without losing sight of who they are.\n\nBecause true leadership isn’t about being the loudest in the room. It’s about having the courage to stand tall when it matters most.",
+    "dimensions": null,
+    "weight": null,
+    "color": "Antique Gold Finish with Clear Crystal Embellishments",
+    "priceNum": 2199,
+    "pack": "1 Brooch"
+  },
+  "royal-harmony": {
+    "subtitle": "Elephant & Lotus Statement Brooch",
+    "intro": "Royal Harmony pairs two symmetrical antique-gold elephants above an engraved blooming lotus — an heirloom emblem of wisdom, shared prosperity and balanced beginnings.",
+    "symbol": "A symbol of strength, prosperity and togetherness. The two elephants represent wisdom, stability and good fortune, while the blooming lotus signifies growth, purity and new beginnings.",
+    "closerLook": "Crafted in an antique gold-tone finish, this brooch features two intricately detailed elephants facing each other, with raised trunks and ornamental coverings.\n\nA layered lotus blooms beneath them, complemented by engraved floral patterns and a symmetrical, vintage-inspired design.",
+    "designDetails": [
+      ["Design", "Mirrored twin elephants with raised trunks framed over a layered blooming lotus."],
+      ["Detailing", "Ornamental elephant saddle engravings and vintage-inspired symmetrical petal relief."],
+      ["Finish", "Aged antique gold-tone metalwork."],
+      ["Character", "Sacred symmetry suited for both ceremonial and contemporary tailoring."]
+    ],
+    "intention": "Wisdom · Prosperity · Togetherness · Purity · New Beginnings\n\nA tangible blessing of harmonious abundance and enduring grace for shared milestones and new chapters.",
+    "wear": "Style it on a blazer lapel, saree, shawl, sherwani or festive outfit to add a touch of traditional elegance.",
+    "expression": "A reminder that true prosperity is not just about success, but also about finding balance, growing together and celebrating life’s beautiful beginnings.",
+    "dimensions": null,
+    "weight": null,
+    "color": "Antique Gold-Tone Metalwork",
+    "priceNum": 2499,
+    "pack": "1 Brooch"
+  },
+  "ruby-red-squirrel": {
+    "subtitle": "Scarlet Enamel & Ruby Crystal Squirrel Brooch",
+    "intro": "Playful by nature. Unapologetically expressive.\n\nDressed in brilliant ruby-red crystals and crimson enamel bands along a sweeping curled tail, Scarlet Whimsy transforms the agile squirrel into a jewel-like piece of wearable art.",
+    "symbol": "A little mischief. A lot of personality.\n\nInspired by the squirrel’s lively, curious and resourceful nature, this brooch celebrates individuals who find delight in life’s little discoveries.\n\nTraditionally associated with preparation, adaptability and abundance, the squirrel represents a spirited approach to life — curious enough to explore, clever enough to adapt and confident enough to stand apart.",
+    "closerLook": "Dressed in brilliant ruby-red crystals, this enchanting creature features a richly embellished body, expressive black eyes, sculpted golden ears and delicate gold-toned paws.\n\nIts most captivating feature is the magnificent curled tail, adorned with sweeping crimson enamel-like bands, glittering red accents and fine golden outlines against antique gold-toned detailing.",
+    "designDetails": [
+      ["Design", "A seated squirrel with an exaggerated, elegantly curled tail."],
+      ["Colour Palette", "Vivid scarlet red, deep crimson, warm antique gold and black accents."],
+      ["Embellishments", "Densely arranged ruby crystal stones across the body and tail."],
+      ["Finish", "Gold-toned sculptural detailing with glossy red enamel-like accents."],
+      ["Aesthetic", "Whimsical luxury, jewel-like richness and statement character."]
+    ],
+    "intention": "Resourcefulness · Joy · Adaptability · Abundance · Character\n\nA charming expression of individuality for those who celebrate curiosity, lively energy and joyful luxury.",
+    "wear": "Let the Scarlet Whimsy Brooch bring an unexpected touch of character to a tailored black blazer, an ivory silk shirt, a structured handbag or an elegant winter coat.\n\nIts vibrant red palette makes a particularly striking contrast against black, cream, forest green and deep navy.",
+    "expression": "For the curious souls, the playful personalities and those who believe that sophistication should always leave a little room for mischief.\n\nBecause being unforgettable doesn’t always mean being serious.",
+    "dimensions": "2 x 1.30 inches",
+    "weight": "23.76 g",
+    "color": "Antique Gold Finish with Ruby Red Crystals & Crimson Enamel",
+    "priceNum": 2250,
+    "pack": "1 Brooch"
+  },
+  "silver-edge": {
+    "subtitle": "Silver Metallic Alligator Pocket Square Brooch",
+    "intro": "Quiet strength. Sharp instincts. Unmistakable presence.\n\nCrafted in a sleek silver-tone silhouette with scaled texture and dual hanging metallic charms, Silver Edge brings sharp composure to modern pocket tailoring.",
+    "symbol": "A symbol of resilience, patience and sharp instincts. The alligator represents the ability to adapt, remain composed under pressure and make calculated moves with confidence.\n\nSilver Edge celebrates individuals who believe in observing before acting and letting their actions speak louder than words.",
+    "closerLook": "The Silver Edge Brooch features a striking alligator silhouette in a sleek silver-tone metallic finish.\n\nIts elongated body showcases intricately textured scales, a sculpted head with an open jaw, detailed legs and a gracefully curved tail, while two circular metallic charms hang beneath the body to add movement and an unconventional architectural touch.",
+    "designDetails": [
+      ["Silhouette", "Elongated sculpted alligator with textured body scales, open jaw and curved tail."],
+      ["Movement", "Two circular mirror-finish metallic charms suspended beneath the piece."],
+      ["Finish", "Polished silver-tone metalwork."],
+      ["Styling Role", "Tailored pocket brooch alternative to a traditional folded pocket square."]
+    ],
+    "intention": "Patience · Strategy · Composure · Precision · Sharp Instincts\n\nCreated for those who value calm discipline over impulse and let precision speak louder than volume.",
+    "wear": "Style it along the breast pocket of a tailored blazer, tuxedo or formal jacket as an alternative to a traditional pocket square.\n\nIts metallic silver finish pairs particularly well with black, charcoal grey, navy blue, white and burgundy, adding character to both formal and smart-casual outfits.",
+    "expression": "For those who observe more, speak less and know exactly when to make their move.\n\nBecause true power isn’t always loud. Sometimes, it’s simply staying one step ahead.",
+    "dimensions": null,
+    "weight": null,
+    "color": "Polished Silver-Tone Metalwork",
+    "priceNum": 1999,
+    "pack": "1 Brooch"
+  },
+  "guardian-gaze": {
+    "subtitle": "Emerald Eye & Crystal-Ray Gold Brooch",
+    "intro": "A watchful eye. A symbol of protection. A statement of individuality.\n\nAn ivory enamel eye with a vibrant emerald-green iris rests inside a textured golden halo tipped with shimmering stones — a luminous talisman of intuition and awareness.",
+    "symbol": "Traditionally, the watchful eye is associated with protection against negativity, awareness and intuition.\n\nThe Guardian Gaze carries this symbolism as a reminder to trust your inner voice, stay mindful of your surroundings and move through life with confidence.",
+    "closerLook": "At the centre sits an almond-shaped ivory-white eye with a vivid emerald-green iris and black pupil, framed by an artistic open crescent of sculpted golden rays.\n\nDelicate, clear crystal stones crown the tips of the textured gold-tone rays, lending a bright yet deeply sculptural appearance.",
+    "designDetails": [
+      ["Design", "An almond-shaped eye surrounded by an artistic, open circular arrangement of golden rays."],
+      ["Colour Palette", "Emerald green, ivory white, rich gold and sparkling clear accents."],
+      ["Centre Detail", "Vivid green iris with black pupil set against smooth ivory-white enamel."],
+      ["Embellishments", "Clear crystal accents set individually at the tips of each golden ray."],
+      ["Finish", "Textured gold-tone detailing with a polished, sculptural appearance."]
+    ],
+    "intention": "Protection · Intuition · Mindfulness · Boundaries · Individuality\n\nA daily reminder to honour your instincts and carry calm clarity through uncertain spaces.",
+    "wear": "Pin it to your blazer, shirt, coat or scarf to add a distinctive touch of personality.\n\nIts vibrant green and gold combination pairs beautifully with black, ivory, navy and burgundy.",
+    "expression": "A little symbol of protection, worn with a lot of personality.",
+    "dimensions": null,
+    "weight": null,
+    "color": "Textured Gold-Tone Metal, Emerald Enamel & Clear Stones",
+    "priceNum": 2499,
+    "pack": "1 Brooch"
+  },
+  "wings-of-glory": {
+    "subtitle": "Antique Gold Eagle with Champagne Teardrop & Marquise Stones",
+    "intro": "A symbol of courage, ambition and the freedom to rise.\n\nInspired by the majestic eagle with fully spread wings, sculpted feathers and a faceted champagne teardrop heart, Wings of Glory honours bold vision and steady ascent.",
+    "symbol": "With its wings spread wide, the eagle has long symbolised power, freedom and a fearless spirit.\n\nThis statement piece is a reminder to believe in your abilities, embrace new opportunities and move forward with confidence toward greater heights.",
+    "closerLook": "Wings of Glory features a majestic eagle with fully extended, intricately sculpted wings and a fan-shaped tail in rich antique gold.\n\nA large faceted champagne teardrop stone forms the chest centrepiece, flanked symmetrically along both wings by ivory-white marquise stones and fine crystal pavé edging.",
+    "designDetails": [
+      ["Design", "Majestic eagle with outstretched sculpted wings and fan-shaped tail."],
+      ["Colour Palette", "Antique gold, champagne gold and soft ivory."],
+      ["Centre Detail", "Large faceted champagne-coloured teardrop stone crowning the chest."],
+      ["Embellishments", "Ivory-white marquise stones aligned across each wing with crisp crystal pavé edges."],
+      ["Finish", "Textured antique gold-tone metalwork with finely sculpted feathers."]
+    ],
+    "intention": "Ambition · Courage · Freedom · Vision · Rising Strength\n\nA regal keepsake for founders, graduates, creators and anyone claiming a bold new horizon.",
+    "wear": "Pin it to a tailored blazer, formal jacket, coat or structured outfit for a confident, sophisticated look.\n\nIts warm golden tones and ivory accents complement black, navy, burgundy, cream and emerald green.",
+    "expression": "For those who dare to dream bigger and are determined to soar higher.",
+    "dimensions": null,
+    "weight": null,
+    "color": "Antique Gold-Tone Metal, Champagne Crystal & Ivory Stones",
+    "priceNum": 2199,
+    "pack": "1 Brooch"
   }
 }

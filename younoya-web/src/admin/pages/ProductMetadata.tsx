@@ -36,7 +36,7 @@ export default function ProductMetadata() {
   // Load real products from Medusa
   useEffect(() => {
     setBusy(true)
-    api<{ products: Product[] }>("/admin/products?limit=50")
+    api<{ products: Product[] }>("/admin/products?limit=200")
       .then((res) => {
         const prods = res.products ?? []
         setProducts(prods)

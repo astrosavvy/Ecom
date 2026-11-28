@@ -5,7 +5,6 @@ import { ArrowRight, Play } from 'lucide-react'
 import { BROOCH_PRODUCTS } from '../../data/products'
 import { KALASH_PRODUCT } from '../../data/kalash'
 import { MONEY_AMPLIFIER_PRODUCT } from '../../data/moneyAmplifier'
-import { NAVRATRI_PRODUCT } from '../../data/navratri'
 import '../../styles/ShopEditions.css'
 
 const STAGE_DESKTOP_W = 1440
@@ -16,7 +15,6 @@ const BASE_DRIFT_U_PER_MS = 0.05 // 50u per second right -> left
 const FEATURED_HERO_PRODUCTS = [
   KALASH_PRODUCT,
   MONEY_AMPLIFIER_PRODUCT,
-  NAVRATRI_PRODUCT,
   ...BROOCH_PRODUCTS,
 ]
 

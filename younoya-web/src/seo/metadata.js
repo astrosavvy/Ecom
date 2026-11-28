@@ -48,7 +48,7 @@ export function getSeo(pathname, storefrontMode = 'coming-soon', posts = KNOWN_P
   if (path === '/shop') return {
     path,
     title: 'Explore Meaningful Gifts & Keepsakes | Younoya',
-    description: 'Discover the Diwali Wealth Kalash, nine-day Navratri Shringaar Box and Younoya brooch collection. Considered rituals and symbolic keepsakes for every chapter.',
+    description: 'Discover the Diwali Wealth Kalash, Money Amplifier & Protector Set, and the curated Younoya brooch collection. Considered rituals and symbolic keepsakes for every chapter.',
     image: PRODUCTS[0].primaryImage,
     schema: {
       '@context': 'https://schema.org',

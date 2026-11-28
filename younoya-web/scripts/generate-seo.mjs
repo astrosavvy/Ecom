@@ -2,13 +2,11 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { PRODUCTS } from '../src/data/products.js'
-import { NAVRATRI_DAYS } from '../src/data/navratri.js'
 import { getSeo, indexableRoutes, KNOWN_POSTS, SITE_URL } from '../src/seo/metadata.js'
 import { readPublishedPosts } from '../src/seo/publicBlog.js'
 import { articleFallback, journalFallback, renderSeoHtml, renderSitemap } from '../src/seo/html.js'
 import { POLICY_ROUTES, policySections } from '../src/data/policies.js'
 import { FOUNDER_AWARDS, FOUNDER_EXPERTISE, FOUNDER_MEDIA, FOUNDER_PROFILE } from '../src/data/founder.js'
-import { NAVRATRI_PIXEL_PATH, NAVRATRI_PIXEL_FALLBACK } from '../src/lib/navratriPixel.js'
 
 const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const publicRoot = path.join(appRoot, 'public')
@@ -77,9 +75,15 @@ function fallbackContent(route, seo) {
   }
   const product = seo.product
   if (product?.kind === 'money-amplifier') return `<main><nav><a href="/shop">The collection</a></nav><h1>${escapeHtml(product.name)}</h1><p>${escapeHtml(product.subtitle)}</p><p>${escapeHtml(product.price)}</p><p>${escapeHtml(product.intentionStory)}</p><h2>Curated 2-in-1 piece details</h2><ul><li>Material: ${escapeHtml(product.specs.material)}</li><li>Dimensions: ${escapeHtml(product.specs.dimensions)}</li><li>Weight: ${escapeHtml(product.specs.weight)}</li><li>Care: ${escapeHtml(product.specs.care)}</li></ul><p>Consecrated with care for your sacred altar or living sanctuary.</p></main>`
-  if (product?.kind === 'kalash') return `<main><nav><a href="/shop">The collection</a></nav><h1>${escapeHtml(product.name)}</h1><p>${escapeHtml(product.subtitle)}</p><p>${escapeHtml(product.price)}</p><p>${escapeHtml(product.intentionStory)}</p><h2>Ritual essentials</h2><p>Gomti chakra, kamal gatta, kaudiyan, rose quartz crystals, citrine crystals and coins.</p><p>Photographs are AI-styled; background flowers and lamps are props. The falling-items composition is illustrative and does not represent exact quantities.</p><p>Traditional devotional intentions do not guarantee personal or financial outcomes.</p></main>`
-  if (product?.kind === 'ritual-box') return `<main><nav><a href="/shop">The collection</a></nav><h1>${escapeHtml(product.displayName || product.name)}</h1><p>${escapeHtml(product.displaySubtitle)}</p><p>₹1,499 · complete nine-day set</p><p>${escapeHtml(product.intentionStory)}</p><p>Photographs show the complete box and daily kit details. Background flowers and idols are styling props and are not included.</p>${NAVRATRI_DAYS.map(day => `<section><h2>Day ${day.day}: ${escapeHtml(day.deity)}</h2><p lang="hi">${escapeHtml(day.hindi)}</p><p>${escapeHtml(day.colour)}</p><ul>${day.contents.map(item=>`<li>${escapeHtml(item)}</li>`).join('')}</ul></section>`).join('')}</main>`
-  if (product) return `<main><nav><a href="/shop">The collection</a></nav><h1>${escapeHtml(product.name)}</h1><p>${escapeHtml(product.subtitle)}</p><p>${escapeHtml(product.price)}</p><p>${escapeHtml(product.intentionStory)}</p><h2>Piece details</h2><ul><li>Dimensions: ${escapeHtml(product.specs.dimensions)}</li><li>Weight: ${escapeHtml(product.specs.weight)}</li><li>Colour: ${escapeHtml(product.specs.color)}</li></ul></main>`
+  if (product?.kind === 'kalash') return `<main><nav><a href="/shop">The collection</a></nav><h1>${escapeHtml(product.name)}</h1><p>${escapeHtml(product.subtitle)}</p><p>${escapeHtml(product.price)}</p><p>${escapeHtml(product.intentionStory)}</p><h2>Ritual essentials</h2><p>Gomti chakra, kamal gatta, kaudiyan, rose quartz crystals, citrine crystals and coins.</p><p>Festive styling photograph; background flowers and lamps are props. The falling-items composition is illustrative and does not represent exact quantities.</p><p>Traditional devotional intentions do not guarantee personal or financial outcomes.</p></main>`
+  if (product) {
+    const specRows = [
+      product.specs?.dimensions ? `<li>Dimensions: ${escapeHtml(product.specs.dimensions)}</li>` : '',
+      product.specs?.weight ? `<li>Weight: ${escapeHtml(product.specs.weight)}</li>` : '',
+      product.specs?.color ? `<li>Finish: ${escapeHtml(product.specs.color)}</li>` : '',
+    ].filter(Boolean).join('')
+    return `<main><nav><a href="/shop">The collection</a></nav><h1>${escapeHtml(product.name)}</h1><p>${escapeHtml(product.subtitle)}</p><p>${escapeHtml(product.price)}</p><p>${escapeHtml(product.intentionStory)}</p><h2>A Closer Look</h2><ul>${specRows}</ul></main>`
+  }
   return `<main><h1>${escapeHtml(seo.title)}</h1><p>${escapeHtml(seo.description)}</p></main>`
 }
 
@@ -87,7 +91,7 @@ function routeHtml(template, route) {
   const seo = getSeo(route, site.storefrontMode, posts)
   const post = posts.find(post => `/blog/${post.slug}` === route)
   const bootstrap = post?.published ? { post, generatedAt: Date.now() } : route === '/blog' && posts.every(post => post.published) ? { posts, count: posts.length, generatedAt: Date.now() } : undefined
-  return renderSeoHtml(template, seo, { fallback: `${fallbackContent(route, seo)}${route === NAVRATRI_PIXEL_PATH ? NAVRATRI_PIXEL_FALLBACK : ''}`, bootstrap })
+  return renderSeoHtml(template, seo, { fallback: fallbackContent(route, seo), bootstrap })
 }
 
 async function safeWriteFile(target, content) {

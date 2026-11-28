@@ -155,7 +155,7 @@ export default function ProductDetail() {
         <section className="livora-philosophy-banner">
           <div className="livora-philosophy-banner__box">
             <div>
-              <span className="livora-kicker">✧ THE YOUNOYA PROMISE</span>
+              <span className="livora-kicker">✧ THE YOUNOYA EXPRESSION</span>
               <h2>Astrology-backed gifting, curated for what matters.</h2>
               <p>Every piece is chosen with intention and guided by astrological insight, combining quiet architectural poise with ancestral Vedic reverence.</p>
             </div>

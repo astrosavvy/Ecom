@@ -203,7 +203,7 @@ export default function RecommendationRules() {
 
   // Load available catalog products
   useEffect(() => {
-    api<{ products: Product[] }>("/admin/products?limit=50")
+    api<{ products: Product[] }>("/admin/products?limit=200")
       .then((res) => {
         setProducts(res.products || [])
       })

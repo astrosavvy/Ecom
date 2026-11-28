@@ -7,6 +7,10 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url)
     const path = url.pathname.replace(/\/+$/, '') || '/'
+    if (path === '/product/navratri-shringaar-box') {
+      url.pathname = '/shop'
+      return Response.redirect(url.href, 301)
+    }
     const journalPath = path === '/journal' || path.startsWith('/journal/')
     if (journalPath || ((path === '/blog' || path.startsWith('/blog/')) && (url.pathname !== path || path.endsWith('/index.html')))) {
       url.pathname = path.replace(/^\/journal/, '/blog').replace(/\/index\.html$/, '')
