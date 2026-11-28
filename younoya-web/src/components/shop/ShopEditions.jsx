@@ -164,7 +164,6 @@ export default function ShopEditions() {
     let lastTimeMs = Number(clock.currentTime || 0)
     let rafId = 0
     const count = cards.length
-    const totalTrackU = count * CARD_PITCH
 
     const frame = () => {
       const nowMs = Number(clock.currentTime || 0)
@@ -174,6 +173,12 @@ export default function ShopEditions() {
 
       const state = animState.current
       const isMobile = window.innerWidth <= 820
+      const pitchU = isMobile ? 272 : 232
+      const baseWU = isMobile ? 240 : 204
+      const flareWU = isMobile ? 44 : 52
+      const baseHU = isMobile ? 376 : 336
+      const flareHU = isMobile ? 76 : 88
+      const totalTrackU = count * pitchU
       const headerHeight = 76
       const u = isMobile
         ? window.innerWidth / STAGE_MOBILE_W
@@ -183,7 +188,7 @@ export default function ShopEditions() {
       const stageW = isMobile ? STAGE_MOBILE_W : STAGE_DESKTOP_W
       const centerU = stageW * 0.5
       const viewportHalfU = (carouselW * 0.5) / Math.max(0.25, u)
-      const curveNorm = isMobile ? 350 : Math.max(706, viewportHalfU)
+      const curveNorm = isMobile ? 360 : Math.max(706, viewportHalfU)
 
       if (!state.isDragging) {
         if (!reducedMotion) {
@@ -201,41 +206,40 @@ export default function ShopEditions() {
 
       cardRefs.current.forEach((el, idx) => {
         if (!el) return
-        let rawT = idx * CARD_PITCH - wrappedOffset - totalTrackU * 0.5
+        let rawT = idx * pitchU - wrappedOffset - totalTrackU * 0.5
         while (rawT < -totalTrackU * 0.5) rawT += totalTrackU
         while (rawT >= totalTrackU * 0.5) rawT -= totalTrackU
 
         const ratio = Math.max(-1.08, Math.min(1.08, rawT / curveNorm))
         const xCenterU = centerU + rawT * (1 + 0.083 * ratio * ratio)
         const d = Math.min(1.04, Math.abs(xCenterU - centerU) / curveNorm)
-        const widthU = 170 + 48 * d * d
+        const widthU = baseWU + flareWU * d * d
         const leftEdgeU = xCenterU - widthU * 0.5
         const rightEdgeU = xCenterU + widthU * 0.5
 
         const qL = Math.min(1.04, Math.abs(leftEdgeU - centerU) / curveNorm)
         const qR = Math.min(1.04, Math.abs(rightEdgeU - centerU) / curveNorm)
-        const hLU = 280 + 92 * Math.pow(qL, 2.6)
-        const hRU = 280 + 92 * Math.pow(qR, 2.6)
+        const hLU = baseHU + flareHU * Math.pow(qL, 2.6)
+        const hRU = baseHU + flareHU * Math.pow(qR, 2.6)
         const hMaxU = Math.max(hLU, hRU)
 
-        const scaleMob = isMobile ? 0.64 : 1
-        const wPx = widthU * u * scaleMob
-        const hLPx = hLU * u * scaleMob
-        const hRPx = hRU * u * scaleMob
-        const hMaxPx = hMaxU * u * scaleMob
+        const wPx = widthU * u
+        const hLPx = hLU * u
+        const hRPx = hRU * u
+        const hMaxPx = hMaxU * u
 
         const bandHeightPx = carouselEl.clientHeight || (hMaxPx + 40)
         const yCenterPx = isMobile
-          ? (bandHeightPx * 0.5) - (8 * d * d * u)
-          : (611 - 12 * d * d) * u
+          ? (bandHeightPx * 0.5) - (10 * d * d * u)
+          : (630 - 14 * d * d) * u
 
         const stageCenterPx = carouselW * 0.5
-        const cardCenterPx = stageCenterPx + (xCenterU - centerU) * u * scaleMob
+        const cardCenterPx = stageCenterPx + (xCenterU - centerU) * u
 
         el.style.width = `${wPx.toFixed(1)}px`
         el.style.height = `${hMaxPx.toFixed(1)}px`
         el.style.transform = `translate3d(${(cardCenterPx - wPx * 0.5).toFixed(1)}px, ${(yCenterPx - hMaxPx * 0.5).toFixed(1)}px, 0)`
-        el.style.clipPath = buildQuadClipPath(wPx, hLPx, hRPx, hMaxPx, 15 * u * scaleMob)
+        el.style.clipPath = buildQuadClipPath(wPx, hLPx, hRPx, hMaxPx, 15 * u)
         el.style.zIndex = String(Math.round(100 - d * 20))
       })
 
@@ -251,7 +255,7 @@ export default function ShopEditions() {
 
   const getCurrentU = () => {
     const isMobile = window.innerWidth <= 820
-    if (isMobile) return (window.innerWidth / STAGE_MOBILE_W) * 0.64
+    if (isMobile) return window.innerWidth / STAGE_MOBILE_W
     return Math.min(window.innerWidth / STAGE_DESKTOP_W, Math.max(480, window.innerHeight - 76) / 1004)
   }
 

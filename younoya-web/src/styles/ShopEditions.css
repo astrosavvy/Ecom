@@ -153,7 +153,7 @@
 .rm-hero__bottom {
   position: absolute;
   inset-inline: 0;
-  top: calc(825 * var(--u));
+  top: calc(850 * var(--u));
   margin-inline: auto;
   width: fit-content;
   z-index: 9;
@@ -354,16 +354,17 @@
     position: relative;
     left: auto;
     width: 100%;
-    height: 265px;
-    margin-block: 16px 14px;
+    height: 82vw;
+    min-height: 280px;
+    margin-block: 14px 12px;
     overflow: hidden;
   }
 
   .rm-card__badge {
-    left: 10px;
-    bottom: 10px;
-    width: 24px;
-    height: 24px;
+    left: 12px;
+    bottom: 12px;
+    width: 26px;
+    height: 26px;
   }
 
   .rm-hero__bottom {

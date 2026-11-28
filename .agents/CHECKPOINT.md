@@ -5,8 +5,8 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Standardized catalog card image framing (`object-fit: cover` across `DIWALI WEALTH KALASH`, `MONEY AMPLIFIER & PROTECTOR SET`, and all `17` brooches in `Shop.css` & `ProductCard.jsx`) + full 19-item catalog live across `http://localhost:5173/shop` and `https://api.younoya.com`.
-- **Last Updated**: 2026-11-28 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
+- **Active Phase**: Upsized `/shop` cylindrical hero carousel cards for both desktop (`1440px`/`1920px+`) and mobile (`<= 820px`) with zero overlap, full edge-to-edge coverage, and verified production build across all 29 indexable route shells (`13/13` SEO tests passing).
+- **Last Updated**: 2026-11-29 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
 - **Admin Console**: Hosted exclusively on frontend edge (`https://younoya.com/admin/*`). ZERO VPS admin builds (956MB RAM OOM ceiling).
@@ -647,3 +647,16 @@
   - Browser QA on `http://localhost:5173/founder` (`1440×900` desktop & `390×844` mobile) verified zero console errors, zero failed network requests, zero horizontal overflow (`375.2px` content width in `390px` viewport), all 9 founder WebPs rendered cleanly, working `Pause`/`Play` ticker button, working `2023` (`3` awards) ↔ `All Years (11)` (`11` awards) filter pills, verified external contact links, and `/about` → `/founder` redirect.
 - **Inviolable Git Protocol & Zero Push to Main**:
   - Batched all changes into ONE single final commit on `luxury-astro-v2`; push to `origin/main` requires explicit user authorization.
+
+## 45. Hero Carousel Desktop & Mobile Card Upsizing (`/shop`) — 2026-11-29 / Antigravity
+- **Desktop & Mobile Cylindrical Geometry**:
+  - `younoya-web/src/components/shop/ShopEditions.jsx`:
+    - Desktop: Upsized cylindrical card geometry to `pitchU = 232`, `baseWU = 204`, `flareWU = 52`, `baseHU = 336`, `flareHU = 88`, and `yCenterPx = (630 - 14 * d * d) * u` across all 19 hero items (`totalTrackU = 4408u`), shifting `.rm-hero__bottom` downward (`top: calc(850 * var(--u))` in `younoya-web/src/styles/ShopEditions.css`) to keep clearance below taller desktop cards.
+    - Mobile (`<= 820px`): Removed the `0.64` scale shrink multiplier (`u = window.innerWidth / STAGE_MOBILE_W`, matched corner clipping `15 * u` and drag sensitivity `getCurrentU()`), and enlarged mobile dimensions (`pitchU = 272`, `baseWU = 240`, `flareWU = 44`, `baseHU = 376`, `flareHU = 76`, `curveNorm = 360`, `yCenterPx = (bandHeightPx * 0.5) - (10 * d * d * u)`), framing ~3 large cards across mobile viewports instead of 5–6 small ones.
+  - `younoya-web/src/styles/ShopEditions.css`: Updated `@media (max-width: 820px)` `.rm-carousel` to responsive `height: 82vw; min-height: 280px;` and `.rm-card__badge` to `26px × 26px` (`left: 12px; bottom: 12px;`).
+- **Verification**:
+  - `node younoya-web/tests/seo.test.mjs`: `13/13` passing.
+  - `npm run build`: Exited `0` (29 indexable route shells synced to `dist/`).
+  - Browser QA on `http://localhost:5173/shop` (`1440×900`, `1920×1080`, `390×844`): `0` console errors, `0` horizontal overflow, full edge-to-edge `.rm-carousel` coverage, `0` vertical overlap with `.rm-hero__subline` or `.rm-hero__bottom`/`.rm-hero__cta`, confirmed smooth mobile drag and `/product/all-seeing-eye` card click navigation (`168×277px` center on `1440×900`, `204×337px` center on `1920×1080`, `148×241px` center / `175×280px` flanking on `390×844`).
+- **Inviolable Git Protocol & Zero Push to Main**:
+  - Single final local commit on `luxury-astro-v2`; push to `origin/main` requires explicit user authorization.
