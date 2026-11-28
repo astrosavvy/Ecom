@@ -1,5 +1,5 @@
 .navratri-page { background: #faf6ee; color: #352a22; padding: 110px 0 0; font-family: var(--font-sans); }
-.navratri-shell { max-width: 1320px; margin: auto; padding: 0 40px; }
+.navratri-shell { width: 100%; max-width: 100%; margin: auto; padding: 0 var(--container-pad, clamp(20px, 3vw, 52px)); }
 .navratri-breadcrumb { display: flex; align-items: center; gap: 24px; font-size: 12px; color: #7a6b5c; margin-bottom: 28px; }
 .navratri-breadcrumb a { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; }
 .navratri-intro { display: grid; grid-template-columns: 1.08fr 1fr; gap: clamp(32px,5vw,80px); align-items: start; }

@@ -64,10 +64,12 @@
 }
 
 .guide-page__main {
-  max-width: 960px;
+  width: 100%;
+  max-width: 100%;
+  padding-inline: var(--container-pad, clamp(20px, 3vw, 52px));
   margin: auto;
   min-width: 0;
-  height: 100%;
+  flex: 1;
   display: flex;
   flex-direction: column;
 }

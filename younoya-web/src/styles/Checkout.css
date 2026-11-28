@@ -8,8 +8,8 @@
    -------------------------------------------------------------------------- */
 .checkout-page {
   min-height: calc(100dvh - 76px);
-  padding: 104px max(5vw, 20px) 72px;
-  background: #FAF7F2;
+  padding: 104px var(--container-pad, clamp(20px, 3vw, 52px)) 72px;
+  background: var(--bg-ivory, #F7F3EB);
   color: #24201D;
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   box-sizing: border-box;
@@ -19,7 +19,8 @@
 .checkout-page__grid,
 .checkout-paused,
 .checkout-page > .policy-links {
-  max-width: 1140px;
+  width: 100%;
+  max-width: 100%;
   margin-left: auto;
   margin-right: auto;
 }

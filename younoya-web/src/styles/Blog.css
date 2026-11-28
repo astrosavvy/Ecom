@@ -15,9 +15,10 @@
 }
 
 .journal-container {
-  max-width: 1240px;
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
-  padding: 0 clamp(16px, 4vw, 48px);
+  padding: 0 var(--container-pad, clamp(20px, 3vw, 52px));
 }
 
 /* ── Editorial Header ── */
@@ -391,17 +392,17 @@
    ═════════════════════════════════════════════════════════════════ */
 
 .article-page {
-  background-color: var(--color-bg, #FAF6EE);
-  color: var(--color-ink, #080B14);
-  min-height: 100vh;
-  padding-top: clamp(84px, 12vh, 120px);
-  padding-bottom: clamp(64px, 10vh, 120px);
+  background-color: var(--bg-ivory, #F7F3EB);
+  color: var(--ink-primary, #1E1A17);
+  min-height: 100dvh;
+  padding-top: calc(var(--header-height, 76px) + clamp(32px, 5vh, 56px));
+  padding-bottom: 0;
 }
 
 .article-container {
-  max-width: 860px;
+  width: min(1040px, 100%);
   margin: 0 auto;
-  padding: 0 clamp(16px, 4vw, 36px);
+  padding: 0 var(--container-pad, clamp(20px, 3vw, 52px));
 }
 
 .article-back-link {

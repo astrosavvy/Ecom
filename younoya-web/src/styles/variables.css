@@ -78,13 +78,13 @@
   --text-h2: clamp(1.875rem, 3.2vw, 3rem);
   --text-h1: clamp(2.35rem, 4.8vw, 4.75rem);
 
-  /* Layout, Header & Container Rhythm */
+  /* Layout, Header & Container Rhythm (Full-Bleed Edge-to-End Desktop) */
   --header-height: 76px;
-  --container-wide: 1360px;
-  --container-max: 1320px;
-  --container-editorial: 1200px;
+  --container-wide: 100%;
+  --container-max: 100%;
+  --container-editorial: 100%;
   --container-prose: 65ch;
-  --container-pad: clamp(1.25rem, 4vw, 3.5rem);
+  --container-pad: clamp(1.25rem, 3vw, 3.25rem);
   --section-pad: clamp(4.5rem, 9vw, 8.5rem);
 
   /* Standardized Z-Index Scale */

@@ -17,7 +17,7 @@ const FEATURED_HERO_PRODUCTS = [
   KALASH_PRODUCT,
   MONEY_AMPLIFIER_PRODUCT,
   NAVRATRI_PRODUCT,
-  ...BROOCH_PRODUCTS.slice(0, 7),
+  ...BROOCH_PRODUCTS,
 ]
 
 function buildQuadClipPath(w, hL, hR, hMax, radius) {
@@ -181,9 +181,11 @@ export default function ShopEditions() {
         ? window.innerWidth / STAGE_MOBILE_W
         : Math.min(window.innerWidth / STAGE_DESKTOP_W, Math.max(480, window.innerHeight - headerHeight) / 1004)
 
+      const carouselW = carouselEl.clientWidth || window.innerWidth
       const stageW = isMobile ? STAGE_MOBILE_W : STAGE_DESKTOP_W
       const centerU = stageW * 0.5
-      const curveNorm = isMobile ? 350 : 706
+      const viewportHalfU = (carouselW * 0.5) / Math.max(0.25, u)
+      const curveNorm = isMobile ? 350 : Math.max(706, viewportHalfU)
 
       if (!state.isDragging) {
         if (!reducedMotion) {
@@ -205,15 +207,15 @@ export default function ShopEditions() {
         while (rawT < -totalTrackU * 0.5) rawT += totalTrackU
         while (rawT >= totalTrackU * 0.5) rawT -= totalTrackU
 
-        const ratio = rawT / curveNorm
+        const ratio = Math.max(-1.08, Math.min(1.08, rawT / curveNorm))
         const xCenterU = centerU + rawT * (1 + 0.083 * ratio * ratio)
-        const d = Math.abs(xCenterU - centerU) / curveNorm
+        const d = Math.min(1.04, Math.abs(xCenterU - centerU) / curveNorm)
         const widthU = 170 + 48 * d * d
         const leftEdgeU = xCenterU - widthU * 0.5
         const rightEdgeU = xCenterU + widthU * 0.5
 
-        const qL = Math.abs(leftEdgeU - centerU) / curveNorm
-        const qR = Math.abs(rightEdgeU - centerU) / curveNorm
+        const qL = Math.min(1.04, Math.abs(leftEdgeU - centerU) / curveNorm)
+        const qR = Math.min(1.04, Math.abs(rightEdgeU - centerU) / curveNorm)
         const hLU = 280 + 92 * Math.pow(qL, 2.6)
         const hRU = 280 + 92 * Math.pow(qR, 2.6)
         const hMaxU = Math.max(hLU, hRU)
@@ -229,7 +231,7 @@ export default function ShopEditions() {
           ? (bandHeightPx * 0.5) - (8 * d * d * u)
           : (611 - 12 * d * d) * u
 
-        const stageCenterPx = isMobile ? window.innerWidth * 0.5 : (stageW * 0.5) * u
+        const stageCenterPx = carouselW * 0.5
         const cardCenterPx = stageCenterPx + (xCenterU - centerU) * u * scaleMob
 
         el.style.width = `${wPx.toFixed(1)}px`

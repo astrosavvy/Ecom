@@ -5,7 +5,7 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Storefront `/shop` Hero rebuilt in Soft Mint Studio theme (`#F5F8EF`, `#08482D`, `#DAE7C7`, `Inter Tight` / `Inter` / `Caveat`) with cylindrical 10-card Younoya product carousel, retaining Younoya catalog, `<Navbar />`, and `<SiteFooter />`, verified across desktop (`1440×1080`, `1440×900`) and mobile (`390×844`) on `http://localhost:5173/shop`.
+- **Active Phase**: Full-bleed edge-to-end widescreen desktop layout (`100%` container rhythm with `--container-pad` gutters across storefront pages and `13`-card full-viewport cylindrical carousel in `ShopEditions`), verified at `1920×1080` & mobile `390×844` on `http://localhost:5173`.
 - **Last Updated**: 2026-11-28 | **Agent**: Antigravity | **Git Branch**: `luxury-astro-v2`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).

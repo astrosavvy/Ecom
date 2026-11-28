@@ -2,14 +2,15 @@
   --reveal-ink:#241c17;
   --reveal-muted:#655b50;
   --reveal-rule:#dcd2c3;
-  background:#faf7f2;
+  background:var(--bg-ivory, #faf7f2);
   color:var(--reveal-ink);
   min-height:100dvh;
   font-family:var(--font-sans);
-  padding:40px 48px 0
+  padding:calc(var(--header-height, 76px) + 24px) var(--container-pad, 48px) 0
 }
 .gift-reveal__container {
-  max-width:1240px;
+  width:100%;
+  max-width:100%;
   margin:0 auto
 }
 .gift-reveal__eyebrow {
