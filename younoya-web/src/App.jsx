@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import { CartProvider } from './context/CartContext'
-import { SiteConfigProvider, useSiteConfig } from './context/SiteConfigContext'
+import { SiteConfigProvider } from './context/SiteConfigContext'
 import { POLICY_ROUTES } from './data/policies'
 import PolicyPage from './pages/PolicyPage'
 import CustomerOrders from './pages/CustomerOrders'
@@ -47,15 +47,13 @@ function JournalRedirect() {
 
 function StoreNavigation() {
   const { pathname } = useLocation()
-  const { storefrontMode, loading } = useSiteConfig()
-  const comingSoon = pathname === '/' && (loading || storefrontMode === 'coming-soon')
-  const darkSurface = comingSoon || pathname === '/founder' || pathname === '/find-a-gift'
+  const darkSurface = pathname === '/' || pathname === '/founder' || pathname === '/find-a-gift'
   const lightStorefront = !darkSurface && !pathname.startsWith('/admin')
   useEffect(() => {
     document.documentElement.classList.toggle('store-light', lightStorefront)
     return () => document.documentElement.classList.remove('store-light')
   }, [lightStorefront])
-  if (comingSoon || pathname.startsWith('/admin')) return null
+  if (pathname === '/' || pathname.startsWith('/admin')) return null
   return <><Navbar /><CartDrawer /></>
 }
 

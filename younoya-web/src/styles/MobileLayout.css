@@ -125,9 +125,7 @@
   .guide-dialog .guide-calendar__days { gap: 0; }
   .guide-conversation .guide-birth input { font-size: 16px; }
 
-  .coming-soon__content { padding-inline: var(--mobile-gutter); padding-bottom: calc(48px + env(safe-area-inset-bottom)); }
-  .coming-soon__input { min-width: 0; width: 100%; min-height: 48px; font-size: 16px; }
-  .coming-soon__btn, .journal-footer-links a, .article-back-link { min-height: 44px; }
+  .journal-footer-links a, .article-back-link { min-height: 44px; }
 }
 
 @media (max-width: 360px) {

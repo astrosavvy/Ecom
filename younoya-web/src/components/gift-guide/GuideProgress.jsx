@@ -2,7 +2,22 @@ import { Check } from 'lucide-react'
 
 const chapters = ['Recipient', 'Connection', 'Occasion', 'Intention', 'Details']
 
-export default function GuideProgress({ step, self, onHistory }) {
+export default function GuideProgress({ step, self, onHistory, prosperityMode = false }) {
+  if (prosperityMode) {
+    return (
+      <div className="guide-progress guide-progress--prosperity">
+        <div className="guide-progress__heading">
+          <div className="guide-progress__chapter">
+            <span>Prosperity Astrology Reading</span>
+            <strong>Abundance &amp; Good Fortune • Name &amp; Birth Chart</strong>
+          </div>
+          <div className="guide-progress__actions">
+            <span className="guide-prosperity-badge">✦ Direct Reading</span>
+          </div>
+        </div>
+      </div>
+    )
+  }
   const chapter = ['Who it’s for', self ? 'A little about you' : 'Your connection', 'The moment', 'The intention', 'A personal touch'][step]
   return <div className="guide-progress">
     <div className="guide-progress__heading">

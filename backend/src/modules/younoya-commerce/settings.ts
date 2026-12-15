@@ -26,7 +26,7 @@ export const defaults = {
   grievanceName: "", grievanceEmail: "", grievancePhone: "", dispatchHours: 24, deliveryMinDays: 3, deliveryMaxDays: 5,
   damageReportHours: 0, refundInitiationDays: 0, pickupName: "", pickupPincode: "", pickupAddress: "", taxStatus: "unconfirmed",
   gstin: "", hsn: "", stockLocationId: "", salesChannelId: "", shippingOptionId: "", codShippingOptionId: "", variants: [], parcels: [],
-  storefrontMode: "coming-soon", razorpayApproved: false, captureConfigured: false, shiprocketReady: false,
+  storefrontMode: "shop", razorpayApproved: false, captureConfigured: false, shiprocketReady: false,
   packagingReviewed: false, consumerReviewComplete: false, liveTestComplete: false, taxInvoiceReviewed:false,
   catalogMoneyVersion: '',
 }

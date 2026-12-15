@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { BROOCH_PRODUCTS as PRODUCTS } from '../data/products'
 import { getCustomerToken, storeRequest } from '../lib/giftGuideApi'
 import AsterStage from '../components/gift-guide/AsterStage'
@@ -13,6 +13,7 @@ import '../styles/GiftFinder.css'
 import '../styles/GuideConversation.css'
 
 const EMPTY = { forWhom: '', name: '', relation: '', moment: '', intention: '', dob: '', tob: '', placeId: null, placeLabel: '' }
+const PROSPERITY_SEED = { ...EMPTY, forWhom: 'self', moment: 'Abundance & prosperity guidance', intention: 'wealth-prosperity' }
 const readSession = key => { try { return JSON.parse(sessionStorage.getItem(key)) } catch { return null } }
 const preview = answers => ({ method: 'intention', previewOnly: true,
   explanation: 'These pieces reflect your chosen intention. The personal guide is temporarily unavailable, so this is a collection preview.',
@@ -23,10 +24,29 @@ const preview = answers => ({ method: 'intention', previewOnly: true,
 
 export default function GiftFinder() {
   const navigate = useNavigate()
+  const [searchParams, setSearchParams] = useSearchParams()
+  const isProsperityRoute = searchParams.get('mode') === 'prosperity'
   const main = useRef(null)
-  const [step, setStep] = useState(0)
-  const [values, setValues] = useState(() => readSession('yn_guide_answers') || EMPTY)
-  const [result, setResult] = useState(() => readSession('yn_guide_result'))
+  const [prosperityMode, setProsperityMode] = useState(isProsperityRoute)
+  const [step, setStep] = useState(() => (isProsperityRoute ? 4 : 0))
+  const [values, setValues] = useState(() => {
+    const saved = readSession('yn_guide_answers')
+    if (isProsperityRoute) {
+      return {
+        ...PROSPERITY_SEED,
+        ...(saved?.intention === 'wealth-prosperity' ? saved : {}),
+        forWhom: saved?.forWhom || 'self',
+        moment: saved?.moment || PROSPERITY_SEED.moment,
+        intention: 'wealth-prosperity',
+      }
+    }
+    return saved || EMPTY
+  })
+  const [result, setResult] = useState(() => {
+    if (isProsperityRoute) return null
+    return readSession('yn_guide_result')
+  })
+  const prevProsperityRoute = useRef(isProsperityRoute)
   const [saved, setSaved] = useState(false)
   const [savedList, setSavedList] = useState(null)
   const [loginFor, setLoginFor] = useState('')
@@ -40,6 +60,36 @@ export default function GiftFinder() {
   const [signedIn, setSignedIn] = useState(false)
   useGuideLayout(main, savedList ? 'saved' : isDivining ? 'thinking' : result ? 'result' : step)
   useEffect(() => {
+    if (isProsperityRoute && !prevProsperityRoute.current) {
+      setProsperityMode(true)
+      setStep(4)
+      setResult(null)
+      setPendingResult(null)
+      setIsDivining(false)
+      setSaved(false)
+      setSavedList(null)
+      setError('')
+      setNotice('')
+      setValues(current => ({
+        ...PROSPERITY_SEED,
+        name: current.name || '',
+        dob: current.dob || '',
+        tob: current.tob || '',
+        placeId: current.placeId ?? null,
+        placeLabel: current.placeLabel || '',
+      }))
+    } else if (!isProsperityRoute && prevProsperityRoute.current) {
+      setProsperityMode(false)
+      setStep(0)
+      setResult(null)
+      setPendingResult(null)
+      setIsDivining(false)
+      setError('')
+      setNotice('')
+    }
+    prevProsperityRoute.current = isProsperityRoute
+  }, [isProsperityRoute])
+  useEffect(() => {
     if (getCustomerToken()) storeRequest('/store/customers/me', { auth: true }).then(() => setSignedIn(true)).catch(() => setSignedIn(false))
   }, [])
   useEffect(() => { sessionStorage.setItem('yn_guide_answers', JSON.stringify(values)) }, [values])
@@ -47,6 +97,10 @@ export default function GiftFinder() {
   useEffect(() => { setMood('asking'); const timer = setTimeout(() => setMood('listening'), 1500); return () => clearTimeout(timer) }, [step, result])
 
   async function reveal() {
+    if (!values.name?.trim() || (values.forWhom === 'other' && !values.relation?.trim())) {
+      setError(values.forWhom === 'other' ? 'Please enter their name and connection to continue.' : 'Please enter a name to continue.')
+      return
+    }
     setBusy(true); setError(''); setPendingResult(null); setIsDivining(true)
     try {
       const res = await storeRequest('/store/gift-guide/recommend', { body: values })
@@ -106,6 +160,15 @@ export default function GiftFinder() {
     else if (action.startsWith('reopen')) await showSaved()
   }
   function restart() {
+    if (prosperityMode) {
+      setStep(4); setValues(PROSPERITY_SEED); setResult(null); setPendingResult(null); setIsDivining(false); setSaved(false); setSavedList(null); setNotice(''); setError('')
+      return
+    }
+    setStep(0); setValues(EMPTY); setResult(null); setPendingResult(null); setIsDivining(false); setSaved(false); setSavedList(null); setNotice(''); setError('')
+  }
+  function switchToFullGuide() {
+    setSearchParams({}, { replace: true })
+    setProsperityMode(false)
     setStep(0); setValues(EMPTY); setResult(null); setPendingResult(null); setIsDivining(false); setSaved(false); setSavedList(null); setNotice(''); setError('')
   }
   return <section className="guide-page">
@@ -117,7 +180,7 @@ export default function GiftFinder() {
         <button className="guide-primary" type="button" onClick={restart}>Begin a new conversation</button>
       </div> : isDivining ? <AsterDivinationCeremony onComplete={handleCeremonyComplete} intention={values.intention} isReady={Boolean(pendingResult)} />
         : result ? <GuideResult values={values} result={result} onSave={save} onOrder={order} onRestart={restart} saved={saved} notice={notice} />
-        : <GuideConversation step={step} setStep={setStep} values={values} setValues={setValues} onReveal={reveal} busy={busy} error={error} />}
+        : <GuideConversation step={step} setStep={setStep} values={values} setValues={setValues} onReveal={reveal} busy={busy} error={error} prosperityMode={prosperityMode} onSwitchToFullGuide={switchToFullGuide} />}
       {error && savedList && <p className="guide-error" role="alert">{error}</p>}
     </div>
     {loginFor && <GuideLogin purpose={loginFor} onCancel={() => { setLoginFor(''); setPendingOffer(null) }} onSuccess={loggedIn} />}

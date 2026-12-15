@@ -282,7 +282,7 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
   // Strictly returns TWO curated products from the verified combination matrix:
   // 1. Primary Product: Sacred Keepsake Anchor (or curated hamper containing both)
   // 2. Secondary Product: Companion Sensory Ritual Piece
-  const singleOffer = primaryOffer || (primaryOffers[0] ? presentOffer(primaryOffers[0]) : (inStock[0] ? presentOffer(inStock[0]) : null))
+  const singleOffer = primaryOffer || primaryOffers[0] || (inStock[0] ? presentOffer(inStock[0]) : null)
 
   let secondaryOffer: any = null
   if (combination?.ritual?.name) {
@@ -302,7 +302,7 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
     }
   } else if (primaryOffers[1]) {
     secondaryOffer = {
-      ...presentOffer(primaryOffers[1]),
+      ...primaryOffers[1],
       isSecondary: true,
       role: "SECONDARY_COMPANION",
       categoryName: INTENTION_META[answers.intention]?.label,

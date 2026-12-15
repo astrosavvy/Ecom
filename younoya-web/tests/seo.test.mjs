@@ -39,10 +39,10 @@ test('an admin-published slug receives article metadata without a hard-coded all
 
 test('SPA navigation with expired or unrelated bootstrap data retains correct route metadata', () => {
   for (const route of ['/blog', '/shop', '/', '/find-a-gift', '/contact']) {
-    assert.deepEqual(getInitialSeo(route, 'coming-soon', null), getSeo(route))
-    assert.deepEqual(getInitialSeo(route, 'coming-soon', { post }), getSeo(route))
+    assert.deepEqual(getInitialSeo(route, 'shop', null), getSeo(route))
+    assert.deepEqual(getInitialSeo(route, 'shop', { post }), getSeo(route))
   }
-  assert.deepEqual(getInitialSeo(`/blog/${post.slug}`, 'coming-soon', { post }), getBlogSeo(post))
+  assert.deepEqual(getInitialSeo(`/blog/${post.slug}`, 'shop', { post }), getBlogSeo(post))
 })
 
 test('HTML replaces conflicting directives and safely escapes published text/bootstrap', () => {

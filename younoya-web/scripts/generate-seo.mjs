@@ -26,7 +26,7 @@ if (process.argv[2] === 'public') {
   posts = JSON.parse(await readFile(path.join(snapshotRoot, 'seo-posts.json'), 'utf8'))
 }
 const routes = indexableRoutes(posts)
-let site = { storefrontMode: 'coming-soon', policiesPublished: false, business: { legalName: 'YOUNOYA HOUSE OF ASTRO PRIVATE LIMITED', supportEmail: 'support@younoya.com', dispatchHours: 24, deliveryMinDays: 3, deliveryMaxDays: 5 } }
+let site = { storefrontMode: 'shop', policiesPublished: false, business: { legalName: 'YOUNOYA HOUSE OF ASTRO PRIVATE LIMITED', supportEmail: 'support@younoya.com', dispatchHours: 24, deliveryMinDays: 3, deliveryMaxDays: 5 } }
 try {
   const response = await fetch(`${process.env.SEO_API_BASE || 'https://api.younoya.com'}/store/site-config`, { signal: AbortSignal.timeout(4000), headers: { 'x-publishable-api-key': process.env.VITE_PUBLISHABLE_KEY || 'pk_d4577228b532cf8c81a5b63e898652da2dbaf9730acd3f8f449ccda1f8482c75' } })
   if (response.ok) { const value = await response.json(); if (value.business?.legalName && value.business?.supportEmail) site = value }
@@ -64,7 +64,7 @@ async function writeDiscoveryFiles() {
 function fallbackContent(route, seo) {
   if (route.startsWith('/admin')) return `<main><h1>Younoya Console</h1><p>Administrative portal for the Younoya team.</p></main>`
   if (POLICY_ROUTES[route]) return `<main><h1>${escapeHtml(POLICY_ROUTES[route])}</h1><p>${site.policiesPublished ? 'Published policy' : 'Draft information. Online ordering is being prepared.'}</p>${policySections(route,site.business).map(([title,text]) => `<section><h2>${escapeHtml(title)}</h2><p>${escapeHtml(text)}</p></section>`).join('')}<a href="mailto:${escapeHtml(site.business.supportEmail)}">Contact support</a></main>`
-  if (route === '/') return `<main><h1>${site.storefrontMode === 'coming-soon' ? 'YOUNOYA — Coming Soon' : 'The Younoya collection'}</h1><p>${escapeHtml(seo.description)}</p><a href="/shop">Explore the collection</a></main>`
+  if (route === '/') return `<main><h1>${site.storefrontMode === 'coming-soon' ? 'YOUNOYA — Coming Soon' : 'The Younoya collection'}</h1><p>${escapeHtml(seo.description)}</p><nav><a href="/shop">Explore the Shop</a><a href="/find-a-gift?mode=prosperity">Prosperity Guide</a></nav></main>`
   if (route === '/shop') return `<main><h1>The Younoya collection</h1><p>${escapeHtml(seo.description)}</p><ul>${PRODUCTS.map(product => `<li><a href="/product/${product.handle}">${escapeHtml(product.name)}</a> — ${escapeHtml(product.price)}</li>`).join('')}</ul></main>`
   if (route === '/founder') return `<main><h1>${escapeHtml(FOUNDER_PROFILE.name)} (${escapeHtml(FOUNDER_PROFILE.moniker)})</h1><p>${escapeHtml(FOUNDER_PROFILE.summary)}</p><section><h2>Areas of Expertise</h2><ul>${FOUNDER_EXPERTISE.map(e => `<li><strong>${escapeHtml(e.title)}</strong>: ${escapeHtml(e.summary)}</li>`).join('')}</ul></section><section><h2>Awards and Recognitions</h2><ul>${FOUNDER_AWARDS.map(a => `<li>${escapeHtml(a.year)} — ${escapeHtml(a.title)} (${escapeHtml(a.venue)})</li>`).join('')}</ul></section><section><h2>Media Presence</h2><p><span lang="hi">${escapeHtml(FOUNDER_MEDIA.featuredShow)}</span> on ${escapeHtml(FOUNDER_MEDIA.featuredNetworks)}. Networks: ${escapeHtml(FOUNDER_MEDIA.channels.join(', '))}.</p></section></main>`
   if (route === '/find-a-gift') return `<main><h1>Let Younoya help you choose</h1><p>${escapeHtml(seo.description)}</p><p><a href="/shop">Explore the collection</a>.</p></main>`

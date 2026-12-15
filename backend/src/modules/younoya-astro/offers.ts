@@ -41,7 +41,9 @@ export async function liveProduct(scope: any, id: string, salesChannelId?: strin
 }
 
 export function presentOffer(product: any) {
+  if (!product?.variants) return product
   const variant = product.variants[0]
+  if (!variant) return null
   return { id: product.id, variantId: variant.id, handle: product.handle,
     title: product.title, image: product.thumbnail ?? null, price: inrPrice(product), currency: "inr",
     privateOffer: product.metadata?.recommendation_only === true,

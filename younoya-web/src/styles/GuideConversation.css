@@ -238,3 +238,73 @@
 @media (prefers-reduced-motion: reduce) {
   .guide-conversation .guide-fluid-bubble { display: none; }
 }
+
+/* Streamlined Prosperity Astrology Reading Mode (/find-a-gift?mode=prosperity) */
+.guide-prosperity-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid rgba(207, 182, 138, 0.36);
+  border-radius: 9999px;
+  background: rgba(207, 182, 138, 0.1);
+  color: var(--qna-accent);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.guide-prosperity-form {
+  display: grid;
+  gap: 14px;
+}
+.guide-prosperity-for {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 4px;
+  border: 1px solid var(--qna-line);
+  border-radius: 9999px;
+  background: var(--qna-surface);
+}
+.guide-prosperity-tab {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--qna-muted);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.guide-prosperity-tab.is-active {
+  background: #cfb68a;
+  color: #1c160d;
+  font-weight: 600;
+}
+.guide-prosperity-relation {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.guide-prosperity-relation legend {
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: var(--qna-muted);
+}
+.guide-prosperity-hint {
+  margin: -4px 0 0;
+  font-size: 12px;
+  color: var(--qna-muted);
+}
+.guide-conversation--prosperity .guide-reveal {
+  margin-top: 4px;
+  width: 100%;
+  justify-content: center;
+}
+.guide-prosperity-switch {
+  justify-self: start;
+  margin-top: 2px !important;
+}

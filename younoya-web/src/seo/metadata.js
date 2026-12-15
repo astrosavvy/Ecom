@@ -26,7 +26,7 @@ export const KNOWN_POSTS = [
 const absolute = path => `${SITE_URL}${path}`
 const cleanPath = path => path === '/' ? '/' : path.replace(/\/+$/, '')
 
-export function getSeo(pathname, storefrontMode = 'coming-soon', posts = KNOWN_POSTS) {
+export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
   const path = cleanPath(pathname)
 
   if (path === '/') return {
