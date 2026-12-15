@@ -5,7 +5,7 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Archived the procedural `/find-a-gift` story experiment (`9a78251`) to standalone local repo `F:\Savvy_Ecom_FindAGift_Story`, reset `F:\Savvy_Ecom` `main` to Phase 46 (`85c4fb4`), and unified the website's support, advisory, WhatsApp, footer, `/contact`, and SEO mobile number to `+91 9953312457`.
+- **Active Phase**: Removed business address, support mobile number, grievance contact, and third-party service provider names across policies, `/contact`, footers, and SEO metadata; added working hours (`Monday – Sunday, 11:00 AM – 7:00 PM`).
 - **Last Updated**: 2026-12-15 | **Agent**: Antigravity | **Git Branch**: `main`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
@@ -689,3 +689,10 @@
   - Updated [`SiteConfigContext.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/context/SiteConfigContext.jsx) default fallback (`supportPhone` & `grievancePhone`: `+91 9953312457`, matching live `GET https://api.younoya.com/store/site-config`), [`PolicyPage.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/pages/PolicyPage.jsx) & [`Policies.css`](file:///F:/Savvy_Ecom/younoya-web/src/styles/Policies.css) to add Call & WhatsApp buttons on `/contact`, [`metadata.js`](file:///F:/Savvy_Ecom/younoya-web/src/seo/metadata.js) (`Organization.telephone`), and [`generate-seo.mjs`](file:///F:/Savvy_Ecom/younoya-web/scripts/generate-seo.mjs) (`llms.txt` & policy fallback shells).
 - **Inviolable Git Protocol & Zero Push to Main**:
   - Single final local commit on `main`; NO `git push` per explicit user instruction.
+
+## 48. Policy, Contact & Footer Simplification — 2026-12-15 / Antigravity
+- **Removed Public Address, Support Mobile, Grievance Contact & Provider Names**:
+  - Updated [`policies.js`](file:///F:/Savvy_Ecom/younoya-web/src/data/policies.js) to remove business address from `/privacy-policy`, `/contact`, and `/terms-and-conditions`, remove support phone and grievance contact sections across all policy pages, add `Working hours: Monday – Sunday, 11:00 AM – 7:00 PM` to `/contact`, and simplify `Service providers` to a minimal statement without naming third-party vendors.
+  - Updated [`PolicyPage.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/pages/PolicyPage.jsx), [`SiteFooter.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/components/SiteFooter.jsx), [`SiteFooter.css`](file:///F:/Savvy_Ecom/younoya-web/src/styles/SiteFooter.css), [`SiteConfigContext.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/context/SiteConfigContext.jsx), [`metadata.js`](file:///F:/Savvy_Ecom/younoya-web/src/seo/metadata.js), and [`generate-seo.mjs`](file:///F:/Savvy_Ecom/younoya-web/scripts/generate-seo.mjs) to remove the support mobile number and surface `Mon – Sun · 11 AM – 7 PM` in the footer.
+- **Inviolable Git Protocol & Zero Push to Main**:
+  - Single final local commit on `main`; push to `origin/main` requires explicit user authorization.

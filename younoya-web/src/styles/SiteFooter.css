@@ -282,6 +282,14 @@
   transition: color 0.2s ease;
 }
 
+.atelier-footer__hours {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-taupe);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
 .atelier-footer__links a:hover,
 .atelier-footer__top-btn:hover {
   color: var(--gold-100);
