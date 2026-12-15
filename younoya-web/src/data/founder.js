@@ -221,8 +221,8 @@ export const FOUNDER_MEDIA = {
 
 export const FOUNDER_CONNECT = {
   consultationUrl: 'https://astrosavvysingh.com/contact',
-  whatsappUrl: 'https://wa.me/917303014789',
-  phones: ['+91 7303014789', '+91 9217766359'],
+  whatsappUrl: 'https://wa.me/919953312457',
+  phones: ['+91 9953312457', '+91 9953312457'],
   instagramUrl: 'https://www.instagram.com/astrovaastusavvy',
   instagramHandle: '@astrovaastusavvy',
   youtubeUrl: 'https://www.youtube.com/@AstroVaastuSavvy',

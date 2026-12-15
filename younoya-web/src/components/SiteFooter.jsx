@@ -48,9 +48,14 @@ export default function SiteFooter({ variant = 'full', theme = 'light' }) {
             includeOrders={false}
             className="atelier-footer__minimal-links"
           />
-          <a className="atelier-footer__minimal-mail" href="mailto:support@younoya.com">
-            support@younoya.com
-          </a>
+          <div className="atelier-footer__minimal-contacts">
+            <a className="atelier-footer__minimal-mail" href="tel:+919953312457">
+              +91 9953312457
+            </a>
+            <a className="atelier-footer__minimal-mail" href="mailto:support@younoya.com">
+              support@younoya.com
+            </a>
+          </div>
         </div>
       </footer>
     )
@@ -137,6 +142,7 @@ export default function SiteFooter({ variant = 'full', theme = 'light' }) {
               <Link to="/shipping-policy">Shipping Policy</Link>
               <Link to="/cancellation-and-refunds">Cancellation and Refunds</Link>
               <Link to="/contact">Contact Us</Link>
+              <a className="atelier-footer__email" href="tel:+919953312457">+91 9953312457</a>
               <a className="atelier-footer__email" href="mailto:support@younoya.com">support@younoya.com</a>
             </div>
           </nav>

@@ -5,7 +5,7 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Replaced homepage `/` Coming Soon gate with a headerless, full-screen continuous Diorama Film hero and two floating GPU-animated CTAs (**Explore the Shop** `-> /shop` and **Prosperity Guide** `-> /find-a-gift?mode=prosperity`), fixed backend numerology `presentOffer` double-call crash in `gift-guide.ts` + synced `storefrontMode: "shop"` to live VPS (`api.younoya.com`), and verified across `1440×900` & `390×844` browsers.
+- **Active Phase**: Archived the procedural `/find-a-gift` story experiment (`9a78251`) to standalone local repo `F:\Savvy_Ecom_FindAGift_Story`, reset `F:\Savvy_Ecom` `main` to Phase 46 (`85c4fb4`), and unified the website's support, advisory, WhatsApp, footer, `/contact`, and SEO mobile number to `+91 9953312457`.
 - **Last Updated**: 2026-12-15 | **Agent**: Antigravity | **Git Branch**: `main`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
@@ -678,3 +678,14 @@
   - Browser QA (`http://localhost:5173/`): verified `<header>`/`.navbar` absent on `/`, desktop `1440×900` + mobile `390×844` video playback, non-overlapping `64px`/`76px` floating buttons inside viewport, `0` horizontal overflow, `0` console errors, `/shop` & `/find-a-gift` navbars preserved, and Prosperity reading returning live **GOLDEN INSTINCT** (`₹2,250`) + enabled **Order this selection** button.
 - **Inviolable Git Protocol & Zero Push to Main**:
   - Single final local commit on `main`; push to `origin/main` requires explicit user authorization.
+
+## 47. Repo Checkpoint Switch & Storefront Mobile Number Unification (`+91 9953312457`) — 2026-12-15 / Antigravity
+- **Local Repo Isolation & Checkpoint Switch**:
+  - Cloned local procedural `/find-a-gift` story commit `9a78251` (`--no-hardlinks`) into standalone local repository `F:\Savvy_Ecom_FindAGift_Story` with remote removed so it remains purely local.
+  - Reset `F:\Savvy_Ecom` `main` back to the last pushed checkpoint (`85c4fb4` / Phase 46).
+- **Storefront Mobile Number Unification (`+91 9953312457`)**:
+  - Updated [`founder.js`](file:///F:/Savvy_Ecom/younoya-web/src/data/founder.js) (`FOUNDER_CONNECT.whatsappUrl` -> `https://wa.me/919953312457`, `FOUNDER_CONNECT.phones` -> `['+91 9953312457', '+91 9953312457']`), replacing legacy numbers (`+91 7303014789`, `+91 9217766359`) across `/founder`.
+  - Updated [`SiteFooter.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/components/SiteFooter.jsx) and [`SiteFooter.css`](file:///F:/Savvy_Ecom/younoya-web/src/styles/SiteFooter.css) to surface clickable `tel:+919953312457` links in both `full` and `minimal` footer variants sitewide.
+  - Updated [`SiteConfigContext.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/context/SiteConfigContext.jsx) default fallback (`supportPhone` & `grievancePhone`: `+91 9953312457`, matching live `GET https://api.younoya.com/store/site-config`), [`PolicyPage.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/pages/PolicyPage.jsx) & [`Policies.css`](file:///F:/Savvy_Ecom/younoya-web/src/styles/Policies.css) to add Call & WhatsApp buttons on `/contact`, [`metadata.js`](file:///F:/Savvy_Ecom/younoya-web/src/seo/metadata.js) (`Organization.telephone`), and [`generate-seo.mjs`](file:///F:/Savvy_Ecom/younoya-web/scripts/generate-seo.mjs) (`llms.txt` & policy fallback shells).
+- **Inviolable Git Protocol & Zero Push to Main**:
+  - Single final local commit on `main`; NO `git push` per explicit user instruction.

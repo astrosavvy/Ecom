@@ -447,6 +447,13 @@
   border: 0;
 }
 
+.atelier-footer__minimal-contacts {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+}
+
 .atelier-footer__minimal-links a,
 .atelier-footer__minimal-mail {
   display: inline-flex;

@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useState } from 'react'
 import { storeRequest } from '../lib/giftGuideApi'
 export const initialSiteConfig = { storefrontMode: 'shop', checkoutEnabled: true, policiesPublished: false, policyRevision: null,
   shippingFee: 0, currency: 'INR', country: 'IN', business: { legalName: 'YOUNOYA HOUSE OF ASTRO PRIVATE LIMITED',
-    supportEmail: 'support@younoya.com', dispatchHours: 24, deliveryMinDays: 3, deliveryMaxDays: 5 } }
+    supportEmail: 'support@younoya.com', supportPhone: '+91 9953312457', grievancePhone: '+91 9953312457', dispatchHours: 24, deliveryMinDays: 3, deliveryMaxDays: 5 } }
 const Context = createContext({ ...initialSiteConfig, loading: true })
 export function SiteConfigProvider({ children }) {
   const [config, setConfig] = useState(initialSiteConfig)
