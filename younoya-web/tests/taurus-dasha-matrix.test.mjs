@@ -121,18 +121,18 @@ test('QR Unboxing Resolver: Taurus Moon correctly resolves Dasha & Experience qu
   assert(shareData.shareUrl.includes('dasha=mars&exp=other'))
 })
 
-test('Sign-Scoping Law: Signs outside the 4 Rashi matrices (Leo, Cancer, etc.) NEVER resolve unmapped Dashas', () => {
-  // Leo with dasha=sun should NOT return a Dasha edition
-  const leoSun = getRevealEdition('career', 'leo', { dasha: 'sun' })
-  assert.equal(leoSun.status, 'ready')
-  assert.equal(leoSun.isDashaEdition, undefined)
-  assert.equal(leoSun.rashi.slug, 'leo')
+test('Sign-Scoping Law: Signs outside the 7 Rashi matrices (Virgo, Capricorn, etc.) NEVER resolve unmapped Dashas', () => {
+  // Virgo with dasha=mercury should NOT return a Dasha edition
+  const virgoMercury = getRevealEdition('career', 'virgo', { dasha: 'mercury' })
+  assert.equal(virgoMercury.status, 'ready')
+  assert.equal(virgoMercury.isDashaEdition, undefined)
+  assert.equal(virgoMercury.rashi.slug, 'virgo')
 
-  // Cancer with dasha=moon should NOT return a Dasha edition
-  const cancerMoon = getRevealEdition('love', 'cancer', { dasha: 'moon' })
-  assert.equal(cancerMoon.status, 'ready')
-  assert.equal(cancerMoon.isDashaEdition, undefined)
-  assert.equal(cancerMoon.rashi.slug, 'cancer')
+  // Capricorn with dasha=saturn should NOT return a Dasha edition
+  const capricornSaturn = getRevealEdition('wealth', 'capricorn', { dasha: 'saturn' })
+  assert.equal(capricornSaturn.status, 'ready')
+  assert.equal(capricornSaturn.isDashaEdition, undefined)
+  assert.equal(capricornSaturn.rashi.slug, 'capricorn')
 })
 
 test('Single-Product Law & Zero-Companions UI Verification', () => {

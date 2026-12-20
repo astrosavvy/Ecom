@@ -4,12 +4,18 @@ import { REVEAL_EDITION_NOTES } from '../data/giftRevealEditions.js'
 import { GIFT_REVEAL_ITEMS } from '../data/giftRevealItems.js'
 import ariesDashas from '../data/dashaMatrices/ariesDashas.json' with { type: 'json' }
 import taurusDashas from '../data/dashaMatrices/taurusDashas.json' with { type: 'json' }
+import geminiDashas from '../data/dashaMatrices/geminiDashas.json' with { type: 'json' }
+import cancerDashas from '../data/dashaMatrices/cancerDashas.json' with { type: 'json' }
+import leoDashas from '../data/dashaMatrices/leoDashas.json' with { type: 'json' }
 import libraDashas from '../data/dashaMatrices/libraDashas.json' with { type: 'json' }
 import scorpioDashas from '../data/dashaMatrices/scorpioDashas.json' with { type: 'json' }
 
 const SIGN_MATRICES = {
   aries: ariesDashas,
   taurus: taurusDashas,
+  gemini: geminiDashas,
+  cancer: cancerDashas,
+  leo: leoDashas,
   libra: libraDashas,
   scorpio: scorpioDashas,
 }
@@ -23,7 +29,7 @@ export function getRevealEdition(categoryInput, rashiInput, options = {}) {
   const rashi = RASHIS.find(r => [r.slug, r.vedic, r.name.toLowerCase(), r.sanskrit.toLowerCase()].includes(rashiKey))
   if (!category || !rashi) return { status: 'unavailable' }
 
-  // Check if this is a Dasha unboxing request for a supported Moon sign (Aries, Taurus, Libra, Scorpio)
+  // Check if this is a Dasha unboxing request for a supported Moon sign (Aries, Taurus, Gemini, Cancer, Leo, Libra, Scorpio)
   const signMatrix = SIGN_MATRICES[rashi.slug]
   if (signMatrix && options?.dasha) {
     const rawDasha = normalise(options.dasha)
@@ -79,14 +85,14 @@ export function getRevealEdition(categoryInput, rashiInput, options = {}) {
           intentionHeading: exp.intentionHeading,
           intentionStatement: exp.intentionStatement,
           howToUse: exp.howToUse,
-          vastu: comb.vastuPlacement,
+          vastu: comb.vastuPlacement?.direction ? comb.vastuPlacement : null,
           contemplationPrompt: exp.contemplationPrompt || comb.vastuPlacement?.contemplationPrompt || null,
           disclaimer: comb.disclaimer,
           items,
           heroItem,
           path: `/reveal/${category.slug}/${rashi.slug}?dasha=${matchedDasha}&exp=${isSelf ? 'self' : 'other'}`,
           reflection: [
-            comb.vastuPlacement ? `Vastu: ${comb.vastuPlacement.direction}` : 'Sacred Placement',
+            comb.vastuPlacement?.direction ? `Vastu: ${comb.vastuPlacement.direction}` : 'Sacred Placement',
             exp.intentionHeading || 'Intention',
             'Mindful Ritual'
           ],

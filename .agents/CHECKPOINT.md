@@ -5,8 +5,8 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Removed business address, support mobile number, grievance contact, and third-party service provider names across policies, `/contact`, footers, and SEO metadata; added working hours (`Monday – Sunday, 11:00 AM – 7:00 PM`).
-- **Last Updated**: 2026-12-15 | **Agent**: Antigravity | **Git Branch**: `main`
+- **Active Phase**: Expanded YOUNOYA from 4 to **7 end-to-end Rashi 9-Dasha matrices (63 ensembles)** by integrating `CANCER YOUNOYA.rtf`, `GEMINI YOUNOYA .rtf`, and `LEO YOUNOYA .rtf` across backend `SIGN_DASHAS`, frontend `SIGN_MATRICES`, QR unboxing, regression tests, and live VPS (`api.younoya.com`).
+- **Last Updated**: 2026-12-20 | **Agent**: Antigravity | **Git Branch**: `main`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
 - **Admin Console**: Hosted exclusively on frontend edge (`https://younoya.com/admin/*`). ZERO VPS admin builds (956MB RAM OOM ceiling).
@@ -694,5 +694,22 @@
 - **Removed Public Address, Support Mobile, Grievance Contact & Provider Names**:
   - Updated [`policies.js`](file:///F:/Savvy_Ecom/younoya-web/src/data/policies.js) to remove business address from `/privacy-policy`, `/contact`, and `/terms-and-conditions`, remove support phone and grievance contact sections across all policy pages, add `Working hours: Monday – Sunday, 11:00 AM – 7:00 PM` to `/contact`, and simplify `Service providers` to a minimal statement without naming third-party vendors.
   - Updated [`PolicyPage.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/pages/PolicyPage.jsx), [`SiteFooter.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/components/SiteFooter.jsx), [`SiteFooter.css`](file:///F:/Savvy_Ecom/younoya-web/src/styles/SiteFooter.css), [`SiteConfigContext.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/context/SiteConfigContext.jsx), [`metadata.js`](file:///F:/Savvy_Ecom/younoya-web/src/seo/metadata.js), and [`generate-seo.mjs`](file:///F:/Savvy_Ecom/younoya-web/scripts/generate-seo.mjs) to remove the support mobile number and surface `Mon – Sun · 11 AM – 7 PM` in the footer.
+- **Inviolable Git Protocol & Zero Push to Main**:
+  - Single final local commit on `main`; push to `origin/main` requires explicit user authorization.
+
+## 49. 7-Rashi Expansion: Cancer, Gemini & Leo 9-Dasha Matrices — 2026-12-20 / Antigravity
+- **3 New Verbatim 9-Dasha Matrices (27 Ensembles / 189 Alias Keys)**:
+  - Parsed [`CANCER YOUNOYA.rtf`](file:///F:/Savvy_Ecom/CANCER%20YOUNOYA.rtf), [`GEMINI YOUNOYA .rtf`](file:///F:/Savvy_Ecom/GEMINI%20YOUNOYA%20.rtf), and [`LEO YOUNOYA .rtf`](file:///F:/Savvy_Ecom/LEO%20YOUNOYA%20.rtf) into byte-identical backend and frontend matrices (`cancerDashas.json`, `geminiDashas.json`, `leoDashas.json`) matching `ariesDashas.json` schema (`63` alias keys per sign).
+  - Scrubbed internal editorial/meta lines (`Pairing verdict`, `Catalogue status`, `Combination note`, inline `SKU #..` suffixes) and fixed the repeated title prefix on Gemini Moon's ritual description.
+  - Preserved Gemini strictly verbatim (empty optional `intentionStatement`/`howToUse`/`vastuPlacement.direction` safely hidden by UI) and stored per-Dasha prices (`Ketu: 4999`, `Venus: 3499`, `Sun: 3500`).
+- **Backend & Frontend Integration**:
+  - [`gift-guide.ts`](file:///F:/Savvy_Ecom/backend/src/modules/younoya-astro/gift-guide.ts): Registered `gemini`, `cancer`, and `leo` in `SIGN_DASHAS` and updated hamper pricing to `typeof combination.price === "number" ? combination.price : 5499` (major INR rupees).
+  - [`giftReveal.js`](file:///F:/Savvy_Ecom/younoya-web/src/lib/giftReveal.js): Registered `gemini`, `cancer`, and `leo` in `SIGN_MATRICES` and guarded `vastuPlacement?.direction` against `"Vastu: undefined"`.
+  - Updated [`four-rashi-dasha-matrix.test.mjs`](file:///F:/Savvy_Ecom/younoya-web/tests/four-rashi-dasha-matrix.test.mjs) (all 7 Rashis / 63 ensembles, zero-leakage checks, Gemini JSON pricing, Sign-Scoping Law for Virgo/Sagittarius/Capricorn/Aquarius/Pisces) and [`taurus-dasha-matrix.test.mjs`](file:///F:/Savvy_Ecom/younoya-web/tests/taurus-dasha-matrix.test.mjs).
+- **VPS Deployment & Verification**:
+  - `node --test` across all 5 suites: `33/33` passing.
+  - `npm --prefix backend run build` & `npm run build`: exited `0` (synced `dist/`).
+  - Deployed compiled `gift-guide.js` + 3 new JSON matrices via SCP to `ubuntu@140.245.7.165:/home/ubuntu/younoya/backend/.medusa/server/` and restarted PM2 `younoya-backend` (HTTP 200 `/health` verified).
+  - Browser QA on `http://localhost:4176` confirmed Cancer Ketu (`Northeast`, `The Giver's Intention`), Leo Sun (`South`, `Your Personal Intention`), Leo Venus (zero `Pairing verdict`/`Catalogue status`/`SKU #`), Gemini Jupiter (zero `undefined`, zero mobile overflow on `390×844`), Gemini Moon (zero `Combination note`), and Capricorn Saturn (falls back to standard Mercury edition).
 - **Inviolable Git Protocol & Zero Push to Main**:
   - Single final local commit on `main`; push to `origin/main` requires explicit user authorization.

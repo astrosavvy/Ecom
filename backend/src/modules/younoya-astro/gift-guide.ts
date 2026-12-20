@@ -72,12 +72,18 @@ export function numerology(dob: string, now = new Date()) {
 import combinations from "./data/combinations.json"
 import ariesDashas from "./data/dashaMatrices/ariesDashas.json"
 import taurusDashas from "./data/dashaMatrices/taurusDashas.json"
+import geminiDashas from "./data/dashaMatrices/geminiDashas.json"
+import cancerDashas from "./data/dashaMatrices/cancerDashas.json"
+import leoDashas from "./data/dashaMatrices/leoDashas.json"
 import libraDashas from "./data/dashaMatrices/libraDashas.json"
 import scorpioDashas from "./data/dashaMatrices/scorpioDashas.json"
 
 const SIGN_DASHAS: Record<string, Record<string, any>> = {
   aries: ariesDashas,
   taurus: taurusDashas,
+  gemini: geminiDashas,
+  cancer: cancerDashas,
+  leo: leoDashas,
   libra: libraDashas,
   scorpio: scorpioDashas,
 }
@@ -222,7 +228,7 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
       keywords: combination.keywords || [],
       tagline: activeExp.headline || combination.tagline,
       story: activeExp.chapterText || combination.story,
-      price: 5499, // ₹5,499 in major INR rupees
+      price: typeof combination.price === "number" ? combination.price : 5499, // major INR rupees
       currency: "inr",
       privateOffer: true,
       keepsake: combination.keepsake,
@@ -253,7 +259,7 @@ export async function buildGuideResult(scope: any, raw: unknown, salesChannelId?
       keywords: combination.keywords || [],
       tagline: combination.tagline,
       story: combination.story,
-      price: 5499, // ₹5,499 in major INR rupees
+      price: typeof combination.price === "number" ? combination.price : 5499, // major INR rupees
       currency: "inr",
       privateOffer: true,
       keepsake: combination.keepsake,
