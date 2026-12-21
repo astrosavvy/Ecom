@@ -1064,37 +1064,131 @@
   }
 }
 
+/* Horizontal Swipe Carousels & Comprehensive Mobile Optimization */
+.founder-hscroll {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.founder-hscroll::-webkit-scrollbar {
+  display: none;
+}
+
+.founder-hero__img,
+.founder-archival-card__media img,
+.founder-broadcast-card__media img,
+.founder-philosophy__frame img {
+  object-position: center 18%;
+}
+
+@media (max-width: 900px) {
+  .founder-bento-grid.founder-hscroll,
+  .founder-photo-strip.founder-hscroll,
+  .founder-media__gallery.founder-hscroll {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 14px !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory;
+    padding: 4px 2px 14px !important;
+    margin-inline: -4px;
+    padding-inline: 4px !important;
+  }
+  .founder-bento-grid.founder-hscroll > *,
+  .founder-photo-strip.founder-hscroll > *,
+  .founder-media__gallery.founder-hscroll > * {
+    flex: 0 0 min(82vw, 310px) !important;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  .founder-bento-card--featured {
+    grid-column: auto;
+  }
+}
+
 @media (max-width: 768px) {
   .founder-shell,
   .founder-marquee-band__bar {
     width: calc(100% - (2 * var(--mobile-gutter, 20px)));
   }
   .founder-hero {
-    padding-top: 98px;
+    padding-top: 94px;
+    padding-bottom: 36px;
+  }
+  .founder-hero__display {
+    font-size: clamp(32px, 8.6vw, 46px);
+    line-height: 1.04;
+  }
+  .founder-hero__role {
+    font-size: 14px;
+  }
+  .founder-hero__summary {
+    font-size: 14.5px;
+    line-height: 1.65;
+  }
+  .founder-hero__regions {
+    font-size: 12px;
+    line-height: 1.5;
+    flex-wrap: wrap;
+    gap: 6px;
   }
   .founder-hero__plaque {
     flex-direction: column;
     align-items: flex-start;
+    gap: 10px;
   }
-  .founder-stats,
-  .founder-bento-grid,
-  .founder-photo-strip,
-  .founder-media__gallery {
-    grid-template-columns: minmax(0, 1fr);
+  .founder-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px;
   }
-  .founder-bento-card--featured {
-    grid-column: auto;
+  .founder-stat {
+    padding: 16px 14px;
+  }
+  .founder-stat__value {
+    font-size: clamp(28px, 7vw, 36px);
+  }
+  .founder-country-chips {
+    gap: 8px;
+  }
+  .founder-country-chips span {
+    font-size: 12px;
+    padding: 7px 12px;
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .founder-year-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+  .founder-year-filters::-webkit-scrollbar {
+    display: none;
+  }
+  .founder-year-pill {
+    flex: 0 0 auto;
+    min-height: 38px;
+    padding: 8px 14px;
+    font-size: 12px;
   }
   .founder-award-row {
-    grid-template-columns: 58px minmax(0, 1fr);
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 12px;
+    padding-block: 14px;
   }
   .founder-award-row__icon {
     display: none;
   }
-  .founder-btn {
-    width: 100%;
-  }
+  .founder-btn,
   .founder-btn-wrap {
     width: 100%;
+    min-height: 48px;
+  }
+  .founder-section {
+    padding-block: 52px;
+  }
+  .founder-section h2 {
+    font-size: clamp(28px, 7.6vw, 40px);
+    line-height: 1.08;
   }
 }

@@ -10,11 +10,8 @@ import {
 import {
   ArrowUpRight,
   Award,
-  Compass,
   Globe2,
   Mail,
-  MessageCircle,
-  Phone,
   Sparkles,
   Tv,
 } from 'lucide-react'
@@ -250,12 +247,12 @@ export default function Founder() {
             </div>
 
             <div className="founder-hero__actions">
-              <MagneticAction href={FOUNDER_CONNECT.consultationUrl} external variant="primary">
-                <span>Book a Consultation</span>
+              <MagneticAction to="/shop" variant="primary">
+                <span>Explore The Collection</span>
                 <ArrowUpRight size={16} strokeWidth={1.75} aria-hidden="true" />
               </MagneticAction>
               <MagneticAction to="/find-a-gift" variant="ghost">
-                <span>Let Younoya Choose a Gift</span>
+                <span>Find a Gift</span>
               </MagneticAction>
             </div>
           </motion.div>
@@ -277,10 +274,10 @@ export default function Founder() {
             </div>
             <figcaption className="founder-hero__plaque">
               <div>
-                <strong>{FOUNDER_PROFILE.moniker}</strong>
-                <span>6+ Years Global Advisory &amp; Space Strategy</span>
+                <strong>{FOUNDER_PROFILE.name}</strong>
+                <span>{FOUNDER_PROFILE.moniker}</span>
               </div>
-              <span className="founder-hero__badge">London · New York · India</span>
+              <span className="founder-hero__badge">For Every Chapter</span>
             </figcaption>
           </motion.figure>
         </div>
@@ -322,13 +319,13 @@ export default function Founder() {
       <section className="founder-section founder-philosophy" aria-labelledby="founder-philosophy-heading">
         <div className="founder-shell founder-philosophy__grid">
           <div className="founder-philosophy__editorial founder-scroll-reveal">
-            <span className="founder-eyebrow">HOLISTIC METHODOLOGY</span>
+            <span className="founder-eyebrow">THE VISION OF YOUNOYA</span>
             <h2 id="founder-philosophy-heading">
-              Scientific Vaastu meets <em>modern cosmic strategy.</em>
+              Ancient symbolism meets <em>quiet modern gifting.</em>
             </h2>
             <p className="founder-lead-copy">{FOUNDER_PROFILE.experienceLead}</p>
             <blockquote className="founder-motive">
-              <span className="founder-motive__label">HER MOTIVE</span>
+              <span className="founder-motive__label">OUR BELIEF</span>
               <p>“{FOUNDER_PROFILE.motiveQuote}”</p>
             </blockquote>
 
@@ -358,13 +355,13 @@ export default function Founder() {
       <section className="founder-section founder-expertise" aria-labelledby="founder-expertise-heading">
         <div className="founder-shell">
           <div className="founder-section-head founder-scroll-reveal">
-            <span className="founder-eyebrow">AREAS OF EXPERTISE</span>
+            <span className="founder-eyebrow">WHAT SHAPES YOUNOYA</span>
             <h2 id="founder-expertise-heading">
-              Three disciplines, calibrated as <em>one integrated counsel.</em>
+              Three quiet pillars behind <em>every keepsake.</em>
             </h2>
           </div>
 
-          <div className="founder-bento-grid">
+          <div className="founder-bento-grid founder-hscroll founder-hscroll--cards" role="region" aria-label="YOUNOYA vision pillars">
             {FOUNDER_EXPERTISE.map((item, idx) => (
               <ExpertiseBentoCard
                 key={item.id}
@@ -383,11 +380,11 @@ export default function Founder() {
             >
               <div className="founder-bento-card__inner founder-bento-card__inner--split">
                 <div>
-                  <span className="founder-bento-card__code">CLIENT FOOTPRINT</span>
-                  <h3>Built on measurable trust across 7 countries.</h3>
+                  <span className="founder-bento-card__code">A LITTLE ABOUT ME</span>
+                  <h3>Savvy Singh · Astrologer &amp; Vastu expert</h3>
                   <p>
-                    From executive residences in Dubai and London to spiritual gifting chapters at Younoya,
-                    every recommendation honours scientific precision over superstition.
+                    Across six years of study and speaking across seven countries, my focus has always been
+                    making astrology and Vastu feel calm, thoughtful, and grounded — the very foundation of YOUNOYA.
                   </p>
                 </div>
                 <div className="founder-bento-anchor__cta">
@@ -396,15 +393,10 @@ export default function Founder() {
                       <span key={country}>{country}</span>
                     ))}
                   </div>
-                  <a
-                    href={FOUNDER_CONNECT.consultationUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="founder-inline-link"
-                  >
-                    <span>Explore Personalised Advisory</span>
+                  <Link to="/shop" className="founder-inline-link">
+                    <span>Explore The Collection</span>
                     <ArrowUpRight size={15} aria-hidden="true" />
-                  </a>
+                  </Link>
                 </div>
               </div>
             </motion.article>
@@ -458,7 +450,7 @@ export default function Founder() {
         </div>
 
         {/* Verified International Ceremony Gallery */}
-        <div className="founder-shell founder-photo-strip">
+        <div className="founder-shell founder-photo-strip founder-hscroll founder-hscroll--media" role="region" aria-label="Awards and recognitions gallery">
           {FOUNDER_PHOTOS.awardHighlights.map((photo) => (
             <figure className="founder-archival-card founder-scroll-reveal" key={photo.id}>
               <div className="founder-archival-card__media">
@@ -481,7 +473,7 @@ export default function Founder() {
         <div className="founder-shell">
           <div className="founder-media__feature founder-scroll-reveal">
             <div className="founder-media__copy">
-              <span className="founder-eyebrow">NATIONAL TELEVISION &amp; POLITICAL FORECASTING</span>
+              <span className="founder-eyebrow">NATIONAL TELEVISION &amp; COMMENTARY</span>
               <h2 id="founder-media-heading">
                 <span lang="hi">“{FOUNDER_MEDIA.featuredShow}”</span> &amp;{' '}
                 <em>National Broadcasts</em>
@@ -501,7 +493,7 @@ export default function Founder() {
               </div>
             </div>
 
-            <div className="founder-media__gallery">
+            <div className="founder-media__gallery founder-hscroll founder-hscroll--media" role="region" aria-label="Broadcast and media gallery">
               {FOUNDER_PHOTOS.broadcastGallery.map((still) => (
                 <figure className="founder-broadcast-card" key={still.id}>
                   <div className="founder-broadcast-card__media">
@@ -521,52 +513,37 @@ export default function Founder() {
         </div>
       </section>
 
-      {/* 7. Consultation, Official Channels & Younoya Atelier Bridge */}
+      {/* 7. Younoya Atelier Bridge & Creator Links */}
       <section className="founder-section founder-connect" aria-labelledby="founder-connect-heading">
         <div className="founder-shell">
           <div className="founder-connect-card founder-scroll-reveal">
             <div className="founder-connect-card__lead">
-              <span className="founder-eyebrow">CONNECT &amp; CONSULTATION</span>
+              <span className="founder-eyebrow">EXPLORE YOUNOYA</span>
               <h2 id="founder-connect-heading">
-                Begin a private consultation or explore <em>Younoya’s consecrated gifting.</em>
+                Gifts chosen with meaning, <em>for every chapter.</em>
               </h2>
               <p>
-                Whether aligning an architectural sanctuary with Dr. Savvy Singh or commissioning an intention-backed
-                keepsake through Younoya, every journey begins with clarity.
+                Explore curated keepsakes and hampers designed to turn ancient symbolism into quiet, lasting
+                gestures of care.
               </p>
 
               <div className="founder-connect-card__ctas">
-                <MagneticAction href={FOUNDER_CONNECT.consultationUrl} external variant="primary">
-                  <Compass size={16} strokeWidth={1.6} aria-hidden="true" />
-                  <span>Book Consultation at Astro Vaastu Savvy</span>
+                <MagneticAction to="/shop" variant="primary">
+                  <span>Explore The Collection</span>
                   <ArrowUpRight size={15} strokeWidth={1.75} aria-hidden="true" />
                 </MagneticAction>
-                <MagneticAction to="/shop" variant="ghost">
-                  <span>Explore The Collection</span>
+                <MagneticAction to="/find-a-gift" variant="ghost">
+                  <span>Find a Gift</span>
                 </MagneticAction>
               </div>
             </div>
 
             <div className="founder-connect-links">
-              <a
-                href={FOUNDER_CONNECT.whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="founder-channel-link"
-              >
-                <MessageCircle size={18} strokeWidth={1.5} aria-hidden="true" />
+              <a href={`mailto:${FOUNDER_CONNECT.younoyaEmail}`} className="founder-channel-link">
+                <Mail size={18} strokeWidth={1.5} aria-hidden="true" />
                 <div>
-                  <strong>WhatsApp Consultation Desk</strong>
-                  <span>{FOUNDER_CONNECT.phones[0]}</span>
-                </div>
-                <ArrowUpRight size={15} aria-hidden="true" />
-              </a>
-
-              <a href={`tel:${FOUNDER_CONNECT.phones[1].replace(/\s+/g, '')}`} className="founder-channel-link">
-                <Phone size={18} strokeWidth={1.5} aria-hidden="true" />
-                <div>
-                  <strong>Direct Advisory Line</strong>
-                  <span>{FOUNDER_CONNECT.phones[1]}</span>
+                  <strong>Younoya Atelier</strong>
+                  <span>{FOUNDER_CONNECT.younoyaEmail}</span>
                 </div>
                 <ArrowUpRight size={15} aria-hidden="true" />
               </a>
@@ -593,17 +570,8 @@ export default function Founder() {
               >
                 <YouTubeGlyph />
                 <div>
-                  <strong>YouTube Channel</strong>
+                  <strong>YouTube</strong>
                   <span>{FOUNDER_CONNECT.youtubeHandle}</span>
-                </div>
-                <ArrowUpRight size={15} aria-hidden="true" />
-              </a>
-
-              <a href={`mailto:${FOUNDER_CONNECT.younoyaEmail}`} className="founder-channel-link">
-                <Mail size={18} strokeWidth={1.5} aria-hidden="true" />
-                <div>
-                  <strong>Younoya Atelier Concierge</strong>
-                  <span>{FOUNDER_CONNECT.younoyaEmail}</span>
                 </div>
                 <ArrowUpRight size={15} aria-hidden="true" />
               </a>

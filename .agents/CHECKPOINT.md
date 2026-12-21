@@ -5,8 +5,8 @@
 ---
 
 ## 1. 📍 Executive Status & System Topology
-- **Active Phase**: Expanded YOUNOYA from 4 to **7 end-to-end Rashi 9-Dasha matrices (63 ensembles)** by integrating `CANCER YOUNOYA.rtf`, `GEMINI YOUNOYA .rtf`, and `LEO YOUNOYA .rtf` across backend `SIGN_DASHAS`, frontend `SIGN_MATRICES`, QR unboxing, regression tests, and live VPS (`api.younoya.com`).
-- **Last Updated**: 2026-12-20 | **Agent**: Antigravity | **Git Branch**: `main`
+- **Active Phase**: Refactored `/founder` and ombré Founder previews (`/sample3`, `/sample4`) around the YOUNOYA vision (zero `Dr.`, zero `Astro Vaastu Savvy` primary branding, zero consultation selling), added mobile horizontal snap-scroll carousels across all three multi-card sections, and staged all four unified ombré preview pages (`/sample1`–`/sample4`, `noindex, nofollow`).
+- **Last Updated**: 2026-12-22 | **Agent**: Antigravity | **Git Branch**: `main`
 - **Storefront**: `https://younoya.com` (Vite 6 + React 19 + Framer Motion + Lenis, deployed to Cloudflare Worker `ecom` via Git; locally hosted on `http://localhost:5173`).
 - **Backend API**: `https://api.younoya.com` (Medusa 2.18 + Node 20 + PostgreSQL 15 `younoya_db` + Redis on VPS `ubuntu@140.245.7.165` via CF Tunnel).
 - **Admin Console**: Hosted exclusively on frontend edge (`https://younoya.com/admin/*`). ZERO VPS admin builds (956MB RAM OOM ceiling).
@@ -713,3 +713,22 @@
   - Browser QA on `http://localhost:4176` confirmed Cancer Ketu (`Northeast`, `The Giver's Intention`), Leo Sun (`South`, `Your Personal Intention`), Leo Venus (zero `Pairing verdict`/`Catalogue status`/`SKU #`), Gemini Jupiter (zero `undefined`, zero mobile overflow on `390×844`), Gemini Moon (zero `Combination note`), and Capricorn Saturn (falls back to standard Mercury edition).
 - **Inviolable Git Protocol & Zero Push to Main**:
   - Single final local commit on `main`; push to `origin/main` requires explicit user authorization.
+
+## 50. Founder Vision Refactor, Mobile Carousels & Ombré `/sample1`–`/sample4` Staging — 2026-12-22 / Antigravity
+- **Live `/founder` Vision Refactor**:
+  - Updated [`founder.js`](file:///F:/Savvy_Ecom/younoya-web/src/data/founder.js), [`Founder.jsx`](file:///F:/Savvy_Ecom/younoya-web/src/pages/Founder.jsx), [`Founder.css`](file:///F:/Savvy_Ecom/younoya-web/src/styles/Founder.css), [`metadata.js`](file:///F:/Savvy_Ecom/younoya-web/src/seo/metadata.js), [`generate-seo.mjs`](file:///F:/Savvy_Ecom/younoya-web/scripts/generate-seo.mjs), and [`seo.test.mjs`](file:///F:/Savvy_Ecom/younoya-web/tests/seo.test.mjs).
+  - Rebranded around **`FOUNDER, YOUNOYA`**, **`Savvy Singh`**, and **`Astrologer & Vastu expert Savvy Singh`** — zero `Dr.`, zero `Astro Vaastu Savvy` primary branding, zero consultation selling/phone/WhatsApp links, primary CTAs updated to `Explore The Collection` (`/shop`) and `Find a Gift` (`/find-a-gift`), and secondary Instagram/YouTube handles plus `support@younoya.com` preserved quietly.
+  - Added `.founder-hscroll` horizontal left-to-right snap-scroll carousels on mobile (`<= 900px`) across all three multi-card sections (vision pillars, award highlights, broadcast gallery), `2×2` compact mobile stats, `object-position: center 18%` portraits, and balanced fluid mobile typography.
+- **Four Unified Ombré Preview Pages (`noindex, nofollow`, excluded from `sitemap.xml`)**:
+  - [`sample1/index.html`](file:///F:/Savvy_Ecom/younoya-web/public/sample1/index.html) (Gift Guide, Dark → Light ombré) — fixed blank orbiting brooch cards (removed per-frame blur & `backface-visibility: hidden`, switched to `decoding="sync"`).
+  - [`sample2/index.html`](file:///F:/Savvy_Ecom/younoya-web/public/sample2/index.html) (Gift Guide, Light → Dark ombré) — kept Concept 3 choreography intact with ombré alignment and mobile ribbon polish.
+  - [`sample3/index.html`](file:///F:/Savvy_Ecom/younoya-web/public/sample3/index.html) (Founder, Dark → Light ombré) — full YOUNOYA vision refactor, zero prohibited strings, mobile horizontal carousels (`.bento-grid`, `.award-gallery`, `.media-triptych`), lightbox `alt` cleanup, and empty lightbox `src=""` removed.
+  - [`sample4/index.html`](file:///F:/Savvy_Ecom/younoya-web/public/sample4/index.html) (Founder, Light → Dark ombré) — full YOUNOYA vision refactor, fixed `#ombreCanvas` full-document height & `ResizeObserver` stop anchoring so Act V renders deep obsidian `#08060A` with crisp ivory text, removed empty lightbox `src=""`, added desktop-hidden `.nav-mobile-shop` rule (removing duplicate `SHOP`/`Shop` desktop nav link), and vertically aligned footer hours text with links.
+- **Verification**:
+  - Prohibited-text audit across `founder.js`, `Founder.jsx`, `metadata.js`, `generate-seo.mjs`, `sample3/index.html`, and `sample4/index.html`: **0 hits**.
+  - Inline `<script>` syntax (`vm.Script`) and `noindex, nofollow` meta verified on all four samples.
+  - `node --test younoya-web/tests/seo.test.mjs`: **13/13 passing**.
+  - `npm run build`: exited **0** (29 indexable route shells, 4 excluded shells, 12 admin shells, synced `dist/` including `dist/sample1`–`dist/sample4`).
+  - Browser QA on `http://localhost:4185` (desktop `1440×900` & mobile `390×844`): `/founder`, `/sample3`, `/sample4`, `/sample1`, and `/sample2` returned HTTP 200; **9/9** unique `/media/founder/*.webp` images visibly loaded on `/founder`, `/sample3`, and `/sample4` (including `atelier-poise-1200.webp`); **0** horizontal overflow; all 3 mobile horizontal carousels verified scrolling cleanly; Sample 4 Act V dark obsidian `#08060A` visually confirmed in `final_step_22.png` (subsequent 2 CSS micro-fixes on `.nav-mobile-shop` & `.footer-links` verified via final rebuild). Note: 1 CORS fetch error on `/founder` against the live API origin from `http://localhost:4185` (expected on local preview port).
+- **Inviolable Git Protocol & Zero Push to Main**:
+  - Single final local commit on `main`; NO `git push` until user explicitly approves.

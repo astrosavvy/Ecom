@@ -1,0 +1,3941 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#08060A" />
+  <title>Savvy Singh — Founder, YOUNOYA</title>
+  <meta
+    name="description"
+    content="Meet Savvy Singh, Astrologer & Vastu expert and Founder of YOUNOYA — thoughtful, astrology-backed gifting, hampers, and keepsakes crafted for every chapter."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =====================================================================
+       YOUNOYA · SAMPLE 3 — SAVVY SINGH (DARK → LIGHT OMBRÉ)
+       Zero per-frame filter: blur · Pure compositor transforms & CSS vars
+       ===================================================================== */
+
+    :root {
+      /* Dynamic Atmosphere Variables (interpolated continuously by rAF) */
+      --bg-r: 8;
+      --bg-g: 6;
+      --bg-b: 10;
+      --bg: #08060A;
+
+      --ink-r: 245;
+      --ink-g: 239;
+      --ink-b: 228;
+      --ink: #F5EFE4;
+
+      --ink-soft: rgba(245, 239, 228, 0.74);
+      --ink-muted: rgba(245, 239, 228, 0.48);
+      --line: rgba(212, 175, 106, 0.22);
+      --line-subtle: rgba(245, 239, 228, 0.11);
+      --surface: rgba(255, 248, 235, 0.04);
+      --surface-elevated: rgba(255, 248, 235, 0.065);
+      --surface-bezel: rgba(212, 175, 106, 0.14);
+
+      --gold: #C9A25B;
+      --gold-bright: #E4C889;
+      --gold-deep: #8C6830;
+      --gold-rgb: 201, 162, 91;
+
+      --nav-bg: rgba(14, 10, 16, 0.58);
+      --nav-border: rgba(228, 200, 137, 0.18);
+      --nav-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
+
+      --btn-bg: #F5EFE4;
+      --btn-ink: #120E0B;
+      --btn-disk: #C9A25B;
+      --btn-disk-ink: #120E0B;
+
+      --scroll-p: 0;
+      --act3-p: 0;
+      --light-mix: 0;
+
+      /* Typography */
+      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --font-caps: "Cinzel", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Spatial System */
+      --gutter: clamp(1.25rem, 4.2vw, 4.25rem);
+      --max-w: 1380px;
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      overflow-x: clip;
+    }
+
+    body {
+      position: relative;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      background-color: transparent;
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    ::selection {
+      background: rgba(201, 162, 91, 0.34);
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    /* ---------------- Continuous Full-Page Ombré Canvas ---------------- */
+    .ombre-canvas {
+      position: absolute;
+      inset: 0;
+      z-index: -3;
+      pointer-events: none;
+      background-color: #08060A;
+      background-image: linear-gradient(
+        180deg,
+        #08060A 0%,
+        #0F0B13 var(--stop-mid1, 10%),
+        #18111B var(--stop-act2, 22%),
+        #22191B var(--stop-mid2, 34%),
+        #2F231B var(--stop-act3, 46%),
+        #4E3D2E var(--stop-mid3, 56%),
+        #8E7354 var(--stop-taupe, 64%),
+        #CBBAA0 var(--stop-mid4, 70%),
+        #EAE1D3 var(--stop-act4, 75%),
+        #F3ECE2 var(--stop-bc, 86%),
+        #FAF6EE 100%
+      );
+    }
+
+    /* Ambient fixed radial ombré blooms (pure multi-stop radial-gradient, ZERO filter: blur) */
+    .ombre-blooms {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        radial-gradient(ellipse 72% 58% at 18% 22%, rgba(var(--bloom-a, 132, 86, 126), var(--bloom-a-op, 0.14)) 0%, transparent 72%),
+        radial-gradient(ellipse 68% 54% at 84% 74%, rgba(var(--bloom-b, 201, 162, 91), var(--bloom-b-op, 0.12)) 0%, transparent 72%);
+    }
+
+    /* Section-locked contrast tokens so ivory & espresso ink stay razor sharp across the taupe veil */
+    .act[data-tone="dark"] {
+      --ink: #F5EFE4;
+      --ink-soft: rgba(245, 239, 228, 0.78);
+      --ink-muted: rgba(245, 239, 228, 0.54);
+      --line: rgba(228, 200, 137, 0.24);
+      --line-subtle: rgba(245, 239, 228, 0.11);
+      --surface: rgba(255, 248, 235, 0.045);
+      --surface-elevated: rgba(255, 248, 235, 0.075);
+      --gold: #D6B068;
+      --gold-bright: #E4C889;
+      --btn-bg: #F5EFE4;
+      --btn-ink: #120E0B;
+      --btn-disk: #C9A25B;
+      --btn-disk-ink: #120E0B;
+    }
+
+    .act[data-tone="light"] {
+      --ink: #1C1611;
+      --ink-soft: rgba(28, 22, 17, 0.76);
+      --ink-muted: rgba(28, 22, 17, 0.56);
+      --line: rgba(140, 104, 48, 0.28);
+      --line-subtle: rgba(28, 22, 17, 0.12);
+      --surface: rgba(255, 255, 255, 0.42);
+      --surface-elevated: rgba(255, 255, 255, 0.72);
+      --gold: #8C6830;
+      --gold-bright: #9E7434;
+      --btn-bg: #1C1611;
+      --btn-ink: #FAF6EE;
+      --btn-disk: #C9A25B;
+      --btn-disk-ink: #14100C;
+    }
+
+    /* Static fine-paper tactile grain (zero animation, ultra-lightweight) */
+    .grain {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.042;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 220px 220px;
+    }
+
+    /* Top Scroll Meridian Progress Hairline */
+    .scroll-meridian {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      z-index: 90;
+      pointer-events: none;
+      transform-origin: left center;
+      transform: scaleX(var(--scroll-p));
+      background: linear-gradient(90deg, rgba(201, 162, 91, 0.4), #E4C889 65%, #9B7234);
+      will-change: transform;
+    }
+
+    /* ---------------- Right-Edge Celestial Chapter Rail (Desktop) ---------------- */
+    .chapter-rail {
+      position: fixed;
+      right: clamp(0.9rem, 2vw, 1.85rem);
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 40;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.9rem;
+      pointer-events: auto;
+    }
+
+    @media (min-width: 1180px) {
+      .chapter-rail {
+        display: flex;
+      }
+    }
+
+    .chapter-rail a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      font-family: var(--font-caps);
+      font-size: 0.58rem;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      border: 1px solid transparent;
+      transition: color 0.35s var(--ease-out-expo), border-color 0.35s var(--ease-out-expo), transform 0.35s var(--ease-out-expo), background-color 0.35s var(--ease-out-expo);
+    }
+
+    .chapter-rail a:hover {
+      color: var(--ink);
+      transform: scale(1.1);
+    }
+
+    .chapter-rail a.is-active {
+      color: var(--gold);
+      border-color: var(--line);
+      background-color: var(--surface-elevated);
+    }
+
+    .chapter-rail .rail-stem {
+      width: 1px;
+      height: 28px;
+      background: var(--line-subtle);
+    }
+
+    /* ---------------- Floating Glass Nav Pill ---------------- */
+    .nav-shell {
+      position: fixed;
+      top: max(1rem, env(safe-area-inset-top));
+      left: 0;
+      right: 0;
+      z-index: 80;
+      display: flex;
+      justify-content: center;
+      padding: 0 var(--gutter);
+      pointer-events: none;
+    }
+
+    .nav-pill {
+      pointer-events: auto;
+      width: min(100%, 1080px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.52rem 0.6rem 0.52rem 1.25rem;
+      border-radius: 999px;
+      background: var(--nav-bg);
+      border: 1px solid var(--nav-border);
+      box-shadow: var(--nav-shadow);
+      -webkit-backdrop-filter: blur(18px) saturate(135%);
+      backdrop-filter: blur(18px) saturate(135%);
+      transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .nav-brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      min-width: 0;
+    }
+
+    .nav-brand {
+      font-family: var(--font-caps);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--ink);
+      white-space: nowrap;
+      transition: color 0.3s ease;
+    }
+
+    .nav-sep {
+      width: 1px;
+      height: 14px;
+      background: var(--line);
+      flex-shrink: 0;
+    }
+
+    .nav-back {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      transition: color 0.3s ease;
+    }
+
+    .nav-back:hover {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 820px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-links a {
+      position: relative;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      padding: 0.35rem 0;
+      transition: color 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.35s var(--ease-out-expo);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.is-active {
+      color: var(--ink);
+    }
+
+    .nav-links a.is-active::after,
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      background: var(--btn-bg);
+      color: var(--btn-ink);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: transform 0.3s var(--ease-out-expo), background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+    }
+
+    .nav-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: var(--surface);
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 820px) {
+      .nav-menu-btn {
+        display: none;
+      }
+    }
+
+    .nav-menu-btn svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      position: fixed;
+      inset: 0;
+      z-index: 95;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.5rem var(--gutter) 2.5rem;
+      background: rgba(12, 9, 14, 0.96);
+      color: #F5EFE4;
+      -webkit-backdrop-filter: blur(22px);
+      backdrop-filter: blur(22px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-12px);
+      transition: opacity 0.35s var(--ease-out-expo), transform 0.45s var(--ease-out-expo), visibility 0.35s;
+    }
+
+    .mobile-drawer.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .mobile-drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(228, 200, 137, 0.2);
+    }
+
+    .mobile-drawer-close {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid rgba(228, 200, 137, 0.28);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #F5EFE4;
+    }
+
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      margin: auto 0;
+    }
+
+    .mobile-drawer-links a {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 8.2vw, 2.65rem);
+      font-weight: 400;
+      line-height: 1.18;
+      min-height: 48px;
+      color: #F5EFE4;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(245, 239, 228, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mobile-drawer-links a span {
+      font-family: var(--font-caps);
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      color: #C9A25B;
+    }
+
+    .mobile-drawer-foot {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: rgba(245, 239, 228, 0.65);
+    }
+
+    /* ---------------- Shared Container & Editorial Type ---------------- */
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    .act {
+      position: relative;
+      width: 100%;
+      overflow-x: clip;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-family: var(--font-caps);
+      font-size: clamp(0.64rem, 0.78vw, 0.72rem);
+      font-weight: 500;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.72;
+      flex-shrink: 0;
+    }
+
+    .eyebrow--center::after {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.72;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-weight: 300;
+      font-size: clamp(2rem, 5vw, 4.55rem);
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .section-title em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--gold);
+    }
+
+    .editorial-lead {
+      font-size: clamp(0.95rem, 1.3vw, 1.15rem);
+      line-height: 1.72;
+      color: var(--ink-soft);
+      font-weight: 300;
+    }
+
+    .carousel-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-caps);
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .carousel-hint span {
+      color: var(--gold);
+      font-size: 0.78rem;
+      line-height: 1;
+    }
+
+    @media (min-width: 961px) {
+      .carousel-hint {
+        display: none;
+      }
+    }
+
+    /* Scroll reveal utility */
+    [data-reveal] {
+      opacity: 0;
+      transform: translate3d(0, 28px, 0);
+      transition: opacity 0.9s var(--ease-out-expo), transform 0.95s var(--ease-out-expo);
+    }
+
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    [data-reveal-delay="1"] { transition-delay: 0.08s; }
+    [data-reveal-delay="2"] { transition-delay: 0.16s; }
+    [data-reveal-delay="3"] { transition-delay: 0.24s; }
+    [data-reveal-delay="4"] { transition-delay: 0.32s; }
+
+    /* ---------------- Magnetic Button-in-Button CTA ---------------- */
+    .btn-magnetic {
+      --tx: 0px;
+      --ty: 0px;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.9rem;
+      min-height: 48px;
+      padding: 0.45rem 0.48rem 0.45rem 1.5rem;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transform: translate3d(var(--tx), var(--ty), 0);
+      transition: transform 0.35s var(--ease-out-expo), background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease;
+      will-change: transform;
+    }
+
+    .btn-magnetic--primary {
+      background: var(--btn-bg);
+      color: var(--btn-ink);
+      border: 1px solid transparent;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-magnetic--primary:hover {
+      box-shadow: 0 18px 42px rgba(201, 162, 91, 0.22);
+    }
+
+    .btn-magnetic--ghost {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
+    .btn-magnetic--ghost:hover {
+      border-color: var(--gold);
+      background: var(--surface-elevated);
+    }
+
+    .btn-disk {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.45s var(--ease-out-expo), background-color 0.35s ease, color 0.35s ease;
+    }
+
+    .btn-magnetic--primary .btn-disk {
+      background: var(--btn-disk);
+      color: var(--btn-disk-ink);
+    }
+
+    .btn-magnetic--ghost .btn-disk {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--gold);
+    }
+
+    .btn-magnetic:hover .btn-disk {
+      transform: scale(1.07) rotate(-18deg);
+    }
+
+    .btn-disk svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    /* =====================================================================
+       ACT I — HERO (#08060A Deep Velvet Obsidian)
+       ===================================================================== */
+    .hero {
+      min-height: 100svh;
+      padding: clamp(6.6rem, 11vh, 8.2rem) 0 clamp(3.5rem, 7vh, 5.5rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      isolation: isolate;
+    }
+
+    /* Cursor-reactive Aurora Glow (pure translate3d — NO filter: blur) */
+    .hero-aurora {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .hero-aurora-orb {
+      position: absolute;
+      top: 50%;
+      left: 58%;
+      width: min(76vw, 860px);
+      height: min(76vw, 860px);
+      border-radius: 50%;
+      background: radial-gradient(
+        circle at center,
+        rgba(201, 162, 91, 0.22) 0%,
+        rgba(148, 102, 54, 0.11) 30%,
+        rgba(92, 52, 86, 0.08) 54%,
+        rgba(8, 6, 10, 0) 74%
+      );
+      transform: translate3d(calc(-50% + var(--ax, 0px)), calc(-50% + var(--ay, 0px)), 0);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+    }
+
+    .hero-aurora-orb--secondary {
+      top: 22%;
+      left: 16%;
+      width: min(55vw, 620px);
+      height: min(55vw, 620px);
+      background: radial-gradient(
+        circle at center,
+        rgba(122, 74, 110, 0.22) 0%,
+        rgba(64, 34, 62, 0.1) 42%,
+        rgba(8, 6, 10, 0) 72%
+      );
+      transform: translate3d(calc(-50% - var(--ax, 0px) * 0.45), calc(-50% - var(--ay, 0px) * 0.45), 0);
+    }
+
+    /* Faint celestial zenith rule */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.8rem, 6vw, 4.5rem);
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+        gap: clamp(2.5rem, 5vw, 5.5rem);
+      }
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-eyebrow {
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      transform: translate3d(0, 16px, 0);
+      animation: heroFadeUp 0.9s var(--ease-out-expo) 0.15s forwards;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 300;
+      font-size: clamp(2.45rem, 6.8vw, 6.2rem);
+      line-height: 0.99;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-bottom: 1.55rem;
+    }
+
+    .hero-line {
+      display: block;
+    }
+
+    .hero-line--accent {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--gold-bright);
+    }
+
+    .word-mask {
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: bottom;
+      padding-bottom: 0.08em;
+      margin-bottom: -0.08em;
+      padding-right: 0.08em;
+      margin-right: -0.08em;
+    }
+
+    .word-inner {
+      display: inline-block;
+      transform: translate3d(0, 114%, 0);
+      animation: wordReveal 1.05s var(--ease-out-expo) forwards;
+    }
+
+    .hero-identity {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding-left: 1.15rem;
+      border-left: 1px solid rgba(201, 162, 91, 0.45);
+      margin-bottom: 1.45rem;
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      animation: heroFadeUp 0.9s var(--ease-out-expo) 0.72s forwards;
+    }
+
+    .hero-name {
+      font-family: var(--font-caps);
+      font-size: clamp(0.88rem, 1.15vw, 1.04rem);
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .hero-role {
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+      font-weight: 300;
+      max-width: 50ch;
+    }
+
+    .hero-summary {
+      font-size: clamp(0.96rem, 1.15vw, 1.08rem);
+      line-height: 1.76;
+      color: var(--ink-soft);
+      font-weight: 300;
+      max-width: 54ch;
+      margin-bottom: 2.3rem;
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      animation: heroFadeUp 0.9s var(--ease-out-expo) 0.86s forwards;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.95rem;
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      animation: heroFadeUp 0.9s var(--ease-out-expo) 1s forwards;
+    }
+
+    /* Sculpted Arch Portrait Portal + Rotating Golden Meridian Arcs */
+    .hero-portal-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: min(100%, 460px);
+      margin: 0 auto;
+      padding: clamp(1.35rem, 3vw, 2.5rem);
+      opacity: 0;
+      transform: translate3d(0, 26px, 0) scale(0.97);
+      animation: portalArrive 1.25s var(--ease-out-expo) 0.28s forwards;
+    }
+
+    .meridian-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: visible;
+    }
+
+    .meridian-ring-cw {
+      transform-origin: 250px 290px;
+      animation: spinCW 58s linear infinite;
+    }
+
+    .meridian-ring-ccw {
+      transform-origin: 250px 290px;
+      animation: spinCCW 78s linear infinite;
+    }
+
+    .portal-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 999px 999px 22px 22px;
+      padding: 8px;
+      background: linear-gradient(
+        165deg,
+        rgba(228, 200, 137, 0.56) 0%,
+        rgba(201, 162, 91, 0.12) 45%,
+        rgba(228, 200, 137, 0.36) 100%
+      );
+      box-shadow:
+        0 34px 90px rgba(0, 0, 0, 0.62),
+        0 0 0 1px rgba(228, 200, 137, 0.18);
+      transform: translate3d(0, var(--hero-parallax, 0px), 0);
+      will-change: transform;
+    }
+
+    .portal-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 999px 999px 16px 16px;
+      overflow: hidden;
+      background: #140F17;
+    }
+
+    .portal-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      transform: scale(1.03);
+      transition: transform 1.2s var(--ease-out-expo);
+    }
+
+    .portal-frame:hover .portal-inner img {
+      transform: scale(1.06);
+    }
+
+    .portal-inner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(8, 6, 10, 0.62) 0%,
+        rgba(8, 6, 10, 0.04) 36%,
+        rgba(8, 6, 10, 0) 68%
+      );
+      pointer-events: none;
+    }
+
+    .portal-caption {
+      position: absolute;
+      left: 1.35rem;
+      right: 1.35rem;
+      bottom: 1.25rem;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-family: var(--font-caps);
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(245, 239, 228, 0.9);
+    }
+
+    .portal-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      box-shadow: 0 0 12px rgba(228, 200, 137, 0.85);
+      flex-shrink: 0;
+    }
+
+    .portal-coord {
+      position: absolute;
+      font-family: var(--font-caps);
+      font-size: 0.56rem;
+      letter-spacing: 0.22em;
+      color: rgba(228, 200, 137, 0.65);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .portal-coord--top { top: 0.15rem; left: 50%; transform: translateX(-50%); }
+    .portal-coord--bottom { bottom: 0.1rem; left: 50%; transform: translateX(-50%); }
+
+    /* Hero Scroll Cue */
+    .hero-scroll-cue {
+      margin-top: clamp(2.4rem, 5vh, 3.8rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(245, 239, 228, 0.1);
+      font-family: var(--font-caps);
+      font-size: 0.62rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      opacity: 0;
+      animation: heroFadeUp 0.9s var(--ease-out-expo) 1.15s forwards;
+    }
+
+    .scroll-cue-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .scroll-cue-line {
+      position: relative;
+      width: 44px;
+      height: 1px;
+      background: rgba(228, 200, 137, 0.25);
+      overflow: hidden;
+    }
+
+    .scroll-cue-line::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--gold-bright);
+      transform: translateX(-100%);
+      animation: cueSlide 2.6s var(--ease-out-expo) infinite;
+    }
+
+    @keyframes wordReveal {
+      to { transform: translate3d(0, 0, 0); }
+    }
+
+    @keyframes heroFadeUp {
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+    @keyframes portalArrive {
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    @keyframes cueSlide {
+      0% { transform: translateX(-100%); }
+      55% { transform: translateX(0%); }
+      100% { transform: translateX(100%); }
+    }
+
+    /* =====================================================================
+       ACT II — PRESENCE & METRICS (#171119 Midnight Plum)
+       ===================================================================== */
+    .presence {
+      padding: clamp(4.5rem, 9vw, 7.5rem) 0 clamp(5rem, 10vw, 8.5rem);
+    }
+
+    /* Giant Ghosted Horizontal Editorial Marquee */
+    .marquee-band {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      padding: clamp(1.1rem, 2.5vw, 1.85rem) 0;
+      border-top: 1px solid var(--line-subtle);
+      border-bottom: 1px solid var(--line-subtle);
+      margin-bottom: clamp(4rem, 8vw, 6.5rem);
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      will-change: transform;
+      animation: marqueeScroll 46s linear infinite;
+    }
+
+    .marquee-band:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-row {
+      display: flex;
+      align-items: center;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      padding-right: clamp(2rem, 4.5vw, 4rem);
+      white-space: nowrap;
+    }
+
+    .marquee-item {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 5.2vw, 4.55rem);
+      font-weight: 300;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(243, 235, 224, 0.24);
+      transition: color 0.35s ease, -webkit-text-stroke-color 0.35s ease;
+    }
+
+    .marquee-item--filled {
+      color: rgba(228, 200, 137, 0.22);
+      -webkit-text-stroke: 0;
+      font-style: italic;
+    }
+
+    .marquee-item:hover {
+      color: rgba(228, 200, 137, 0.72);
+      -webkit-text-stroke-color: transparent;
+    }
+
+    .marquee-star {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      opacity: 0.55;
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    @keyframes marqueeScroll {
+      from { transform: translate3d(0, 0, 0); }
+      to { transform: translate3d(-50%, 0, 0); }
+    }
+
+    /* Count-up Tabular Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(1rem, 2.4vw, 2rem) clamp(0.95rem, 2.4vw, 2rem);
+      margin-bottom: clamp(4rem, 8.5vw, 7.5rem);
+    }
+
+    @media (min-width: 900px) {
+      .stats-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .stat-card {
+      position: relative;
+      padding: clamp(1.1rem, 2.6vw, 2.2rem) 0 clamp(0.95rem, 2vw, 1.7rem);
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 0.38rem;
+      min-width: 0;
+    }
+
+    .stat-card::before {
+      content: "";
+      position: absolute;
+      top: -1px;
+      left: 0;
+      width: 34px;
+      height: 1px;
+      background: var(--gold-bright);
+    }
+
+    .stat-value {
+      font-family: var(--font-serif);
+      font-size: clamp(2.25rem, 5vw, 4.5rem);
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .stat-label {
+      font-family: var(--font-caps);
+      font-size: clamp(0.6rem, 0.8vw, 0.68rem);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-top: 0.25rem;
+    }
+
+    .stat-detail {
+      font-size: clamp(0.78rem, 1vw, 0.86rem);
+      line-height: 1.5;
+      color: var(--ink-muted);
+      font-weight: 300;
+    }
+
+    /* Asymmetric Editorial Split */
+    .editorial-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.8rem, 6vw, 5.2rem);
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .editorial-split {
+        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      }
+    }
+
+    .split-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 1.6rem;
+    }
+
+    .split-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+      font-weight: 300;
+      font-style: italic;
+      line-height: 1.38;
+      color: var(--ink);
+      padding-left: 1.35rem;
+      border-left: 1px solid var(--gold);
+    }
+
+    .regions-label {
+      font-family: var(--font-caps);
+      font-size: 0.63rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .regions-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .region-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0.42rem 0.92rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      font-size: 0.76rem;
+      line-height: 1.2;
+      letter-spacing: 0.06em;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      transition: border-color 0.3s ease, color 0.3s ease, transform 0.3s var(--ease-out-expo);
+    }
+
+    .region-pill:hover {
+      border-color: var(--gold);
+      color: var(--ink);
+      transform: translateY(-2px);
+    }
+
+    .split-visual {
+      position: relative;
+      max-width: 510px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .poise-frame {
+      position: relative;
+      border-radius: 18px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      background: linear-gradient(155deg, rgba(228, 200, 137, 0.14), rgba(255, 255, 255, 0.02));
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.46);
+      transform: translate3d(0, var(--poise-parallax, 0px), 0);
+      will-change: transform;
+    }
+
+    .poise-inner {
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 1028 / 1280;
+      background: #1B141D;
+    }
+
+    .poise-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+    }
+
+    .poise-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.85rem 0.4rem 0.25rem;
+      font-family: var(--font-caps);
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* =====================================================================
+       ACT III — PRACTICE & METHOD (#2B2018 Warm Bronze Dusk)
+       ===================================================================== */
+    .practice {
+      padding: clamp(5rem, 10vw, 9rem) 0 clamp(5.5rem, 10vw, 9.5rem);
+    }
+
+    .practice-head {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      max-width: 780px;
+      margin-bottom: clamp(3rem, 6vw, 4.6rem);
+    }
+
+    /* Double-Bezel Bento Spotlight Cards (Horizontal snap carousel <= 960px) */
+    .bento-grid {
+      display: flex;
+      align-items: stretch;
+      gap: 0.95rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin-inline: calc(var(--gutter) * -1);
+      padding: 4px var(--gutter) 16px;
+      scroll-padding-inline: var(--gutter);
+      margin-bottom: clamp(3.5rem, 8vw, 7.5rem);
+    }
+
+    .bento-grid::-webkit-scrollbar {
+      display: none;
+    }
+
+    .bento-grid > .bento-bezel {
+      flex: 0 0 min(82vw, 310px);
+      scroll-snap-align: start;
+    }
+
+    @media (min-width: 961px) {
+      .bento-grid {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: clamp(1.15rem, 2.2vw, 1.65rem);
+        overflow-x: visible;
+        scroll-snap-type: none;
+        margin-inline: 0;
+        padding: 0;
+      }
+
+      .bento-grid > .bento-bezel {
+        flex: initial;
+      }
+
+      .bento-bezel--featured {
+        grid-column: span 12;
+      }
+
+      .bento-bezel--half {
+        grid-column: span 6;
+      }
+    }
+
+    .bento-bezel {
+      position: relative;
+      border-radius: 24px;
+      padding: 7px;
+      background: linear-gradient(145deg, rgba(228, 200, 137, 0.28), rgba(255, 248, 235, 0.05) 55%, rgba(201, 162, 91, 0.18));
+      transition: transform 0.5s var(--ease-out-expo), box-shadow 0.5s var(--ease-out-expo);
+    }
+
+    .bento-bezel:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 28px 66px rgba(10, 6, 3, 0.34);
+    }
+
+    .bento-card {
+      --mx: 50%;
+      --my: 50%;
+      position: relative;
+      height: 100%;
+      border-radius: 18px;
+      padding: clamp(1.45rem, 3.2vw, 3rem);
+      background: rgba(29, 21, 15, 0.78);
+      border: 1px solid rgba(228, 200, 137, 0.16);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    /* Mouse-tracking radial gold spotlight */
+    .bento-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        460px circle at var(--mx) var(--my),
+        rgba(228, 200, 137, 0.18) 0%,
+        rgba(201, 162, 91, 0.06) 36%,
+        transparent 70%
+      );
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .bento-card:hover::before {
+      opacity: 1;
+    }
+
+    .bento-featured-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (min-width: 880px) {
+      .bento-featured-layout {
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+        gap: 3rem;
+      }
+    }
+
+    .bento-code {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-family: var(--font-caps);
+      font-size: 0.64rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: 1.05rem;
+    }
+
+    .bento-code::after {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.65;
+    }
+
+    .bento-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 2.9vw, 2.6rem);
+      font-weight: 400;
+      line-height: 1.14;
+      color: #F6EFE2;
+      margin-bottom: 0.85rem;
+    }
+
+    .bento-summary {
+      font-size: clamp(0.9rem, 1.1vw, 0.96rem);
+      line-height: 1.68;
+      color: rgba(244, 236, 223, 0.76);
+      font-weight: 300;
+      max-width: 56ch;
+    }
+
+    .bento-tags {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 1.45rem;
+    }
+
+    .bento-tag {
+      padding: 0.38rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid rgba(228, 200, 137, 0.26);
+      background: rgba(228, 200, 137, 0.06);
+      font-size: 0.74rem;
+      color: rgba(244, 236, 223, 0.9);
+      letter-spacing: 0.04em;
+    }
+
+    .bento-compass {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    @media (min-width: 880px) {
+      .bento-compass {
+        display: flex;
+      }
+    }
+
+    .bento-compass svg {
+      width: 220px;
+      height: 220px;
+      color: rgba(228, 200, 137, 0.5);
+    }
+
+    /* 4-Step Living Process Timeline */
+    .process-wrap {
+      position: relative;
+      padding-top: clamp(2rem, 4vw, 3.2rem);
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    .process-head {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: clamp(2.5rem, 5vw, 3.8rem);
+    }
+
+    @media (min-width: 760px) {
+      .process-head {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .process-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.6vw, 3.1rem);
+      font-weight: 300;
+      line-height: 1.08;
+      color: var(--ink);
+    }
+
+    .process-timeline {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.2rem;
+      padding-left: 2.5rem;
+    }
+
+    /* Vertical hairline (mobile) */
+    .process-track-bg,
+    .process-track-fill {
+      position: absolute;
+      left: 11px;
+      top: 12px;
+      bottom: 12px;
+      width: 2px;
+      background: rgba(228, 200, 137, 0.18);
+      border-radius: 2px;
+    }
+
+    .process-track-fill {
+      background: linear-gradient(180deg, #E4C889, #C9A25B);
+      transform-origin: top center;
+      transform: scaleY(var(--act3-p));
+      will-change: transform;
+    }
+
+    @media (min-width: 960px) {
+      .process-timeline {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: clamp(1.5rem, 2.8vw, 2.4rem);
+        padding-left: 0;
+        padding-top: 2.9rem;
+      }
+
+      /* Horizontal hairline (desktop) */
+      .process-track-bg,
+      .process-track-fill {
+        left: 0;
+        right: 0;
+        top: 11px;
+        bottom: auto;
+        width: auto;
+        height: 2px;
+      }
+
+      .process-track-fill {
+        background: linear-gradient(90deg, #E4C889, #C9A25B);
+        transform-origin: left center;
+        transform: scaleX(var(--act3-p));
+      }
+    }
+
+    .process-step {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .process-node {
+      position: absolute;
+      left: -2.5rem;
+      top: 0.12rem;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: rgba(47, 35, 27, 0.9);
+      border: 1px solid rgba(228, 200, 137, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease, transform 0.45s var(--ease-out-expo);
+    }
+
+    .process-node::after {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(228, 200, 137, 0.4);
+      transition: background-color 0.45s ease, transform 0.45s var(--ease-out-expo);
+    }
+
+    .process-step.is-lit .process-node {
+      border-color: #E4C889;
+      background: rgba(201, 162, 91, 0.2);
+      box-shadow: 0 0 18px rgba(228, 200, 137, 0.45);
+      transform: scale(1.1);
+    }
+
+    .process-step.is-lit .process-node::after {
+      background: #F4E2B5;
+      transform: scale(1.25);
+    }
+
+    @media (min-width: 960px) {
+      .process-node {
+        left: 0;
+        top: -2.9rem;
+      }
+    }
+
+    .process-num {
+      font-family: var(--font-caps);
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      color: var(--gold-bright);
+    }
+
+    .process-step-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 400;
+      line-height: 1.18;
+      color: var(--ink);
+    }
+
+    .process-step-detail {
+      font-size: 0.9rem;
+      line-height: 1.66;
+      color: var(--ink-soft);
+      font-weight: 300;
+    }
+
+    /* =====================================================================
+       ACT IV — GLOBAL HONOURS & BROADCAST (#EAE1D3 → #F3ECE2)
+       ===================================================================== */
+    .honours {
+      padding: clamp(9.5rem, 16vw, 14.5rem) 0 clamp(4rem, 8vw, 6.5rem);
+    }
+
+    .honours-pivot-rule {
+      width: min(100%, 420px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      opacity: 0.36;
+      margin-bottom: clamp(2.4rem, 5vw, 3.6rem);
+    }
+
+    .honours-head {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      max-width: 780px;
+      margin-bottom: clamp(2.8rem, 6vw, 4.5rem);
+    }
+
+    /* 3D Mouse-Tilting Floating Award Gallery Strip (Horizontal snap carousel <= 960px) */
+    .award-gallery {
+      display: flex;
+      align-items: stretch;
+      gap: 0.95rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin-inline: calc(var(--gutter) * -1);
+      padding: 4px var(--gutter) 18px;
+      scroll-padding-inline: var(--gutter);
+      margin-bottom: clamp(3.5rem, 8vw, 7rem);
+    }
+
+    .award-gallery::-webkit-scrollbar {
+      display: none;
+    }
+
+    .award-gallery > .award-card-wrap {
+      flex: 0 0 min(82vw, 310px);
+      scroll-snap-align: start;
+      display: flex;
+    }
+
+    @media (min-width: 961px) {
+      .award-gallery {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: clamp(1.1rem, 2.2vw, 1.85rem);
+        align-items: start;
+        overflow-x: visible;
+        scroll-snap-type: none;
+        margin-inline: 0;
+        padding: 0;
+      }
+
+      .award-gallery > .award-card-wrap {
+        flex: initial;
+        display: block;
+      }
+    }
+
+    @media (min-width: 1040px) {
+      .award-card-wrap:nth-child(even) {
+        margin-top: 2.6rem;
+      }
+    }
+
+    .award-card-wrap {
+      perspective: 1100px;
+    }
+
+    .award-card {
+      --rx: 0deg;
+      --ry: 0deg;
+      --gx: 50%;
+      --gy: 50%;
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #DFD4C4;
+      border: 1px solid rgba(28, 22, 17, 0.14);
+      box-shadow: 0 24px 54px rgba(28, 22, 17, 0.14);
+      transform: rotateX(var(--rx)) rotateY(var(--ry));
+      transform-style: preserve-3d;
+      transition: transform 0.35s var(--ease-out-expo), box-shadow 0.4s var(--ease-out-expo);
+      will-change: transform;
+      cursor: pointer;
+      display: block;
+      width: 100%;
+      text-align: left;
+    }
+
+    .award-card:hover {
+      box-shadow: 0 34px 72px rgba(28, 22, 17, 0.22);
+    }
+
+    .award-media {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: #CFC2AE;
+    }
+
+    .award-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      transition: transform 0.8s var(--ease-out-expo);
+    }
+
+    .award-card:hover .award-media img {
+      transform: scale(1.055);
+    }
+
+    .award-glare {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        circle at var(--gx) var(--gy),
+        rgba(255, 250, 236, 0.34) 0%,
+        rgba(255, 250, 236, 0) 62%
+      );
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+
+    .award-card:hover .award-glare {
+      opacity: 1;
+    }
+
+    .award-info {
+      padding: 1.05rem 1.15rem 1.2rem;
+      background: rgba(250, 246, 238, 0.88);
+      border-top: 1px solid rgba(28, 22, 17, 0.08);
+    }
+
+    .award-year {
+      font-family: var(--font-caps);
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      color: var(--gold-deep);
+      margin-bottom: 0.28rem;
+    }
+
+    .award-title {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      font-weight: 500;
+      line-height: 1.2;
+      color: #1C1611;
+      margin-bottom: 0.22rem;
+    }
+
+    .award-venue {
+      font-size: 0.78rem;
+      color: rgba(28, 22, 17, 0.66);
+      line-height: 1.4;
+    }
+
+    /* Interactive Year-Filtered Honours Ledger */
+    .ledger-section {
+      padding-top: clamp(2rem, 4vw, 3.2rem);
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    .ledger-top {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 2.2rem;
+      min-width: 0;
+    }
+
+    .ledger-top > * {
+      min-width: 0;
+    }
+
+    @media (min-width: 860px) {
+      .ledger-top {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .ledger-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 3.6vw, 3rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: var(--ink);
+    }
+
+    .filter-bar {
+      position: relative;
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 0.15rem;
+      padding: 0.28rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.45);
+      width: fit-content;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .filter-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-slider {
+      position: absolute;
+      top: 0.28rem;
+      bottom: 0.28rem;
+      left: 0;
+      width: 60px;
+      border-radius: 999px;
+      background: #1C1611;
+      transform: translate3d(0, 0, 0);
+      transition: transform 0.45s var(--ease-out-expo), width 0.45s var(--ease-out-expo);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .filter-btn {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.46rem 1rem;
+      flex-shrink: 0;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+      color: rgba(28, 22, 17, 0.76);
+      font-variant-numeric: tabular-nums;
+      transition: color 0.32s ease;
+    }
+
+    .filter-btn[aria-selected="true"] {
+      color: #FAF6EE;
+    }
+
+    .ledger-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 0.35rem 1.25rem;
+      padding: 1.18rem 0.45rem;
+      border-bottom: 1px solid var(--line-subtle);
+      align-items: baseline;
+      transition: background-color 0.3s ease, padding-left 0.35s var(--ease-out-expo);
+      animation: rowReveal 0.48s var(--ease-out-expo) both;
+    }
+
+    @media (min-width: 720px) {
+      .ledger-row {
+        grid-template-columns: 96px minmax(0, 1.35fr) minmax(0, 1fr);
+        padding: 1.3rem 0.75rem;
+      }
+    }
+
+    .ledger-row:hover {
+      background: rgba(201, 162, 91, 0.08);
+      padding-left: 1.15rem;
+    }
+
+    .ledger-year {
+      font-family: var(--font-caps);
+      font-size: 0.76rem;
+      letter-spacing: 0.14em;
+      color: var(--gold-deep);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ledger-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.22rem, 1.9vw, 1.48rem);
+      font-weight: 500;
+      color: #1C1611;
+      line-height: 1.24;
+    }
+
+    .ledger-venue {
+      grid-column: 2;
+      font-size: 0.86rem;
+      color: rgba(28, 22, 17, 0.68);
+    }
+
+    @media (min-width: 720px) {
+      .ledger-venue {
+        grid-column: auto;
+        text-align: right;
+      }
+    }
+
+    @keyframes rowReveal {
+      from { opacity: 0; transform: translate3d(0, 12px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+    /* Broadcast Spotlight Sub-Act (#F3ECE2 Morning Alabaster) */
+    .broadcast {
+      padding: clamp(4.5rem, 9vw, 7.5rem) 0 clamp(5.5rem, 10vw, 9rem);
+    }
+
+    .broadcast-header {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: end;
+      margin-bottom: clamp(3rem, 6vw, 4.8rem);
+      padding-bottom: clamp(1.8rem, 3.5vw, 2.8rem);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+
+    @media (min-width: 900px) {
+      .broadcast-header {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        gap: 3rem;
+      }
+    }
+
+    .broadcast-show-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4.6vw, 4.1rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: #1C1611;
+      margin-top: 0.7rem;
+    }
+
+    .broadcast-network-label {
+      font-family: var(--font-caps);
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      margin-top: 0.6rem;
+    }
+
+    .channel-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.2rem;
+    }
+
+    .channel-pill {
+      padding: 0.36rem 0.82rem;
+      border-radius: 999px;
+      border: 1px solid rgba(28, 22, 17, 0.16);
+      background: rgba(255, 255, 255, 0.55);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: rgba(28, 22, 17, 0.82);
+    }
+
+    /* Staggered Broadcast Triptych (Horizontal snap carousel <= 960px) */
+    .media-triptych {
+      display: flex;
+      align-items: stretch;
+      gap: 0.95rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin-inline: calc(var(--gutter) * -1);
+      padding: 4px var(--gutter) 18px;
+      scroll-padding-inline: var(--gutter);
+    }
+
+    .media-triptych::-webkit-scrollbar {
+      display: none;
+    }
+
+    .media-triptych > .media-card {
+      flex: 0 0 min(82vw, 310px);
+      scroll-snap-align: start;
+      transform: none;
+    }
+
+    @media (min-width: 961px) {
+      .media-triptych {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(1.5rem, 3vw, 2.2rem);
+        align-items: start;
+        overflow-x: visible;
+        scroll-snap-type: none;
+        margin-inline: 0;
+        padding: 0;
+      }
+
+      .media-triptych > .media-card {
+        flex: initial;
+        transform: translate3d(0, var(--mp, 0px), 0);
+      }
+
+      .media-card--middle {
+        margin-top: 3.2rem;
+      }
+
+      .media-card--right {
+        margin-top: 1.2rem;
+      }
+    }
+
+    .media-card {
+      position: relative;
+      border-radius: 20px;
+      padding: 8px;
+      background: rgba(255, 255, 255, 0.62);
+      border: 1px solid rgba(28, 22, 17, 0.12);
+      box-shadow: 0 26px 58px rgba(28, 22, 17, 0.1);
+      transform: translate3d(0, var(--mp, 0px), 0);
+      will-change: transform;
+      cursor: pointer;
+      display: block;
+      width: 100%;
+      text-align: left;
+      transition: box-shadow 0.4s var(--ease-out-expo);
+    }
+
+    .media-card:hover {
+      box-shadow: 0 34px 72px rgba(28, 22, 17, 0.18);
+    }
+
+    .media-frame {
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: #E2D7C6;
+    }
+
+    .media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      transition: transform 0.85s var(--ease-out-expo);
+    }
+
+    .media-card:hover .media-frame img {
+      transform: scale(1.05);
+    }
+
+    .media-caption {
+      padding: 0.95rem 0.6rem 0.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .media-net {
+      font-family: var(--font-caps);
+      font-size: 0.64rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+    }
+
+    .media-label {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      font-weight: 500;
+      color: #1C1611;
+    }
+
+    /* =====================================================================
+       ACT V — YOUNOYA COLLECTION FINALE (#FAF6EE Radiant Warm Ivory)
+       ===================================================================== */
+    .finale {
+      padding: clamp(4.5rem, 9vw, 7.5rem) 0 clamp(2.5rem, 5vw, 3.8rem);
+    }
+
+    .sanctuary-bezel {
+      position: relative;
+      border-radius: 30px;
+      padding: 9px;
+      background: linear-gradient(145deg, rgba(201, 162, 91, 0.48), rgba(201, 162, 91, 0.1) 50%, rgba(201, 162, 91, 0.36));
+      box-shadow: 0 36px 90px rgba(28, 22, 17, 0.1);
+      margin-bottom: clamp(3rem, 6vw, 4.5rem);
+    }
+
+    .sanctuary-card {
+      position: relative;
+      border-radius: 22px;
+      padding: clamp(3rem, 7vw, 5.5rem) clamp(1.6rem, 5vw, 4.5rem);
+      background: linear-gradient(180deg, #FFFDF8 0%, #F7F1E5 100%);
+      text-align: center;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.65rem;
+    }
+
+    .sanctuary-seal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: min(72vw, 560px);
+      height: min(72vw, 560px);
+      transform: translate(-50%, -50%) rotate(0deg);
+      transform-origin: center center;
+      animation: sealSpin 72s linear infinite;
+      pointer-events: none;
+      opacity: 0.09;
+      color: #8C6830;
+    }
+
+    @keyframes sealSpin {
+      from { transform: translate(-50%, -50%) rotate(0deg); }
+      to { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+
+    .sanctuary-quote {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 300;
+      font-size: clamp(1.55rem, 3.8vw, 3.2rem);
+      line-height: 1.24;
+      letter-spacing: -0.015em;
+      color: #1C1611;
+      max-width: 24ch;
+    }
+
+    .sanctuary-attr {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-caps);
+      font-size: 0.68rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #8C6830;
+    }
+
+    .sanctuary-ctas {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.9rem;
+      margin-top: 0.6rem;
+    }
+
+    .sanctuary-channels {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.7rem 1.85rem;
+      padding-top: 1.8rem;
+      margin-top: 0.6rem;
+      border-top: 1px solid rgba(28, 22, 17, 0.1);
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .channel-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      padding: 0 0.35rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgba(28, 22, 17, 0.78);
+      transition: color 0.3s ease;
+    }
+
+    .channel-link:hover {
+      color: #8C6830;
+    }
+
+    .channel-link svg {
+      width: 15px;
+      height: 15px;
+      color: #8C6830;
+    }
+
+    /* Minimal Editorial Footer */
+    .site-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      padding: 1.5rem 0 0.75rem;
+      border-top: 1px solid rgba(28, 22, 17, 0.1);
+      font-size: 0.78rem;
+      color: rgba(28, 22, 17, 0.64);
+    }
+
+    @media (min-width: 820px) {
+      .site-footer {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-caps);
+      font-size: 0.72rem;
+      letter-spacing: 0.24em;
+      color: #1C1611;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 1.25rem;
+    }
+
+    .footer-meta a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+    }
+
+    .footer-meta a:hover {
+      color: #8C6830;
+    }
+
+    /* ---------------- Lightbox Modal ---------------- */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(1rem, 4vw, 2.5rem);
+      background: rgba(12, 9, 14, 0.92);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.32s ease, visibility 0.32s ease;
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-panel {
+      position: relative;
+      width: min(100%, 760px);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      transform: scale(0.96);
+      transition: transform 0.38s var(--ease-out-expo);
+    }
+
+    .lightbox.is-open .lightbox-panel {
+      transform: scale(1);
+    }
+
+    .lightbox-img {
+      max-height: 74vh;
+      width: auto;
+      max-width: 100%;
+      border-radius: 14px;
+      border: 1px solid rgba(228, 200, 137, 0.28);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.65);
+    }
+
+    .lightbox-meta {
+      text-align: center;
+      color: #F5EFE4;
+    }
+
+    .lightbox-eyebrow {
+      font-family: var(--font-caps);
+      font-size: 0.64rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #E4C889;
+      margin-bottom: 0.25rem;
+    }
+
+    .lightbox-title {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 400;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 1.15rem;
+      right: 1.15rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(228, 200, 137, 0.36);
+      background: rgba(18, 14, 20, 0.68);
+      color: #F5EFE4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(228, 200, 137, 0.32);
+      background: rgba(18, 14, 20, 0.68);
+      color: #F5EFE4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-nav--prev { left: 1rem; }
+    .lightbox-nav--next { right: 1rem; }
+
+    /* ---------------- Mobile Polish ---------------- */
+    @media (max-width: 520px) {
+      .nav-sep,
+      .nav-back {
+        display: none;
+      }
+
+      .nav-pill {
+        gap: 0.55rem;
+        padding: 0.38rem 0.42rem 0.38rem 1rem;
+      }
+
+      .nav-brand {
+        font-size: 0.74rem;
+        letter-spacing: 0.18em;
+      }
+
+      .nav-cta {
+        padding: 0.45rem 0.88rem;
+        font-size: 0.64rem;
+        letter-spacing: 0.11em;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-ctas .btn-magnetic,
+      .sanctuary-ctas .btn-magnetic {
+        justify-content: space-between;
+        width: 100%;
+      }
+
+      .sanctuary-ctas {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-scroll-cue span:last-child {
+        display: none;
+      }
+
+      .portal-coord {
+        font-size: 0.52rem;
+        letter-spacing: 0.16em;
+      }
+
+      .ledger-row {
+        grid-template-columns: 52px 1fr;
+        gap: 0.25rem 0.9rem;
+        padding: 1rem 0.25rem;
+      }
+
+      .ledger-row:hover {
+        padding-left: 0.5rem;
+      }
+
+      .stats-grid {
+        gap: 0.85rem 1rem;
+      }
+    }
+
+    /* ---------------- Full Reduced Motion Respect ---------------- */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .meridian-ring-cw,
+      .meridian-ring-ccw,
+      .sanctuary-seal,
+      .marquee-track,
+      .scroll-cue-line::after,
+      .ledger-row {
+        animation: none !important;
+      }
+
+      .hero-eyebrow,
+      .hero-identity,
+      .hero-summary,
+      .hero-ctas,
+      .hero-portal-wrap,
+      .hero-scroll-cue,
+      .word-inner,
+      [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .btn-magnetic,
+      .award-card,
+      .portal-frame,
+      .poise-frame,
+      .media-card {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Continuous Full-Page Ombré Canvas, Ambient Blooms & Static Grain -->
+  <div class="ombre-canvas" id="ombreCanvas" aria-hidden="true"></div>
+  <div class="ombre-blooms" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-meridian" aria-hidden="true"></div>
+
+  <!-- Right-Edge Celestial Chapter Indicator (Desktop) -->
+  <nav class="chapter-rail" aria-label="Page chapters">
+    <a href="#act-1" data-chapter-link="act-1" class="is-active" title="Act I — Founder">I</a>
+    <span class="rail-stem" aria-hidden="true"></span>
+    <a href="#act-2" data-chapter-link="act-2" title="Act II — About">II</a>
+    <span class="rail-stem" aria-hidden="true"></span>
+    <a href="#act-3" data-chapter-link="act-3" title="Act III — Vision">III</a>
+    <span class="rail-stem" aria-hidden="true"></span>
+    <a href="#act-4" data-chapter-link="act-4" title="Act IV — Honours">IV</a>
+    <span class="rail-stem" aria-hidden="true"></span>
+    <a href="#act-5" data-chapter-link="act-5" title="Act V — Explore">V</a>
+  </nav>
+
+  <!-- Floating Glass Navigation Pill -->
+  <header class="nav-shell">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <div class="nav-brand-group">
+        <a href="/" class="nav-brand">Younoya</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="/shop" class="nav-back">Shop</a>
+      </div>
+
+      <div class="nav-links">
+        <a href="#act-3" data-nav-section="act-3">Vision</a>
+        <a href="#act-4" data-nav-section="act-4">Honours</a>
+        <a href="#broadcast" data-nav-section="broadcast">Media</a>
+        <a href="#act-5" data-nav-section="act-5">Connect</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="/find-a-gift" class="nav-cta">Find a Gift</a>
+        <button
+          type="button"
+          class="nav-menu-btn"
+          id="menuOpenBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <a href="/" class="nav-brand" style="color:#F5EFE4;">Younoya</a>
+      <button type="button" class="mobile-drawer-close" id="menuCloseBtn" aria-label="Close menu">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer-links">
+      <a href="#act-2" data-drawer-link>About <span>II</span></a>
+      <a href="#act-3" data-drawer-link>Vision <span>III</span></a>
+      <a href="#act-4" data-drawer-link>Honours <span>IV</span></a>
+      <a href="#broadcast" data-drawer-link>Media <span>TV</span></a>
+      <a href="#act-5" data-drawer-link>Connect <span>V</span></a>
+      <a href="/shop" data-drawer-link>Collection <span>↗</span></a>
+      <a href="/find-a-gift" data-drawer-link>Find a Gift <span>↗</span></a>
+    </div>
+
+    <div class="mobile-drawer-foot">
+      <div>Savvy Singh · Founder, YOUNOYA</div>
+      <div>Mon – Sun · 11 AM – 7 PM · support@younoya.com</div>
+    </div>
+  </div>
+
+  <main>
+    <!-- =================================================================
+         ACT I — HERO (#08060A Deep Velvet Obsidian)
+         ================================================================= -->
+    <section class="act hero" id="act-1" data-tone="dark" aria-label="Founder Introduction">
+      <div class="hero-aurora" aria-hidden="true">
+        <div class="hero-aurora-orb"></div>
+        <div class="hero-aurora-orb hero-aurora-orb--secondary"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow">FOUNDER, YOUNOYA</p>
+
+            <h1 class="hero-title" aria-label="Gifting shaped by intention. Crafted for every chapter.">
+              <span class="hero-line">
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.20s">Gifting</span></span>
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.30s">shaped</span></span>
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.40s">by</span></span>
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.48s">intention.</span></span>
+              </span>
+              <span class="hero-line hero-line--accent">
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.56s">Crafted</span></span>
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.64s">for</span></span>
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.72s">every</span></span>
+                <span class="word-mask"><span class="word-inner" style="animation-delay:0.80s">chapter.</span></span>
+              </span>
+            </h1>
+
+            <div class="hero-identity">
+              <div class="hero-name">Savvy Singh</div>
+              <div class="hero-role">
+                Astrologer &amp; Vastu expert Savvy Singh
+              </div>
+            </div>
+
+            <p class="hero-summary">
+              YOUNOYA was founded with a quiet belief: a meaningful gift should carry more than aesthetics —
+              it should honour the moment someone is living through. Guided by astrology, Vastu harmony,
+              and modern Indian craft, each keepsake and hamper is chosen to feel personal, calm, and timeless.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="/shop" class="btn-magnetic btn-magnetic--primary" data-magnetic>
+                <span>Explore The Collection</span>
+                <span class="btn-disk" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </a>
+
+              <a href="/find-a-gift" class="btn-magnetic btn-magnetic--ghost" data-magnetic>
+                <span>Find a Gift</span>
+                <span class="btn-disk" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Sculpted Portrait Portal with Rotating Meridian Arcs -->
+          <div class="hero-portal-wrap">
+            <span class="portal-coord portal-coord--top" aria-hidden="true">FOUNDER, YOUNOYA</span>
+            <span class="portal-coord portal-coord--bottom" aria-hidden="true">FOR EVERY CHAPTER</span>
+
+            <svg class="meridian-svg" viewBox="0 0 500 580" fill="none" aria-hidden="true">
+              <g class="meridian-ring-cw">
+                <circle cx="250" cy="290" r="242" stroke="rgba(228,200,137,0.22)" stroke-width="0.9" stroke-dasharray="3 10" />
+                <path d="M 250 38 A 252 252 0 0 1 486 205" stroke="rgba(228,200,137,0.52)" stroke-width="1.1" stroke-linecap="round" />
+                <path d="M 250 542 A 252 252 0 0 1 18 372" stroke="rgba(228,200,137,0.4)" stroke-width="1.1" stroke-linecap="round" />
+                <circle cx="486" cy="205" r="3" fill="#E4C889" />
+                <circle cx="18" cy="372" r="2.6" fill="#C9A25B" />
+              </g>
+              <g class="meridian-ring-ccw">
+                <circle cx="250" cy="290" r="224" stroke="rgba(228,200,137,0.14)" stroke-width="0.8" />
+                <path d="M 60 175 A 224 224 0 0 1 395 118" stroke="rgba(228,200,137,0.34)" stroke-width="1" />
+                <circle cx="395" cy="118" r="2.4" fill="#E4C889" opacity="0.85" />
+              </g>
+            </svg>
+
+            <figure class="portal-frame">
+              <div class="portal-inner">
+                <img
+                  src="/media/founder/hero-portrait-1200.webp"
+                  srcset="/media/founder/hero-portrait-600.webp 600w, /media/founder/hero-portrait-1200.webp 1200w"
+                  sizes="(max-width: 960px) 84vw, 420px"
+                  width="960"
+                  height="1280"
+                  decoding="sync"
+                  alt="Savvy Singh — Founder, YOUNOYA"
+                />
+                <figcaption class="portal-caption">
+                  <span>Savvy Singh · Founder, YOUNOYA</span>
+                  <span class="portal-dot" aria-hidden="true"></span>
+                </figcaption>
+              </div>
+            </figure>
+          </div>
+        </div>
+
+        <div class="hero-scroll-cue" aria-hidden="true">
+          <div class="scroll-cue-left">
+            <span class="scroll-cue-line"></span>
+            <span>Scroll to awaken</span>
+          </div>
+          <span>Act I · Obsidian to Ivory</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ACT II — PRESENCE & METRICS (#171119 Midnight Plum)
+         ================================================================= -->
+    <section class="act presence" id="act-2" data-tone="dark" aria-label="Global Presence and Metrics">
+      <!-- Giant Ghosted Horizontal Editorial Marquee -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-row">
+            <span class="marquee-item">ZEE MEDIA</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">NDTV</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item">SADHNA TV</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">HOUSE OF LORDS</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item">TIMES SQUARE</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">ZÜRICH</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item">OSLO</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">2024 की कुंडली</span>
+            <span class="marquee-star"></span>
+          </div>
+          <div class="marquee-row">
+            <span class="marquee-item">ZEE MEDIA</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">NDTV</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item">SADHNA TV</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">HOUSE OF LORDS</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item">TIMES SQUARE</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">ZÜRICH</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item">OSLO</span>
+            <span class="marquee-star"></span>
+            <span class="marquee-item marquee-item--filled">2024 की कुंडली</span>
+            <span class="marquee-star"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <!-- Animated Count-Up Tabular Metrics -->
+        <div class="stats-grid" role="list" aria-label="Key milestones">
+          <div class="stat-card" role="listitem" data-reveal>
+            <div class="stat-value" data-count-to="6" data-count-suffix="+">6+</div>
+            <div class="stat-label">Years of Study</div>
+            <div class="stat-detail">Vedic astrology, Vastu &amp; numerology</div>
+          </div>
+
+          <div class="stat-card" role="listitem" data-reveal data-reveal-delay="1">
+            <div class="stat-value" data-count-to="7" data-count-suffix="">7</div>
+            <div class="stat-label">Countries Reached</div>
+            <div class="stat-detail">India, Dubai, USA, UK, Finland, Estonia &amp; Canada</div>
+          </div>
+
+          <div class="stat-card" role="listitem" data-reveal data-reveal-delay="2">
+            <div class="stat-value" data-count-to="11" data-count-suffix="+">11+</div>
+            <div class="stat-label">Recognitions</div>
+            <div class="stat-detail">London, New York, Oslo, Zürich &amp; India</div>
+          </div>
+
+          <div class="stat-card" role="listitem" data-reveal data-reveal-delay="3">
+            <div class="stat-value" data-count-to="4" data-count-suffix="+">4+</div>
+            <div class="stat-label">Broadcast Networks</div>
+            <div class="stat-detail">Zee Media, NDTV, Sadhna TV &amp; Network 10</div>
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial Split -->
+        <div class="editorial-split">
+          <div class="split-copy" data-reveal>
+            <p class="eyebrow">Act II · A Little About Me</p>
+
+            <h2 class="section-title">
+              Tradition made <em>calm, personal,</em> and effortless to gift.
+            </h2>
+
+            <p class="editorial-lead">
+              After years of studying Vedic astrology, Vastu, and numerology across India and international
+              communities, Savvy Singh created YOUNOYA to take traditional symbolism out of cluttered
+              superstition and place it into objects people genuinely love to gift, display, and keep.
+            </p>
+
+            <blockquote class="split-quote">
+              “Every chapter deserves an object chosen with care — calm in form, rich in meaning, and free from noise.”
+            </blockquote>
+
+            <div>
+              <div class="regions-label">Communities Reached · 7 Nations</div>
+              <div class="regions-list">
+                <span class="region-pill">India</span>
+                <span class="region-pill">Dubai</span>
+                <span class="region-pill">United States</span>
+                <span class="region-pill">United Kingdom</span>
+                <span class="region-pill">Finland</span>
+                <span class="region-pill">Estonia</span>
+                <span class="region-pill">Canada</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="split-visual" data-reveal data-reveal-delay="2">
+            <figure class="poise-frame">
+              <div class="poise-inner">
+                <img
+                  src="/media/founder/atelier-poise-1200.webp"
+                  srcset="/media/founder/atelier-poise-600.webp 600w, /media/founder/atelier-poise-1200.webp 1200w"
+                  sizes="(max-width: 920px) 88vw, 480px"
+                  width="1028"
+                  height="1280"
+                  decoding="sync"
+                  alt="Savvy Singh in handloom silk saree portrait"
+                />
+              </div>
+              <figcaption class="poise-meta">
+                <span>Intentional Gifting &amp; Modern Craft</span>
+                <span>02 / 05</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ACT III — THE YOUNOYA VISION (#2B2018 Warm Bronze Dusk)
+         ================================================================= -->
+    <section class="act practice" id="act-3" data-tone="dark" aria-label="The YOUNOYA Vision">
+      <div class="container">
+        <div class="practice-head" data-reveal>
+          <p class="eyebrow">Act III · The YOUNOYA Vision</p>
+          <h2 class="section-title">
+            Three pillars behind <em>every curated</em> keepsake.
+          </h2>
+          <p class="editorial-lead">
+            Astrology-backed meaning, Vastu spatial harmony, and elevated modern Indian design —
+            shaped into thoughtful hampers and keepsakes for every life chapter.
+          </p>
+        </div>
+
+        <!-- 3 Double-Bezel Bento Spotlight Cards -->
+        <div class="bento-grid">
+          <article class="bento-bezel bento-bezel--featured" data-reveal>
+            <div class="bento-card" data-spotlight>
+              <div class="bento-featured-layout">
+                <div>
+                  <div class="bento-code">VISION 01 · FLAGSHIP</div>
+                  <h3 class="bento-title">Astrology-Backed Gifting</h3>
+                  <p class="bento-summary">
+                    Connecting real moments and planetary chapters with curated keepsakes and hampers
+                    that feel deeply personal from the first glance.
+                  </p>
+                  <div class="bento-tags">
+                    <span class="bento-tag">Meaningful Pairings</span>
+                    <span class="bento-tag">No Fear-Based Framing</span>
+                    <span class="bento-tag">Curated Gift Chapters</span>
+                  </div>
+                </div>
+                <div class="bento-compass" aria-hidden="true">
+                  <svg viewBox="0 0 220 220" fill="none">
+                    <circle cx="110" cy="110" r="96" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 6" />
+                    <circle cx="110" cy="110" r="72" stroke="currentColor" stroke-width="0.9" />
+                    <circle cx="110" cy="110" r="36" stroke="currentColor" stroke-width="0.9" />
+                    <line x1="110" y1="6" x2="110" y2="214" stroke="currentColor" stroke-width="0.7" opacity="0.55" />
+                    <line x1="6" y1="110" x2="214" y2="110" stroke="currentColor" stroke-width="0.7" opacity="0.55" />
+                    <polygon points="110,20 120,110 110,200 100,110" stroke="currentColor" stroke-width="0.9" fill="rgba(228,200,137,0.08)" />
+                    <circle cx="110" cy="110" r="4" fill="#E4C889" />
+                    <text x="110" y="16" text-anchor="middle" fill="#E4C889" font-family="Cinzel, serif" font-size="10" letter-spacing="2">N</text>
+                    <text x="110" y="216" text-anchor="middle" fill="currentColor" font-family="Cinzel, serif" font-size="9" letter-spacing="2">S</text>
+                    <text x="208" y="114" text-anchor="middle" fill="currentColor" font-family="Cinzel, serif" font-size="9">E</text>
+                    <text x="12" y="114" text-anchor="middle" fill="currentColor" font-family="Cinzel, serif" font-size="9">W</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-bezel bento-bezel--half" data-reveal data-reveal-delay="1">
+            <div class="bento-card" data-spotlight>
+              <div>
+                <div class="bento-code">VISION 02</div>
+                <h3 class="bento-title">Vastu &amp; Spatial Harmony</h3>
+                <p class="bento-summary">
+                  Every keepsake is thoughtfully oriented for everyday homes and workspaces,
+                  bringing calm placement guidance without disruption.
+                </p>
+              </div>
+              <div class="bento-tags">
+                <span class="bento-tag">Balanced Living Spaces</span>
+                <span class="bento-tag">Simple Placement Notes</span>
+                <span class="bento-tag">Quiet Ritual Objects</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-bezel bento-bezel--half" data-reveal data-reveal-delay="2">
+            <div class="bento-card" data-spotlight>
+              <div>
+                <div class="bento-code">VISION 03</div>
+                <h3 class="bento-title">Personal Resonance &amp; Craft</h3>
+                <p class="bento-summary">
+                  Guided by birth timing and personal intention, YOUNOYA turns subtle numeric
+                  and symbolic insight into elevated design.
+                </p>
+              </div>
+              <div class="bento-tags">
+                <span class="bento-tag">Personal Meaning</span>
+                <span class="bento-tag">Modern Indian Aesthetic</span>
+                <span class="bento-tag">Enduring Keepsakes</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4-Step Living Process Timeline -->
+        <div class="process-wrap">
+          <div class="process-head" data-reveal>
+            <div>
+              <p class="eyebrow" style="margin-bottom:0.75rem;">Why YOUNOYA Exists</p>
+              <h3 class="process-title">Four principles that guide every gift</h3>
+            </div>
+            <span class="editorial-lead" style="font-size:0.9rem;max-width:34ch;">
+              Calm in form, rich in meaning, and free from noise.
+            </span>
+          </div>
+
+          <div class="process-timeline" id="processTimeline">
+            <div class="process-track-bg" aria-hidden="true"></div>
+            <div class="process-track-fill" aria-hidden="true"></div>
+
+            <div class="process-step" data-step-threshold="0.06">
+              <span class="process-node" aria-hidden="true"></span>
+              <span class="process-num">STEP 01</span>
+              <h4 class="process-step-title">Beyond Superstition</h4>
+              <p class="process-step-detail">
+                Astrology was never meant to create fear. YOUNOYA translates timeless symbolism
+                into quiet, reassuring gestures anyone can welcome home.
+              </p>
+            </div>
+
+            <div class="process-step" data-step-threshold="0.34">
+              <span class="process-node" aria-hidden="true"></span>
+              <span class="process-num">STEP 02</span>
+              <h4 class="process-step-title">Chosen With Intention</h4>
+              <p class="process-step-detail">
+                Each hamper and keepsake is paired around real life chapters — love, renewal,
+                confidence, peace, and prosperity — rather than generic gifting.
+              </p>
+            </div>
+
+            <div class="process-step" data-step-threshold="0.62">
+              <span class="process-node" aria-hidden="true"></span>
+              <span class="process-num">STEP 03</span>
+              <h4 class="process-step-title">Quiet Modern Craft</h4>
+              <p class="process-step-detail">
+                From tactile finishes to refined packaging, every piece is designed to sit effortlessly
+                beside contemporary Indian and global interiors.
+              </p>
+            </div>
+
+            <div class="process-step" data-step-threshold="0.88">
+              <span class="process-node" aria-hidden="true"></span>
+              <span class="process-num">STEP 04</span>
+              <h4 class="process-step-title">Made to Be Remembered</h4>
+              <p class="process-step-detail">
+                We build objects that stay beyond the occasion — carrying a thoughtful story
+                long after the ribbon is untied.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ACT IV — GLOBAL HONOURS (#EAE1D3 Champagne Linen pivot)
+         ================================================================= -->
+    <section class="act honours" id="act-4" data-tone="light" aria-label="Global Honours and Awards">
+      <div class="container">
+        <div class="honours-pivot-rule" aria-hidden="true"></div>
+
+        <div class="honours-head" data-reveal>
+          <p class="eyebrow">Act IV · Global Honours</p>
+          <h2 class="section-title">
+            Recognised from <em>New York</em> to the <em>House of Lords.</em>
+          </h2>
+          <p class="editorial-lead">
+            Eleven national and international honours across Parliament halls, global summits,
+            and diplomatic platforms from 2021 through 2025.
+          </p>
+        </div>
+
+        <!-- 3D Mouse-Tilting Floating Gallery Strip (4 Award Photographs) -->
+        <div class="award-gallery" id="awardGallery">
+          <div class="award-card-wrap" data-reveal>
+            <button
+              type="button"
+              class="award-card"
+              data-tilt
+              data-lightbox-index="0"
+              aria-label="Inspect photo: Innovative Youth Icon Award, Times Square, New York"
+            >
+              <div class="award-media">
+                <img
+                  src="/media/founder/award-times-square-1200.webp"
+                  srcset="/media/founder/award-times-square-600.webp 600w, /media/founder/award-times-square-1200.webp 1200w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1040px) 46vw, 24vw"
+                  width="960"
+                  height="1280"
+                  decoding="sync"
+                  alt="Savvy Singh receiving the Innovative Youth Icon Award medal at Times Square, New York"
+                />
+                <div class="award-glare" aria-hidden="true"></div>
+              </div>
+              <div class="award-info">
+                <div class="award-year">2023</div>
+                <div class="award-title">Innovative Youth Icon Award</div>
+                <div class="award-venue">Times Square, New York, USA</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="award-card-wrap" data-reveal data-reveal-delay="1">
+            <button
+              type="button"
+              class="award-card"
+              data-tilt
+              data-lightbox-index="1"
+              aria-label="Inspect photo: Bharat Gaurav Samman, House of Lords, London"
+            >
+              <div class="award-media">
+                <img
+                  src="/media/founder/award-house-of-lords-1200.webp"
+                  srcset="/media/founder/award-house-of-lords-600.webp 600w, /media/founder/award-house-of-lords-1200.webp 1200w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1040px) 46vw, 24vw"
+                  width="915"
+                  height="1093"
+                  decoding="sync"
+                  alt="Savvy Singh honoured with the Bharat Gaurav Samman alongside Lord Loomba CBE at the House of Lords, London"
+                />
+                <div class="award-glare" aria-hidden="true"></div>
+              </div>
+              <div class="award-info">
+                <div class="award-year">2022</div>
+                <div class="award-title">Bharat Gaurav Samman</div>
+                <div class="award-venue">House of Lords, UK Parliament, London</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="award-card-wrap" data-reveal data-reveal-delay="2">
+            <button
+              type="button"
+              class="award-card"
+              data-tilt
+              data-lightbox-index="2"
+              aria-label="Inspect photo: Consulate General of India Address, New York"
+            >
+              <div class="award-media">
+                <img
+                  src="/media/founder/award-consulate-ny-1200.webp"
+                  srcset="/media/founder/award-consulate-ny-600.webp 600w, /media/founder/award-consulate-ny-1200.webp 1200w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1040px) 46vw, 24vw"
+                  width="1028"
+                  height="1280"
+                  decoding="sync"
+                  alt="Savvy Singh addressing delegates at the Consulate General of India in New York"
+                />
+                <div class="award-glare" aria-hidden="true"></div>
+              </div>
+              <div class="award-info">
+                <div class="award-year">2023</div>
+                <div class="award-title">Consulate General of India Address</div>
+                <div class="award-venue">New York, United States</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="award-card-wrap" data-reveal data-reveal-delay="3">
+            <button
+              type="button"
+              class="award-card"
+              data-tilt
+              data-lightbox-index="3"
+              aria-label="Inspect photo: Social Awareness & Global Forum, Zürich, Switzerland"
+            >
+              <div class="award-media">
+                <img
+                  src="/media/founder/award-switzerland-1200.webp"
+                  srcset="/media/founder/award-switzerland-600.webp 600w, /media/founder/award-switzerland-1200.webp 1200w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1040px) 46vw, 24vw"
+                  width="827"
+                  height="1024"
+                  decoding="sync"
+                  alt="Savvy Singh felicitated on stage during international summit in Zürich, Switzerland"
+                />
+                <div class="award-glare" aria-hidden="true"></div>
+              </div>
+              <div class="award-info">
+                <div class="award-year">2021</div>
+                <div class="award-title">Social Awareness &amp; Global Forum</div>
+                <div class="award-venue">Zürich, Switzerland</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Year-Filtered Honours Ledger (All 11 Verified Awards) -->
+        <div class="ledger-section" data-reveal>
+          <div class="ledger-top">
+            <div>
+              <p class="eyebrow" style="margin-bottom:0.65rem;">Archive · 2021 – 2025</p>
+              <h3 class="ledger-heading">The Honours Ledger</h3>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter awards by year" id="awardFilterBar">
+              <div class="filter-slider" id="filterSlider" aria-hidden="true"></div>
+              <button type="button" role="tab" aria-selected="true" class="filter-btn" data-filter="all">All (11)</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="2025">2025</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="2024">2024</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="2023">2023</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="2022">2022</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="2021">2021</button>
+            </div>
+          </div>
+
+          <div class="ledger-list" id="honoursLedger" role="region" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Broadcast Spotlight (#F3ECE2 Morning Alabaster) -->
+    <section class="act broadcast" id="broadcast" data-tone="light" aria-label="Broadcast and Media Appearances">
+      <div class="container">
+        <div class="broadcast-header" data-reveal>
+          <div>
+            <p class="eyebrow">Broadcast Spotlight</p>
+            <h2 class="broadcast-show-title">“2024 की कुंडली”</h2>
+            <p class="broadcast-network-label">JKL 24×7 News &amp; Gulistan</p>
+          </div>
+          <div>
+            <p class="editorial-lead">
+              Before founding YOUNOYA, Savvy Singh’s grounded commentary and television series
+              “2024 की कुंडली” brought clarity and modern perspective to audiences across national networks.
+            </p>
+            <div class="channel-pills" aria-label="Broadcast networks">
+              <span class="channel-pill">Zee Media</span>
+              <span class="channel-pill">NDTV</span>
+              <span class="channel-pill">Sadhna TV</span>
+              <span class="channel-pill">Network 10</span>
+              <span class="channel-pill">JKL 24×7 News</span>
+              <span class="channel-pill">Gulistan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Media Portraits in Staggered Z/Y-Axis Parallax -->
+        <div class="media-triptych" id="mediaTriptych">
+          <button
+            type="button"
+            class="media-card media-card--left"
+            data-parallax-factor="-22"
+            data-lightbox-index="4"
+            aria-label="Inspect photo: Zee Media studio appearance"
+            data-reveal
+          >
+            <div class="media-frame">
+              <img
+                src="/media/founder/media-zee-news-1200.webp"
+                srcset="/media/founder/media-zee-news-600.webp 600w, /media/founder/media-zee-news-1200.webp 1200w"
+                sizes="(max-width: 780px) 92vw, 31vw"
+                width="1073"
+                height="1280"
+                decoding="sync"
+                alt="Savvy Singh at the Zee News broadcast studio"
+              />
+            </div>
+            <div class="media-caption">
+              <span class="media-net">Zee Media</span>
+              <span class="media-label">National Television Studio Appearance</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="media-card media-card--middle"
+            data-parallax-factor="26"
+            data-lightbox-index="5"
+            aria-label="Inspect photo: 2024 की कुंडली televised analysis"
+            data-reveal
+            data-reveal-delay="1"
+          >
+            <div class="media-frame">
+              <img
+                src="/media/founder/media-kundali-show-1200.webp"
+                srcset="/media/founder/media-kundali-show-600.webp 600w, /media/founder/media-kundali-show-1200.webp 1200w"
+                sizes="(max-width: 780px) 92vw, 31vw"
+                width="960"
+                height="1280"
+                decoding="sync"
+                alt="Savvy Singh presenting insights from the television podium"
+              />
+            </div>
+            <div class="media-caption">
+              <span class="media-net">2024 की कुंडली</span>
+              <span class="media-label">Televised Astrology Analysis</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="media-card media-card--right"
+            data-parallax-factor="-14"
+            data-lightbox-index="6"
+            aria-label="Inspect photo: Broadcast Desk celestial commentary"
+            data-reveal
+            data-reveal-delay="2"
+          >
+            <div class="media-frame">
+              <img
+                src="/media/founder/media-vedic-studio-1200.webp"
+                srcset="/media/founder/media-vedic-studio-600.webp 600w, /media/founder/media-vedic-studio-1200.webp 1200w"
+                sizes="(max-width: 780px) 92vw, 31vw"
+                width="960"
+                height="1280"
+                decoding="sync"
+                alt="Savvy Singh in television studio beside illuminated zodiac chart display"
+              />
+            </div>
+            <div class="media-caption">
+              <span class="media-net">Broadcast Desk</span>
+              <span class="media-label">Transit &amp; Symbolism Commentary</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         ACT V — YOUNOYA COLLECTION FINALE (#FAF6EE Warm Ivory Sanctuary)
+         ================================================================= -->
+    <section class="act finale" id="act-5" data-tone="light" aria-label="Explore YOUNOYA and Connect">
+      <div class="container">
+        <div class="sanctuary-bezel" data-reveal>
+          <div class="sanctuary-card">
+            <svg class="sanctuary-seal" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+              <circle cx="200" cy="200" r="184" stroke="currentColor" stroke-width="0.9" stroke-dasharray="3 9" />
+              <circle cx="200" cy="200" r="142" stroke="currentColor" stroke-width="0.9" />
+              <circle cx="200" cy="200" r="96" stroke="currentColor" stroke-width="0.8" />
+              <line x1="200" y1="8" x2="200" y2="392" stroke="currentColor" stroke-width="0.7" />
+              <line x1="8" y1="200" x2="392" y2="200" stroke="currentColor" stroke-width="0.7" />
+            </svg>
+
+            <p class="eyebrow eyebrow--center">Act V · YOUNOYA Atelier</p>
+
+            <blockquote class="sanctuary-quote">
+              “Every chapter deserves an object chosen with care — calm in form, rich in meaning, and free from noise.”
+            </blockquote>
+
+            <div class="sanctuary-attr">— Savvy Singh · Founder, YOUNOYA</div>
+
+            <div class="sanctuary-ctas">
+              <a href="/shop" class="btn-magnetic btn-magnetic--primary" data-magnetic>
+                <span>Explore The Collection</span>
+                <span class="btn-disk" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </a>
+
+              <a href="/find-a-gift" class="btn-magnetic btn-magnetic--ghost" data-magnetic>
+                <span>Find a Gift</span>
+                <span class="btn-disk" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+
+            <div class="sanctuary-channels">
+              <a
+                href="https://www.instagram.com/astrovaastusavvy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-link"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+                </svg>
+                <span>@astrovaastusavvy</span>
+              </a>
+
+              <a
+                href="https://www.youtube.com/@AstroVaastuSavvy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-link"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2.5" y="5.5" width="19" height="13" rx="4" />
+                  <polygon points="10,9 15.5,12 10,15" fill="currentColor" stroke="none" />
+                </svg>
+                <span>@AstroVaastuSavvy</span>
+              </a>
+
+              <a href="mailto:support@younoya.com" class="channel-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                  <path d="M3.5 7l8.5 6 8.5-6" />
+                </svg>
+                <span>support@younoya.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-brand">YOUNOYA · For every chapter.</div>
+          <div class="footer-meta">
+            <span>Mon – Sun · 11 AM – 7 PM</span>
+            <a href="mailto:support@younoya.com">support@younoya.com</a>
+            <a href="/">Home</a>
+            <a href="/shop">Shop</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Gallery preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <line x1="6" y1="6" x2="18" y2="18" />
+        <line x1="18" y1="6" x2="6" y2="18" />
+      </svg>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightboxPrev" aria-label="Previous photograph">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 6l-6 6 6 6" />
+      </svg>
+    </button>
+    <div class="lightbox-panel">
+      <img class="lightbox-img" id="lightboxImg" alt="" decoding="sync" />
+      <div class="lightbox-meta">
+        <div class="lightbox-eyebrow" id="lightboxEyebrow"></div>
+        <div class="lightbox-title" id="lightboxTitle"></div>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-nav--next" id="lightboxNext" aria-label="Next photograph">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 6l6 6-6 6" />
+      </svg>
+    </button>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const root = document.documentElement;
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+      /* ---------------- Verified Founder Awards (all 11) ---------------- */
+      const AWARDS = [
+        { year: "2025", title: "Jyotish Gaurav Samman", venue: "Uttarakhand, India" },
+        { year: "2024", title: "Yuva Yodha Award", venue: "National Akali Dal, India" },
+        { year: "2023", title: "Innovative Youth Icon Award", venue: "House of Lords, London, UK" },
+        { year: "2023", title: "Bharat Gaurav Samman", venue: "Times Square, New York, USA" },
+        { year: "2023", title: "Jyotish Ratna Award", venue: "India" },
+        { year: "2022", title: "Bharat Gaurav Samman", venue: "House of Lords, London, UK" },
+        { year: "2022", title: "Special Guest Felicitation", venue: "ERAS Festival, Oslo, Norway" },
+        { year: "2022", title: "Voice of Nation Award", venue: "National Akali Dal, India" },
+        { year: "2022", title: "Achievers Award", venue: "India" },
+        { year: "2021", title: "Social Awareness Influencer Honour", venue: "Zürich, Switzerland" },
+        { year: "2021", title: "Bharat Vikas Ratan", venue: "All India Business Development Association" },
+      ];
+
+      /* ---------------- Verified Gallery Photos for Lightbox ---------------- */
+      const GALLERY = [
+        {
+          src: "/media/founder/award-times-square-1200.webp",
+          eyebrow: "2023 · Times Square, New York, USA",
+          title: "Innovative Youth Icon Award",
+          alt: "Savvy Singh receiving the Innovative Youth Icon Award medal at Times Square, New York",
+        },
+        {
+          src: "/media/founder/award-house-of-lords-1200.webp",
+          eyebrow: "2022 · House of Lords, UK Parliament, London",
+          title: "Bharat Gaurav Samman",
+          alt: "Savvy Singh honoured with the Bharat Gaurav Samman alongside Lord Loomba CBE at the House of Lords, London",
+        },
+        {
+          src: "/media/founder/award-consulate-ny-1200.webp",
+          eyebrow: "2023 · New York, United States",
+          title: "Consulate General of India Address",
+          alt: "Savvy Singh addressing delegates at the Consulate General of India in New York",
+        },
+        {
+          src: "/media/founder/award-switzerland-1200.webp",
+          eyebrow: "2021 · Zürich, Switzerland",
+          title: "Social Awareness & Global Forum",
+          alt: "Savvy Singh felicitated on stage during international summit in Zürich, Switzerland",
+        },
+        {
+          src: "/media/founder/media-zee-news-1200.webp",
+          eyebrow: "Broadcast · Zee Media",
+          title: "National Television Studio Appearance",
+          alt: "Savvy Singh at the Zee News broadcast studio",
+        },
+        {
+          src: "/media/founder/media-kundali-show-1200.webp",
+          eyebrow: "Broadcast · 2024 की कुंडली",
+          title: "Televised Astrology Analysis",
+          alt: "Savvy Singh presenting insights from the television podium",
+        },
+        {
+          src: "/media/founder/media-vedic-studio-1200.webp",
+          eyebrow: "Broadcast · Studio Desk",
+          title: "Transit & Symbolism Commentary",
+          alt: "Savvy Singh in television studio beside illuminated zodiac chart display",
+        },
+      ];
+
+      /* ---------------- Continuous DARK → LIGHT Color Interpolation ---------------- */
+      const lerp = (a, b, t) => a + (b - a) * t;
+      const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+      const smoothstep = (t) => t * t * (3 - 2 * t);
+      const rgbStr = (r, g, b) => `rgb(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)})`;
+      const rgbaStr = (r, g, b, a) => `rgba(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)}, ${a.toFixed(3)})`;
+
+      // Shared YOUNOYA Ombré Stops: Obsidian -> Plum -> Bronze Umber -> Soft Burnished Taupe -> Champagne Linen -> Morning Alabaster -> Warm Ivory
+      const PALETTE = {
+        act1:  { bg: [8, 6, 10],      light: 0 },      // #08060A Velvet Obsidian
+        act2:  { bg: [24, 17, 27],    light: 0 },      // #18111B Midnight Plum
+        act3:  { bg: [47, 35, 27],    light: 0 },      // #2F231B Warm Bronze Umber
+        taupe: { bg: [142, 115, 84],  light: 0.45 },   // #8E7354 Soft Burnished Taupe mid-veil
+        act4:  { bg: [234, 225, 211], light: 1 },      // #EAE1D3 Champagne Linen
+        bc:    { bg: [243, 236, 226], light: 1 },      // #F3ECE2 Morning Alabaster
+        act5:  { bg: [250, 246, 238], light: 1 },      // #FAF6EE Radiant Warm Ivory
+      };
+
+      let stops = [];
+      const sections = {
+        act1: document.getElementById("act-1"),
+        act2: document.getElementById("act-2"),
+        act3: document.getElementById("act-3"),
+        act4: document.getElementById("act-4"),
+        bc:   document.getElementById("broadcast"),
+        act5: document.getElementById("act-5"),
+      };
+
+      const heroPortal = document.querySelector(".portal-frame");
+      const poiseFrame = document.querySelector(".poise-frame");
+      const processTimeline = document.getElementById("processTimeline");
+      const processSteps = Array.from(document.querySelectorAll(".process-step"));
+      const mediaCards = Array.from(document.querySelectorAll(".media-card[data-parallax-factor]"));
+      const chapterLinks = Array.from(document.querySelectorAll("[data-chapter-link]"));
+      const navLinks = Array.from(document.querySelectorAll("[data-nav-section]"));
+
+      let maxScroll = 1;
+
+      function measureStops() {
+        const vh = window.innerHeight || 900;
+        const docH = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight, vh);
+        maxScroll = Math.max(1, docH - vh);
+
+        const topOf = (el) => el.getBoundingClientRect().top + window.scrollY;
+        const pct = (px) => `${(clamp01(px / docH) * 100).toFixed(2)}%`;
+
+        const act2Y = topOf(sections.act2);
+        const act3Y = topOf(sections.act3);
+        const act4Y = topOf(sections.act4);
+        const bcY = topOf(sections.bc);
+        const act5Y = topOf(sections.act5);
+
+        // Place the Soft Burnished Taupe veil cleanly inside the generous dawn corridor between Act III and Act IV
+        const taupeY = act4Y + Math.min(92, vh * 0.08);
+        const honoursHeadY = act4Y + Math.max(190, vh * 0.24);
+
+        // Bind continuous vertical ombré stops directly to live section positions
+        root.style.setProperty("--stop-mid1", pct(act2Y * 0.55));
+        root.style.setProperty("--stop-act2", pct(act2Y + vh * 0.18));
+        root.style.setProperty("--stop-mid2", pct(lerp(act2Y, act3Y, 0.65)));
+        root.style.setProperty("--stop-act3", pct(act3Y + vh * 0.12));
+        root.style.setProperty("--stop-mid3", pct(lerp(act3Y + sections.act3.offsetHeight * 0.78, taupeY, 0.55)));
+        root.style.setProperty("--stop-taupe", pct(taupeY));
+        root.style.setProperty("--stop-mid4", pct(lerp(taupeY, honoursHeadY, 0.52)));
+        root.style.setProperty("--stop-act4", pct(honoursHeadY + vh * 0.08));
+        root.style.setProperty("--stop-bc", pct(bcY + vh * 0.15));
+
+        stops = [
+          { y: 0, ...PALETTE.act1 },
+          { y: Math.max(80, act2Y - vh * 0.35), ...PALETTE.act2 },
+          { y: act3Y - vh * 0.32, ...PALETTE.act3 },
+          { y: taupeY - vh * 0.45, ...PALETTE.taupe },
+          { y: honoursHeadY - vh * 0.38, ...PALETTE.act4 },
+          { y: bcY - vh * 0.42, ...PALETTE.bc },
+          { y: Math.min(maxScroll, act5Y - vh * 0.48), ...PALETTE.act5 },
+        ];
+      }
+
+      function applyAtmosphere(scrollY) {
+        const progress = clamp01(scrollY / maxScroll);
+        root.style.setProperty("--scroll-p", progress.toFixed(4));
+
+        // Interpolate chrome/nav/theme-color along the same shared ombré stops
+        let s0 = stops[0];
+        let s1 = stops[stops.length - 1];
+        for (let i = 0; i < stops.length - 1; i++) {
+          if (scrollY >= stops[i].y && scrollY <= stops[i + 1].y) {
+            s0 = stops[i];
+            s1 = stops[i + 1];
+            break;
+          }
+        }
+        if (scrollY < stops[0].y) { s0 = stops[0]; s1 = stops[0]; }
+        if (scrollY > stops[stops.length - 1].y) { s0 = stops[stops.length - 1]; s1 = stops[stops.length - 1]; }
+
+        const span = Math.max(1, s1.y - s0.y);
+        const rawT = s0 === s1 ? 0 : clamp01((scrollY - s0.y) / span);
+        const t = smoothstep(rawT);
+
+        const bgR = lerp(s0.bg[0], s1.bg[0], t);
+        const bgG = lerp(s0.bg[1], s1.bg[1], t);
+        const bgB = lerp(s0.bg[2], s1.bg[2], t);
+        const lm = lerp(s0.light, s1.light, t);
+
+        const bgHex = rgbStr(bgR, bgG, bgB);
+        root.style.setProperty("--bg", bgHex);
+        // Subtle ambient radial bloom shift from dusk plum/amber to sunlit champagne
+        root.style.setProperty("--bloom-a", `${Math.round(lerp(138, 228, lm))}, ${Math.round(lerp(86, 206, lm))}, ${Math.round(lerp(128, 168, lm))}`);
+        root.style.setProperty("--bloom-a-op", lerp(0.14, 0.22, lm).toFixed(3));
+        root.style.setProperty("--bloom-b", `${Math.round(lerp(201, 214, lm))}, ${Math.round(lerp(162, 184, lm))}, ${Math.round(lerp(91, 134, lm))}`);
+        root.style.setProperty("--bloom-b-op", lerp(0.12, 0.16, lm).toFixed(3));
+
+        // Floating glass nav pill & chapter rail track the live ombré tone
+        const navLight = smoothstep(clamp01((lm - 0.35) / 0.45));
+        const chromeInkR = lerp(245, 28, navLight);
+        const chromeInkG = lerp(239, 22, navLight);
+        const chromeInkB = lerp(228, 17, navLight);
+
+        root.style.setProperty("--ink", rgbStr(chromeInkR, chromeInkG, chromeInkB));
+        root.style.setProperty("--ink-soft", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.76, 0.78, navLight)));
+        root.style.setProperty("--ink-muted", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.50, 0.56, navLight)));
+        root.style.setProperty("--line", rgbaStr(lerp(212, 140, navLight), lerp(175, 104, navLight), lerp(106, 48, navLight), lerp(0.24, 0.28, navLight)));
+        root.style.setProperty("--line-subtle", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.11, 0.13, navLight)));
+        root.style.setProperty("--gold", rgbStr(lerp(214, 140, navLight), lerp(176, 104, navLight), lerp(104, 48, navLight)));
+        root.style.setProperty("--gold-bright", rgbStr(lerp(228, 154, navLight), lerp(200, 118, navLight), lerp(137, 56, navLight)));
+
+        root.style.setProperty("--nav-bg", rgbaStr(lerp(16, 250, navLight), lerp(12, 246, navLight), lerp(18, 238, navLight), lerp(0.56, 0.78, navLight)));
+        root.style.setProperty("--nav-border", rgbaStr(lerp(228, 28, navLight), lerp(200, 22, navLight), lerp(137, 17, navLight), lerp(0.18, 0.12, navLight)));
+        root.style.setProperty("--nav-shadow", navLight > 0.5 ? "0 14px 36px rgba(28, 22, 17, 0.09)" : "0 18px 48px rgba(0, 0, 0, 0.42)");
+
+        root.style.setProperty("--btn-bg", rgbStr(lerp(245, 28, navLight), lerp(239, 22, navLight), lerp(228, 17, navLight)));
+        root.style.setProperty("--btn-ink", rgbStr(lerp(18, 250, navLight), lerp(14, 246, navLight), lerp(11, 238, navLight)));
+        root.style.setProperty("--btn-disk", rgbStr(201, 162, 91));
+        root.style.setProperty("--btn-disk-ink", "#14100C");
+
+        if (themeMeta) {
+          themeMeta.setAttribute("content", bgHex);
+        }
+
+        const vh = window.innerHeight || 900;
+
+        // Scroll-driven Act III process timeline hairline fill
+        if (processTimeline) {
+          const rect = processTimeline.getBoundingClientRect();
+          const start = vh * 0.85;
+          const end = vh * 0.30;
+          const p = clamp01((start - rect.top) / Math.max(120, rect.height + (start - end) * 0.5));
+          root.style.setProperty("--act3-p", p.toFixed(4));
+          for (const step of processSteps) {
+            const thresh = parseFloat(step.dataset.stepThreshold || "0");
+            step.classList.toggle("is-lit", p >= thresh);
+          }
+        }
+
+        // Scroll-driven portrait & media triptych parallax (GPU translate3d)
+        if (!prefersReduced) {
+          if (heroPortal) {
+            const hp = clamp01(scrollY / Math.max(1, vh));
+            heroPortal.style.setProperty("--hero-parallax", `${(hp * -34).toFixed(1)}px`);
+          }
+          if (poiseFrame) {
+            const r = poiseFrame.getBoundingClientRect();
+            const centerDelta = (r.top + r.height * 0.5 - vh * 0.5) / vh;
+            poiseFrame.style.setProperty("--poise-parallax", `${(centerDelta * -46).toFixed(1)}px`);
+          }
+          for (const card of mediaCards) {
+            const factor = parseFloat(card.dataset.parallaxFactor || "0");
+            const r = card.getBoundingClientRect();
+            const delta = (r.top + r.height * 0.5 - vh * 0.5) / vh;
+            card.style.setProperty("--mp", `${(delta * factor).toFixed(1)}px`);
+          }
+        }
+      }
+
+      let ticking = false;
+      function onScroll() {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(() => {
+            applyAtmosphere(window.scrollY || window.pageYOffset || 0);
+            ticking = false;
+          });
+        }
+      }
+
+      measureStops();
+      applyAtmosphere(window.scrollY || 0);
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", () => {
+        measureStops();
+        applyAtmosphere(window.scrollY || 0);
+        positionFilterSlider(false);
+      }, { passive: true });
+      window.addEventListener("load", () => {
+        measureStops();
+        applyAtmosphere(window.scrollY || 0);
+        positionFilterSlider(false);
+      });
+
+      /* ---------------- Active Chapter & Nav Observer ---------------- */
+      const sectionOrder = ["act-1", "act-2", "act-3", "act-4", "broadcast", "act-5"];
+      const activeObserver = new IntersectionObserver(
+        (entries) => {
+          let best = null;
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              if (!best || entry.intersectionRatio > best.intersectionRatio) best = entry;
+            }
+          }
+          if (!best) return;
+          const id = best.target.id;
+          const railId = id === "broadcast" ? "act-4" : id;
+          for (const a of chapterLinks) {
+            a.classList.toggle("is-active", a.dataset.chapterLink === railId);
+          }
+          for (const a of navLinks) {
+            a.classList.toggle("is-active", a.dataset.navSection === id);
+          }
+        },
+        { rootMargin: "-32% 0px -45% 0px", threshold: [0.01, 0.2, 0.45] }
+      );
+      for (const id of sectionOrder) {
+        const el = document.getElementById(id);
+        if (el) activeObserver.observe(el);
+      }
+
+      /* ---------------- Scroll Reveal Observer ---------------- */
+      const revealEls = Array.from(document.querySelectorAll("[data-reveal]"));
+      if (prefersReduced) {
+        for (const el of revealEls) el.classList.add("is-visible");
+      } else {
+        const revealObserver = new IntersectionObserver(
+          (entries, obs) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                obs.unobserve(entry.target);
+              }
+            }
+          },
+          { rootMargin: "0px 0px -10% 0px", threshold: 0.08 }
+        );
+        for (const el of revealEls) revealObserver.observe(el);
+      }
+
+      /* ---------------- Count-Up Tabular Stat Counters ---------------- */
+      const counters = Array.from(document.querySelectorAll("[data-count-to]"));
+      const countObserver = new IntersectionObserver(
+        (entries, obs) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            const el = entry.target;
+            obs.unobserve(el);
+            const target = parseInt(el.dataset.countTo || "0", 10);
+            const suffix = el.dataset.countSuffix || "";
+            if (prefersReduced || !target) {
+              el.textContent = `${target}${suffix}`;
+              continue;
+            }
+            const duration = 1350;
+            const t0 = performance.now();
+            const step = (now) => {
+              const p = clamp01((now - t0) / duration);
+              const eased = 1 - Math.pow(1 - p, 3);
+              el.textContent = `${Math.round(eased * target)}${suffix}`;
+              if (p < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+          }
+        },
+        { threshold: 0.35 }
+      );
+      for (const el of counters) countObserver.observe(el);
+
+      /* ---------------- Hero Cursor-Reactive Aurora Glow ---------------- */
+      const heroEl = document.getElementById("act-1");
+      if (heroEl && !prefersReduced && window.matchMedia("(pointer: fine)").matches) {
+        heroEl.addEventListener(
+          "pointermove",
+          (e) => {
+            const rect = heroEl.getBoundingClientRect();
+            const nx = (e.clientX - rect.left) / rect.width - 0.5;
+            const ny = (e.clientY - rect.top) / rect.height - 0.5;
+            heroEl.style.setProperty("--ax", `${(nx * 110).toFixed(1)}px`);
+            heroEl.style.setProperty("--ay", `${(ny * 80).toFixed(1)}px`);
+          },
+          { passive: true }
+        );
+      }
+
+      /* ---------------- Magnetic Button-in-Button CTAs ---------------- */
+      if (!prefersReduced && window.matchMedia("(pointer: fine)").matches) {
+        for (const btn of document.querySelectorAll("[data-magnetic]")) {
+          btn.addEventListener("pointermove", (e) => {
+            const r = btn.getBoundingClientRect();
+            const dx = (e.clientX - (r.left + r.width * 0.5)) * 0.22;
+            const dy = (e.clientY - (r.top + r.height * 0.5)) * 0.28;
+            btn.style.setProperty("--tx", `${dx.toFixed(1)}px`);
+            btn.style.setProperty("--ty", `${dy.toFixed(1)}px`);
+          });
+          btn.addEventListener("pointerleave", () => {
+            btn.style.setProperty("--tx", "0px");
+            btn.style.setProperty("--ty", "0px");
+          });
+        }
+      }
+
+      /* ---------------- Bento Spotlight Cards (--mx / --my) ---------------- */
+      if (window.matchMedia("(pointer: fine)").matches) {
+        for (const card of document.querySelectorAll("[data-spotlight]")) {
+          card.addEventListener("pointermove", (e) => {
+            const r = card.getBoundingClientRect();
+            card.style.setProperty("--mx", `${(e.clientX - r.left).toFixed(0)}px`);
+            card.style.setProperty("--my", `${(e.clientY - r.top).toFixed(0)}px`);
+          });
+        }
+      }
+
+      /* ---------------- 3D Mouse-Tilting Award Gallery Cards ---------------- */
+      if (!prefersReduced && window.matchMedia("(pointer: fine)").matches) {
+        for (const card of document.querySelectorAll("[data-tilt]")) {
+          card.addEventListener("pointermove", (e) => {
+            const r = card.getBoundingClientRect();
+            const px = (e.clientX - r.left) / r.width;
+            const py = (e.clientY - r.top) / r.height;
+            const ry = (px - 0.5) * 11;
+            const rx = (0.5 - py) * 10;
+            card.style.setProperty("--rx", `${rx.toFixed(2)}deg`);
+            card.style.setProperty("--ry", `${ry.toFixed(2)}deg`);
+            card.style.setProperty("--gx", `${(px * 100).toFixed(1)}%`);
+            card.style.setProperty("--gy", `${(py * 100).toFixed(1)}%`);
+          });
+          card.addEventListener("pointerleave", () => {
+            card.style.setProperty("--rx", "0deg");
+            card.style.setProperty("--ry", "0deg");
+          });
+        }
+      }
+
+      /* ---------------- Interactive Year-Filtered Honours Ledger ---------------- */
+      const ledgerEl = document.getElementById("honoursLedger");
+      const filterBar = document.getElementById("awardFilterBar");
+      const filterSlider = document.getElementById("filterSlider");
+      const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
+
+      function renderAwards(year) {
+        const list = year === "all" ? AWARDS : AWARDS.filter((a) => a.year === year);
+        ledgerEl.innerHTML = list
+          .map(
+            (award, idx) => `
+              <div class="ledger-row" style="animation-delay:${(idx * 35)}ms">
+                <span class="ledger-year">${award.year}</span>
+                <span class="ledger-title">${award.title}</span>
+                <span class="ledger-venue">${award.venue}</span>
+              </div>
+            `
+          )
+          .join("");
+        // Re-measure document stops after ledger height changes
+        requestAnimationFrame(() => {
+          measureStops();
+          applyAtmosphere(window.scrollY || 0);
+        });
+      }
+
+      function positionFilterSlider(animate = true) {
+        const active = filterBar.querySelector('[aria-selected="true"]');
+        if (!active || !filterSlider) return;
+        if (!animate) filterSlider.style.transition = "none";
+        const x = active.offsetLeft;
+        const w = active.offsetWidth;
+        filterSlider.style.transform = `translate3d(${x}px, 0, 0)`;
+        filterSlider.style.width = `${w}px`;
+        if (!animate) {
+          requestAnimationFrame(() => {
+            filterSlider.style.transition = "";
+          });
+        }
+      }
+
+      for (const btn of filterBtns) {
+        btn.addEventListener("click", () => {
+          for (const b of filterBtns) b.setAttribute("aria-selected", String(b === btn));
+          positionFilterSlider(true);
+          renderAwards(btn.dataset.filter || "all");
+        });
+      }
+
+      renderAwards("all");
+      requestAnimationFrame(() => positionFilterSlider(false));
+
+      /* ---------------- Mobile Drawer ---------------- */
+      const menuOpenBtn = document.getElementById("menuOpenBtn");
+      const menuCloseBtn = document.getElementById("menuCloseBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+
+      function setDrawer(open) {
+        mobileDrawer.classList.toggle("is-open", open);
+        mobileDrawer.setAttribute("aria-hidden", String(!open));
+        menuOpenBtn.setAttribute("aria-expanded", String(open));
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+
+      menuOpenBtn.addEventListener("click", () => setDrawer(true));
+      menuCloseBtn.addEventListener("click", () => setDrawer(false));
+      for (const link of mobileDrawer.querySelectorAll("[data-drawer-link]")) {
+        link.addEventListener("click", () => setDrawer(false));
+      }
+
+      /* ---------------- Gallery Lightbox ---------------- */
+      const lightbox = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lightboxImg");
+      const lbEye = document.getElementById("lightboxEyebrow");
+      const lbTitle = document.getElementById("lightboxTitle");
+      const lbClose = document.getElementById("lightboxClose");
+      const lbPrev = document.getElementById("lightboxPrev");
+      const lbNext = document.getElementById("lightboxNext");
+      let lbIndex = 0;
+      let lbTrigger = null;
+
+      function showLightboxItem(index) {
+        lbIndex = (index + GALLERY.length) % GALLERY.length;
+        const item = GALLERY[lbIndex];
+        lbImg.src = item.src;
+        lbImg.alt = item.alt;
+        lbEye.textContent = item.eyebrow;
+        lbTitle.textContent = item.title;
+      }
+
+      function openLightbox(index, trigger) {
+        lbTrigger = trigger || null;
+        showLightboxItem(index);
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        lbClose.focus();
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (lbTrigger && typeof lbTrigger.focus === "function") {
+          lbTrigger.focus();
+        }
+      }
+
+      for (const btn of document.querySelectorAll("[data-lightbox-index]")) {
+        btn.addEventListener("click", () => {
+          openLightbox(parseInt(btn.dataset.lightboxIndex || "0", 10), btn);
+        });
+      }
+
+      lbClose.addEventListener("click", closeLightbox);
+      lbPrev.addEventListener("click", () => showLightboxItem(lbIndex - 1));
+      lbNext.addEventListener("click", () => showLightboxItem(lbIndex + 1));
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          if (lightbox.classList.contains("is-open")) closeLightbox();
+          if (mobileDrawer.classList.contains("is-open")) setDrawer(false);
+        } else if (lightbox.classList.contains("is-open")) {
+          if (e.key === "ArrowLeft") showLightboxItem(lbIndex - 1);
+          if (e.key === "ArrowRight") showLightboxItem(lbIndex + 1);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

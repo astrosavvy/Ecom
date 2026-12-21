@@ -24,7 +24,7 @@ test('public pages index; home, Q&A and private routes stay excluded', () => {
   assert.equal(founderSeo.path, '/founder')
   assert.equal(founderSeo.schema[0]['@type'], 'AboutPage')
   assert.equal(founderSeo.schema[1]['@type'], 'Person')
-  assert.equal(founderSeo.schema[1].name, 'Dr. Savvy Singh')
+  assert.equal(founderSeo.schema[1].name, 'Savvy Singh')
 })
 
 test('an admin-published slug receives article metadata without a hard-coded allowlist', () => {

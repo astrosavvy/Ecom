@@ -5,8 +5,8 @@ export const FOUNDER_PHOTOS = {
     src1200: '/media/founder/hero-portrait-1200.webp',
     width: 960,
     height: 1280,
-    alt: 'Dr. Savvy Singh — Astro Vaastu Savvy, Founder of Younoya',
-    caption: 'Dr. Savvy Singh · Astro Vaastu Savvy',
+    alt: 'Savvy Singh — Founder, YOUNOYA',
+    caption: 'Savvy Singh · Founder, YOUNOYA',
   },
   atelierPoise: {
     src: '/media/founder/atelier-poise-1200.webp',
@@ -14,8 +14,8 @@ export const FOUNDER_PHOTOS = {
     src1200: '/media/founder/atelier-poise-1200.webp',
     width: 1028,
     height: 1280,
-    alt: 'Dr. Savvy Singh in handloom silk saree portrait',
-    caption: 'Scientific Vaastu & Intentional Design',
+    alt: 'Savvy Singh in handloom silk saree portrait',
+    caption: 'Intentional Gifting & Modern Craft',
   },
   awardHighlights: [
     {
@@ -28,7 +28,7 @@ export const FOUNDER_PHOTOS = {
       year: '2023',
       title: 'Innovative Youth Icon Award',
       venue: 'Times Square, New York, USA',
-      alt: 'Dr. Savvy Singh receiving the Innovative Youth Icon Award medal at Times Square, New York',
+      alt: 'Savvy Singh receiving the Innovative Youth Icon Award medal at Times Square, New York',
     },
     {
       id: 'house-of-lords-2022',
@@ -40,7 +40,7 @@ export const FOUNDER_PHOTOS = {
       year: '2022',
       title: 'Bharat Gaurav Samman',
       venue: 'House of Lords, UK Parliament, London',
-      alt: 'Dr. Savvy Singh honoured with the Bharat Gaurav Samman alongside Lord Loomba CBE at the House of Lords, London',
+      alt: 'Savvy Singh honoured with the Bharat Gaurav Samman alongside Lord Loomba CBE at the House of Lords, London',
     },
     {
       id: 'consulate-ny',
@@ -52,7 +52,7 @@ export const FOUNDER_PHOTOS = {
       year: '2023',
       title: 'Consulate General of India Address',
       venue: 'New York, United States',
-      alt: 'Dr. Savvy Singh addressing delegates at the Consulate General of India in New York',
+      alt: 'Savvy Singh addressing delegates at the Consulate General of India in New York',
     },
     {
       id: 'zurich-switzerland',
@@ -64,7 +64,7 @@ export const FOUNDER_PHOTOS = {
       year: '2021',
       title: 'Social Awareness & Global Forum',
       venue: 'Zürich, Switzerland',
-      alt: 'Dr. Savvy Singh felicitated on stage during international summit in Zürich, Switzerland',
+      alt: 'Savvy Singh felicitated on stage during international summit in Zürich, Switzerland',
     },
   ],
   broadcastGallery: [
@@ -77,7 +77,7 @@ export const FOUNDER_PHOTOS = {
       height: 1280,
       network: 'Zee Media',
       label: 'National Television Studio Appearance',
-      alt: 'Dr. Savvy Singh at the Zee News broadcast studio',
+      alt: 'Savvy Singh at the Zee News broadcast studio',
     },
     {
       id: 'kundali-show',
@@ -87,8 +87,8 @@ export const FOUNDER_PHOTOS = {
       width: 960,
       height: 1280,
       network: '2024 की कुंडली',
-      label: 'Televised Political Astrology Analysis',
-      alt: 'Dr. Savvy Singh presenting political chart predictions from the television podium',
+      label: 'Televised Astrology Analysis',
+      alt: 'Savvy Singh presenting insights from the television podium',
     },
     {
       id: 'vedic-studio',
@@ -98,88 +98,88 @@ export const FOUNDER_PHOTOS = {
       width: 960,
       height: 1280,
       network: 'Broadcast Desk',
-      label: 'Celestial Transit & Zodiac Commentary',
-      alt: 'Dr. Savvy Singh in television studio beside illuminated Vedic zodiac chart display',
+      label: 'Transit & Symbolism Commentary',
+      alt: 'Savvy Singh in television studio beside illuminated zodiac chart display',
     },
   ],
 }
 
 export const FOUNDER_PROFILE = {
-  eyebrow: 'FOUNDER · ASTRO VAASTU SAVVY',
-  name: 'Dr. Savvy Singh',
-  moniker: 'Astro Vaastu Savvy',
-  roleTitle: 'Celebrity Astrologer, Medal-Winning Scientific Vaastu Expert & Space Strategist',
-  headlineLead: 'Redesign your life.',
-  headlineAccent: 'Redefine its path.',
+  eyebrow: 'FOUNDER, YOUNOYA',
+  name: 'Savvy Singh',
+  moniker: 'Founder, YOUNOYA',
+  roleTitle: 'Astrologer & Vastu expert Savvy Singh',
+  headlineLead: 'Gifting shaped by intention.',
+  headlineAccent: 'Crafted for every chapter.',
   summary:
-    'Qualified from an esteemed institution and celebrated globally under Astro Vaastu Savvy, Dr. Savvy Singh unites scientific Vaastu, Vedic astrology, numerology, and business acumen into spaces and keepsakes anchored in intention.',
+    'YOUNOYA was founded with a quiet belief: a meaningful gift should carry more than aesthetics — it should honour the moment someone is living through. Guided by astrology, Vastu harmony, and modern Indian craft, each keepsake and hamper is chosen to feel personal, calm, and timeless.',
   experienceLead:
-    'Across six years of dedicated practice spanning India and six international hubs, she has guided homes, leadership workspaces, and high-visibility public dialogues through grounded celestial strategy.',
+    'After years of studying Vedic astrology, Vastu, and numerology across India and international communities, Savvy Singh created YOUNOYA to take traditional symbolism out of cluttered superstition and place it into objects people genuinely love to gift, display, and keep.',
   motiveQuote:
-    'Together, we will transform your space — bringing harmony, prosperity, and positive energy into your life.',
+    'Every chapter deserves an object chosen with care — calm in form, rich in meaning, and free from noise.',
   regions: ['India', 'Dubai', 'United States', 'United Kingdom', 'Finland', 'Estonia', 'Canada'],
 }
 
 export const FOUNDER_STATS = [
-  { value: '6+', label: 'Years of Practice', detail: 'Qualified scientific Vaastu & Vedic scholar' },
-  { value: '7', label: 'Nations Served', detail: 'India, Dubai, USA, UK, Finland, Estonia & Canada' },
-  { value: '11+', label: 'National & Global Honours', detail: 'UK Parliament, Times Square NY, Zürich & India' },
-  { value: '4+', label: 'Major Networks', detail: 'Zee Media, NDTV, Sadhna TV, Network 10 & JKL 24×7' },
+  { value: '6+', label: 'Years of Study', detail: 'Vedic astrology, Vastu & numerology' },
+  { value: '7', label: 'Countries Reached', detail: 'India, Dubai, USA, UK, Finland, Estonia & Canada' },
+  { value: '11+', label: 'Recognitions', detail: 'London, New York, Oslo, Zürich & India' },
+  { value: '4+', label: 'Broadcast Networks', detail: 'Zee Media, NDTV, Sadhna TV & Network 10' },
 ]
 
 export const FOUNDER_PROCESS_STEPS = [
   {
     step: '01',
-    title: 'Comprehensive Analysis',
+    title: 'Beyond Superstition',
     detail:
-      'Every engagement begins with rigorous planetary charting, architectural direction mapping, and spatial energy diagnostics.',
+      'Astrology was never meant to create fear. YOUNOYA translates timeless symbolism into quiet, reassuring gestures anyone can welcome home.',
   },
   {
     step: '02',
-    title: 'Customized Solutions',
+    title: 'Chosen With Intention',
     detail:
-      'Tailored recommendations blending scientific Vaastu, Vedic natal insights, numerological calibration, and commercial pragmatism.',
+      'Each hamper and keepsake is paired around real life chapters — love, renewal, confidence, peace, and prosperity — rather than generic gifting.',
   },
   {
     step: '03',
-    title: 'Guided Implementation',
+    title: 'Quiet Modern Craft',
     detail:
-      'Clear, practical integration designed around real residential and executive environments without fear-driven disruption.',
+      'From tactile finishes to refined packaging, every piece is designed to sit effortlessly beside contemporary Indian and global interiors.',
   },
   {
     step: '04',
-    title: 'Ongoing Support',
+    title: 'Made to Be Remembered',
     detail:
-      'Continuous planetary-period alignment and follow-up counsel as life chapters, residences, and enterprises evolve.',
+      'We build objects that stay beyond the occasion — carrying a thoughtful story long after the ribbon is untied.',
   },
 ]
 
 export const FOUNDER_EXPERTISE = [
   {
-    id: 'astro-vaastu',
-    code: 'PILLAR 01',
-    title: 'Astro Vaastu Consultations',
+    id: 'intentional-gifting',
+    code: 'VISION 01',
+    title: 'Astrology-Backed Gifting',
     summary:
-      'Your surrounding spaces are an extension of your mind — designed wisely with scientific Vaastu precision to nurture prosperity, equilibrium, and lasting health across homes and workspaces.',
-    highlights: ['Residential & Workspace Architecture', 'Scientific Directional Alignment', 'Prosperity & Flow Calibration'],
+      'Connecting real moments and planetary chapters with curated keepsakes and hampers that feel deeply personal from the first glance.',
+    highlights: ['Meaningful Pairings', 'No Fear-Based Framing', 'Curated Gift Chapters'],
     featured: true,
   },
   {
-    id: 'kundali-vishleshan',
-    code: 'PILLAR 02',
-    title: 'Birth Journal Analysis (Kundali Vishleshan)',
+    id: 'vastu-harmony',
+    code: 'VISION 02',
+    title: 'Vastu & Spatial Harmony',
     summary:
-      'Decode the architecture of your life through planetary movements, zodiac placements, and Nakshatra insights illuminating wealth, career, family harmony, education, and holistic growth.',
-    highlights: ['Planetary Transits & Dashas', 'Nakshatra & Zodiac Mapping', 'Wealth, Career & Family Counsel'],
+      'Every keepsake is thoughtfully oriented for everyday homes and workspaces, bringing calm placement guidance without disruption.',
+    highlights: ['Balanced Living Spaces', 'Simple Placement Notes', 'Quiet Ritual Objects'],
     featured: false,
   },
   {
-    id: 'numerology',
-    code: 'PILLAR 03',
-    title: 'Numerology & Frequency',
+    id: 'numerology-meaning',
+    code: 'VISION 03',
+    title: 'Personal Resonance & Craft',
     summary:
-      'Every date of birth, name vibration, and recurring numeric pattern carries distinct resonance. Calibrate a name frequency and numeric signature aligned with clarity, success, and abundance.',
-    highlights: ['Name Number Frequency', 'Date-of-Birth Resonance', 'Life Path Redefinition'],
+      'Guided by birth timing and personal intention, YOUNOYA turns subtle numeric and symbolic insight into elevated design.',
+    highlights: ['Personal Meaning', 'Modern Indian Aesthetic', 'Enduring Keepsakes'],
     featured: false,
   },
 ]
@@ -202,15 +202,15 @@ export const FOUNDER_MEDIA = {
   featuredShow: '2024 की कुंडली',
   featuredNetworks: 'JKL 24×7 News & Gulistan',
   featuredSummary:
-    'Widely followed across national television for authentic scholarship and accurate political forecasting, Dr. Savvy Singh’s election and transit series “2024 की कुंडली” became a household benchmark for analytical clarity.',
+    'Before founding YOUNOYA, Savvy Singh’s grounded commentary and television series “2024 की कुंडली” brought clarity and modern perspective to audiences across national networks.',
   channels: ['Zee Media', 'NDTV', 'Sadhna TV', 'Network 10', 'JKL 24×7 News', 'Gulistan'],
   marqueeItems: [
+    'YOUNOYA · FOR EVERY CHAPTER',
+    'INTENTIONAL GIFTING',
     'ZEE MEDIA',
     'NDTV',
     'SADHNA TV',
     'NETWORK 10',
-    'JKL 24×7 NEWS',
-    'GULISTAN',
     '2024 की कुंडली',
     'HOUSE OF LORDS · LONDON',
     'TIMES SQUARE · NEW YORK',
@@ -220,9 +220,6 @@ export const FOUNDER_MEDIA = {
 }
 
 export const FOUNDER_CONNECT = {
-  consultationUrl: 'https://astrosavvysingh.com/contact',
-  whatsappUrl: 'https://wa.me/919953312457',
-  phones: ['+91 9953312457', '+91 9953312457'],
   instagramUrl: 'https://www.instagram.com/astrovaastusavvy',
   instagramHandle: '@astrovaastusavvy',
   youtubeUrl: 'https://www.youtube.com/@AstroVaastuSavvy',

@@ -70,30 +70,29 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
 
   if (path === '/founder' || path === '/about' || path === '/about-founder') return {
     path: '/founder',
-    title: 'Dr. Savvy Singh (Astro Vaastu Savvy) — Founder | Younoya',
-    description: 'Meet Dr. Savvy Singh (Astro Vaastu Savvy), Celebrity Astrologer, medal-winning Scientific Vaastu Expert & Founder of Younoya. Global advisory across India, Dubai, USA, UK, Finland, Estonia & Canada.',
+    title: 'Savvy Singh — Founder, YOUNOYA | Our Vision',
+    description: 'Discover the vision behind YOUNOYA, founded by Astrologer & Vastu expert Savvy Singh — bringing calm, astrology-backed intentional gifting and modern Indian keepsakes to every chapter.',
     image: FOUNDER_PHOTOS.heroPortrait.src1200,
     schema: [
       {
         '@context': 'https://schema.org',
         '@type': 'AboutPage',
-        name: 'About Dr. Savvy Singh — Founder of Younoya',
+        name: 'The Vision of YOUNOYA — Savvy Singh',
         url: absolute('/founder'),
         description: FOUNDER_PROFILE.summary,
       },
       {
         '@context': 'https://schema.org',
         '@type': 'Person',
-        name: 'Dr. Savvy Singh',
-        alternateName: 'Astro Vaastu Savvy',
-        jobTitle: 'Founder, Celebrity Astrologer & Scientific Vaastu Strategist',
+        name: 'Savvy Singh',
+        jobTitle: 'Founder, YOUNOYA · Astrologer & Vastu expert',
         description: FOUNDER_PROFILE.summary,
         image: absolute(FOUNDER_PHOTOS.heroPortrait.src1200),
         url: absolute('/founder'),
         worksFor: { '@type': 'Organization', name: 'Younoya', url: SITE_URL },
-        knowsAbout: ['Astro Vaastu', 'Vedic Astrology', 'Kundali Vishleshan', 'Numerology', 'Space Strategy'],
+        knowsAbout: ['Vedic Astrology', 'Vastu', 'Numerology', 'Intentional Gifting'],
         award: FOUNDER_AWARDS.map(a => `${a.title} (${a.venue}, ${a.year})`),
-        sameAs: [FOUNDER_CONNECT.consultationUrl, FOUNDER_CONNECT.instagramUrl, FOUNDER_CONNECT.youtubeUrl],
+        sameAs: [FOUNDER_CONNECT.instagramUrl, FOUNDER_CONNECT.youtubeUrl],
       },
     ],
   }

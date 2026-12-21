@@ -1,0 +1,2650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>YOUNOYA — Find a Gift · Kinetic Character Storyboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* ═══════════════════════════════════════════════════════════════
+       YOUNOYA · Concept 3 — Kinetic Character Storyboard
+       Daylight → Twilight → Celestial Night → Obsidian Gold
+    ═══════════════════════════════════════════════════════════════ */
+    :root {
+      --bg: #F3ECE1;
+      --bloom-a: rgba(255, 248, 236, 0.92);
+      --bloom-b: rgba(215, 189, 154, 0.42);
+      --bloom-c: rgba(182, 146, 108, 0.16);
+      --ink: #1F1814;
+      --ink-soft: rgba(31, 24, 20, 0.72);
+      --ink-muted: rgba(31, 24, 20, 0.50);
+      --accent: #9A6B2F;
+      --accent-soft: rgba(154, 107, 47, 0.16);
+      --accent-contrast: #FAF5EC;
+      --glass: rgba(255, 250, 242, 0.62);
+      --glass-strong: rgba(255, 252, 246, 0.84);
+      --line: rgba(31, 24, 20, 0.14);
+      --line-strong: rgba(31, 24, 20, 0.28);
+      --marquee-ink: rgba(31, 24, 20, 0.055);
+      --film-opacity: 0;
+      --stars-opacity: 0;
+      --card-shadow: 0 32px 68px -20px rgba(42, 28, 16, 0.28), 0 8px 24px -8px rgba(42, 28, 16, 0.14);
+      --portal-shadow: 0 38px 80px -22px rgba(48, 30, 14, 0.30), 0 12px 28px -12px rgba(48, 30, 14, 0.16);
+      --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* Atmosphere Chapter Moods */
+    body[data-scene="0"] {
+      --bg: #F3ECE1;
+      --bloom-a: rgba(255, 249, 238, 0.94);
+      --bloom-b: rgba(214, 187, 152, 0.45);
+      --bloom-c: rgba(168, 130, 92, 0.12);
+      --ink: #1F1814;
+      --ink-soft: rgba(31, 24, 20, 0.74);
+      --ink-muted: rgba(31, 24, 20, 0.50);
+      --accent: #9A6B2F;
+      --accent-soft: rgba(154, 107, 47, 0.14);
+      --accent-contrast: #FBF7F0;
+      --glass: rgba(255, 250, 242, 0.62);
+      --glass-strong: rgba(255, 252, 247, 0.86);
+      --line: rgba(31, 24, 20, 0.13);
+      --line-strong: rgba(31, 24, 20, 0.30);
+      --marquee-ink: rgba(31, 24, 20, 0.055);
+      --film-opacity: 0;
+      --stars-opacity: 0;
+    }
+
+    body[data-scene="1"] {
+      --bg: #E8DDD0;
+      --bloom-a: rgba(246, 236, 224, 0.92);
+      --bloom-b: rgba(196, 162, 128, 0.44);
+      --bloom-c: rgba(142, 92, 58, 0.14);
+      --ink: #231915;
+      --ink-soft: rgba(35, 25, 21, 0.76);
+      --ink-muted: rgba(35, 25, 21, 0.52);
+      --accent: #8D4E2A;
+      --accent-soft: rgba(141, 78, 42, 0.14);
+      --accent-contrast: #FCF6EE;
+      --glass: rgba(252, 245, 236, 0.56);
+      --glass-strong: rgba(254, 249, 243, 0.84);
+      --line: rgba(35, 25, 21, 0.15);
+      --line-strong: rgba(35, 25, 21, 0.34);
+      --marquee-ink: rgba(35, 25, 21, 0.06);
+      --film-opacity: 0.04;
+      --stars-opacity: 0;
+    }
+
+    body[data-scene="2"] {
+      --bg: #2A1F1A;
+      --bloom-a: rgba(122, 68, 46, 0.42);
+      --bloom-b: rgba(212, 146, 94, 0.16);
+      --bloom-c: rgba(18, 12, 9, 0.72);
+      --ink: #F6EDE3;
+      --ink-soft: rgba(246, 237, 227, 0.78);
+      --ink-muted: rgba(246, 237, 227, 0.52);
+      --accent: #E2B37C;
+      --accent-soft: rgba(226, 179, 124, 0.18);
+      --accent-contrast: #1E140F;
+      --glass: rgba(255, 243, 229, 0.08);
+      --glass-strong: rgba(255, 243, 229, 0.14);
+      --line: rgba(246, 237, 227, 0.16);
+      --line-strong: rgba(226, 179, 124, 0.54);
+      --marquee-ink: rgba(246, 237, 227, 0.055);
+      --film-opacity: 0.18;
+      --stars-opacity: 0.12;
+      --card-shadow: 0 38px 80px -20px rgba(0, 0, 0, 0.58), 0 8px 28px -8px rgba(0, 0, 0, 0.36);
+      --portal-shadow: 0 42px 92px -22px rgba(0, 0, 0, 0.62), 0 0 60px -10px rgba(226, 179, 124, 0.16);
+    }
+
+    body[data-scene="3"] {
+      --bg: #1D121B;
+      --bloom-a: rgba(108, 46, 96, 0.42);
+      --bloom-b: rgba(230, 184, 138, 0.14);
+      --bloom-c: rgba(12, 7, 11, 0.74);
+      --ink: #F7EFF5;
+      --ink-soft: rgba(247, 239, 245, 0.78);
+      --ink-muted: rgba(247, 239, 245, 0.52);
+      --accent: #E6B88A;
+      --accent-soft: rgba(230, 184, 138, 0.18);
+      --accent-contrast: #1A0F18;
+      --glass: rgba(255, 240, 252, 0.075);
+      --glass-strong: rgba(255, 240, 252, 0.13);
+      --line: rgba(247, 239, 245, 0.16);
+      --line-strong: rgba(230, 184, 138, 0.54);
+      --marquee-ink: rgba(247, 239, 245, 0.055);
+      --film-opacity: 0.13;
+      --stars-opacity: 0.35;
+      --card-shadow: 0 40px 88px -20px rgba(0, 0, 0, 0.66), 0 10px 30px -8px rgba(42, 16, 36, 0.45);
+      --portal-shadow: 0 44px 96px -22px rgba(0, 0, 0, 0.68), 0 0 68px -12px rgba(230, 184, 138, 0.18);
+    }
+
+    body[data-scene="4"] {
+      --bg: #0B090F;
+      --bloom-a: rgba(52, 42, 92, 0.46);
+      --bloom-b: rgba(228, 195, 135, 0.15);
+      --bloom-c: rgba(4, 3, 7, 0.85);
+      --ink: #F5F0E8;
+      --ink-soft: rgba(245, 240, 232, 0.78);
+      --ink-muted: rgba(206, 198, 224, 0.54);
+      --accent: #E4C387;
+      --accent-soft: rgba(228, 195, 135, 0.16);
+      --accent-contrast: #0E0B14;
+      --glass: rgba(255, 248, 236, 0.06);
+      --glass-strong: rgba(255, 248, 236, 0.11);
+      --line: rgba(245, 240, 232, 0.15);
+      --line-strong: rgba(228, 195, 135, 0.56);
+      --marquee-ink: rgba(228, 195, 135, 0.06);
+      --film-opacity: 0.08;
+      --stars-opacity: 1;
+      --card-shadow: 0 42px 92px -20px rgba(0, 0, 0, 0.78), 0 0 40px -12px rgba(124, 102, 200, 0.25);
+      --portal-shadow: 0 0 90px -12px rgba(228, 195, 135, 0.28), 0 32px 72px -18px rgba(0, 0, 0, 0.8);
+    }
+
+    body[data-scene="reveal"],
+    body[data-scene="result"] {
+      --bg: #0D0B09;
+      --bloom-a: rgba(110, 82, 42, 0.40);
+      --bloom-b: rgba(233, 197, 126, 0.16);
+      --bloom-c: rgba(6, 5, 3, 0.82);
+      --ink: #F7F1E7;
+      --ink-soft: rgba(247, 241, 231, 0.80);
+      --ink-muted: rgba(206, 188, 162, 0.56);
+      --accent: #E9C57E;
+      --accent-soft: rgba(233, 197, 126, 0.17);
+      --accent-contrast: #120E0A;
+      --glass: rgba(255, 248, 232, 0.065);
+      --glass-strong: rgba(255, 248, 232, 0.12);
+      --line: rgba(233, 197, 126, 0.19);
+      --line-strong: rgba(233, 197, 126, 0.58);
+      --marquee-ink: rgba(233, 197, 126, 0.062);
+      --film-opacity: 0.22;
+      --stars-opacity: 0.65;
+      --card-shadow: 0 46px 104px -22px rgba(0, 0, 0, 0.82), 0 0 56px -14px rgba(233, 197, 126, 0.20);
+      --portal-shadow: 0 0 110px -10px rgba(233, 197, 126, 0.34), 0 38px 80px -20px rgba(0, 0, 0, 0.82);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--ink);
+      transition: background-color 1.1s var(--ease-lux), color 0.85s var(--ease-lux);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      min-height: 100svh;
+      position: relative;
+    }
+
+    /* ── Living Atmosphere Layers ── */
+    .atmo {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .atmo-bloom {
+      position: absolute;
+      inset: -12%;
+      background:
+        radial-gradient(56% 52% at 24% 32%, var(--bloom-a) 0%, transparent 72%),
+        radial-gradient(50% 48% at 78% 68%, var(--bloom-b) 0%, transparent 72%),
+        radial-gradient(70% 70% at 50% 50%, transparent 38%, var(--bloom-c) 100%);
+      transition: background 1.15s var(--ease-lux), transform 1.4s var(--ease-lux);
+      will-change: transform;
+    }
+
+    .atmo-film-wrap {
+      position: absolute;
+      inset: 0;
+      opacity: var(--film-opacity);
+      transition: opacity 1.35s var(--ease-lux);
+      overflow: hidden;
+    }
+
+    .atmo-film {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.7) contrast(1.06) brightness(0.72) blur(1.5px);
+      transform: scale(1.04);
+    }
+
+    .atmo-film-scrim {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 45%, transparent 10%, var(--bg) 92%);
+      opacity: 0.7;
+      transition: background 1.1s var(--ease-lux);
+    }
+
+    .atmo-stars {
+      position: absolute;
+      inset: 0;
+      opacity: var(--stars-opacity);
+      transition: opacity 1.4s var(--ease-lux);
+    }
+
+    .star-dot {
+      position: absolute;
+      border-radius: 50%;
+      background: #F7E8C4;
+      box-shadow: 0 0 8px rgba(233, 197, 126, 0.75);
+      animation: twinkle var(--dur, 4.5s) ease-in-out var(--delay, 0s) infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; transform: scale(0.8); }
+      50% { opacity: 0.92; transform: scale(1.25); }
+    }
+
+    .atmo-grain {
+      position: absolute;
+      inset: 0;
+      opacity: 0.036;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 180px 180px;
+      mix-blend-mode: overlay;
+    }
+
+    /* ── Giant Kinetic Background Marquee Typography ── */
+    .marquee-stage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 6vh 0 11vh;
+    }
+
+    .marquee-band {
+      width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      user-select: none;
+      transition: opacity 0.6s var(--ease-lux), transform 0.9s var(--ease-lux);
+    }
+
+    .marquee-band.is-swapping {
+      opacity: 0.14;
+      transform: translateY(10px);
+    }
+
+    .marquee-track {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.6em;
+      font-family: var(--font-serif);
+      font-size: clamp(5.2rem, 15vw, 14.5rem);
+      font-weight: 300;
+      line-height: 0.88;
+      letter-spacing: -0.025em;
+      color: var(--marquee-ink);
+      transition: color 1.05s var(--ease-lux);
+      will-change: transform;
+    }
+
+    .marquee-track--top {
+      animation: marquee-left 48s linear infinite;
+    }
+
+    .marquee-track--bottom {
+      font-style: italic;
+      font-size: clamp(4.8rem, 13.5vw, 13rem);
+      animation: marquee-right 44s linear infinite;
+    }
+
+    .marquee-sep {
+      font-size: 0.34em;
+      font-style: normal;
+      vertical-align: middle;
+      opacity: 0.7;
+      transform: translateY(-0.22em);
+      display: inline-block;
+    }
+
+    @keyframes marquee-left {
+      from { transform: translate3d(0, 0, 0); }
+      to { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @keyframes marquee-right {
+      from { transform: translate3d(-50%, 0, 0); }
+      to { transform: translate3d(0, 0, 0); }
+    }
+
+    /* ── Minimal Corner Chrome (Top-center intentionally clear for parent pill) ── */
+    .corner-left,
+    .corner-right {
+      position: fixed;
+      top: 22px;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .corner-left { left: clamp(20px, 3.2vw, 44px); }
+    .corner-right { right: clamp(20px, 3.2vw, 44px); }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      transition: color 0.85s var(--ease-lux);
+      cursor: pointer;
+      background: none;
+      border: 0;
+      padding: 0;
+    }
+
+    .brand-diamond {
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      transform: rotate(45deg);
+      transition: background 0.85s var(--ease-lux), transform 0.6s var(--ease-lux);
+    }
+
+    .brand-mark:hover .brand-diamond {
+      transform: rotate(135deg) scale(1.15);
+    }
+
+    .scene-readout {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      transition: color 0.85s var(--ease-lux);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .scene-readout-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+      transition: background 0.85s var(--ease-lux), box-shadow 0.85s var(--ease-lux);
+    }
+
+    /* ── Main Viewport Stage ── */
+    .stage {
+      position: relative;
+      z-index: 10;
+      min-height: 100svh;
+      width: 100%;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 86px clamp(20px, 4vw, 52px) 104px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+      align-items: center;
+      gap: clamp(28px, 4.5vw, 72px);
+      transition: grid-template-columns 0.9s var(--ease-lux), gap 0.9s var(--ease-lux);
+    }
+
+    body[data-scene="reveal"] .stage,
+    body[data-scene="result"] .stage {
+      grid-template-columns: 1fr;
+      justify-items: center;
+    }
+
+    /* ── Left: Interactive Storyboard Copy & Controls ── */
+    .story-col {
+      position: relative;
+      z-index: 12;
+      max-width: 560px;
+      width: 100%;
+      transition: opacity 0.5s var(--ease-lux), transform 0.7s var(--ease-lux);
+    }
+
+    body[data-scene="reveal"] .story-col,
+    body[data-scene="result"] .story-col {
+      display: none;
+    }
+
+    .chapter-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+      transition: color 0.85s var(--ease-lux);
+    }
+
+    .chapter-eyebrow-rule {
+      width: 34px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.7;
+    }
+
+    .step-view {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      transition: opacity 0.42s var(--ease-lux), transform 0.62s var(--ease-lux);
+    }
+
+    .step-view.is-leaving {
+      opacity: 0;
+      transform: translate3d(0, -14px, 0);
+    }
+
+    .step-view.is-entering {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+    }
+
+    .preface {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.08rem, 1.4vw, 1.28rem);
+      font-weight: 400;
+      color: var(--ink-soft);
+      margin: 0 0 10px;
+      transition: color 0.85s var(--ease-lux);
+    }
+
+    .question {
+      font-family: var(--font-serif);
+      font-size: clamp(2.35rem, 4.3vw, 3.85rem);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin: 0 0 30px;
+      color: var(--ink);
+      transition: color 0.85s var(--ease-lux);
+    }
+
+    /* Sculptural Choice Cards (Step 0) */
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .choice-card {
+      position: relative;
+      text-align: left;
+      padding: 24px 22px 22px;
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      color: var(--ink);
+      cursor: pointer;
+      overflow: hidden;
+      transition:
+        transform 0.55s var(--ease-spring),
+        border-color 0.4s var(--ease-lux),
+        background 0.45s var(--ease-lux),
+        box-shadow 0.55s var(--ease-lux),
+        color 0.85s var(--ease-lux);
+    }
+
+    .choice-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--accent-soft), transparent 62%);
+      opacity: 0;
+      transition: opacity 0.45s var(--ease-lux);
+      pointer-events: none;
+    }
+
+    .choice-card:hover,
+    .choice-card.is-selected {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--line-strong);
+      background: var(--glass-strong);
+      box-shadow: 0 20px 44px -18px rgba(0, 0, 0, 0.22);
+    }
+
+    .choice-card:hover::before,
+    .choice-card.is-selected::before {
+      opacity: 1;
+    }
+
+    .choice-num {
+      display: block;
+      font-size: 0.65rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .choice-label {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(1.32rem, 1.8vw, 1.6rem);
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 6px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .choice-sub {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Editorial Hairline Inputs */
+    .field-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .editorial-field label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+      transition: color 0.85s var(--ease-lux);
+    }
+
+    .editorial-input {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--line-strong);
+      padding: 10px 2px 12px;
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.3vw, 2rem);
+      font-weight: 400;
+      color: var(--ink);
+      outline: none;
+      border-radius: 0;
+      transition: border-color 0.35s var(--ease-lux), color 0.85s var(--ease-lux);
+    }
+
+    .editorial-input::placeholder {
+      color: var(--ink-muted);
+      opacity: 0.65;
+      font-style: italic;
+    }
+
+    .editorial-input:focus {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Compact Input Grid for Birth Details */
+    .birth-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px 20px;
+    }
+
+    .birth-grid .full {
+      grid-column: 1 / -1;
+    }
+
+    .editorial-input--compact {
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      font-weight: 400;
+      padding: 11px 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color-scheme: dark;
+    }
+
+    .editorial-input--compact:focus {
+      border-color: var(--accent);
+      background: var(--glass-strong);
+    }
+
+    /* Kinetic Chips (Relations / Moments) */
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .chip-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 400;
+      cursor: pointer;
+      transition:
+        transform 0.42s var(--ease-spring),
+        background 0.35s var(--ease-lux),
+        border-color 0.35s var(--ease-lux),
+        color 0.35s var(--ease-lux);
+    }
+
+    .chip-btn:hover {
+      transform: translate3d(0, -2px, 0);
+      border-color: var(--line-strong);
+      background: var(--glass-strong);
+    }
+
+    .chip-btn.is-selected {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-contrast);
+      transform: translate3d(0, -2px, 0);
+      box-shadow: 0 12px 26px -12px rgba(0, 0, 0, 0.35);
+    }
+
+    .moment-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .moment-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      width: 100%;
+      text-align: left;
+      padding: 14px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 400;
+      cursor: pointer;
+      transition:
+        transform 0.45s var(--ease-spring),
+        border-color 0.35s var(--ease-lux),
+        background 0.35s var(--ease-lux),
+        color 0.85s var(--ease-lux);
+    }
+
+    .moment-btn:hover {
+      transform: translate3d(6px, 0, 0);
+      border-color: var(--line-strong);
+      background: var(--glass-strong);
+    }
+
+    .moment-btn.is-selected {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      transform: translate3d(6px, 0, 0);
+    }
+
+    .moment-arrow {
+      font-size: 1rem;
+      color: var(--accent);
+      opacity: 0.7;
+      transition: transform 0.35s var(--ease-spring), opacity 0.35s var(--ease-lux);
+    }
+
+    .moment-btn:hover .moment-arrow,
+    .moment-btn.is-selected .moment-arrow {
+      opacity: 1;
+      transform: translateX(4px);
+    }
+
+    /* Intention Rows (Step 3) */
+    .intention-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .intention-btn {
+      position: relative;
+      text-align: left;
+      padding: 18px 18px 16px;
+      border-radius: 20px;
+      border: 1px solid var(--line);
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      color: var(--ink);
+      cursor: pointer;
+      overflow: hidden;
+      transition:
+        transform 0.5s var(--ease-spring),
+        border-color 0.35s var(--ease-lux),
+        background 0.35s var(--ease-lux),
+        box-shadow 0.45s var(--ease-lux);
+    }
+
+    .intention-btn::after {
+      content: "";
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 0;
+      height: 2px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.45s var(--ease-lux);
+    }
+
+    .intention-btn:hover,
+    .intention-btn.is-selected {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--accent);
+      background: var(--glass-strong);
+      box-shadow: 0 22px 46px -20px rgba(0, 0, 0, 0.42);
+    }
+
+    .intention-btn.is-selected::after {
+      transform: scaleX(1);
+    }
+
+    .intention-swatch {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-bottom: 12px;
+      background: var(--swatch, var(--accent));
+      box-shadow: 0 0 14px var(--swatch, var(--accent));
+    }
+
+    .intention-name {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.26rem;
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .intention-note {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    /* Action Buttons */
+    .action-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .btn-primary {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-contrast);
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.45s var(--ease-spring), box-shadow 0.45s var(--ease-lux), opacity 0.35s;
+      box-shadow: 0 16px 34px -14px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translate3d(0, -2px, 0);
+      box-shadow: 0 22px 42px -14px rgba(0, 0, 0, 0.45);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink-soft);
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: border-color 0.35s var(--ease-lux), color 0.35s var(--ease-lux), background 0.35s var(--ease-lux);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--line-strong);
+      color: var(--ink);
+      background: var(--glass);
+    }
+
+    /* ── Right: Morphing Character Portal + Tilted Z-Axis Keepsake Cascade ── */
+    .visual-col {
+      position: relative;
+      height: min(620px, 72svh);
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1400px;
+      transform-style: preserve-3d;
+      transition: opacity 0.65s var(--ease-lux), transform 0.85s var(--ease-lux);
+    }
+
+    body[data-scene="reveal"] .visual-col,
+    body[data-scene="result"] .visual-col {
+      display: none;
+    }
+
+    /* Orbital Rings around Aster Portal */
+    .portal-assembly {
+      position: absolute;
+      left: 6%;
+      top: 50%;
+      transform: translate3d(0, -50%, 0);
+      width: clamp(230px, 24vw, 326px);
+      aspect-ratio: 3 / 4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition:
+        left 1.05s var(--ease-lux),
+        top 1.05s var(--ease-lux),
+        width 1.05s var(--ease-lux),
+        aspect-ratio 1.05s var(--ease-lux),
+        transform 1.05s var(--ease-lux);
+      z-index: 6;
+      will-change: transform;
+    }
+
+    .portal-orbit {
+      position: absolute;
+      inset: -26px;
+      border-radius: 50%;
+      border: 1px dashed var(--line-strong);
+      opacity: 0.45;
+      pointer-events: none;
+      animation: orbit-spin 42s linear infinite;
+      transition: inset 1s var(--ease-lux), opacity 0.9s var(--ease-lux), border-color 0.85s var(--ease-lux), border-style 0.5s;
+    }
+
+    .portal-orbit--outer {
+      inset: -48px;
+      border-style: solid;
+      opacity: 0.14;
+      animation: orbit-spin-rev 62s linear infinite;
+    }
+
+    .portal-orbit-svg {
+      position: absolute;
+      inset: -66px;
+      width: calc(100% + 132px);
+      height: calc(100% + 132px);
+      opacity: 0;
+      transform: scale(0.84);
+      pointer-events: none;
+      transition: opacity 1s var(--ease-lux), transform 1.15s var(--ease-lux);
+      animation: orbit-spin 80s linear infinite;
+    }
+
+    @keyframes orbit-spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes orbit-spin-rev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    .aster-portal {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      border-radius: 50%;
+      background: #1C1410;
+      border: 1px solid var(--line-strong);
+      box-shadow: var(--portal-shadow);
+      transition:
+        border-radius 1.08s var(--ease-lux),
+        box-shadow 1.05s var(--ease-lux),
+        border-color 0.9s var(--ease-lux),
+        transform 1.08s var(--ease-lux);
+      transform: translateZ(20px);
+    }
+
+    .aster-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 18%;
+      display: block;
+      transform: scale(1.06);
+      transition: transform 1.1s var(--ease-lux), filter 1s var(--ease-lux);
+    }
+
+    .aster-sheen {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(155deg, rgba(255, 245, 224, 0.22) 0%, transparent 40%, rgba(16, 10, 6, 0.34) 100%);
+      pointer-events: none;
+    }
+
+    /* Aster Shape Morphing by Scene */
+    body[data-scene="0"] .portal-assembly {
+      left: 0%;
+      top: 50%;
+      width: clamp(238px, 23vw, 316px);
+      aspect-ratio: 1 / 1;
+      transform: translate3d(-4%, -52%, 0) rotate(0deg);
+    }
+    body[data-scene="0"] .aster-portal {
+      border-radius: 50%;
+    }
+    body[data-scene="0"] .portal-orbit { inset: -20px; opacity: 0.55; }
+
+    body[data-scene="1"] .portal-assembly {
+      left: 2%;
+      top: 50%;
+      width: clamp(220px, 20.5vw, 288px);
+      aspect-ratio: 3 / 4.15;
+      transform: translate3d(-2%, -50%, 0) rotate(-1.2deg);
+    }
+    body[data-scene="1"] .aster-portal {
+      border-radius: 999px 999px 26px 26px;
+    }
+    body[data-scene="1"] .portal-orbit { inset: -16px; border-radius: 999px 999px 38px 38px; opacity: 0.35; }
+    body[data-scene="1"] .portal-orbit--outer { opacity: 0.1; border-radius: 999px; }
+
+    body[data-scene="2"] .portal-assembly {
+      left: 0%;
+      top: 49%;
+      width: clamp(228px, 21.5vw, 300px);
+      aspect-ratio: 4 / 5;
+      transform: translate3d(-2%, -50%, 0) rotate(-3deg);
+    }
+    body[data-scene="2"] .aster-portal {
+      border-radius: 36px;
+    }
+    body[data-scene="2"] .portal-orbit { inset: -18px; border-radius: 48px; opacity: 0.38; }
+
+    body[data-scene="3"] .portal-assembly {
+      left: 0%;
+      top: 50%;
+      width: clamp(222px, 20.5vw, 288px);
+      aspect-ratio: 3 / 3.9;
+      transform: translate3d(-2%, -50%, 0) rotate(2deg);
+    }
+    body[data-scene="3"] .aster-portal {
+      border-radius: 170px 170px 170px 30px;
+    }
+    body[data-scene="3"] .portal-orbit { inset: -22px; border-radius: 190px 190px 190px 44px; opacity: 0.48; }
+
+    body[data-scene="4"] .portal-assembly {
+      left: 50%;
+      top: 29%;
+      width: clamp(190px, 18vw, 244px);
+      aspect-ratio: 1 / 1;
+      transform: translate3d(-50%, -50%, 0) rotate(0deg);
+    }
+    body[data-scene="4"] .aster-portal {
+      border-radius: 50%;
+    }
+    body[data-scene="4"] .portal-orbit { inset: -22px; border-radius: 50%; opacity: 0.65; }
+    body[data-scene="4"] .portal-orbit--outer { inset: -42px; opacity: 0.34; }
+    body[data-scene="4"] .portal-orbit-svg { opacity: 0.92; transform: scale(1); }
+
+    /* Diorama Cutout Floating Stamp near Portal */
+    .diorama-stamp {
+      position: absolute;
+      left: 0;
+      bottom: -24px;
+      width: 118px;
+      aspect-ratio: 16 / 10;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      box-shadow: 0 22px 44px -14px rgba(0, 0, 0, 0.36);
+      background: #1A1410;
+      z-index: 9;
+      transform: rotate(-5deg) translateZ(34px);
+      transition: transform 0.7s var(--ease-spring), opacity 0.6s var(--ease-lux), border-color 0.85s var(--ease-lux);
+    }
+
+    body[data-scene="4"] .diorama-stamp {
+      opacity: 0;
+      transform: rotate(-5deg) translateY(16px) scale(0.85);
+      pointer-events: none;
+    }
+
+    .diorama-stamp img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity 0.55s var(--ease-lux), transform 0.9s var(--ease-lux);
+    }
+
+    .diorama-caption {
+      position: absolute;
+      right: -12px;
+      top: 14px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--glass-strong);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--line);
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink);
+      z-index: 10;
+      white-space: nowrap;
+      box-shadow: 0 12px 26px -12px rgba(0, 0, 0, 0.25);
+      transition: all 0.75s var(--ease-lux);
+    }
+
+    /* Tilted Z-Axis Keepsake Cascade Deck */
+    .cascade-deck {
+      position: absolute;
+      right: 0%;
+      top: 50%;
+      width: clamp(186px, 18.2vw, 248px);
+      height: clamp(250px, 24.4vw, 332px);
+      transform-style: preserve-3d;
+      transform: translate3d(16px, -46%, 0);
+      transition:
+        top 1.05s var(--ease-lux),
+        right 1.05s var(--ease-lux),
+        transform 1.05s var(--ease-lux),
+        opacity 0.9s var(--ease-lux);
+      z-index: 8;
+    }
+
+    body[data-scene="4"] .cascade-deck {
+      right: 50%;
+      top: 76%;
+      width: clamp(188px, 18vw, 232px);
+      height: clamp(238px, 22vw, 286px);
+      transform: translate3d(50%, -46%, 0) scale(0.92);
+    }
+
+    .keepsake-card {
+      position: absolute;
+      inset: 0;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 246, 226, 0.26);
+      background: #1B1512;
+      box-shadow: var(--card-shadow);
+      cursor: pointer;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition:
+        transform 0.78s var(--ease-spring),
+        opacity 0.55s var(--ease-lux),
+        box-shadow 0.65s var(--ease-lux),
+        border-color 0.55s var(--ease-lux);
+    }
+
+    .keepsake-card.is-active {
+      border-color: rgba(233, 197, 126, 0.78);
+      box-shadow: 0 42px 86px -18px rgba(0, 0, 0, 0.58), 0 0 38px -8px rgba(233, 197, 126, 0.34);
+    }
+
+    .keepsake-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      user-select: none;
+      pointer-events: none;
+    }
+
+    .keepsake-card-glint {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at var(--gx, 32%) var(--gy, 22%), rgba(255, 248, 228, 0.42) 0%, rgba(255, 248, 228, 0.08) 32%, transparent 62%);
+      mix-blend-mode: soft-light;
+      opacity: var(--glint, 0.4);
+      transition: opacity 0.35s var(--ease-lux);
+    }
+
+    .keepsake-card-meta {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 40px 16px 14px;
+      background: linear-gradient(to top, rgba(12, 9, 7, 0.90) 0%, rgba(12, 9, 7, 0.46) 58%, transparent 100%);
+      color: #FAF3E8;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      pointer-events: none;
+    }
+
+    .keepsake-card-eyebrow {
+      font-size: 0.58rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #E7C482;
+    }
+
+    .keepsake-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 500;
+      line-height: 1.1;
+    }
+
+    .keepsake-card-price {
+      font-size: 0.72rem;
+      color: rgba(250, 243, 232, 0.72);
+    }
+
+    .deck-hint {
+      position: absolute;
+      left: 50%;
+      bottom: -36px;
+      transform: translateX(-50%);
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      pointer-events: none;
+      transition: color 0.85s var(--ease-lux), opacity 0.5s;
+    }
+
+    /* ── Reveal Interlude ── */
+    .reveal-stage {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 66svh;
+      position: relative;
+      cursor: pointer;
+    }
+
+    body[data-scene="reveal"] .reveal-stage {
+      display: flex;
+    }
+
+    .reveal-medallion {
+      position: relative;
+      width: clamp(190px, 24vw, 270px);
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 34px;
+    }
+
+    .reveal-ring {
+      position: absolute;
+      inset: -18px;
+      border-radius: 50%;
+      border: 1px solid rgba(233, 197, 126, 0.48);
+      animation: reveal-pulse 2.2s var(--ease-lux) infinite;
+    }
+
+    .reveal-ring--two {
+      inset: -44px;
+      border-color: rgba(233, 197, 126, 0.24);
+      animation-delay: 0.55s;
+    }
+
+    @keyframes reveal-pulse {
+      0% { transform: scale(0.92); opacity: 0.2; }
+      50% { transform: scale(1.04); opacity: 0.85; }
+      100% { transform: scale(1.16); opacity: 0; }
+    }
+
+    .reveal-video-shell {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid rgba(233, 197, 126, 0.7);
+      box-shadow: 0 0 110px -8px rgba(233, 197, 126, 0.42);
+    }
+
+    .reveal-video-shell video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 18%;
+    }
+
+    .reveal-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .reveal-headline {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 300;
+      font-style: italic;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .reveal-sub {
+      margin-top: 14px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+    }
+
+    /* ── Result Plate (Glowing Obsidian Gold) ── */
+    .result-plate {
+      display: none;
+      width: 100%;
+      max-width: 1120px;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: clamp(32px, 5vw, 72px);
+      align-items: center;
+      padding: clamp(22px, 3vw, 38px);
+      border-radius: 34px;
+      background: linear-gradient(145deg, rgba(255, 246, 224, 0.075) 0%, rgba(16, 13, 10, 0.72) 100%);
+      border: 1px solid rgba(233, 197, 126, 0.26);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      box-shadow: 0 54px 120px -28px rgba(0, 0, 0, 0.86), 0 0 80px -28px rgba(233, 197, 126, 0.22);
+      animation: plate-arrive 0.95s var(--ease-spring) both;
+    }
+
+    body[data-scene="result"] .result-plate {
+      display: grid;
+    }
+
+    @keyframes plate-arrive {
+      from { opacity: 0; transform: translate3d(0, 28px, 0) scale(0.97); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+
+    .result-media-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      perspective: 1200px;
+    }
+
+    .result-hero-card {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      aspect-ratio: 3 / 4;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid rgba(233, 197, 126, 0.56);
+      box-shadow: 0 42px 86px -18px rgba(0, 0, 0, 0.82), 0 0 48px -12px rgba(233, 197, 126, 0.25);
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease-out;
+    }
+
+    .result-hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity 0.45s var(--ease-lux), transform 0.7s var(--ease-lux);
+    }
+
+    .result-thumbs {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .result-thumb {
+      width: 48px;
+      height: 60px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(233, 197, 126, 0.22);
+      padding: 0;
+      background: #14100C;
+      cursor: pointer;
+      opacity: 0.58;
+      transition: opacity 0.35s, transform 0.45s var(--ease-spring), border-color 0.35s;
+    }
+
+    .result-thumb:hover,
+    .result-thumb.is-active {
+      opacity: 1;
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .result-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .result-info-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .curator-seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 6px 14px 6px 6px;
+      border-radius: 999px;
+      border: 1px solid rgba(233, 197, 126, 0.3);
+      background: rgba(255, 248, 232, 0.06);
+      margin-bottom: 20px;
+    }
+
+    .curator-seal-orb {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid rgba(233, 197, 126, 0.6);
+      flex-shrink: 0;
+    }
+
+    .curator-seal-orb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 18%;
+    }
+
+    .curator-seal-text {
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .result-for {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--ink-soft);
+      margin: 0 0 6px;
+    }
+
+    .result-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 4.2vw, 3.6rem);
+      font-weight: 400;
+      line-height: 0.98;
+      letter-spacing: -0.015em;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    .result-subtitle {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      margin: 0 0 18px;
+    }
+
+    .result-tagline {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(233, 197, 126, 0.10);
+      border: 1px solid rgba(233, 197, 126, 0.28);
+      margin-bottom: 18px;
+    }
+
+    .result-story {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      line-height: 1.5;
+      color: var(--ink-soft);
+      margin: 0 0 22px;
+      max-width: 48ch;
+    }
+
+    .result-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 26px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(233, 197, 126, 0.2);
+      width: 100%;
+    }
+
+    .result-price {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .result-meta-note {
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    .reserve-confirm {
+      display: none;
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    .reserve-confirm.is-visible {
+      display: block;
+    }
+
+    /* ── Bottom Clickable Chapter Progress Ribbon ── */
+    .chapter-ribbon {
+      position: fixed;
+      left: 50%;
+      bottom: max(18px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px;
+      border-radius: 999px;
+      background: var(--glass-strong);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      box-shadow: 0 18px 42px -16px rgba(0, 0, 0, 0.32);
+      max-width: calc(100vw - 24px);
+      overflow-x: auto;
+      scrollbar-width: none;
+      transition: background 0.85s var(--ease-lux), border-color 0.85s var(--ease-lux);
+    }
+
+    .chapter-ribbon::-webkit-scrollbar { display: none; }
+
+    .ribbon-slider {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      left: 0;
+      border-radius: 999px;
+      background: var(--accent);
+      transition: transform 0.58s var(--ease-spring), width 0.58s var(--ease-spring), background 0.85s var(--ease-lux);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .ribbon-btn {
+      position: relative;
+      z-index: 1;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 8px 13px;
+      border-radius: 999px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: color 0.4s var(--ease-lux);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ribbon-btn:hover { color: var(--ink); }
+    .ribbon-btn.is-active { color: var(--accent-contrast); }
+
+    .ribbon-back {
+      padding: 8px 11px;
+      font-size: 0.82rem;
+    }
+
+    .ribbon-num {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.82rem;
+      opacity: 0.82;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 980px) {
+      .stage {
+        grid-template-columns: 1fr;
+        padding-top: 84px;
+        padding-bottom: 108px;
+        gap: 24px;
+        align-content: start;
+      }
+
+      .visual-col {
+        order: -1;
+        height: 290px;
+        max-width: 380px;
+        margin: 0 auto;
+      }
+
+      body[data-scene="0"] .portal-assembly,
+      body[data-scene="1"] .portal-assembly,
+      body[data-scene="2"] .portal-assembly,
+      body[data-scene="3"] .portal-assembly,
+      body[data-scene="4"] .portal-assembly {
+        left: 16%;
+        top: 50%;
+        width: 158px;
+        transform: translate3d(-18%, -50%, 0);
+      }
+
+      body[data-scene="4"] .portal-assembly {
+        left: 50%;
+        top: 46%;
+        width: 148px;
+        transform: translate3d(-50%, -50%, 0);
+      }
+
+      .cascade-deck {
+        right: 4%;
+        top: 52%;
+        width: 138px;
+        height: 184px;
+        transform: translate3d(0, -50%, 0);
+      }
+
+      body[data-scene="4"] .cascade-deck {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .diorama-stamp {
+        width: 78px;
+        bottom: -14px;
+        left: -10px;
+      }
+
+      .diorama-caption {
+        display: none;
+      }
+
+      .deck-hint {
+        display: none;
+      }
+
+      .story-col {
+        max-width: 100%;
+      }
+
+      .question {
+        font-size: clamp(1.9rem, 7.6vw, 2.55rem);
+        margin-bottom: 20px;
+      }
+
+      .choice-grid,
+      .intention-grid,
+      .birth-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .choice-card {
+        padding: 18px 18px 16px;
+      }
+
+      .choice-num {
+        margin-bottom: 8px;
+      }
+
+      .result-plate {
+        grid-template-columns: 1fr;
+        border-radius: 26px;
+        padding: 20px;
+        gap: 24px;
+      }
+
+      .result-hero-card {
+        max-width: 280px;
+      }
+
+      .corner-left { top: 18px; }
+      .corner-right { top: 18px; }
+      .brand-mark { font-size: 0.98rem; letter-spacing: 0.2em; }
+      .scene-readout { font-size: 0.6rem; }
+      .ribbon-btn { padding: 7px 10px; font-size: 0.62rem; }
+    }
+
+    @media (max-width: 440px) {
+      .visual-col { height: 246px; }
+      body[data-scene="0"] .portal-assembly,
+      body[data-scene="1"] .portal-assembly,
+      body[data-scene="2"] .portal-assembly,
+      body[data-scene="3"] .portal-assembly {
+        left: 14%;
+        width: 142px;
+      }
+      .cascade-deck {
+        right: 2%;
+        width: 124px;
+        height: 164px;
+      }
+      .ribbon-num { display: none; }
+      .ribbon-btn { padding: 7px 9px; letter-spacing: 0.06em; }
+    }
+
+    /* ── Reduced Motion ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.25s !important;
+      }
+      .marquee-track--top,
+      .marquee-track--bottom,
+      .portal-orbit,
+      .portal-orbit-svg,
+      .star-dot,
+      .reveal-ring {
+        animation: none !important;
+      }
+    }
+    .chapter-ribbon {
+      max-width: calc(100vw - 16px);
+    }
+    @media (max-width: 640px) {
+      .diorama-stamp { display: none !important; }
+      .chapter-ribbon { padding: 4px 6px !important; gap: 2px !important; }
+      .ribbon-btn { padding: 6px 8px !important; font-size: 9.5px !important; letter-spacing: 0.04em !important; }
+    }
+    /* Unified YOUNOYA Ombré Melt (Light → Dark: #FAF6EE → #EAE1D3 → #8E7354 → #2F231B → #18111B → #08060A) */
+    body[data-scene="0"] {
+      background: linear-gradient(180deg, #FAF6EE 0%, #F4EDE2 52%, #EAE1D3 100%) !important;
+    }
+    body[data-scene="1"] {
+      background: linear-gradient(180deg, #EAE1D3 0%, #D9C8B2 52%, #B99E80 100%) !important;
+    }
+    body[data-scene="2"] {
+      background: linear-gradient(180deg, #5C4634 0%, #2F231B 52%, #1E1519 100%) !important;
+    }
+    body[data-scene="3"] {
+      background: linear-gradient(180deg, #2F231B 0%, #18111B 54%, #100B14 100%) !important;
+    }
+    body[data-scene="4"],
+    body[data-scene="reveal"],
+    body[data-scene="result"] {
+      background: linear-gradient(180deg, #18111B 0%, #0D0910 52%, #08060A 100%) !important;
+    }
+  </style>
+</head>
+<body data-scene="0">
+
+  <!-- Living Atmosphere Layers -->
+  <div class="atmo" aria-hidden="true">
+    <div class="atmo-bloom" id="atmoBloom"></div>
+    <div class="atmo-film-wrap">
+      <video class="atmo-film" autoplay muted loop playsinline preload="auto">
+        <source src="/media/younoya-category-film.mp4" type="video/mp4" />
+      </video>
+      <div class="atmo-film-scrim"></div>
+    </div>
+    <div class="atmo-stars" id="starfield"></div>
+    <div class="atmo-grain"></div>
+  </div>
+
+  <!-- Giant Kinetic Background Marquee Typography -->
+  <div class="marquee-stage" aria-hidden="true">
+    <div class="marquee-band" id="marqueeTopBand">
+      <div class="marquee-track marquee-track--top" id="marqueeTopTrack"></div>
+    </div>
+    <div class="marquee-band" id="marqueeBottomBand">
+      <div class="marquee-track marquee-track--bottom" id="marqueeBottomTrack"></div>
+    </div>
+  </div>
+
+  <!-- Minimal Corner Chrome (Top-center left completely clear for parent switcher pill) -->
+  <header class="corner-left">
+    <button type="button" class="brand-mark" id="brandReset" title="Begin again">
+      <span class="brand-diamond" aria-hidden="true"></span>
+      <span>YOUNOYA</span>
+    </button>
+  </header>
+
+  <div class="corner-right" aria-live="polite">
+    <div class="scene-readout">
+      <span class="scene-readout-dot" aria-hidden="true"></span>
+      <span id="sceneReadout">Daylight · 01</span>
+    </div>
+  </div>
+
+  <!-- Main Stage -->
+  <main class="stage" id="stage">
+
+    <!-- Left Column: Guided Storyboard Copy & Controls -->
+    <section class="story-col" aria-live="polite">
+      <div class="chapter-eyebrow">
+        <span class="chapter-eyebrow-rule" aria-hidden="true"></span>
+        <span id="chapterEyebrow">Chapter 01 · Beginning</span>
+      </div>
+      <div class="step-view" id="stepView"></div>
+    </section>
+
+    <!-- Right Column: Morphing Character Portal + Tilted Z-Axis Keepsake Cascade -->
+    <section class="visual-col" id="visualCol" aria-label="Aster and keepsake gallery">
+      <div class="portal-assembly" id="portalAssembly">
+        <div class="portal-orbit" aria-hidden="true"></div>
+        <div class="portal-orbit portal-orbit--outer" aria-hidden="true"></div>
+        <svg class="portal-orbit-svg" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+          <circle cx="180" cy="180" r="168" stroke="rgba(228,195,135,0.28)" stroke-width="0.8" stroke-dasharray="3 7" />
+          <circle cx="180" cy="180" r="150" stroke="rgba(228,195,135,0.18)" stroke-width="0.7" />
+          <g fill="rgba(228,195,135,0.75)">
+            <circle cx="180" cy="12" r="2.6" />
+            <circle cx="348" cy="180" r="2.2" />
+            <circle cx="180" cy="348" r="2.6" />
+            <circle cx="12" cy="180" r="2.2" />
+            <circle cx="299" cy="61" r="1.8" />
+            <circle cx="61" cy="299" r="1.8" />
+            <circle cx="61" cy="61" r="1.5" />
+            <circle cx="299" cy="299" r="1.5" />
+          </g>
+          <path d="M180 2 L180 22 M180 338 L180 358 M2 180 L22 180 M338 180 L358 180" stroke="rgba(228,195,135,0.45)" stroke-width="0.9" />
+        </svg>
+
+        <div class="aster-portal" id="asterPortal">
+          <video class="aster-video" autoplay muted loop playsinline preload="auto" poster="/media/aster-lady-loop-poster-desktop-v3.webp">
+            <source src="/media/aster-lady-loop-desktop-v3.mp4" type="video/mp4" />
+          </video>
+          <div class="aster-sheen" aria-hidden="true"></div>
+        </div>
+
+        <div class="diorama-caption" id="dioramaCaption">Aster · Guide</div>
+
+        <figure class="diorama-stamp" aria-hidden="true">
+          <img id="dioramaImg" src="/media/diorama-arrival-desktop.webp" alt="" />
+        </figure>
+      </div>
+
+      <!-- Z-Axis Fanned Keepsake Card Stack -->
+      <div class="cascade-deck" id="cascadeDeck" aria-label="Curated keepsakes"></div>
+      <div class="deck-hint" id="deckHint">Move to fan · Click to bring forward</div>
+    </section>
+
+    <!-- Reveal Interlude -->
+    <section class="reveal-stage" id="revealStage" role="button" tabindex="0" aria-label="Revealing your keepsake, click to skip">
+      <div class="reveal-medallion">
+        <div class="reveal-ring"></div>
+        <div class="reveal-ring reveal-ring--two"></div>
+        <div class="reveal-video-shell">
+          <video autoplay muted loop playsinline preload="auto" poster="/media/aster-lady-loop-poster-desktop-v3.webp">
+            <source src="/media/aster-lady-loop-desktop-v3.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+      <div class="reveal-label" id="revealLabel">Aligning chapter & intention</div>
+      <h2 class="reveal-headline" id="revealHeadline">Curating your keepsake…</h2>
+      <p class="reveal-sub">Tap anywhere to unveil immediately</p>
+    </section>
+
+    <!-- Result Plate -->
+    <section class="result-plate" id="resultPlate" aria-label="Recommended keepsake">
+      <div class="result-media-col">
+        <div class="result-hero-card" id="resultHeroCard">
+          <img id="resultImg" src="/media/shop-flamingo-grace-card.webp" alt="" />
+          <div class="keepsake-card-glint" id="resultGlint" style="--gx:35%;--gy:24%;--glint:0.35"></div>
+        </div>
+        <div class="result-thumbs" id="resultThumbs" aria-label="Explore paired keepsakes"></div>
+      </div>
+
+      <div class="result-info-col">
+        <div class="curator-seal">
+          <div class="curator-seal-orb">
+            <img src="/media/aster-lady-loop-poster-desktop-v3.webp" alt="Aster" />
+          </div>
+          <span class="curator-seal-text">Chosen by Aster · Personal Edition</span>
+        </div>
+
+        <p class="result-for" id="resultFor">Curated for your new chapter</p>
+        <h2 class="result-title" id="resultTitle">Flamingo Grace</h2>
+        <p class="result-subtitle" id="resultSubtitle">Crystal-Embellished Flamingo Brooch</p>
+        <div class="result-tagline" id="resultTagline">Grace · Balance · Connection</div>
+        <p class="result-story" id="resultStory"></p>
+
+        <div class="result-price-row">
+          <span class="result-price" id="resultPrice">₹ 2,550</span>
+          <span class="result-meta-note" id="resultMetaNote">Gift-boxed keepsake · Express care</span>
+        </div>
+
+        <div class="action-row" style="margin-top:0">
+          <button type="button" class="btn-primary" id="reserveBtn">Reserve this keepsake</button>
+          <button type="button" class="btn-ghost" id="beginAgainBtn">Begin again</button>
+        </div>
+        <div class="reserve-confirm" id="reserveConfirm" role="status">
+          Held for your session — ready whenever you wish to gift it.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sleek Clickable Bottom Chapter Progress Ribbon -->
+  <nav class="chapter-ribbon" id="chapterRibbon" aria-label="Gift guide chapters">
+    <div class="ribbon-slider" id="ribbonSlider" aria-hidden="true"></div>
+    <button type="button" class="ribbon-btn ribbon-back" id="ribbonBackBtn" aria-label="Previous chapter" hidden>←</button>
+    <button type="button" class="ribbon-btn is-active" data-goto="0"><span class="ribbon-num">01</span> Who</button>
+    <button type="button" class="ribbon-btn" data-goto="1"><span class="ribbon-num">02</span> Name</button>
+    <button type="button" class="ribbon-btn" data-goto="2"><span class="ribbon-num">03</span> Moment</button>
+    <button type="button" class="ribbon-btn" data-goto="3"><span class="ribbon-num">04</span> Intention</button>
+    <button type="button" class="ribbon-btn" data-goto="4"><span class="ribbon-num">05</span> Stars</button>
+    <button type="button" class="ribbon-btn" data-goto="result">Reveal</button>
+  </nav>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* ── Exact guideCopy.js Data ── */
+      const RELATIONS = ['Partner', 'Friend', 'Family', 'Colleague', 'Other'];
+
+      const MOMENTS = {
+        self: [
+          'A fresh start or new chapter',
+          'Celebrating a personal milestone',
+          'Finding calm & inner balance',
+          'A birthday celebration',
+          'A meaningful daily ritual',
+        ],
+        other: [
+          'Birthday celebration',
+          'Wedding or anniversary',
+          'Career milestone or new venture',
+          'New home or housewarming',
+          'Just because & gratitude',
+        ],
+      };
+
+      const INTENTIONS = [
+        { id: 'love-connection', name: 'Love & Connection', note: 'Affection and closeness', swatch: '#E298A8', cardId: 'flamingo-grace' },
+        { id: 'confidence-power', name: 'Career & Confidence', note: 'Clarity and self-belief', swatch: '#E3B266', cardId: 'wild-poise' },
+        { id: 'vitality-balance', name: 'Peace & Inner Balance', note: 'Calm and grounding', swatch: '#7BB897', cardId: 'the-verdant-rising' },
+        { id: 'wealth-prosperity', name: 'Abundance & Good Fortune', note: 'Growth and possibility', swatch: '#DF9B62', cardId: 'vivid-toucan-muse' },
+      ];
+
+      const getQuestions = (self) => [
+        'Who are we choosing for?',
+        self ? 'What may I call you?' : 'What may I call them?',
+        self ? 'What moment are we celebrating?' : 'What occasion are we celebrating?',
+        'What feeling would you like this gift to carry?',
+        self ? 'Shall we make it more personal?' : 'Shall we make their gift more personal?',
+      ];
+
+      const PREFACES = [
+        'Every thoughtful gift begins with someone.',
+        'Let’s put a name to this chapter.',
+        'Tell me a little about the moment.',
+        'Choose the intention behind your gift.',
+        'Birth details are completely optional.',
+      ];
+
+      /* ── Real YOUNOYA Keepsakes ── */
+      const KEEPSAKES = [
+        {
+          id: 'flamingo-grace',
+          name: 'Flamingo Grace',
+          subtitle: 'Crystal-Embellished Flamingo Brooch',
+          tagline: 'Grace · Balance · Connection',
+          price: '₹ 2,550',
+          intention: 'love-connection',
+          img: '/media/shop-flamingo-grace-card.webp',
+          story: 'A sculptural flamingo crowned in crystal embellishments and a red stone accent — chosen as a tender reminder of steadiness, warmth, and richer connection.',
+        },
+        {
+          id: 'wild-poise',
+          name: 'Wild Poise',
+          subtitle: 'Double-Chained Black Metal Jaguar Brooch',
+          tagline: 'Instinct · Courage · Presence',
+          price: '₹ 2,499',
+          intention: 'confidence-power',
+          img: '/media/shop-wild-poise-card.webp',
+          story: 'Sculpted in black metal with deliberate double chains, Wild Poise speaks to quiet authority, clear discernment, and moving fearlessly into what calls next.',
+        },
+        {
+          id: 'the-golden-flight',
+          name: 'Phoenix Rise',
+          subtitle: 'Red Phoenix Brooch',
+          tagline: 'Renewal · Courage · Vitality',
+          price: '₹ 2,350',
+          intention: 'confidence-power',
+          img: '/media/shop-the-golden-flight-card.webp',
+          story: 'An upward-reaching silhouette finished in deep red — celebrating resilience, new momentum, and the quiet bravery of rising into a brighter chapter.',
+        },
+        {
+          id: 'the-verdant-rising',
+          name: 'Phoenix Flourish',
+          subtitle: 'Green Stone & Crystal Phoenix Brooch',
+          tagline: 'Growth · Renewal · Possibility',
+          price: '₹ 2,350',
+          intention: 'vitality-balance',
+          img: '/media/shop-the-verdant-rising-card.webp',
+          story: 'Luminous green stones and fine crystals bring openness and calm vitality — grounding transitions with fresh clarity and steady expansion.',
+        },
+        {
+          id: 'vivid-toucan-muse',
+          name: 'Vivid Toucan Muse',
+          subtitle: 'Crystal-Embellished Toucan Brooch',
+          tagline: 'Expression · Abundance · Vibrancy',
+          price: '₹ 2,450',
+          intention: 'wealth-prosperity',
+          img: '/media/shop-vivid-toucan-muse-card.webp',
+          story: 'A radiant crystal-set toucan celebrating expressive confidence, curiosity, and generous fortune — a joyful emblem of standing apart gracefully.',
+        },
+        {
+          id: 'oracle-eye',
+          name: 'The All-Seeing Eye',
+          subtitle: 'Surrealist Triple-Motif Gold Brooch',
+          tagline: 'Perception · Intuition · Clarity',
+          price: '₹ 2,499',
+          intention: 'intuition',
+          img: '/media/oracle-eye.webp',
+          story: 'Three articulated surrealist motifs in polished gold — crafted for those who notice subtler truths and walk guided by calm intuition.',
+        },
+      ];
+
+      const SCENE_META = {
+        '0': { marquee: 'EVERY CHAPTER', readout: 'Daylight · 01', eyebrow: 'Chapter 01 · Beginning', diorama: '/media/diorama-arrival-desktop.webp', caption: 'Aster · Arrival' },
+        '1': { marquee: 'CHOSEN WITH CARE', readout: 'Parchment · 02', eyebrow: 'Chapter 02 · The Name', diorama: '/media/diorama-consultation-desktop.webp', caption: 'Aster · Dialogue' },
+        '2': { marquee: 'MEANINGFUL MOMENTS', readout: 'Terracotta · 03', eyebrow: 'Chapter 03 · The Moment', diorama: '/media/diorama-curation-desktop.webp', caption: 'Aster · Curation' },
+        '3': { marquee: 'SACRED INTENTION', readout: 'Plum Dusk · 04', eyebrow: 'Chapter 04 · Intention', diorama: '/media/diorama-handover-desktop.webp', caption: 'Aster · Blessing' },
+        '4': { marquee: 'WRITTEN IN STARS', readout: 'Celestial · 05', eyebrow: 'Chapter 05 · Optional Stars', diorama: '/media/diorama-handover-desktop.webp', caption: 'Aster · Alignment' },
+        reveal: { marquee: 'YOUR KEEPSAKE', readout: 'Unveiling', eyebrow: 'Unveiling', diorama: '/media/diorama-handover-desktop.webp', caption: 'Aster · Reveal' },
+        result: { marquee: 'YOUR KEEPSAKE', readout: 'Obsidian Gold', eyebrow: 'Curated Keepsake', diorama: '/media/diorama-handover-desktop.webp', caption: 'Aster · Keepsake' },
+      };
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ── Application State ── */
+      const state = {
+        scene: '0',
+        recipient: 'self', // 'self' | 'other'
+        name: '',
+        relation: '',
+        moment: '',
+        intention: 'love-connection',
+        birthDate: '',
+        birthTime: '',
+        birthCity: '',
+        activeCardId: 'flamingo-grace',
+        deckHovered: false,
+        pointerX: 0,
+        pointerY: 0,
+        resultCardId: 'flamingo-grace',
+      };
+
+      let revealTimerA = null;
+      let revealTimerB = null;
+      let swapTimeout = null;
+
+      /* ── DOM References ── */
+      const body = document.body;
+      const stepView = document.getElementById('stepView');
+      const chapterEyebrow = document.getElementById('chapterEyebrow');
+      const sceneReadout = document.getElementById('sceneReadout');
+      const marqueeTopTrack = document.getElementById('marqueeTopTrack');
+      const marqueeBottomTrack = document.getElementById('marqueeBottomTrack');
+      const marqueeTopBand = document.getElementById('marqueeTopBand');
+      const marqueeBottomBand = document.getElementById('marqueeBottomBand');
+      const dioramaImg = document.getElementById('dioramaImg');
+      const dioramaCaption = document.getElementById('dioramaCaption');
+      const cascadeDeck = document.getElementById('cascadeDeck');
+      const visualCol = document.getElementById('visualCol');
+      const atmoBloom = document.getElementById('atmoBloom');
+      const ribbon = document.getElementById('chapterRibbon');
+      const ribbonSlider = document.getElementById('ribbonSlider');
+      const ribbonBackBtn = document.getElementById('ribbonBackBtn');
+      const starfield = document.getElementById('starfield');
+
+      /* ── Seed Subtle Celestial Starfield ── */
+      (function buildStarfield() {
+        const frag = document.createDocumentFragment();
+        const count = 46;
+        for (let i = 0; i < count; i++) {
+          const dot = document.createElement('span');
+          dot.className = 'star-dot';
+          const size = (Math.random() * 2.2 + 0.9).toFixed(2);
+          dot.style.cssText = `
+            width:${size}px;
+            height:${size}px;
+            left:${(Math.random() * 100).toFixed(2)}%;
+            top:${(Math.random() * 100).toFixed(2)}%;
+            --dur:${(Math.random() * 4 + 3.2).toFixed(2)}s;
+            --delay:${(Math.random() * 4).toFixed(2)}s;
+          `;
+          frag.appendChild(dot);
+        }
+        starfield.appendChild(frag);
+      })();
+
+      /* ── Marquee Text Builder ── */
+      function setMarqueeText(word, animate) {
+        const chunk = Array(4).fill(`<span>${word}</span><span class="marquee-sep">✦</span>`).join('');
+        const full = chunk + chunk;
+        if (!animate) {
+          marqueeTopTrack.innerHTML = full;
+          marqueeBottomTrack.innerHTML = full;
+          return;
+        }
+        marqueeTopBand.classList.add('is-swapping');
+        marqueeBottomBand.classList.add('is-swapping');
+        clearTimeout(swapTimeout);
+        swapTimeout = setTimeout(() => {
+          marqueeTopTrack.innerHTML = full;
+          marqueeBottomTrack.innerHTML = full;
+          marqueeTopBand.classList.remove('is-swapping');
+          marqueeBottomBand.classList.remove('is-swapping');
+        }, 230);
+      }
+
+      /* ── Build Tilted Z-Axis Keepsake Cards ── */
+      const cardEls = new Map();
+
+      function buildCascadeDeck() {
+        cascadeDeck.innerHTML = '';
+        KEEPSAKES.forEach((k, index) => {
+          const card = document.createElement('div');
+          card.className = 'keepsake-card';
+          card.dataset.cardId = k.id;
+          card.setAttribute('role', 'button');
+          card.setAttribute('tabindex', '0');
+          card.setAttribute('aria-label', `${k.name} — ${k.price}`);
+          card.innerHTML = `
+            <img src="${k.img}" alt="${k.name}" loading="eager" draggable="false" />
+            <div class="keepsake-card-glint"></div>
+            <div class="keepsake-card-meta">
+              <span class="keepsake-card-eyebrow">${k.tagline.split(' · ')[0]}</span>
+              <span class="keepsake-card-title">${k.name}</span>
+              <span class="keepsake-card-price">${k.price}</span>
+            </div>
+          `;
+          card.addEventListener('click', () => {
+            pullCardToFront(k.id);
+            const matchedIntention = INTENTIONS.find(it => it.cardId === k.id);
+            if (matchedIntention && state.scene === '3') {
+              state.intention = matchedIntention.id;
+              highlightIntentionButtons();
+            }
+          });
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              pullCardToFront(k.id);
+            }
+          });
+          card.dataset.phase = String(index * 1.17);
+          cascadeDeck.appendChild(card);
+          cardEls.set(k.id, card);
+        });
+      }
+
+      function getOrderedCardIds() {
+        const rest = KEEPSAKES.map(k => k.id).filter(id => id !== state.activeCardId);
+        return [state.activeCardId, ...rest];
+      }
+
+      function pullCardToFront(cardId) {
+        if (!cardEls.has(cardId)) return;
+        state.activeCardId = cardId;
+        state.resultCardId = cardId;
+        updateDeckVisuals(performance.now());
+      }
+
+      function updateDeckVisuals(nowMs) {
+        const order = getOrderedCardIds();
+        const isMobile = window.innerWidth <= 980;
+        const fanned = state.deckHovered || state.scene === '3';
+        const tiltX = state.pointerY * -8;
+        const tiltY = state.pointerX * 8;
+        const t = prefersReducedMotion ? 0 : nowMs * 0.0011;
+
+        order.forEach((id, rank) => {
+          const el = cardEls.get(id);
+          if (!el) return;
+          const phase = parseFloat(el.dataset.phase || '0');
+          const bobY = prefersReducedMotion ? 0 : Math.sin(t + phase) * (rank === 0 ? 5.5 : 4.2);
+          const bobRot = prefersReducedMotion ? 0 : Math.cos(t * 0.7 + phase) * 0.85;
+
+          const baseSpreadX = isMobile
+            ? (rank === 0 ? 0 : rank * 11 * (rank % 2 === 0 ? -1 : 1))
+            : (fanned ? (rank === 0 ? -14 : (rank % 2 === 1 ? 1 : -1) * (24 + rank * 22)) : (rank * 12));
+          const baseSpreadY = isMobile
+            ? rank * 6
+            : (fanned ? rank * 10 - (rank === 0 ? 12 : 0) : rank * 9);
+          const baseZ = -rank * (fanned ? 56 : 38) + (rank === 0 ? 36 : 0);
+          const baseRotZ = isMobile
+            ? (rank === 0 ? 3 : (rank % 2 === 1 ? -7 : 8) + rank * 1.4)
+            : (fanned
+              ? (rank === 0 ? 0 : (rank % 2 === 1 ? 1 : -1) * (4.5 + rank * 2.8))
+              : (rank === 0 ? 4 : -3 + rank * 3.1));
+          const scale = rank === 0 ? 1.03 : Math.max(0.76, 0.96 - rank * 0.05);
+          const opacity = rank > 4 ? (isMobile ? 0 : 0.62) : (rank === 0 ? 1 : Math.max(0.55, 0.95 - rank * 0.09));
+
+          el.style.zIndex = String(20 - rank);
+          el.style.opacity = String(opacity);
+          el.classList.toggle('is-active', rank === 0);
+
+          const appliedTiltX = rank === 0 ? tiltX : tiltX * 0.45;
+          const appliedTiltY = rank === 0 ? tiltY : tiltY * 0.45;
+          el.style.transform = `translate3d(${baseSpreadX.toFixed(1)}px, ${(baseSpreadY + bobY).toFixed(1)}px, ${baseZ}px) rotateZ(${(baseRotZ + bobRot).toFixed(2)}deg) rotateX(${appliedTiltX.toFixed(2)}deg) rotateY(${appliedTiltY.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+
+          const glint = el.querySelector('.keepsake-card-glint');
+          if (glint) {
+            const gx = 50 + state.pointerX * 36;
+            const gy = 38 + state.pointerY * 32;
+            glint.style.setProperty('--gx', `${gx.toFixed(1)}%`);
+            glint.style.setProperty('--gy', `${gy.toFixed(1)}%`);
+            glint.style.setProperty('--glint', rank === 0 ? (fanned ? '0.62' : '0.42') : '0.18');
+          }
+        });
+      }
+
+      /* ── Continuous Smooth Sine Animation Loop ── */
+      function rafTick(now) {
+        if (state.scene !== 'reveal' && state.scene !== 'result') {
+          updateDeckVisuals(now);
+        }
+        if (!prefersReducedMotion) {
+          requestAnimationFrame(rafTick);
+        }
+      }
+
+      /* ── Pointer Parallax & 3D Tilt Tracking ── */
+      let mouseTargetX = 0;
+      let mouseTargetY = 0;
+
+      window.addEventListener('pointermove', (e) => {
+        if (prefersReducedMotion || e.pointerType === 'touch') return;
+        const rect = visualCol.getBoundingClientRect();
+        const cx = rect.left + rect.width * 0.5;
+        const cy = rect.top + rect.height * 0.5;
+        mouseTargetX = Math.max(-1, Math.min(1, (e.clientX - cx) / Math.max(window.innerWidth * 0.42, 320)));
+        mouseTargetY = Math.max(-1, Math.min(1, (e.clientY - cy) / Math.max(window.innerHeight * 0.42, 320)));
+        state.pointerX += (mouseTargetX - state.pointerX) * 0.28;
+        state.pointerY += (mouseTargetY - state.pointerY) * 0.28;
+
+        const bloomX = ((e.clientX / window.innerWidth) - 0.5) * -22;
+        const bloomY = ((e.clientY / window.innerHeight) - 0.5) * -18;
+        atmoBloom.style.transform = `translate3d(${bloomX.toFixed(1)}px, ${bloomY.toFixed(1)}px, 0)`;
+      }, { passive: true });
+
+      cascadeDeck.addEventListener('pointerenter', () => { state.deckHovered = true; });
+      cascadeDeck.addEventListener('pointerleave', () => {
+        state.deckHovered = false;
+        state.pointerX = 0;
+        state.pointerY = 0;
+      });
+
+      /* Result Card 3D Tilt */
+      const resultHeroCard = document.getElementById('resultHeroCard');
+      const resultGlint = document.getElementById('resultGlint');
+      resultHeroCard.addEventListener('pointermove', (e) => {
+        if (prefersReducedMotion) return;
+        const r = resultHeroCard.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width;
+        const py = (e.clientY - r.top) / r.height;
+        const rx = (0.5 - py) * 14;
+        const ry = (px - 0.5) * 14;
+        resultHeroCard.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) scale(1.015)`;
+        resultGlint.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+        resultGlint.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+        resultGlint.style.setProperty('--glint', '0.58');
+      });
+      resultHeroCard.addEventListener('pointerleave', () => {
+        resultHeroCard.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+        resultGlint.style.setProperty('--glint', '0.32');
+      });
+
+      /* ── Render Interactive Step Copy & Inputs ── */
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, (m) => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+        })[m]);
+      }
+
+      function highlightIntentionButtons() {
+        stepView.querySelectorAll('.intention-btn').forEach((btn) => {
+          btn.classList.toggle('is-selected', btn.dataset.id === state.intention);
+        });
+      }
+
+      function buildStepHTML(scene) {
+        const isSelf = state.recipient === 'self';
+        const qs = getQuestions(isSelf);
+        const idx = parseInt(scene, 10);
+
+        if (scene === '0') {
+          return `
+            <p class="preface">${PREFACES[0]}</p>
+            <h1 class="question">${qs[0]}</h1>
+            <div class="choice-grid">
+              <button type="button" class="choice-card ${isSelf ? 'is-selected' : ''}" data-recipient="self">
+                <span class="choice-num">01 · Self</span>
+                <span class="choice-label">For myself</span>
+                <span class="choice-sub">A keepsake to mark my own chapter and intention.</span>
+              </button>
+              <button type="button" class="choice-card ${!isSelf ? 'is-selected' : ''}" data-recipient="other">
+                <span class="choice-num">02 · Gifted</span>
+                <span class="choice-label">For someone I cherish</span>
+                <span class="choice-sub">Chosen with care for a person who matters deeply.</span>
+              </button>
+            </div>
+          `;
+        }
+
+        if (scene === '1') {
+          const placeholder = isSelf ? 'Your first name…' : 'Their first name…';
+          const relationBlock = !isSelf ? `
+            <div class="editorial-field">
+              <label>Your relationship</label>
+              <div class="chip-group">
+                ${RELATIONS.map((rel) => `
+                  <button type="button" class="chip-btn ${state.relation === rel ? 'is-selected' : ''}" data-rel="${escapeHtml(rel)}">${escapeHtml(rel)}</button>
+                `).join('')}
+              </div>
+            </div>
+          ` : '';
+          return `
+            <p class="preface">${PREFACES[1]}</p>
+            <h1 class="question">${qs[1]}</h1>
+            <div class="field-stack">
+              <div class="editorial-field">
+                <label for="nameInput">${isSelf ? 'Your name' : 'Recipient name'}</label>
+                <input id="nameInput" class="editorial-input" type="text" maxlength="40" autocomplete="off"
+                  placeholder="${placeholder}" value="${escapeHtml(state.name)}" />
+              </div>
+              ${relationBlock}
+            </div>
+            <div class="action-row">
+              <button type="button" class="btn-primary" data-next="2">Continue <span aria-hidden="true">→</span></button>
+              <button type="button" class="btn-ghost" data-next="2">Skip for now</button>
+            </div>
+          `;
+        }
+
+        if (scene === '2') {
+          const list = isSelf ? MOMENTS.self : MOMENTS.other;
+          return `
+            <p class="preface">${PREFACES[2]}</p>
+            <h1 class="question">${qs[2]}</h1>
+            <div class="moment-list">
+              ${list.map((m) => `
+                <button type="button" class="moment-btn ${state.moment === m ? 'is-selected' : ''}" data-moment="${escapeHtml(m)}">
+                  <span>${escapeHtml(m)}</span>
+                  <span class="moment-arrow" aria-hidden="true">→</span>
+                </button>
+              `).join('')}
+            </div>
+          `;
+        }
+
+        if (scene === '3') {
+          return `
+            <p class="preface">${PREFACES[3]}</p>
+            <h1 class="question">${qs[3]}</h1>
+            <div class="intention-grid">
+              ${INTENTIONS.map((it) => `
+                <button type="button" class="intention-btn ${state.intention === it.id ? 'is-selected' : ''}"
+                  data-id="${it.id}" data-card="${it.cardId}" style="--swatch:${it.swatch}">
+                  <span class="intention-swatch" aria-hidden="true"></span>
+                  <span class="intention-name">${escapeHtml(it.name)}</span>
+                  <span class="intention-note">${escapeHtml(it.note)}</span>
+                </button>
+              `).join('')}
+            </div>
+            <div class="action-row">
+              <button type="button" class="btn-primary" data-next="4">Continue to stars <span aria-hidden="true">→</span></button>
+            </div>
+          `;
+        }
+
+        // Step 4 — Optional Birth Details
+        return `
+          <p class="preface">${PREFACES[idx] || PREFACES[4]}</p>
+          <h1 class="question">${qs[4]}</h1>
+          <div class="birth-grid">
+            <div class="editorial-field">
+              <label for="birthDate">Date of birth</label>
+              <input id="birthDate" class="editorial-input editorial-input--compact" type="date" value="${escapeHtml(state.birthDate)}" />
+            </div>
+            <div class="editorial-field">
+              <label for="birthTime">Birth time (optional)</label>
+              <input id="birthTime" class="editorial-input editorial-input--compact" type="time" value="${escapeHtml(state.birthTime)}" />
+            </div>
+            <div class="editorial-field full">
+              <label for="birthCity">City of birth (optional)</label>
+              <input id="birthCity" class="editorial-input editorial-input--compact" type="text" placeholder="e.g. Jaipur, Mumbai, Bengaluru"
+                value="${escapeHtml(state.birthCity)}" />
+            </div>
+          </div>
+          <div class="action-row">
+            <button type="button" class="btn-primary" data-next="reveal">Reveal my keepsake <span aria-hidden="true">✦</span></button>
+            <button type="button" class="btn-ghost" data-next="reveal">Skip & reveal now</button>
+          </div>
+        `;
+      }
+
+      function bindStepEvents() {
+        stepView.querySelectorAll('[data-recipient]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.recipient = btn.dataset.recipient;
+            state.moment = '';
+            goToScene('1');
+          });
+        });
+
+        const nameInput = stepView.querySelector('#nameInput');
+        if (nameInput) {
+          nameInput.addEventListener('input', () => { state.name = nameInput.value.trim(); });
+          nameInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') { e.preventDefault(); goToScene('2'); }
+          });
+        }
+
+        stepView.querySelectorAll('[data-rel]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.relation = btn.dataset.rel;
+            stepView.querySelectorAll('[data-rel]').forEach(b => b.classList.toggle('is-selected', b === btn));
+          });
+        });
+
+        stepView.querySelectorAll('[data-moment]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.moment = btn.dataset.moment;
+            goToScene('3');
+          });
+        });
+
+        stepView.querySelectorAll('.intention-btn').forEach((btn) => {
+          const activateCard = () => {
+            pullCardToFront(btn.dataset.card);
+          };
+          btn.addEventListener('pointerenter', activateCard);
+          btn.addEventListener('click', () => {
+            state.intention = btn.dataset.id;
+            highlightIntentionButtons();
+            pullCardToFront(btn.dataset.card);
+            setTimeout(() => goToScene('4'), 260);
+          });
+        });
+
+        const bd = stepView.querySelector('#birthDate');
+        const bt = stepView.querySelector('#birthTime');
+        const bc = stepView.querySelector('#birthCity');
+        if (bd) bd.addEventListener('change', () => { state.birthDate = bd.value; });
+        if (bt) bt.addEventListener('change', () => { state.birthTime = bt.value; });
+        if (bc) bc.addEventListener('input', () => { state.birthCity = bc.value.trim(); });
+
+        stepView.querySelectorAll('[data-next]').forEach((btn) => {
+          btn.addEventListener('click', () => goToScene(btn.dataset.next));
+        });
+      }
+
+      /* ── Result Plate Renderer ── */
+      function renderResultPlate(cardIdOverride) {
+        const chosenIntention = INTENTIONS.find(i => i.id === state.intention) || INTENTIONS[0];
+        const targetId = cardIdOverride || state.resultCardId || chosenIntention.cardId;
+        const piece = KEEPSAKES.find(k => k.id === targetId) || KEEPSAKES[0];
+        state.resultCardId = piece.id;
+
+        const img = document.getElementById('resultImg');
+        img.style.opacity = '0.3';
+        setTimeout(() => {
+          img.src = piece.img;
+          img.alt = piece.name;
+          img.style.opacity = '1';
+        }, 120);
+
+        const who = state.name
+          ? (state.recipient === 'self' ? `Curated for ${state.name}` : `Curated for ${state.name}${state.relation ? ` · your ${state.relation.toLowerCase()}` : ''}`)
+          : (state.recipient === 'self' ? 'Curated for your next chapter' : 'Curated for someone you cherish');
+        const contextBits = [];
+        if (state.moment) contextBits.push(state.moment);
+        if (state.birthCity) contextBits.push(`Aligned from ${state.birthCity}`);
+        const personalizedSuffix = contextBits.length ? ` Selected for ${contextBits.join(' — ')}.` : '';
+
+        document.getElementById('resultFor').textContent = who;
+        document.getElementById('resultTitle').textContent = piece.name;
+        document.getElementById('resultSubtitle').textContent = piece.subtitle;
+        document.getElementById('resultTagline').textContent = piece.tagline;
+        document.getElementById('resultStory').textContent = piece.story + personalizedSuffix;
+        document.getElementById('resultPrice').textContent = piece.price;
+        document.getElementById('resultMetaNote').textContent = state.birthDate
+          ? `Personalised chart note · ${chosenIntention.name}`
+          : `Gift-boxed keepsake · ${chosenIntention.name}`;
+        document.getElementById('reserveConfirm').classList.remove('is-visible');
+
+        const thumbs = document.getElementById('resultThumbs');
+        thumbs.innerHTML = KEEPSAKES.slice(0, 5).map((k) => `
+          <button type="button" class="result-thumb ${k.id === piece.id ? 'is-active' : ''}" data-thumb="${k.id}" title="${escapeHtml(k.name)}">
+            <img src="${k.img}" alt="${escapeHtml(k.name)}" />
+          </button>
+        `).join('');
+        thumbs.querySelectorAll('[data-thumb]').forEach((btn) => {
+          btn.addEventListener('click', () => renderResultPlate(btn.dataset.thumb));
+        });
+      }
+
+      /* ── Bottom Chapter Ribbon Sliding Pill ── */
+      function updateRibbon() {
+        const activeTarget = state.scene === 'reveal' ? 'result' : state.scene;
+        const buttons = Array.from(ribbon.querySelectorAll('[data-goto]'));
+        let activeBtn = buttons.find(b => b.dataset.goto === activeTarget) || buttons[0];
+        buttons.forEach(b => b.classList.toggle('is-active', b === activeBtn));
+
+        const showBack = ['1', '2', '3', '4', 'result'].includes(state.scene);
+        ribbonBackBtn.hidden = !showBack;
+
+        requestAnimationFrame(() => {
+          const rRect = ribbon.getBoundingClientRect();
+          const bRect = activeBtn.getBoundingClientRect();
+          const offsetLeft = bRect.left - rRect.left + ribbon.scrollLeft;
+          ribbonSlider.style.width = `${bRect.width}px`;
+          ribbonSlider.style.transform = `translate3d(${offsetLeft}px, 0, 0)`;
+        });
+      }
+
+      /* ── Scene Transitions ── */
+      function goToScene(nextScene, opts = {}) {
+        clearTimeout(revealTimerA);
+        clearTimeout(revealTimerB);
+
+        const prevScene = state.scene;
+        state.scene = String(nextScene);
+        body.dataset.scene = state.scene;
+
+        const meta = SCENE_META[state.scene] || SCENE_META['0'];
+        chapterEyebrow.textContent = meta.eyebrow;
+        sceneReadout.textContent = meta.readout;
+        dioramaCaption.textContent = meta.caption;
+
+        if (!dioramaImg.src.endsWith(meta.diorama)) {
+          dioramaImg.style.opacity = '0';
+          setTimeout(() => {
+            dioramaImg.src = meta.diorama;
+            dioramaImg.style.opacity = '1';
+          }, 210);
+        }
+
+        const prevMeta = SCENE_META[prevScene] || SCENE_META['0'];
+        if (prevMeta.marquee !== meta.marquee) {
+          setMarqueeText(meta.marquee, !opts.instant);
+        }
+
+        updateRibbon();
+
+        if (state.scene === 'reveal') {
+          const revealLabel = document.getElementById('revealLabel');
+          const revealHeadline = document.getElementById('revealHeadline');
+          revealLabel.textContent = state.birthDate ? 'Reading birth chart & intention' : 'Aligning chapter & intention';
+          revealHeadline.textContent = 'Reading the chapter…';
+          revealTimerA = setTimeout(() => {
+            revealHeadline.textContent = 'Curating your keepsake…';
+          }, 820);
+          revealTimerB = setTimeout(() => {
+            goToScene('result');
+          }, prefersReducedMotion ? 260 : 1850);
+          return;
+        }
+
+        if (state.scene === 'result') {
+          renderResultPlate();
+          return;
+        }
+
+        // Smooth cross-fade into numbered steps
+        if (opts.instant) {
+          stepView.innerHTML = buildStepHTML(state.scene);
+          bindStepEvents();
+          return;
+        }
+
+        stepView.classList.add('is-leaving');
+        setTimeout(() => {
+          stepView.innerHTML = buildStepHTML(state.scene);
+          bindStepEvents();
+          stepView.classList.remove('is-leaving');
+          stepView.classList.add('is-entering');
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              stepView.classList.remove('is-entering');
+            });
+          });
+        }, 210);
+      }
+
+      function resetAll() {
+        state.recipient = 'self';
+        state.name = '';
+        state.relation = '';
+        state.moment = '';
+        state.intention = 'love-connection';
+        state.birthDate = '';
+        state.birthTime = '';
+        state.birthCity = '';
+        state.activeCardId = 'flamingo-grace';
+        state.resultCardId = 'flamingo-grace';
+        goToScene('0');
+      }
+
+      /* ── Global Event Bindings ── */
+      ribbon.querySelectorAll('[data-goto]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.goto;
+          if (target === 'result') {
+            goToScene('reveal');
+          } else {
+            goToScene(target);
+          }
+        });
+      });
+
+      ribbonBackBtn.addEventListener('click', () => {
+        const map = { '1': '0', '2': '1', '3': '2', '4': '3', 'result': '4' };
+        goToScene(map[state.scene] || '0');
+      });
+
+      document.getElementById('revealStage').addEventListener('click', () => goToScene('result'));
+      document.getElementById('revealStage').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goToScene('result'); }
+      });
+
+      document.getElementById('beginAgainBtn').addEventListener('click', resetAll);
+      document.getElementById('brandReset').addEventListener('click', resetAll);
+      document.getElementById('reserveBtn').addEventListener('click', () => {
+        document.getElementById('reserveConfirm').classList.add('is-visible');
+      });
+
+      window.addEventListener('resize', () => {
+        updateRibbon();
+        if (prefersReducedMotion) updateDeckVisuals(0);
+      }, { passive: true });
+
+      /* ── Boot ── */
+      buildCascadeDeck();
+      setMarqueeText(SCENE_META['0'].marquee, false);
+      goToScene('0', { instant: true });
+      updateDeckVisuals(0);
+      if (!prefersReducedMotion) {
+        requestAnimationFrame(rafTick);
+      }
+    })();
+  </script>
+</body>
+</html>
