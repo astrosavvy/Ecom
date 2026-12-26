@@ -6,8 +6,34 @@
   "assets": {
     "directory": "dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/blog", "/blog/*", "/journal", "/journal/*", "/sitemap.xml"],
+    "run_worker_first": [
+      "/",
+      "/shop",
+      "/founder",
+      "/about",
+      "/about-founder",
+      "/blog",
+      "/blog/*",
+      "/journal",
+      "/journal/*",
+      "/sitemap.xml",
+      "/robots.txt",
+      "/.well-known/mcp/server-card.json",
+      "/product/*",
+      "/terms-and-conditions",
+      "/privacy-policy",
+      "/shipping-policy",
+      "/contact",
+      "/cancellation-and-refunds",
+      "/offer/*",
+      "/reveal",
+      "/reveal/*",
+      "/unboxing",
+      "/unboxing/*",
+      "/account/orders/*",
+      "/admin/*"
+    ],
     "html_handling": "drop-trailing-slash",
-    "not_found_handling": "single-page-application"
+    "not_found_handling": "404-page"
   }
 }

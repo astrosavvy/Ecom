@@ -4,8 +4,13 @@ import { absoluteImage, getBlogSeo, plainText } from './blog.js'
 export const escapeHtml = value => String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character])
 const jsonForHtml = value => JSON.stringify(value).replace(/</g, '\\u003c')
 
-export function renderSitemap(routes) {
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...new Set(routes)].map(route => `  <url><loc>${escapeHtml(`${SITE_URL}${route}`)}</loc></url>`).join('\n')}\n</urlset>\n`
+export function renderSitemap(routes, lastmodByRoute = {}) {
+  const fallbackDate = new Date().toISOString().slice(0, 10)
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...new Set(routes)].map(route => {
+    const raw = lastmodByRoute[route]
+    const parsed = raw && Number.isFinite(Date.parse(raw)) ? new Date(raw).toISOString().slice(0, 10) : fallbackDate
+    return `  <url><loc>${escapeHtml(`${SITE_URL}${route}`)}</loc><lastmod>${escapeHtml(parsed)}</lastmod></url>`
+  }).join('\n')}\n</urlset>\n`
 }
 
 export function articleFallback(post) {

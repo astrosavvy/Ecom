@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { PRODUCTS } from '../src/data/products.js'
-import { getSeo, indexableRoutes, KNOWN_POSTS, SITE_URL } from '../src/seo/metadata.js'
+import { buildSitemapLastmod, getSeo, indexableRoutes, KNOWN_POSTS, SITE_URL } from '../src/seo/metadata.js'
 import { readPublishedPosts } from '../src/seo/publicBlog.js'
 import { articleFallback, journalFallback, renderSeoHtml, renderSitemap } from '../src/seo/html.js'
 import { POLICY_ROUTES, policySections } from '../src/data/policies.js'
@@ -48,8 +48,32 @@ const ADMIN_SHELL_ROUTES = [
 ]
 
 async function writeDiscoveryFiles() {
-  const sitemap = renderSitemap(routes)
-  const robots = `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`
+  const sitemap = renderSitemap(routes, buildSitemapLastmod(posts))
+  const robots = [
+    'User-agent: GPTBot',
+    'Allow: /',
+    '',
+    'User-agent: OAI-SearchBot',
+    'Allow: /',
+    '',
+    'User-agent: ClaudeBot',
+    'Allow: /',
+    '',
+    'User-agent: Google-Extended',
+    'Allow: /',
+    '',
+    'User-agent: GoogleOther',
+    'Allow: /',
+    '',
+    'User-agent: PerplexityBot',
+    'Allow: /',
+    '',
+    'User-agent: *',
+    'Allow: /',
+    '',
+    `Sitemap: ${SITE_URL}/sitemap.xml`,
+    '',
+  ].join('\n')
   const listing = PRODUCTS.map(product => `- [${product.name}](${SITE_URL}/product/${product.handle}): ${product.tagline}. Displayed price ${product.price}.`).join('\n')
   const llms = `# Younoya\n\n> Intentional gifting and considered keepsakes inspired by astrology. Operated by ${site.business.legalName}.\n\n## Explore\n\n- [Younoya](${SITE_URL}/): ${site.storefrontMode === 'coming-soon' ? 'the coming-soon introduction' : 'the current collection'}.\n- [The collection](${SITE_URL}/shop): keepsakes with product details and displayed prices.\n- [Founder, YOUNOYA — Savvy Singh](${SITE_URL}/founder): The vision behind YOUNOYA by Astrologer & Vastu expert Savvy Singh.\n- [Let Younoya choose](${SITE_URL}/find-a-gift): optional astrology-inspired guidance and intentional gift curation.\n- [The Journal](${SITE_URL}/blog): stories of intention, ritual and astrology-backed gifting.\n\n## Policies and support\n\n${Object.entries(POLICY_ROUTES).map(([route,title]) => `- [${title}](${SITE_URL}${route})`).join('\n')}\n\nSupport: ${site.business.supportEmail}. ${site.policiesPublished ? 'Published policy information is available at the links above.' : 'Policy information is in draft while online ordering is prepared.'}\n\n## The collection\n\n${listing}\n\n## Notes\n\nProduct pages describe displayed prices, materials, intentions and care. Prices, serviceability, availability and the final payable total are confirmed at checkout when ordering is enabled.\n`
   await Promise.all([
@@ -64,7 +88,7 @@ async function writeDiscoveryFiles() {
 function fallbackContent(route, seo) {
   if (route.startsWith('/admin')) return `<main><h1>Younoya Console</h1><p>Administrative portal for the Younoya team.</p></main>`
   if (POLICY_ROUTES[route]) return `<main><h1>${escapeHtml(POLICY_ROUTES[route])}</h1><p>${site.policiesPublished ? 'Published policy' : 'Draft information. Online ordering is being prepared.'}</p>${policySections(route,site.business).map(([title,text]) => `<section><h2>${escapeHtml(title)}</h2><p>${escapeHtml(text)}</p></section>`).join('')}<a href="mailto:${escapeHtml(site.business.supportEmail)}">Contact support</a></main>`
-  if (route === '/') return `<main><h1>${site.storefrontMode === 'coming-soon' ? 'YOUNOYA — Coming Soon' : 'The Younoya collection'}</h1><p>${escapeHtml(seo.description)}</p><nav><a href="/shop">Explore the Shop</a><a href="/founder">Our Vision</a><a href="/blog">The Journal</a><a href="/find-a-gift?mode=prosperity">Prosperity Guide</a></nav></main>`
+  if (route === '/') return `<main><h1>${site.storefrontMode === 'coming-soon' ? 'YOUNOYA — Coming Soon' : 'The Younoya collection'}</h1><p>${escapeHtml(seo.description)}</p><nav><a href="/shop">Explore the Shop</a><a href="/founder">About Us</a><a href="/blog">The Journal</a><a href="/find-a-gift?mode=prosperity">Prosperity Guide</a><a href="/contact">Contact</a><a href="/terms-and-conditions">Terms</a><a href="/privacy-policy">Privacy</a><a href="/shipping-policy">Shipping</a><a href="/cancellation-and-refunds">Refunds</a><a href="mailto:${escapeHtml(site.business.supportEmail)}">${escapeHtml(site.business.supportEmail)}</a></nav></main>`
   if (route === '/shop') return `<main><h1>The Younoya collection</h1><p>${escapeHtml(seo.description)}</p><ul>${PRODUCTS.map(product => `<li><a href="/product/${product.handle}">${escapeHtml(product.name)}</a> — ${escapeHtml(product.price)}</li>`).join('')}</ul></main>`
   if (route === '/founder') return `<main><h1>${escapeHtml(FOUNDER_PROFILE.name)} (${escapeHtml(FOUNDER_PROFILE.moniker)})</h1><p>${escapeHtml(FOUNDER_PROFILE.summary)}</p><section><h2>Areas of Expertise</h2><ul>${FOUNDER_EXPERTISE.map(e => `<li><strong>${escapeHtml(e.title)}</strong>: ${escapeHtml(e.summary)}</li>`).join('')}</ul></section><section><h2>Awards and Recognitions</h2><ul>${FOUNDER_AWARDS.map(a => `<li>${escapeHtml(a.year)} — ${escapeHtml(a.title)} (${escapeHtml(a.venue)})</li>`).join('')}</ul></section><section><h2>Media Presence</h2><p><span lang="hi">${escapeHtml(FOUNDER_MEDIA.featuredShow)}</span> on ${escapeHtml(FOUNDER_MEDIA.featuredNetworks)}. Networks: ${escapeHtml(FOUNDER_MEDIA.channels.join(', '))}.</p></section></main>`
   if (route === '/find-a-gift') return `<main><h1>Let Younoya help you choose</h1><p>${escapeHtml(seo.description)}</p><p><a href="/shop">Explore the collection</a>.</p></main>`
@@ -113,7 +137,14 @@ async function writeRoutePages() {
     await mkdir(path.dirname(target), { recursive: true })
     await safeWriteFile(target, routeHtml(template, route))
   }
-  const notFound = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><title>Page not found | Younoya</title></head><body><main><h1>This path has wandered.</h1><p><a href="/shop">Explore the Younoya collection</a>.</p></main></body></html>`
+  const notFound = renderSeoHtml(template, {
+    path: '/404',
+    title: 'Page not found | Younoya',
+    description: 'The requested Younoya page could not be found. Explore the collection instead.',
+    noindex: true,
+  }, {
+    fallback: '<main><h1>This path has wandered.</h1><p><a href="/shop">Explore the Younoya collection</a>.</p></main>',
+  })
   await safeWriteFile(path.join(distRoot, '404.html'), notFound)
   console.log(`Generated ${routes.length} indexable route shells, 4 excluded public/private shells, ${ADMIN_SHELL_ROUTES.length} admin shells, and 404.html.`)
 }

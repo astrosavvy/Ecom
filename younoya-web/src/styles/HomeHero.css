@@ -337,6 +337,36 @@
   background: rgba(240, 208, 143, 0.24);
 }
 
+.home-hero__trust {
+  margin-top: clamp(18px, 2.4vh, 26px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 10px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: rgba(250, 246, 238, 0.68);
+}
+
+.home-hero__trust a {
+  color: rgba(250, 246, 238, 0.78);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.home-hero__trust a:hover,
+.home-hero__trust a:focus-visible {
+  color: var(--hero-gold-bright);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.home-hero__trust span {
+  opacity: 0.45;
+}
+
 @keyframes homeFloatA {
   0%,
   100% {

@@ -36,8 +36,95 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
     description: storefrontMode === 'coming-soon' ? 'Younoya is preparing to open its doors. Astrology-backed gifting for every chapter.' : 'Explore the Younoya collection of meaningful keepsakes and considered gifts, with personal guidance for every chapter.',
     image: '/media/diorama-arrival-desktop.webp',
     schema: [
-      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Younoya', url: SITE_URL, logo: absolute('/brand.webp') },
-      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Younoya', url: SITE_URL, description: 'Astrology-backed gifting, curated gift hampers, and consecrated keepsakes.' },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        name: 'Younoya',
+        legalName: 'YOUNOYA HOUSE OF ASTRO PRIVATE LIMITED',
+        url: absolute('/'),
+        logo: absolute('/brand.webp'),
+        email: FOUNDER_CONNECT.younoyaEmail,
+        areaServed: 'IN',
+        sameAs: [FOUNDER_CONNECT.instagramUrl, FOUNDER_CONNECT.youtubeUrl],
+        founder: { '@type': 'Person', name: FOUNDER_PROFILE.name, url: absolute('/founder') },
+        contactPoint: {
+          '@type': 'ContactPoint',
+          contactType: 'customer support',
+          email: FOUNDER_CONNECT.younoyaEmail,
+          url: absolute('/contact'),
+          availableLanguage: ['en', 'hi'],
+          hoursAvailable: {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+            opens: '11:00',
+            closes: '19:00',
+          },
+        },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'Younoya',
+        url: absolute('/'),
+        description: 'Astrology-backed gifting, curated gift hampers, and consecrated keepsakes.',
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'Featured Younoya Keepsakes',
+        itemListElement: PRODUCTS.slice(0, 6).map((product, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: product.name,
+          url: absolute(`/product/${product.handle}`),
+        })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: PRODUCTS[0].displayName || PRODUCTS[0].name,
+        image: absolute(PRODUCTS[0].primaryImage),
+        description: PRODUCTS[0].intentionStory,
+        brand: { '@type': 'Brand', name: 'Younoya' },
+        url: absolute(`/product/${PRODUCTS[0].handle}`),
+        offers: {
+          '@type': 'Offer',
+          url: absolute(`/product/${PRODUCTS[0].handle}`),
+          priceCurrency: 'INR',
+          price: PRODUCTS[0].priceNum,
+          availability: 'https://schema.org/InStock',
+        },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What does Younoya offer?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Younoya curates astrology-backed gift hampers, ritual sets such as the Diwali Wealth Kalash and Money Amplifier & Protector Set, and symbolic brooches chosen with intention.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Do you offer shipping across India?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes. We offer free shipping to serviceable addresses in India, with dispatch within 24 hours of payment confirmation and estimated delivery in 3–5 working days.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How can I contact Younoya support?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Write to support@younoya.com. Our support hours are Monday to Sunday, 11:00 AM to 7:00 PM IST.',
+            },
+          },
+        ],
+      },
     ],
   }
 
@@ -209,6 +296,20 @@ export function indexableRoutes(posts = KNOWN_POSTS) {
     ...posts.map(post => `/blog/${post.slug}`),
     ...PRODUCTS.map(product => `/product/${product.handle}`),
   ]
+}
+
+export function buildSitemapLastmod(posts = KNOWN_POSTS, defaultDate = new Date().toISOString().slice(0, 10)) {
+  const map = {}
+  for (const post of posts) {
+    const stamp = post.updated_at || post.published_at
+    if (stamp && Number.isFinite(Date.parse(stamp))) map[`/blog/${post.slug}`] = new Date(stamp).toISOString().slice(0, 10)
+  }
+  const latestPostDate = Object.values(map).sort().at(-1) || defaultDate
+  map['/blog'] = latestPostDate
+  for (const route of ['/', '/shop', '/founder', ...Object.keys(POLICY_ROUTES), ...PRODUCTS.map(product => `/product/${product.handle}`)]) {
+    map[route] = defaultDate
+  }
+  return map
 }
 
 export function getInitialSeo(pathname, storefrontMode, bootstrap) {

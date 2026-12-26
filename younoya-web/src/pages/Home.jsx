@@ -199,6 +199,22 @@ export default function Home() {
             index={1}
           />
         </nav>
+
+        <footer className="home-hero__trust" aria-label="Younoya information and contact">
+          <Link to="/founder">About</Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/blog">Journal</Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/contact">Contact</Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/shipping-policy">Shipping</Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/privacy-policy">Privacy</Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/terms-and-conditions">Terms</Link>
+          <span aria-hidden="true">·</span>
+          <a href="mailto:support@younoya.com">support@younoya.com</a>
+        </footer>
       </div>
     </section>
   )

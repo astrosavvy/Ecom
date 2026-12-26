@@ -1,0 +1,68 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.json",
+  "name": "younoya-storefront",
+  "title": "Younoya Storefront",
+  "description": "Public product discovery, editorial journal, policy links, and in-browser WebMCP tools for Younoya — astrology-backed gifting and consecrated keepsakes.",
+  "version": "1.0.0",
+  "serverInfo": {
+    "name": "younoya-storefront",
+    "version": "1.0.0"
+  },
+  "website": "https://younoya.com/",
+  "contact": {
+    "email": "support@younoya.com",
+    "url": "https://younoya.com/contact"
+  },
+  "transport": {
+    "type": "webmcp",
+    "endpoint": "https://younoya.com/"
+  },
+  "endpoint": "https://younoya.com/",
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "search_younoya_catalog",
+      "description": "Search Younoya keepsakes, brooches, and ritual sets by keyword or intention."
+    },
+    {
+      "name": "get_younoya_product",
+      "description": "Retrieve full details, price, symbolism, and specs for a Younoya product by handle."
+    },
+    {
+      "name": "get_younoya_business_info",
+      "description": "Return verified Younoya legal entity, contact email, social profiles, founder, and policy URLs."
+    },
+    {
+      "name": "navigate_younoya",
+      "description": "Navigate the current browser tab to a public Younoya storefront page."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://younoya.com/llms.txt",
+      "name": "llms.txt",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://younoya.com/sitemap.xml",
+      "name": "sitemap.xml",
+      "mimeType": "application/xml"
+    },
+    {
+      "uri": "https://younoya.com/",
+      "name": "Markdown Home",
+      "mimeType": "text/markdown"
+    }
+  ]
+}

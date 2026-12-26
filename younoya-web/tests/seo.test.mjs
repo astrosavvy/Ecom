@@ -110,11 +110,56 @@ test('the journal and sitemap reflect live publications, not legacy static route
     assert.equal(sitemap.status, 200)
     assert(xml.includes(`<loc>${SITE_URL}/blog/new-story</loc>`))
     assert(xml.includes(`<loc>${SITE_URL}/</loc>`))
+    assert(xml.includes('<lastmod>2026-10-12</lastmod>'))
     assert(!xml.includes('/find-a-gift'))
     assert(!xml.includes('/checkout'))
     assert(!xml.includes('/account/'))
     assert(!xml.includes('thoughtful-gifts-inspired-by-astrology'))
   })
+})
+
+test('homepage exposes complete schema, sameAs, Link header, Markdown negotiation, MCP card, and real 404s', async () => {
+  const homeSeo = getSeo('/')
+  const types = new Set(homeSeo.schema.map(node => node['@type']))
+  for (const required of ['Organization', 'WebSite', 'ItemList', 'Product', 'FAQPage']) {
+    assert(types.has(required), `missing schema type ${required}`)
+  }
+  const org = homeSeo.schema.find(node => node['@type'] === 'Organization')
+  assert.equal(org.email, 'support@younoya.com')
+  assert(Array.isArray(org.sameAs) && org.sameAs.length >= 2)
+  assert.equal(org.contactPoint['@type'], 'ContactPoint')
+
+  const htmlRes = await worker.fetch(new Request(`${SITE_URL}/`, { headers: { Accept: 'text/html' } }), env)
+  assert.equal(htmlRes.status, 200)
+  assert(htmlRes.headers.get('link')?.includes('</llms.txt>; rel="describedby"'))
+  assert(htmlRes.headers.get('link')?.includes('rel="alternate"; type="text/markdown"'))
+
+  const mdRes = await worker.fetch(new Request(`${SITE_URL}/`, { headers: { Accept: 'text/markdown' } }), env)
+  assert.equal(mdRes.status, 200)
+  assert(mdRes.headers.get('content-type')?.startsWith('text/markdown'))
+  assert((await mdRes.text()).includes('# YOUNOYA'))
+
+  const cardEnv = {
+    ASSETS: {
+      fetch: async req => {
+        const u = new URL(req.url)
+        if (u.pathname === '/.well-known/mcp/server-card.json') return new Response('{"name":"younoya-storefront"}', { headers: { 'Content-Type': 'text/plain' } })
+        if (u.pathname === '/404.html') return new Response('<main>Not found</main>', { headers: { 'Content-Type': 'text/html' } })
+        return new Response(template, { headers: { 'Content-Type': 'text/html' } })
+      },
+    },
+  }
+  const cardRes = await worker.fetch(new Request(`${SITE_URL}/.well-known/mcp/server-card.json`), cardEnv)
+  assert.equal(cardRes.status, 200)
+  assert(cardRes.headers.get('content-type')?.includes('application/json'))
+
+  const missingProduct = await worker.fetch(new Request(`${SITE_URL}/product/does-not-exist`), cardEnv)
+  assert.equal(missingProduct.status, 404)
+  assert.equal(missingProduct.headers.get('x-robots-tag'), 'noindex,follow')
+
+  const redirectRes = await worker.fetch(new Request(`${SITE_URL}/about`), cardEnv)
+  assert.equal(redirectRes.status, 301)
+  assert.equal(redirectRes.headers.get('location'), `${SITE_URL}/founder`)
 })
 
 test('missing and unpublished posts return noncached 404/noindex, never the home shell', async () => {
