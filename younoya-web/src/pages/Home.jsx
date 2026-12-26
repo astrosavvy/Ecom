@@ -124,6 +124,7 @@ export default function Home() {
   }, [variant, still])
 
   return (
+    <>
     <section className="home-hero" aria-label="Younoya interactive sanctuary">
       <div className={`home-hero__media${videoReady && !videoFailed && !still ? ' is-ready' : ''}`} aria-hidden="true">
         <img
@@ -199,25 +200,24 @@ export default function Home() {
             index={1}
           />
         </nav>
-
-        <footer className="home-hero__trust" aria-label="Younoya information and contact">
-          <Link to="/about">About</Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/founder">Founder</Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/blog">Journal</Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/contact">Contact</Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/shipping-policy">Shipping</Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/privacy-policy">Privacy</Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/terms-and-conditions">Terms</Link>
-          <span aria-hidden="true">·</span>
-          <a href="mailto:support@younoya.com">support@younoya.com</a>
-        </footer>
       </div>
     </section>
+
+    <footer className="home-footer" aria-label="Younoya information and contact">
+      <div className="home-footer__inner">
+        <span className="home-footer__brand">YOUNOYA · House of Astro Pvt. Ltd.</span>
+        <nav className="home-footer__links" aria-label="Footer">
+          <Link to="/about">About</Link>
+          <Link to="/founder">Founder</Link>
+          <Link to="/blog">Journal</Link>
+          <Link to="/contact">Contact</Link>
+          <Link to="/shipping-policy">Shipping</Link>
+          <Link to="/privacy-policy">Privacy</Link>
+          <Link to="/terms-and-conditions">Terms</Link>
+          <a href="mailto:support@younoya.com">support@younoya.com</a>
+        </nav>
+      </div>
+    </footer>
+    </>
   )
 }
