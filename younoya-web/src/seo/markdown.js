@@ -40,7 +40,8 @@ export function renderMarkdownForRoute(path, { posts = [], post = null } = {}) {
 
 ## Explore
 - [Explore the Collection](${SITE_URL}/shop) (${PRODUCTS.length} keepsakes & ritual sets)
-- [About & Founder — Savvy Singh](${SITE_URL}/founder)
+- [About Younoya](${SITE_URL}/about)
+- [Founder — Savvy Singh](${SITE_URL}/founder)
 - [The Journal](${SITE_URL}/blog)
 - [Guided Gift Finder](${SITE_URL}/find-a-gift)
 

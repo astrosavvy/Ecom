@@ -201,7 +201,9 @@ export default function Home() {
         </nav>
 
         <footer className="home-hero__trust" aria-label="Younoya information and contact">
-          <Link to="/founder">About</Link>
+          <Link to="/about">About</Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/founder">Founder</Link>
           <span aria-hidden="true">·</span>
           <Link to="/blog">Journal</Link>
           <span aria-hidden="true">·</span>
