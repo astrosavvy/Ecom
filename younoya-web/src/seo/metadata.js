@@ -31,7 +31,7 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
 
   if (path === '/') return {
     path,
-    noindex: true,
+    noindex: storefrontMode === 'coming-soon',
     title: storefrontMode === 'coming-soon' ? 'YOUNOYA — Coming Soon | Astrology-Backed Gifting' : 'YOUNOYA | Meaningful Gifts & Keepsakes',
     description: storefrontMode === 'coming-soon' ? 'Younoya is preparing to open its doors. Astrology-backed gifting for every chapter.' : 'Explore the Younoya collection of meaningful keepsakes and considered gifts, with personal guidance for every chapter.',
     image: '/media/diorama-arrival-desktop.webp',
@@ -162,7 +162,7 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: absolute('/') },
           { '@type': 'ListItem', position: 2, name: 'The collection', item: absolute('/shop') },
           { '@type': 'ListItem', position: 3, name: product.name, item: absolute(path) },
         ],
@@ -201,6 +201,7 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
 
 export function indexableRoutes(posts = KNOWN_POSTS) {
   return [
+    '/',
     '/shop',
     '/founder',
     '/blog',
