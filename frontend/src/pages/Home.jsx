@@ -192,7 +192,7 @@ export default function Home() {
             index={0}
           />
           <FloatingHeroPill
-            to="/find-a-gift?mode=prosperity"
+            to="/find-a-gift"
             variantClass="prosperity"
             eyebrow="Name & birth chart curation"
             title="Prosperity Guide"

@@ -15,6 +15,7 @@
 }
 
 .guide-page--result .guide-page__main--result {
+  display: block !important;
   width: 100%;
   max-width: 1120px;
   margin: 0 auto;
@@ -25,40 +26,85 @@
 /* Balanced editorial two-column spread: sticky Aster concierge medallion + spacious narrative */
 .guide-result-layout {
   display: grid;
+  grid-column: 1 / -1;
   grid-template-columns: 200px minmax(0, 1fr);
   gap: clamp(32px, 5vw, 68px);
   align-items: start;
   margin-top: 18px;
+  width: 100%;
 }
 
 .guide-result-layout__aside {
+  grid-column: 1;
+  grid-row: 1;
   position: sticky;
   top: calc(var(--header-height, 76px) + 32px);
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 12px;
   text-align: center;
 }
 
-/* Refine Aster portrait into a gilded atelier medallion on the Results view */
-.guide-page--result .guide-stage {
-  width: 168px;
-  height: 168px;
-  min-height: 0;
-  padding: 6px;
-  border-radius: 50%;
-  background: linear-gradient(145deg, rgba(214, 176, 106, 0.45), rgba(214, 176, 106, 0.08));
-  box-shadow:
-    0 24px 56px rgba(0, 0, 0, 0.55),
-    0 0 0 1px rgba(214, 176, 106, 0.22);
-  overflow: hidden;
-  display: grid;
-  place-items: center;
+.guide-result-layout__caption {
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #C9B596;
+  line-height: 1.4;
+  max-width: 170px;
 }
 
-.guide-page--result .guide-stage__frame,
-.guide-page--result .guide-stage video,
-.guide-page--result .guide-stage img {
+/* Refine Aster portrait into a gilded atelier medallion on the Results view */
+.guide-page--result .guide-stage,
+.guide-page--result .guide-stage--medallion {
+  width: 168px;
+  height: 168px;
+  flex: 0 0 168px;
+  min-height: 0;
+  padding: 5px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(214, 176, 106, 0.5), rgba(214, 176, 106, 0.12));
+  box-shadow:
+    0 24px 56px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(214, 176, 106, 0.24);
+  overflow: hidden;
+  display: block;
+}
+
+.guide-page--result .guide-stage__figure,
+.guide-page--result .guide-stage__portrait,
+.guide-page--result .guide-stage__portrait--video {
+  position: relative !important;
+  inset: auto !important;
+  left: auto !important;
+  top: auto !important;
+  transform: none !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  aspect-ratio: 1 / 1 !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  animation: none !important;
+}
+
+.guide-page--result .guide-stage__portrait--video::after {
+  display: none !important;
+}
+
+.guide-page--result .guide-stage__portrait video,
+.guide-page--result .guide-stage__portrait img {
+  position: absolute !important;
+  inset: 0 !important;
   width: 100% !important;
   height: 100% !important;
   max-width: none !important;
@@ -82,10 +128,20 @@
   --reading-secondary: #D4C8BA;
   --reading-muted: #9C8E80;
   --reading-hairline: rgba(214, 176, 106, 0.18);
+  grid-column: 2;
+  grid-row: 1;
   min-width: 0;
   width: 100%;
+  padding: 0 0 24px;
   overflow: visible;
   scrollbar-width: none;
+}
+
+@media (max-width: 959px) {
+  .guide-page .guide-result--fluid {
+    grid-column: 1;
+    grid-row: auto;
+  }
 }
 
 .guide-result--fluid::-webkit-scrollbar { display: none; }
@@ -807,12 +863,17 @@
 
   .guide-result-layout__aside {
     position: static;
-    align-items: flex-start;
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    gap: 14px;
   }
 
-  .guide-page--result .guide-stage {
+  .guide-page--result .guide-stage,
+  .guide-page--result .guide-stage--medallion {
     width: 88px;
     height: 88px;
+    flex: 0 0 88px;
     padding: 4px;
   }
 }

@@ -200,6 +200,7 @@
 /* Gift Guide Navbar Variant */
 .navbar--guide {
   padding-inline: max(20px, calc((100vw - 1240px) / 2));
+  background: rgba(10, 9, 14, 0.94);
 }
 
 .navbar--guide .navbar__cart {
@@ -269,6 +270,8 @@
     width: 44px;
     min-width: 44px;
     padding: 0;
+    gap: 0;
+    justify-content: center;
   }
   .navbar--guide .navbar__cart-label {
     display: none;

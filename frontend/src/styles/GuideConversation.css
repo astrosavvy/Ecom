@@ -164,6 +164,19 @@
 
 /* One scroll region is a fallback for short screens and the on-screen keyboard. */
 .guide-page { height: var(--guide-viewport-height, 100dvh); min-height: 0; }
+.guide-page:has(.guide-conversation--prosperity),
+.guide-page:has(.guide-result--fluid) {
+  height: auto;
+  min-height: var(--guide-viewport-height, 100dvh);
+}
+@media (min-width: 960px) {
+  .guide-page:has(.guide-conversation--prosperity) .guide-stage {
+    position: sticky;
+    top: calc(var(--header-height, 76px) + 16px);
+    height: calc(var(--guide-viewport-height, 100dvh) - var(--header-height, 76px) - 96px);
+    max-height: 760px;
+  }
+}
 .guide-conversation .guide-question h1 { margin: 0; text-wrap: balance; }
 .guide-conversation .guide-back { margin-top: 14px; }
 .guide-conversation .guide-birth input { min-width: 0; }

@@ -99,6 +99,7 @@ export default function GiftFinder() {
   useEffect(() => { setMood('asking'); const timer = setTimeout(() => setMood('listening'), 1500); return () => clearTimeout(timer) }, [step, result])
 
   async function reveal() {
+    if (busy) return
     if (!values.name?.trim() || (values.forWhom === 'other' && !values.relation?.trim())) {
       setError(values.forWhom === 'other' ? 'Please enter their name and connection to continue.' : 'Please enter a name to continue.')
       return
@@ -199,17 +200,24 @@ export default function GiftFinder() {
   return <section className={`guide-page${showingResult ? ' guide-page--result' : ''}`}>
     <div className={`guide-page__main ${showingResult ? 'guide-page__main--result' : ''}`} ref={main}>
       <nav className="guide-page__top" aria-label="Gift guide navigation"><Link to="/shop">← The collection</Link>{signedIn && <button type="button" onClick={showSaved}>Saved recommendations ↗</button>}</nav>
-      <div className={showingResult ? 'guide-result-layout' : undefined}>
-        <div className={showingResult ? 'guide-result-layout__aside' : undefined}>
-          <AsterStage mood={busy || isDivining ? 'thinking' : mood} />
+      {showingResult ? (
+        <div className="guide-result-layout">
+          <div className="guide-result-layout__aside">
+            <AsterStage mood={busy || isDivining ? 'thinking' : mood} variant="medallion" />
+            <span className="guide-result-layout__caption">Aster · Your personal gift guide</span>
+          </div>
+          <GuideResult values={values} result={result} onSave={save} onOrder={order} onRestart={restart} saved={saved} notice={notice} prosperityMode={prosperityMode} />
         </div>
-        {savedList ? <div className="guide-saved"><span className="guide-eyebrow">YOUR PRIVATE EDIT</span><h1>Pieces worth <em>revisiting.</em></h1>
-          {savedList.length ? savedList.map(item => <button key={item.id} type="button" onClick={() => openSaved(item.id)}><strong>{item.recipient_name}</strong><span>{item.occasion}</span><span>Open ↗</span></button>) : <p>Nothing saved yet. Let us begin with a new gift conversation.</p>}
-          <button className="guide-primary" type="button" onClick={restart}>Begin a new conversation</button>
-        </div> : isDivining ? <AsterDivinationCeremony onComplete={handleCeremonyComplete} intention={values.intention} isReady={Boolean(pendingResult)} />
-          : result ? <GuideResult values={values} result={result} onSave={save} onOrder={order} onRestart={restart} saved={saved} notice={notice} prosperityMode={prosperityMode} />
-          : <GuideConversation step={step} setStep={setStep} values={values} setValues={setValues} onReveal={reveal} busy={busy} error={error} prosperityMode={prosperityMode} onSwitchToFullGuide={switchToFullGuide} />}
-      </div>
+      ) : (
+        <>
+          <AsterStage mood={busy || isDivining ? 'thinking' : mood} variant="stage" />
+          {savedList ? <div className="guide-saved"><span className="guide-eyebrow">YOUR PRIVATE EDIT</span><h1>Pieces worth <em>revisiting.</em></h1>
+            {savedList.length ? savedList.map(item => <button key={item.id} type="button" onClick={() => openSaved(item.id)}><strong>{item.recipient_name}</strong><span>{item.occasion}</span><span>Open ↗</span></button>) : <p>Nothing saved yet. Let us begin with a new gift conversation.</p>}
+            <button className="guide-primary" type="button" onClick={restart}>Begin a new conversation</button>
+          </div> : isDivining ? <AsterDivinationCeremony onComplete={handleCeremonyComplete} intention={values.intention} isReady={Boolean(pendingResult)} />
+            : <GuideConversation step={step} setStep={setStep} values={values} setValues={setValues} onReveal={reveal} busy={busy} error={error} prosperityMode={prosperityMode} onSwitchToFullGuide={switchToFullGuide} />}
+        </>
+      )}
       {error && savedList && <p className="guide-error" role="alert">{error}</p>}
     </div>
     {loginFor && <GuideLogin purpose={loginFor} onCancel={() => { setLoginFor(''); setPendingOffer(null) }} onSuccess={loggedIn} />}
