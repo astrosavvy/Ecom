@@ -47,7 +47,7 @@ function JournalRedirect() {
 
 function StoreNavigation() {
   const { pathname } = useLocation()
-  const darkSurface = pathname === '/' || pathname === '/founder' || pathname === '/find-a-gift'
+  const darkSurface = pathname === '/' || pathname === '/founder' || pathname === '/find-a-gift' || pathname.startsWith('/reveal') || pathname.startsWith('/unboxing')
   const lightStorefront = !darkSurface && !pathname.startsWith('/admin')
   useEffect(() => {
     document.documentElement.classList.toggle('store-light', lightStorefront)

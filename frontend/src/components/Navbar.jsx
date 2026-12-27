@@ -21,7 +21,7 @@ export default function Navbar() {
 
   const isReveal = pathname.startsWith('/reveal') || pathname.startsWith('/unboxing')
   const guide = pathname === '/find-a-gift'
-  const dark = pathname === '/' || pathname === '/founder' || guide
+  const dark = pathname === '/' || pathname === '/founder' || guide || isReveal
   const light = !dark && !pathname.startsWith('/admin')
   const shop = pathname === '/shop'
   const checkout = pathname === '/checkout'
