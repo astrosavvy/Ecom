@@ -80,21 +80,21 @@ SKIP_RTF_GROUPS = {
 
 # Only unambiguous 1-to-1 live catalog matches (never guess Copper Eagle as Antique Gold, etc.)
 EXACT_BROOCH_RULES: list[tuple[str, str]] = [
-    (r"\bdouble[- ]chained\b.*\bjaguar\b|\bjaguar\b.*\b(?:extended )?chain\b", "wild-poise"),
+    (r"\bchain\b.*\bjaguar\b|\bjaguar\b.*\bchain\b|\bblack metallic running jaguar\b", "wild-poise"),
     (r"\bred phoenix\b|\bphoenix\b.*\bred\b|\bred\b.*\bphoenix\b", "the-golden-flight"),
     (r"\bgreen\b.*\bphoenix\b|\bphoenix\b.*\bgreen\b", "the-verdant-rising"),
     (r"\bpurple\b.*\bflamingo\b|\bflamingo\b.*\bpurple\b", "flamingo-aura"),
     (r"\b(?:red|crystal[- ]embellished)\b.*\bflamingo\b|\bflamingo grace\b", "flamingo-grace"),
     (r"\b(?:multicolour(?:ed)?|multi[- ]colour(?:ed)?|crystal[- ]embellished)\b.*\btoucan\b", "vivid-toucan-muse"),
-    (r"\bgolden instinct\b|\bblack metal squirrel\b", "golden-instinct"),
+    (r"\bgolden instinct\b|\bblack metal squirrel\b|\bgolden squirrel\b.*\bblack\b|\bgolden[- ]and[- ]black\b.*\bsquirrel\b", "golden-instinct"),
     (r"\bruby[- ]red squirrel\b|\bscarlet\b.*\bsquirrel\b|\bred\b.*\bgolden squirrel\b", "ruby-red-squirrel"),
     (r"\bscorpion\b", "fire-and-radiance"),
     (r"\bcat['’]?s eye\b|\blong[- ]tailed cat\b|\bcrystal[- ]embellished cat brooch\b", "cats-eye"),
     (r"\binner kingdom\b|\bmulti[- ]animal brooch\b", "the-inner-kingdom"),
     (r"\ball[- ]seeing eye\b", "all-seeing-eye"),
-    (r"\broaring legacy\b", "roaring-legacy"),
-    (r"\broyal harmony\b", "royal-harmony"),
-    (r"\bsilver edge\b|\balligator\b.*\bbrooch\b", "silver-edge"),
+    (r"\broaring legacy\b|\bgolden (?:walking|striding) lion\b|^striding lion brooch$", "roaring-legacy"),
+    (r"\broyal harmony\b|\bcrystal[- ]embellished lotus elephant\b", "royal-harmony"),
+    (r"\bsilver edge\b|\balligator\b.*\bbrooch\b|\b(?:metallic )?crocodile pocket brooch\b", "silver-edge"),
     (r"\bguardian gaze\b", "guardian-gaze"),
     (r"\bgold(?:en)?\b.*\bflying eagle brooch\b|\bwings of glory\b", "wings-of-glory"),
 ]

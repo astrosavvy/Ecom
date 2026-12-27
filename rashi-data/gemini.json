@@ -907,13 +907,13 @@
         {
           "slot": "secondary",
           "name": "Golden Squirrel Brooch with Black and Golden Crystal Embellishments",
-          "slug": "golden-squirrel-brooch-with-black-and-golden-crystal-embellishments",
+          "slug": "golden-instinct",
           "category": "wearable",
           "role": "Sensory Daily Ritual",
-          "skuHandle": null,
-          "price": null,
-          "priceLabel": "Coming Soon",
-          "photo": null,
+          "skuHandle": "golden-instinct",
+          "price": 2250,
+          "priceLabel": "₹2,250",
+          "photo": "/media/products/golden-instinct-01.webp",
           "description": "A contemporary glass water bottle featuring a deep-blue lapis lazuli crystal tower and metal base. Its rich natural colour creates an elegant contrast against transparent glass, combining refined design with traditional symbolism.",
           "howToUse": null,
           "careNote": null

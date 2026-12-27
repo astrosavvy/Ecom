@@ -90,6 +90,96 @@
 
 .guide-result--fluid::-webkit-scrollbar { display: none; }
 
+/* ── Single-Line Compact Input Glimpse Bar + 8-Char Ref Hash ── */
+.guide-glimpse {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  margin-bottom: 30px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(214, 176, 106, 0.2);
+}
+
+.guide-glimpse__items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
+.guide-glimpse__chip {
+  position: relative;
+  font-size: 13px;
+  font-weight: 500;
+  color: #E5DBCE;
+  line-height: 1.4;
+}
+
+.guide-glimpse__chip + .guide-glimpse__chip::before {
+  content: '·';
+  margin-right: 14px;
+  color: rgba(214, 176, 106, 0.6);
+}
+
+.guide-glimpse__ref {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  background: rgba(214, 176, 106, 0.1);
+  border: 1px solid rgba(214, 176, 106, 0.3);
+  color: #F0D08F;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.guide-glimpse__ref:hover {
+  background: rgba(214, 176, 106, 0.18);
+  border-color: rgba(214, 176, 106, 0.55);
+}
+
+.guide-glimpse__ref strong {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.guide-result__pair-line {
+  font-size: 13.5px;
+  letter-spacing: 0.02em;
+  color: #C4B5A5;
+  margin: 10px 0 0;
+  line-height: 1.5;
+}
+
+.guide-reading__expand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 18px;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  border: 1px solid rgba(214, 176, 106, 0.28);
+  background: rgba(255, 255, 255, 0.025);
+  color: #E8CA8C;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.guide-reading__expand:hover {
+  background: rgba(214, 176, 106, 0.09);
+  border-color: rgba(214, 176, 106, 0.55);
+}
+
 /* ── Editorial Header & Example #9 Block ── */
 .guide-result--fluid .guide-reading {
   padding: 0;
@@ -109,9 +199,9 @@
   gap: 8px;
   color: var(--reading-accent);
   font-family: var(--font-sans);
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
@@ -317,8 +407,8 @@
   max-width: 62ch;
   margin: 14px 0 0 32px;
   color: var(--reading-secondary);
-  font-size: 15.5px;
-  line-height: 1.72;
+  font-size: 16.5px;
+  line-height: 1.7;
   text-wrap: pretty;
 }
 

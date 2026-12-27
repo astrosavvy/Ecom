@@ -267,13 +267,13 @@
         {
           "slot": "secondary",
           "name": "Crystal-Embellished Lotus Elephant Brooch",
-          "slug": "crystal-embellished-lotus-elephant-brooch",
+          "slug": "royal-harmony",
           "category": "wearable",
           "role": "Sensory Daily Ritual",
-          "skuHandle": null,
-          "price": null,
-          "priceLabel": "Coming Soon",
-          "photo": null,
+          "skuHandle": "royal-harmony",
+          "price": 2499,
+          "priceLabel": "₹2,499",
+          "photo": "/media/products/royal-harmony-01.webp",
           "description": "A metallic statement brooch combining the elephant and lotus motifs, embellished with crystals to express strength, wisdom and individuality through a distinctive jewellery design.",
           "howToUse": "Wear it on a blazer, jacket or formal outfit during important occasions as a symbol of wise leadership, confidence and good fortune.",
           "careNote": null

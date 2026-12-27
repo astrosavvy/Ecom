@@ -559,13 +559,13 @@
         {
           "slot": "primary",
           "name": "Crocodile Pocket Brooch",
-          "slug": "crocodile-pocket-brooch",
+          "slug": "silver-edge",
           "category": "wearable",
           "role": "KEEPSAKE",
-          "skuHandle": null,
-          "price": null,
-          "priceLabel": "Coming Soon",
-          "photo": null,
+          "skuHandle": "silver-edge",
+          "price": 1999,
+          "priceLabel": "₹1,999",
+          "photo": "/media/products/silver-edge-01.webp",
           "description": "A distinctive crocodile-inspired pocket accessory, translating the animal's powerful silhouette and tactical character into an unconventional statement of personal style.",
           "howToUse": "Wear it on a blazer pocket or jacket as a reminder of patience, confidence and thoughtful action. Vastu-Inspired Direction: Keep the set in the North of your dressing area, traditionally associated with career opportunities and growth.",
           "careNote": null

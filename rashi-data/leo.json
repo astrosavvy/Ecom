@@ -491,13 +491,13 @@
         {
           "slot": "secondary",
           "name": "Black Metallic Running Jaguar Brooch",
-          "slug": "black-metallic-running-jaguar-brooch",
+          "slug": "wild-poise",
           "category": "wearable",
           "role": "Sensory Daily Ritual",
-          "skuHandle": null,
-          "price": null,
-          "priceLabel": "Coming Soon",
-          "photo": null,
+          "skuHandle": "wild-poise",
+          "price": 2499,
+          "priceLabel": "₹2,499",
+          "photo": "/media/products/wild-poise-01.webp",
           "description": "A striking statement accessory sculpted in the form of a running jaguar. Its elongated black metallic silhouette, dark crystal embellishments and distinctive double-chain detailing capture the strength and fluidity of the animal in motion. Bold yet sophisticated, it adds an unmistakable edge to contemporary and traditional styling.",
           "howToUse": "Style on a tailored blazer, bandhgala, structured jacket or formal shirt. Pair with ivory, charcoal, beige or deep burgundy fabrics to highlight its sculptural black metallic detailing.",
           "careNote": null

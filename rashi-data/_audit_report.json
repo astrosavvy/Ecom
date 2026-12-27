@@ -1,17 +1,17 @@
 {
   "schemaVersion": "3.0.0",
-  "totalSignKB": 830.8,
-  "runtimeBundleKB": 597.8,
-  "uniqueCuratedItems": 107,
-  "itemsWithDescription": 107,
-  "itemsWithHowToUse": 82,
-  "itemsWithPhoto": 64,
-  "itemsWithLivePrice": 12,
-  "itemsComingSoon": 95,
+  "totalSignKB": 831.0,
+  "runtimeBundleKB": 591.0,
+  "uniqueCuratedItems": 100,
+  "itemsWithDescription": 100,
+  "itemsWithHowToUse": 76,
+  "itemsWithPhoto": 67,
+  "itemsWithLivePrice": 15,
+  "itemsComingSoon": 85,
   "dashaSlotsWithDesc": 126,
   "dashaSlotsWithHowTo": 98,
-  "dashaSlotsPriced": 21,
-  "dashaSlotsComingSoon": 105,
+  "dashaSlotsPriced": 32,
+  "dashaSlotsComingSoon": 94,
   "confirmedSetPrices": [
     {
       "sign": "gemini",
@@ -42,7 +42,7 @@
       "status": "complete",
       "complete": 9,
       "partial": 0,
-      "fileKB": 89.4
+      "fileKB": 89.5
     },
     {
       "sign": "gemini",
@@ -84,7 +84,7 @@
       "status": "complete",
       "complete": 9,
       "partial": 0,
-      "fileKB": 106.7
+      "fileKB": 106.8
     },
     {
       "sign": "sagittarius",

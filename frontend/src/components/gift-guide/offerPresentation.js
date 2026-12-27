@@ -6,6 +6,7 @@ export const money = value => {
   return 'Coming Soon'
 }
 export const destination = offer => {
+  if (offer?.revealPath) return offer.revealPath
   if (!offer?.handle) return '/shop'
   if (offer.privateOffer && String(offer.handle).startsWith('hamper-')) return '/shop'
   return `${offer.privateOffer ? '/offer/' : '/product/'}${offer.handle}`

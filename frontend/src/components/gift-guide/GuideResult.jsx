@@ -1,13 +1,13 @@
 import { useEffect, useRef } from 'react'
 import { Bookmark, RotateCcw } from 'lucide-react'
 import { motion, useReducedMotion } from 'framer-motion'
-import GuideHistory from './GuideHistory'
+import GuideInputGlimpse from './GuideInputGlimpse'
 import GuideReading from './GuideReading'
 import GuideLeadOffer from './GuideLeadOffer'
 import SocialShareCard from './SocialShareCard'
 import '../../styles/GuideResult.css'
 
-export default function GuideResult({ values, result, onSave, onOrder, onRestart, saved, notice, prosperityMode = false }) {
+export default function GuideResult({ values, result, onSave, onOrder, onRestart, saved, notice }) {
   const reduced = useReducedMotion(), region = useRef(null)
   const lead = result.primaryOffer || result.offers?.[0]
   const hasProducts = Boolean(result.hasProducts && lead)
@@ -17,7 +17,7 @@ export default function GuideResult({ values, result, onSave, onOrder, onRestart
   }, [result, reduced])
   return <motion.section ref={region} className="guide-result guide-result--fluid" aria-labelledby="guide-result-title" tabIndex={0} data-lenis-prevent
     initial={reduced ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : .3 }}>
-    {values.forWhom && !prosperityMode && <GuideHistory values={values} step={4} />}
+    <GuideInputGlimpse values={values} result={result} />
     <GuideReading values={values} result={result} lead={lead} hasProducts={hasProducts} />
     <GuideLeadOffer lead={lead} result={result} onOrder={onOrder} />
     <SocialShareCard values={values} result={result} />
