@@ -202,18 +202,19 @@ export default function GiftReveal() {
             {edition.leadLine && <p className="hamper-buybox__lead">{edition.leadLine}</p>}
             {edition.intro && <p className="hamper-buybox__intro">{edition.intro}</p>}
 
-            {/* Small 3D Keyword Blocks */}
+            {/* Small Liquid-Filled 3D Keyword Buttons */}
             {(edition.keywords?.length > 0 || edition.reflection?.length > 0) && (
               <div className="hamper-chip-grid" aria-label="Hamper qualities">
                 {(edition.keywords?.length ? edition.keywords : edition.reflection).slice(0, 6).map((kw, idx) => (
-                  <Tilt3DBlock key={idx} className="hamper-chip-3d" maxTilt={8}>
-                    <span>{kw}</span>
-                  </Tilt3DBlock>
+                  <button key={idx} type="button" className="hamper-liquid-chip">
+                    <span className="hamper-liquid-chip__wave" aria-hidden="true" />
+                    <span className="hamper-liquid-chip__label">{kw}</span>
+                  </button>
                 ))}
               </div>
             )}
 
-            {/* Price & Availability Panel */}
+            {/* Price & Availability Panel (individual prices kept in bottom piece tiles) */}
             <div className="hamper-price-panel">
               <div className="hamper-price-panel__top">
                 <strong className="hamper-price-panel__amount tabular-nums">{pricingSummary.label}</strong>
@@ -222,19 +223,6 @@ export default function GiftReveal() {
                 </span>
               </div>
               <p className="hamper-price-panel__sub">{pricingSummary.sub}</p>
-
-              {/* Piece breakdown lines */}
-              <div className="hamper-piece-lines">
-                {enrichedItems.map((item, idx) => (
-                  <div key={item.id} className="hamper-piece-line">
-                    <span className="hamper-piece-line__num">{String(idx + 1).padStart(2, '0')}</span>
-                    <span className="hamper-piece-line__name">{item.name}</span>
-                    <span className={`hamper-piece-line__price tabular-nums${item.isPurchasable ? ' is-live' : ''}`}>
-                      {item.priceLabel}
-                    </span>
-                  </div>
-                ))}
-              </div>
             </div>
 
             {/* Purchase Controls */}
