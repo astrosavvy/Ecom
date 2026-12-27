@@ -195,16 +195,21 @@ export default function GiftFinder() {
     setProsperityMode(false)
     setStep(0); setValues(EMPTY); setResult(null); setPendingResult(null); setIsDivining(false); setSaved(false); setSavedList(null); setNotice(''); setError('')
   }
-  return <section className="guide-page">
-    <div className={`guide-page__main ${result ? 'guide-page__main--result' : ''}`} ref={main}>
+  const showingResult = Boolean(result && !savedList && !isDivining)
+  return <section className={`guide-page${showingResult ? ' guide-page--result' : ''}`}>
+    <div className={`guide-page__main ${showingResult ? 'guide-page__main--result' : ''}`} ref={main}>
       <nav className="guide-page__top" aria-label="Gift guide navigation"><Link to="/shop">← The collection</Link>{signedIn && <button type="button" onClick={showSaved}>Saved recommendations ↗</button>}</nav>
-      <AsterStage mood={busy || isDivining ? 'thinking' : mood} />
-      {savedList ? <div className="guide-saved"><span className="guide-eyebrow">YOUR PRIVATE EDIT</span><h1>Pieces worth <em>revisiting.</em></h1>
-        {savedList.length ? savedList.map(item => <button key={item.id} type="button" onClick={() => openSaved(item.id)}><strong>{item.recipient_name}</strong><span>{item.occasion}</span><span>Open ↗</span></button>) : <p>Nothing saved yet. Let us begin with a new gift conversation.</p>}
-        <button className="guide-primary" type="button" onClick={restart}>Begin a new conversation</button>
-      </div> : isDivining ? <AsterDivinationCeremony onComplete={handleCeremonyComplete} intention={values.intention} isReady={Boolean(pendingResult)} />
-        : result ? <GuideResult values={values} result={result} onSave={save} onOrder={order} onRestart={restart} saved={saved} notice={notice} prosperityMode={prosperityMode} />
-        : <GuideConversation step={step} setStep={setStep} values={values} setValues={setValues} onReveal={reveal} busy={busy} error={error} prosperityMode={prosperityMode} onSwitchToFullGuide={switchToFullGuide} />}
+      <div className={showingResult ? 'guide-result-layout' : undefined}>
+        <div className={showingResult ? 'guide-result-layout__aside' : undefined}>
+          <AsterStage mood={busy || isDivining ? 'thinking' : mood} />
+        </div>
+        {savedList ? <div className="guide-saved"><span className="guide-eyebrow">YOUR PRIVATE EDIT</span><h1>Pieces worth <em>revisiting.</em></h1>
+          {savedList.length ? savedList.map(item => <button key={item.id} type="button" onClick={() => openSaved(item.id)}><strong>{item.recipient_name}</strong><span>{item.occasion}</span><span>Open ↗</span></button>) : <p>Nothing saved yet. Let us begin with a new gift conversation.</p>}
+          <button className="guide-primary" type="button" onClick={restart}>Begin a new conversation</button>
+        </div> : isDivining ? <AsterDivinationCeremony onComplete={handleCeremonyComplete} intention={values.intention} isReady={Boolean(pendingResult)} />
+          : result ? <GuideResult values={values} result={result} onSave={save} onOrder={order} onRestart={restart} saved={saved} notice={notice} prosperityMode={prosperityMode} />
+          : <GuideConversation step={step} setStep={setStep} values={values} setValues={setValues} onReveal={reveal} busy={busy} error={error} prosperityMode={prosperityMode} onSwitchToFullGuide={switchToFullGuide} />}
+      </div>
       {error && savedList && <p className="guide-error" role="alert">{error}</p>}
     </div>
     {loginFor && <GuideLogin purpose={loginFor} onCancel={() => { setLoginFor(''); setPendingOffer(null) }} onSuccess={loggedIn} />}

@@ -1,28 +1,28 @@
-/* ── YOUNOYA Chapter Folio Callout — Anthropic Editorial Aesthetic ── */
+/* ── YOUNOYA Chapter Folio — Cartier Obsidian & Antique Gold ── */
 .guide-prophecy-folio {
-  margin: 36px 0;
+  margin: 0 0 32px;
   position: relative;
 }
 
 .guide-prophecy-folio__frame {
-  background: #110F0E;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
-  padding: 26px 24px;
-  position: relative;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(214, 176, 106, 0.12);
+  padding: 28px 30px;
+  border-radius: 24px;
+  background: linear-gradient(160deg, rgba(22, 13, 21, 0.88) 0%, rgba(10, 9, 14, 0.96) 100%);
+  border: 1px solid rgba(214, 176, 106, 0.22);
+  border-top-color: rgba(240, 208, 143, 0.34);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.05);
   transition: border-color 0.3s ease;
 }
 
 .guide-prophecy-folio__frame:hover {
-  border-color: rgba(214, 176, 106, 0.25);
+  border-color: rgba(214, 176, 106, 0.38);
 }
 
 .guide-prophecy-folio__head {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
   flex-wrap: wrap;
   gap: 8px;
 }
@@ -30,37 +30,29 @@
 .guide-prophecy-folio__badge {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 11px;
+  gap: 7px;
+  font-size: 10.5px;
   font-weight: 600;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #C49A50;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 4px 12px;
-  border-radius: 100px;
-}
-
-.guide-prophecy-folio__format-tag {
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #8C7F72;
-  font-weight: 500;
+  color: #E8CA8C;
+  background: rgba(214, 176, 106, 0.08);
+  border: 1px solid rgba(214, 176, 106, 0.24);
+  padding: 5px 14px;
+  border-radius: 9999px;
 }
 
 .guide-prophecy-folio__quote {
   font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
-  font-size: 20px;
+  font-size: clamp(20px, 2.2vw, 25px);
   font-style: italic;
   font-weight: 400;
-  line-height: 1.6;
-  color: #FAF4EB;
-  margin: 0 0 20px 0;
-  padding-left: 16px;
-  border-left: 1.5px solid rgba(214, 176, 106, 0.35);
-  letter-spacing: -0.2px;
+  line-height: 1.5;
+  color: #FAF6EE;
+  margin: 0 0 22px 0;
+  padding-left: 18px;
+  border-left: 1.5px solid rgba(214, 176, 106, 0.48);
+  max-width: 58ch;
 }
 
 .guide-prophecy-folio__footer {
@@ -69,15 +61,14 @@
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
-  padding-top: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 18px;
+  border-top: 1px solid rgba(214, 176, 106, 0.14);
 }
 
 .guide-prophecy-folio__citation {
-  font-size: 12.5px;
-  color: #998B7C;
-  font-weight: 400;
-  letter-spacing: 0.02em;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: #9C8E80;
 }
 
 .guide-prophecy-folio__actions {
@@ -91,22 +82,23 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: #FAF7F2;
-  color: #12100E;
-  font-size: 13px;
+  min-height: 44px;
+  background: linear-gradient(135deg, #D6B06A 0%, #E9CB8E 100%);
+  color: #16100C;
+  font-size: 12.5px;
   font-weight: 600;
-  padding: 10px 18px;
-  border-radius: 100px;
-  border: none;
+  letter-spacing: 0.03em;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  border: 1px solid rgba(240, 208, 143, 0.6);
   cursor: pointer;
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 24px rgba(214, 176, 106, 0.2);
+  transition: transform 0.25s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.25s ease;
 }
 
 .guide-prophecy-folio__btn-open:hover {
   transform: translateY(-1px);
-  background: #FFFFFF;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 12px 28px rgba(214, 176, 106, 0.32);
 }
 
 .guide-prophecy-folio__btn-open:active {
@@ -117,24 +109,25 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  color: #FAF4EB;
-  font-size: 13px;
+  min-height: 44px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(214, 176, 106, 0.25);
+  color: #E8DEC9;
+  font-size: 12.5px;
   font-weight: 500;
-  padding: 10px 16px;
-  border-radius: 100px;
+  padding: 10px 18px;
+  border-radius: 9999px;
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .guide-prophecy-folio__btn-wa-icon {
-  color: #34D399;
+  color: #D6B06A;
 }
 
 .guide-prophecy-folio__btn-wa:hover {
-  background: rgba(52, 211, 153, 0.08);
-  border-color: rgba(52, 211, 153, 0.3);
+  background: rgba(214, 176, 106, 0.09);
+  border-color: rgba(214, 176, 106, 0.5);
   transform: translateY(-1px);
 }
 
@@ -143,6 +136,9 @@
 }
 
 @media (max-width: 640px) {
+  .guide-prophecy-folio__frame {
+    padding: 22px 20px;
+  }
   .guide-prophecy-folio__footer {
     flex-direction: column;
     align-items: flex-start;

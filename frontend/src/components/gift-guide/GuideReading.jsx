@@ -30,7 +30,10 @@ export default function GuideReading({ values, result, lead, hasProducts }) {
   const journey = rec?.journey
 
   const experience = tile?.context || journey?.chapterText || result.whatYouMightBeGoingThrough || combination?.whatYouMightBeGoingThrough || combination?.story || result.explanation || ''
-  const rationale = tile?.why || journey?.whyChosen || result.whyChosen || combination?.whyChosen || (!hasProducts ? result.explanation || '' : '')
+  const rawRationale = tile?.why || journey?.whyChosen || result.whyChosen || combination?.whyChosen || (!hasProducts ? result.explanation || '' : '')
+  // Prevent identical fallback text appearing twice under 01 and 02 during collection preview
+  const rationale = rawRationale && rawRationale.trim() === experience.trim() ? '' : rawRationale
+  const isDuplicatePreview = Boolean(result.previewOnly && !rationale)
   const intention = result.primaryCategory?.categoryName || intentions.find(item => item.id === values.intention)?.name
 
   const chapterHeading = isSelf ? "The Chapter You’re In" : "The Person You’re Gifting"
@@ -74,8 +77,17 @@ export default function GuideReading({ values, result, lead, hasProducts }) {
         <ArrowDown size={16} aria-hidden="true" />
       </a> : intention && <p className="guide-reading__intention">Chosen for <span>{intention}</span></p>}
     </header>
-    <ReadingSection number="01" heading={chapterHeading} subtitle={chapterSubtitle} text={experience} />
-    <ReadingSection number="02" heading={rationaleHeading} subtitle="Your intentional keepsakes & rituals" text={rationale} />
+    {isDuplicatePreview ? (
+      <div className="guide-reading__preview-note">
+        <Sparkles size={14} aria-hidden="true" />
+        <p>{experience || `Selected from our ${intention || 'signature'} collection while personal chart guidance reconnects.`}</p>
+      </div>
+    ) : (
+      <>
+        <ReadingSection number="01" heading={chapterHeading} subtitle={chapterSubtitle} text={experience} />
+        <ReadingSection number="02" heading={rationaleHeading} subtitle="Your intentional keepsakes & rituals" text={rationale} />
+      </>
+    )}
 
     {(intentionStatement || whatThisGiftMeans) && (
       <div className="guide-reading__intention-box">
