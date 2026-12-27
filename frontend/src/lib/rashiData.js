@@ -108,11 +108,34 @@ export function slugifyItemName(name) {
     .replace(/-+$/, '')
 }
 
-export function resolveCuratedItemLink(name) {
+// Build alias map from every dasha item's RTF display name to its canonical item slug
+const ITEM_NAME_ALIAS_TO_SLUG = (() => {
+  const map = new Map()
+  for (const item of Object.values(rashiRuntime.items || {})) {
+    if (item?.name && item?.slug) map.set(String(item.name).trim().toLowerCase(), item.slug)
+  }
+  for (const sign of Object.values(rashiRuntime.signs || {})) {
+    for (const dasha of Object.values(sign?.dashas || {})) {
+      for (const entry of dasha?.items || []) {
+        if (entry?.name && entry?.slug && rashiRuntime.items?.[entry.slug]) {
+          const k = String(entry.name).trim().toLowerCase()
+          if (!map.has(k)) map.set(k, entry.slug)
+        }
+      }
+    }
+  }
+  return map
+})()
+
+export function resolveCuratedItemLink(name, fallbackSlug) {
+  if (fallbackSlug) {
+    const bySlug = rashiRuntime.items?.[String(fallbackSlug).trim().toLowerCase()]
+    if (bySlug) return bySlug
+  }
   if (!name) return null
   const low = String(name).trim().toLowerCase()
-  const exact = Object.values(rashiRuntime.items || {}).find(it => it.name?.toLowerCase() === low)
-  if (exact) return exact
+  const aliasedSlug = ITEM_NAME_ALIAS_TO_SLUG.get(low)
+  if (aliasedSlug && rashiRuntime.items?.[aliasedSlug]) return rashiRuntime.items[aliasedSlug]
   const slug = slugifyItemName(name)
   if (slug && rashiRuntime.items?.[slug]) return rashiRuntime.items[slug]
   return null

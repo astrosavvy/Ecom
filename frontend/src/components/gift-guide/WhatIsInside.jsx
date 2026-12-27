@@ -4,11 +4,11 @@ import { resolveCuratedItemLink } from '../../lib/rashiData'
 
 function ItemCard({ item, badgeIcon: BadgeIcon, badgeLabel, fallbackRole, className }) {
   if (!item?.name) return null
-  const linked = resolveCuratedItemLink(item.name)
+  const linked = resolveCuratedItemLink(item.name, item.slug || item.skuHandle || item.handle)
   const href = linked?.slug ? `/product/${linked.slug}` : null
-  const priceLabel = linked?.priceLabel || 'Coming Soon'
+  const priceLabel = linked?.priceLabel || item.priceLabel || 'Coming Soon'
   const desc = item.description || linked?.description || null
-  const photo = linked?.photo || null
+  const photo = linked?.photo || item.photo || null
 
   const body = (
     <>
