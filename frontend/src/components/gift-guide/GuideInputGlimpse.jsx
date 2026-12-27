@@ -1,9 +1,6 @@
-import { useState } from 'react'
-import { Check, Copy } from 'lucide-react'
 import { intentions } from './guideCopy'
 
 export default function GuideInputGlimpse({ values, result }) {
-  const [copied, setCopied] = useState(false)
   const isSelf = values?.forWhom === 'self'
   const intentLabel = result?.primaryCategory?.categoryName || intentions.find(i => i.id === values?.intention)?.name
   const dobLabel = values?.dob
@@ -23,14 +20,6 @@ export default function GuideInputGlimpse({ values, result }) {
     astroLabel,
   ].filter(Boolean)
 
-  function copyRef() {
-    if (!result?.refNumber) return
-    navigator.clipboard?.writeText(result.refNumber).then(() => {
-      setCopied(true)
-      setTimeout(() => setCopied(false), 1800)
-    }).catch(() => {})
-  }
-
   return (
     <div className="guide-glimpse" role="region" aria-label="Reading summary">
       <div className="guide-glimpse__items">
@@ -40,12 +29,6 @@ export default function GuideInputGlimpse({ values, result }) {
           </span>
         ))}
       </div>
-      {result?.refNumber && (
-        <button type="button" className="guide-glimpse__ref" onClick={copyRef} title="Copy reference code">
-          <span>Ref <strong>{result.refNumber}</strong></span>
-          {copied ? <Check size={13} aria-hidden="true" /> : <Copy size={13} aria-hidden="true" />}
-        </button>
-      )}
     </div>
   )
 }

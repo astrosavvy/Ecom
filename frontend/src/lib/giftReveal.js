@@ -73,10 +73,24 @@ export function getRevealEdition(categoryInput, rashiInput, options = {}) {
               }
             ]
 
-        // Find fallback photo/illustration from default binding if available
+        // Prefer the actual matched curated item photograph (e.g. brooch SKU photo) over unrelated Mercury fallbacks
+        const matchedPhotoItem = items.find(it => it.photo)
         const defaultBinding = REVEAL_EDITION_BINDINGS[`${category.slug}/${rashi.slug}`]
         const fallbackItems = defaultBinding?.itemIds?.map(id => GIFT_REVEAL_ITEMS[id]).filter(Boolean) || []
-        const heroItem = fallbackItems.find(item => item.media?.type === 'photograph') || fallbackItems.find(item => item.media) || null
+        const heroItem = matchedPhotoItem
+          ? {
+              id: matchedPhotoItem.id,
+              name: matchedPhotoItem.name,
+              media: {
+                src: matchedPhotoItem.photo,
+                width: 1000,
+                height: 1000,
+                type: 'product',
+                alt: matchedPhotoItem.name,
+                caption: matchedPhotoItem.role || 'Curated edition piece',
+              },
+            }
+          : (fallbackItems.find(item => item.media?.type === 'photograph') || fallbackItems.find(item => item.media) || null)
 
         return {
           status: 'ready',

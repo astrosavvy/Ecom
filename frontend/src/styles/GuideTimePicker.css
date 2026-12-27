@@ -47,3 +47,73 @@
 @media (min-width: 601px) and (max-height: 550px) {
   .guide-clock { max-width: 200px; }
 }
+
+/* Inline mobile Date & Time panels expanded right below their trigger boxes */
+.guide-calendar__popover--inline {
+  position: static !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin-top: 8px !important;
+  padding: 12px !important;
+  border: 1px solid rgba(207, 182, 138, 0.34) !important;
+  border-radius: 14px !important;
+  background: #14110e !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45) !important;
+}
+.guide-calendar__popover--inline header {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) minmax(70px, 0.72fr) 36px;
+  gap: 6px;
+  align-items: center;
+}
+.guide-calendar__popover--inline header button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+.guide-calendar__popover--inline header select {
+  min-height: 36px;
+  font-size: 13px;
+  padding: 4px 6px;
+}
+.guide-calendar__popover--inline .guide-calendar__days {
+  margin-top: 10px;
+  gap: 2px;
+}
+.guide-calendar__popover--inline .guide-calendar__days button {
+  height: 36px;
+  font-size: 13px;
+}
+.guide-time-picker--inline {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px;
+  margin-top: 8px;
+  padding: 14px;
+  border: 1px solid rgba(207, 182, 138, 0.34);
+  border-radius: 14px;
+  background: #14110e;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+.guide-time-picker--inline .guide-time-picker__controls {
+  width: 100%;
+}
+.guide-time-picker--inline .guide-time-picker__units select {
+  height: 46px;
+  font-size: 18px;
+  padding-inline: 10px;
+}
+.guide-time-picker--inline .guide-time-picker__period {
+  margin-top: 10px;
+}
+.guide-time-picker--inline .guide-time-picker__actions {
+  margin-top: 2px;
+  padding-top: 10px;
+}
+.guide-time-picker--inline .guide-time-picker__actions button {
+  min-height: 40px;
+  padding: 8px 14px;
+  font-size: 12px;
+}

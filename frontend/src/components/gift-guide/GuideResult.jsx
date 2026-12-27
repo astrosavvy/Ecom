@@ -26,5 +26,14 @@ export default function GuideResult({ values, result, onSave, onOrder, onRestart
       <button type="button" className="guide-btn-luxury-secondary" onClick={onRestart}><RotateCcw size={14} /><span>Begin again</span></button>
     </div>
     {notice && <p className="guide-note" role="status">{notice}</p>}
+    {result?.refNumber && (
+      <span
+        className="guide-result__quiet-ref"
+        aria-label={`Record ${result.refNumber}`}
+        onClick={() => navigator.clipboard?.writeText(result.refNumber).catch(() => {})}
+      >
+        {result.refNumber}
+      </span>
+    )}
   </motion.section>
 }

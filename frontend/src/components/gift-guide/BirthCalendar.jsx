@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { CalendarDays, ChevronLeft, ChevronRight } from 'lucide-react'
 import GuideDialog from './GuideDialog'
 
@@ -7,19 +7,26 @@ const earliest = new Date(today.getFullYear() - 120, today.getMonth(), today.get
 const months = Array.from({ length: 12 }, (_, index) => new Intl.DateTimeFormat('en', { month: 'long' }).format(new Date(2020, index, 1)))
 const key = date => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
 
+function useIsMobile() {
+  const [mobile, setMobile] = useState(() => typeof window !== 'undefined' && window.matchMedia('(max-width: 768px)').matches)
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 768px)')
+    const sync = () => setMobile(mq.matches)
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+  return mobile
+}
+
 export default function BirthCalendar({ value, onChange }) {
+  const isMobile = useIsMobile()
   const [open, setOpen] = useState(false)
   const [view, setView] = useState(() => value ? new Date(`${value}T12:00:00`) : new Date(today.getFullYear() - 25, today.getMonth(), 1))
   const year = view.getFullYear(), month = view.getMonth()
   const offset = (new Date(year, month, 1).getDay() + 6) % 7
   const days = new Date(year, month + 1, 0).getDate()
-  return <div className="guide-calendar">
-    <label htmlFor="guide-birth-date">Date of birth <span>Optional</span></label>
-    <button id="guide-birth-date" type="button" className="guide-calendar__trigger" aria-haspopup="dialog" aria-expanded={open} onClick={() => setOpen(true)}>
-      {value ? new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${value}T12:00:00`)) : 'Select a date'}
-      <CalendarDays size={18} />
-    </button>
-    {open && <GuideDialog title="Select your date of birth" className="guide-dialog--calendar" onClose={() => setOpen(false)}><div className="guide-calendar__popover">
+  const calendarBody = (
+    <div className={`guide-calendar__popover${isMobile ? ' guide-calendar__popover--inline' : ''}`}>
       <header>
         <button type="button" aria-label="Previous month" onClick={() => setView(new Date(year, month - 1, 1))}><ChevronLeft size={18} /></button>
         <select aria-label="Month" value={month} onChange={event => setView(new Date(year, Number(event.target.value), 1))}>{months.map((name, index) => <option key={name} value={index}>{name}</option>)}</select>
@@ -34,6 +41,14 @@ export default function BirthCalendar({ value, onChange }) {
             className={value === key(date) ? 'is-selected' : ''} onClick={() => { onChange(key(date)); setOpen(false) }}>{index + 1}</button>
         })}
       </div>
-    </div></GuideDialog>}
+    </div>
+  )
+  return <div className="guide-calendar">
+    <label htmlFor="guide-birth-date">Date of birth <span>Optional</span></label>
+    <button id="guide-birth-date" type="button" className="guide-calendar__trigger" aria-haspopup={isMobile ? 'listbox' : 'dialog'} aria-expanded={open} onClick={() => setOpen(current => !current)}>
+      {value ? new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${value}T12:00:00`)) : 'Select a date'}
+      <CalendarDays size={18} />
+    </button>
+    {open && (isMobile ? calendarBody : <GuideDialog title="Select your date of birth" className="guide-dialog--calendar" onClose={() => setOpen(false)}>{calendarBody}</GuideDialog>)}
   </div>
 }

@@ -104,6 +104,21 @@
 .gift-reveal__image--photograph {
   background:#fff
 }
+.gift-reveal__image--product {
+  aspect-ratio:1/1;
+  background:#f1ebe2;
+  border-radius:16px
+}
+.gift-reveal__figure--hero .gift-reveal__image--product {
+  aspect-ratio:1/1;
+  max-height:600px;
+  width:100%
+}
+.gift-reveal__image--product img {
+  width:100%;
+  height:100%;
+  object-fit:cover !important
+}
 .gift-reveal__image img {
   width:100%;
   height:100%;

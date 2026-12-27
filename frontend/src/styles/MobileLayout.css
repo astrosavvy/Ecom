@@ -75,6 +75,8 @@
   .checkout-form input:not([type="checkbox"]), .checkout-form select { font-size: 16px; }
   .policy-page aside .policy-links { gap: 4px 16px; padding-bottom: 20px; }
   .policy-links a { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; overflow-wrap: anywhere; }
+  .atelier-footer--minimal .policy-links a,
+  .atelier-footer--minimal .atelier-footer__minimal-mail { min-height: 22px; padding-block: 1px; font-size: 10.5px; line-height: 1.25; }
   .policy-page h1, .customer-orders h1 { font-size: clamp(34px, 9vw, 42px); text-wrap: balance; line-height: 1.15; }
   .policy-back { margin-bottom: 24px; }
   .policy-page__body { gap: 24px; }

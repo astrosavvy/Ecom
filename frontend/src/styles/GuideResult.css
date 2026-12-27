@@ -207,6 +207,22 @@
   letter-spacing: 0.1em;
 }
 
+.guide-result__quiet-ref {
+  display: inline-block;
+  margin-top: 22px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  color: rgba(200, 185, 165, 0.24);
+  cursor: pointer;
+  user-select: all;
+  transition: color 0.2s ease;
+}
+
+.guide-result__quiet-ref:hover {
+  color: rgba(200, 185, 165, 0.52);
+}
+
 .guide-result__pair-line {
   font-size: 13.5px;
   letter-spacing: 0.02em;

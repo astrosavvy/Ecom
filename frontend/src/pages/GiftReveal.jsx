@@ -117,7 +117,14 @@ export default function GiftReveal() {
             <h2 id="gift-pieces-title">The pieces in this edition.</h2>
           </div>
           <div className="gift-reveal__objects">
-            {edition.items.map((item, index) => <section className="gift-reveal__object gift-reveal__object--text" key={item.id} aria-labelledby={`object-${item.id}`}>
+            {edition.items.map((item, index) => <section className={`gift-reveal__object${item.photo ? '' : ' gift-reveal__object--text'}`} key={item.id} aria-labelledby={`object-${item.id}`}>
+              {item.photo && (
+                <figure className="gift-reveal__figure">
+                  <div className="gift-reveal__image gift-reveal__image--product">
+                    <img src={item.photo} alt={item.name} loading="lazy" />
+                  </div>
+                </figure>
+              )}
               <div className="gift-reveal__object-copy">
                 <span className="gift-reveal__object-index">{String(index + 1).padStart(2, '0')}</span>
                 <div>

@@ -169,6 +169,13 @@
   height: auto;
   min-height: var(--guide-viewport-height, 100dvh);
 }
+@media (max-width: 768px) {
+  .guide-page:has(.guide-calendar__popover--inline),
+  .guide-page:has(.guide-time-picker--inline) {
+    height: auto;
+    min-height: var(--guide-viewport-height, 100dvh);
+  }
+}
 @media (min-width: 960px) {
   .guide-page:has(.guide-conversation--prosperity) .guide-stage {
     position: sticky;
