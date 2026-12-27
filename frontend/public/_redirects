@@ -1,0 +1,6 @@
+/app         /admin  301
+/gifts       /shop  301
+/personalise /find-a-gift  301
+/journal     /blog  301
+/journal/*   /blog/:splat  301
+

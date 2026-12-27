@@ -1,0 +1,1379 @@
+/* ── YOUNOYA LIVORA ATELIER SHOP (FULL TILE HERO & LIGHT-THEMED ARCHITECTURE) ── */
+
+.livora-shop {
+  --ink: #1F1914;
+  --ink-soft: #42382F;
+  --muted: #73675C;
+  --line: #E8E2D8;
+  --line-light: #F0ECE4;
+  --bg-page: #FAF7F2;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F4EFE8;
+  --gold: #A37B24;
+  --gold-light: #C9A84C;
+  --dark-forest: #283328;
+  --radius-sm: 0.75rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-full: 9999px;
+  
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.livora-shop__shell {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 var(--container-pad, clamp(20px, 3vw, 52px));
+}
+
+/* ── KICKERS & BUTTONS ── */
+.livora-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.livora-kicker--gold { color: #E6C575; }
+
+.livora-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: all 0.25s ease;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.livora-btn--dark {
+  background: var(--ink);
+  color: #FAF7F2;
+  border: 1px solid var(--ink);
+}
+
+.livora-btn--dark:hover {
+  background: #332B24;
+  border-color: #332B24;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(31, 25, 20, 0.12);
+}
+
+.livora-btn--outline {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+}
+
+.livora-btn--outline:hover {
+  background: rgba(31, 25, 20, 0.04);
+  transform: translateY(-2px);
+}
+
+.livora-btn--gold {
+  background: #D6B06A;
+  color: #1E1C1A;
+  border: 1px solid #D6B06A;
+  box-shadow: none;
+}
+
+.livora-btn--gold:hover {
+  background: #F0D08F;
+  border-color: #F0D08F;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(158, 116, 50, .17);
+}
+
+.livora-btn-watch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.livora-btn-watch:hover {
+  color: #9a753d;
+}
+
+.livora-play-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.livora-btn-watch:hover .livora-play-icon {
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.livora-btn--full { width: 100%; }
+
+/* ── BREADCRUMB ── */
+.livora-crumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: clamp(84px, 8vw, 100px);
+  padding-bottom: 12px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.livora-crumb a:hover { color: var(--ink); }
+.livora-crumb__current { color: var(--ink); font-weight: 500; }
+
+/* ── SECTION 1: BOXLESS EDITORIAL HERO ── */
+.livora-hero-bar {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(32px, 5vw, 64px);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  margin: 12px 0 48px;
+  width: 100%;
+}
+
+.livora-hero-bar__left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0;
+  background: transparent;
+  z-index: 2;
+}
+
+.livora-hero-bar__title {
+  margin: 16px 0 18px;
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 5.2vw, 4.8rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.livora-hero-bar__title em {
+  font-style: italic;
+  color: #8C6A24;
+}
+
+.livora-hero-bar__desc {
+  max-width: 480px;
+  margin: 0 0 32px;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.livora-hero-bar__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.livora-hero-bar__proof {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.livora-hero-bar__avatars {
+  display: flex;
+  align-items: center;
+}
+
+.livora-hero-bar__avatars img,
+.livora-hero-bar__avatar-more {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #FAF7F2;
+  margin-left: -8px;
+  object-fit: cover;
+}
+
+.livora-hero-bar__avatars img:first-child { margin-left: 0; }
+
+.livora-hero-bar__avatar-more {
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--ink);
+  color: #FAF7F2;
+}
+
+.livora-hero-bar__proof-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.livora-hero-bar__proof-stars { display: flex; gap: 3px; }
+
+/* Right Column: Arched Luxury Frame with Organic Background Loop */
+.livora-hero-bar__right {
+  position: relative;
+  width: 100%;
+  height: clamp(480px, 56vh, 620px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.livora-hero-bar__right::before {
+  content: "";
+  position: absolute;
+  top: -8%;
+  right: -8%;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px dashed rgba(196, 151, 59, 0.35);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.livora-hero-bar__arch-frame {
+  position: relative;
+  z-index: 1;
+  width: 90%;
+  height: 94%;
+  border-radius: 240px 240px 160px 160px;
+  overflow: hidden;
+  border: 4px solid #2B231D;
+  background: #F4EFE8;
+  box-shadow: 0 20px 48px rgba(31, 25, 20, 0.12);
+}
+
+.livora-hero-bar__arch-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.8s ease;
+}
+
+.livora-hero-bar:hover .livora-hero-bar__arch-frame img {
+  transform: scale(1.03);
+}
+
+/* Floating Card in Bottom-Right Corner */
+.livora-hero-bar__floating-card {
+  position: absolute;
+  bottom: 24px;
+  right: 12px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 20px;
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(232, 226, 216, 0.9);
+  min-width: 190px;
+}
+
+.livora-hero-bar__floating-card h4 {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.livora-hero-bar__floating-card strong {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.livora-swatches-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 8px;
+  border-top: 1px solid var(--line-light);
+}
+
+.livora-swatches-row span {
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.livora-swatches-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.dot:hover {
+  transform: scale(1.2);
+}
+
+.dot--obsidian { background: #221D1A; }
+.dot--brass { background: #8C4A26; }
+.dot--gold { background: #D4AF37; }
+
+/* ── SECTION 2: USP TRUST BAR (Boxless Hairline Row) ── */
+.livora-usp {
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 12px 0 54px;
+}
+.livora-usp__box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(20px, 3vw, 40px);
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+}
+
+.livora-usp__item { display: flex; align-items: center; gap: 16px; }
+.livora-usp__icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+.livora-usp__item strong { display: block; font-size: 0.9375rem; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+.livora-usp__item small { display: block; font-size: 0.75rem; color: var(--muted); line-height: 1.35; }
+
+/* ── SECTION 3: SHOP BY INTENTION (Rounded Cards Strip) ── */
+.livora-intentions { padding: 32px 0 64px; }
+.livora-intentions__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.livora-intentions__header h2 {
+  margin: 8px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.livora-intentions__header h2 em { font-style: italic; color: #8C6A24; }
+
+.livora-link-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--ink);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.livora-link-more:hover { color: var(--gold); border-color: var(--gold); gap: 12px; }
+
+.livora-intentions__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.livora-intent-card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(31, 25, 20, 0.04);
+  background: #F4EFE8;
+}
+.livora-intent-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
+.livora-intent-card:hover img { transform: scale(1.06); }
+
+.livora-intent-card__overlay {
+  position: absolute;
+  inset: 0;
+  padding: clamp(16px, 2.2vw, 24px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(180deg, rgba(250, 247, 242, 0.04) 0%, rgba(26, 20, 14, 0.2) 42%, rgba(26, 20, 14, 0.84) 100%);
+  color: #FAF7F2;
+}
+.livora-intent-card__overlay h3 { font-family: var(--font-serif); font-size: clamp(1.25rem, 1.8vw, 1.55rem); font-weight: 400; line-height: 1.15; color: #FFFFFF; }
+.livora-intent-card__overlay small { display: block; font-size: 0.75rem; color: #E8E2D8; margin-top: 4px; letter-spacing: 0.02em; }
+.livora-intent-card__tag {
+  align-self: flex-start;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.25s ease;
+}
+.livora-intent-card:hover .livora-intent-card__tag { background: var(--ink); color: #FAF7F2; transform: translateX(4px); }
+
+/* ── TILE 3: DUAL FEATURE BENTO TILES ── */
+.livora-dual-features {
+  margin: 36px 0 56px;
+}
+
+.livora-dual-features__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.livora-feature-tile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #F5EFE6;
+  border-radius: 20px;
+  padding: 26px 30px;
+  border: 1px solid #EBE4D8;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.livora-feature-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(31, 25, 20, 0.05);
+}
+
+.livora-feature-tile__copy {
+  flex: 1;
+}
+
+.livora-feature-tile__badge {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #C4973B;
+  color: #FFFFFF;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 12px rgba(196, 151, 59, 0.25);
+}
+
+.livora-feature-tile h3 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.livora-feature-tile p {
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.48;
+  margin: 0;
+  max-width: 290px;
+}
+
+.livora-feature-tile__media {
+  width: 140px;
+  height: 130px;
+  border-radius: 14px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.livora-feature-tile__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.livora-feature-tile:hover .livora-feature-tile__media img {
+  transform: scale(1.06);
+}
+
+/* ── TILE 4: TRENDING FINDS CATALOG ── */
+.livora-catalog {
+  padding: 36px 0 60px;
+  scroll-margin-top: 90px;
+}
+
+.livora-catalog__trending-head {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.livora-trending-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.livora-trending-line {
+  width: 80px;
+  height: 1px;
+  background: #D5C9B8;
+}
+
+.livora-trending-title-row h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.6rem);
+  font-weight: 400;
+  color: var(--ink);
+  margin: 0;
+}
+
+.livora-catalog__trending-head p {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin: 8px 0 0;
+}
+
+.livora-filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 12px 0 28px;
+  scrollbar-width: thin;
+}
+
+.livora-filters__pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.55rem 1.25rem;
+  background: var(--bg-card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-full);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.livora-filters__pill:hover { border-color: var(--ink); transform: translateY(-1px); }
+.livora-filters__pill.is-active { background: var(--ink); color: #FAF7F2; border-color: var(--ink); }
+.livora-filters__pill span { font-size: 0.6875rem; color: var(--muted); font-weight: 600; }
+.livora-filters__pill.is-active span { color: #E2D9CC; }
+
+.livora-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.livora-card {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border-radius: 18px;
+  border: 1px solid #EAE3D6;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(31, 25, 20, 0.03);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.livora-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(31, 25, 20, 0.07);
+}
+
+.livora-card__media {
+  position: relative;
+  aspect-ratio: 1 / 1.05;
+  background: #FAF7F2;
+  overflow: hidden;
+}
+
+.livora-card__link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.livora-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.livora-card:hover .livora-card__media img {
+  transform: scale(1.05);
+}
+
+.livora-card__quick-bag {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid #EAE3D6;
+  display: grid;
+  place-items: center;
+  color: #1F1914;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: all 0.2s ease;
+}
+
+.livora-card__quick-bag:hover {
+  background: #D6B06A;
+  color: #1E1C1A;
+  border-color: #D6B06A;
+  transform: scale(1.08);
+}
+
+.livora-card__quick-bag.is-added {
+  background: #9a753d;
+  color: #FFFFFF;
+  border-color: #9a753d;
+}
+
+.livora-card__body {
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.livora-card__title h3 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--ink);
+  margin: 0 0 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.livora-card__title:hover h3 {
+  color: #8C4A26;
+}
+
+.livora-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.livora-card__stars {
+  display: flex;
+  gap: 2px;
+}
+
+.livora-card__price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.livora-card__price {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.livora-card__wish {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.livora-card__wish:hover {
+  transform: scale(1.15);
+}
+
+/* ── TILE 5: LIMITED TIME OFFER PROMO BANNER ── */
+.livora-ambient-promo {
+  padding: 42px 0 54px;
+}
+
+.livora-ambient-promo__card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  background: #F5EFE6;
+  border-radius: 24px;
+  padding: clamp(32px, 4vw, 56px);
+  border: 1px solid #EAE3D6;
+  position: relative;
+  overflow: hidden;
+}
+
+.livora-ambient-promo__kicker {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #9a753d;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.livora-ambient-promo__copy h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3.8vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.06;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.livora-ambient-promo__copy h2 em {
+  font-style: italic;
+  color: #9a753d;
+  font-weight: 500;
+}
+
+.livora-ambient-promo__copy p {
+  font-size: 0.9375rem;
+  color: #594D42;
+  line-height: 1.55;
+  max-width: 440px;
+  margin: 0 0 24px;
+}
+
+.livora-ambient-promo__action {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.livora-promo-swirl {
+  color: #9a753d;
+  font-size: 1.25rem;
+}
+
+.livora-ambient-promo__visual {
+  position: relative;
+  width: 100%;
+  height: clamp(260px, 32vw, 360px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(31, 25, 20, 0.08);
+}
+
+.livora-promo-loop-bg {
+  position: absolute;
+  top: -10%;
+  right: -10%;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px dashed rgba(196, 151, 59, 0.4);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.livora-ambient-promo__visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.livora-ambient-promo:hover .livora-ambient-promo__visual img {
+  transform: scale(1.03);
+}
+
+/* ── TILE 6: ATELIER INSPIRATION EDITORIAL CARDS ── */
+.livora-inspiration {
+  padding: 42px 0 54px;
+}
+
+.livora-inspiration__header {
+  margin-bottom: 24px;
+}
+
+.livora-inspiration__header h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.2vw, 2.6rem);
+  font-weight: 400;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.livora-inspiration__header p {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.livora-inspiration__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.livora-inspo-card {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.livora-inspo-card__media {
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #F4EFE8;
+  margin-bottom: 12px;
+}
+
+.livora-inspo-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.livora-inspo-card:hover .livora-inspo-card__media img {
+  transform: scale(1.05);
+}
+
+.livora-inspo-card__meta {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #8C6A24;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.livora-inspo-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.35;
+  margin: 0;
+}
+
+.livora-inspo-card:hover h3 {
+  color: #8C4A26;
+}
+
+/* ── SECTION 7: PURPOSE (Boxless Split Layout) ── */
+.livora-purpose { padding: 56px 0 72px; border-bottom: 1px solid var(--line-light); }
+.livora-purpose__split {
+  display: grid;
+  grid-template-columns: 0.95fr 2.05fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: flex-start;
+}
+.livora-purpose__lead h2 {
+  margin: 10px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+.livora-purpose__lead h2 em { font-style: italic; color: #8C6A24; }
+
+.livora-purpose__items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(16px, 2.5vw, 28px);
+}
+.livora-purpose__item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+.livora-purpose__icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--gold);
+}
+.livora-purpose__item strong {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+  margin-bottom: 4px;
+  display: block;
+}
+.livora-purpose__item p {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ── SECTION 8: REVIEWS (Boxless Split Layout) ── */
+.livora-reviews { padding: 56px 0 72px; }
+.livora-reviews__split {
+  display: grid;
+  grid-template-columns: 0.85fr 2.15fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: flex-start;
+}
+.livora-reviews__lead h2 {
+  margin: 10px 0 20px;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+.livora-reviews__lead h2 em { font-style: italic; color: #8C6A24; }
+.livora-reviews__lead .livora-link-more { margin-top: 8px; }
+
+.livora-reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.livora-review-card {
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line-light);
+  display: flex;
+  flex-direction: column;
+  box-shadow: none;
+}
+.livora-review-card__stars { display: flex; gap: 3px; margin-bottom: 16px; }
+.livora-review-card__quote { font-family: var(--font-serif); font-size: 1.0625rem; line-height: 1.6; font-style: italic; color: var(--ink-soft); margin: 0 0 24px; flex: 1; }
+.livora-review-card__author { display: flex; align-items: center; gap: 12px; }
+.livora-review-card__avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--bg-subtle); color: var(--gold); display: grid; place-items: center; font-weight: 700; font-size: 0.875rem; }
+.livora-review-card__author strong { display: block; font-size: 0.875rem; color: var(--ink); }
+.livora-review-card__author small { display: block; font-size: 0.75rem; color: var(--muted); }
+
+.livora-newsletter { padding: 32px 0 72px; }
+.livora-newsletter__box { display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px; background: var(--bg-subtle); border-radius: var(--radius-xl); border: 1px solid var(--line); overflow: hidden; }
+.livora-newsletter__copy { padding: clamp(36px, 5vw, 64px); }
+.livora-newsletter__copy h2 { margin: 10px 0 12px; font-family: var(--font-serif); font-size: clamp(2rem, 3.4vw, 2.8rem); font-weight: 400; line-height: 1.15; }
+.livora-newsletter__copy h2 em { font-style: italic; color: #8C6A24; }
+.livora-newsletter__copy p { font-size: 0.9375rem; color: var(--muted); line-height: 1.6; margin-bottom: 24px; }
+.livora-newsletter__form { display: flex; gap: 10px; max-width: 480px; }
+.livora-newsletter__form input { flex: 1; padding: 0.85rem 1.25rem; border-radius: var(--radius-full); border: 1px solid var(--line); background: #FFFFFF; font-size: 0.875rem; outline: none; }
+.livora-newsletter__success { display: inline-flex; align-items: center; gap: 8px; padding: 0.85rem 1.5rem; background: #E8F2EA; color: #21542B; border-radius: var(--radius-full); font-size: 0.875rem; font-weight: 500; }
+.livora-newsletter__image { height: 100%; min-height: 280px; }
+.livora-newsletter__image img { width: 100%; height: 100%; object-fit: cover; }
+
+.livora-footer { padding: 54px 0 36px; border-top: 1px solid var(--line); }
+.livora-footer__top { display: grid; grid-template-columns: 1.2fr 2fr; gap: 48px; margin-bottom: 44px; }
+.livora-footer__brand img { width: 36px; height: 36px; margin-bottom: 14px; }
+.livora-footer__brand h3 { font-family: var(--font-serif); font-size: 1.5rem; letter-spacing: 0.12em; margin-bottom: 8px; }
+.livora-footer__brand p { max-width: 320px; font-size: 0.875rem; color: var(--muted); line-height: 1.6; }
+.livora-footer__nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.livora-footer__nav h4 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+.livora-footer__nav ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.livora-footer__nav a, .livora-footer__nav button { background: transparent; border: none; font-size: 0.875rem; color: var(--muted); cursor: pointer; text-align: left; padding: 0; }
+.livora-footer__nav a:hover, .livora-footer__nav button:hover { color: var(--ink); }
+.livora-footer__nav span { font-size: 0.8125rem; color: var(--gold); }
+.livora-footer__bottom { display: flex; align-items: center; justify-content: space-between; padding-top: 24px; border-top: 1px solid var(--line-light); font-size: 0.8125rem; color: var(--muted); }
+.livora-footer__links { display: flex; align-items: center; gap: 12px; }
+.livora-footer__links a:hover { color: var(--ink); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1200px) {
+  .livora-grid { grid-template-columns: repeat(3, 1fr); }
+  .livora-intentions__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .livora-hero-bar { grid-template-columns: 1fr; gap: 36px; margin-bottom: 32px; }
+  .livora-hero-bar__title { font-size: clamp(2.3rem, 7vw, 3.2rem); }
+  .livora-hero-bar__desc { font-size: 0.95rem; margin-bottom: 24px; }
+  .livora-hero-bar__buttons { margin-bottom: 28px; }
+  .livora-hero-bar__right { min-height: 380px; }
+  .livora-hero-bar__floating-card { bottom: 16px; right: 16px; }
+  
+  .livora-dual-features__grid { grid-template-columns: 1fr; }
+  .livora-ambient-promo__card { grid-template-columns: 1fr; padding: 32px 24px; }
+  .livora-ambient-promo__visual { height: 260px; }
+  .livora-inspiration__grid { grid-template-columns: 1fr; }
+  .livora-usp__box { grid-template-columns: repeat(2, 1fr); }
+  .livora-purpose__split { grid-template-columns: 1fr; gap: 32px; }
+  .livora-purpose__items { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .livora-reviews__split { grid-template-columns: 1fr; gap: 32px; }
+  .livora-reviews__grid { grid-template-columns: 1fr; }
+  .livora-newsletter__box { grid-template-columns: 1fr; }
+  .livora-newsletter__image { display: none; }
+  .livora-footer__top { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .livora-crumb { padding-top: 80px; font-size: 0.75rem; }
+  .livora-hero-bar__title { font-size: clamp(2rem, 8vw, 2.5rem); margin: 12px 0 14px; }
+  .livora-hero-bar__buttons { flex-direction: column; width: 100%; gap: 10px; }
+  .livora-hero-bar__buttons .livora-btn,
+  .livora-btn-watch { width: 100%; justify-content: center; min-height: 48px; }
+  .livora-hero-bar__proof { flex-direction: column; align-items: flex-start; gap: 8px; }
+  
+  .livora-feature-tile { flex-direction: column; align-items: flex-start; }
+  .livora-feature-tile__media { width: 100%; height: 160px; margin-top: 14px; }
+  
+  .livora-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .livora-card__title h3 { font-size: 0.95rem; }
+  .livora-card__body { padding: 12px 10px; }
+  
+  .livora-intentions { padding: 24px 0 48px; }
+  .livora-intentions__header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .livora-intentions__grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .livora-intent-card { border-radius: var(--radius-md); }
+  .livora-intent-card__overlay { padding: 12px; }
+  .livora-intent-card__overlay h3 { font-size: 1.125rem; }
+  .livora-intent-card__overlay small { font-size: 0.6875rem; }
+  .livora-intent-card__tag { padding: 5px 10px; font-size: 0.6875rem; }
+  
+  .livora-usp__box { grid-template-columns: 1fr; gap: 20px; }
+  .livora-purpose__items { grid-template-columns: 1fr; gap: 20px; }
+  
+  .livora-ambient-promo__copy h2 { font-size: 1.85rem; }
+  .livora-footer__nav { grid-template-columns: 1fr; }
+  .livora-footer__bottom { flex-direction: column; gap: 14px; text-align: center; }
+}
+
+/* Reference-led storefront composition: one continuous, warm editorial canvas. */
+.livora-shop { background: #fcf9f5; overflow-x: clip; }
+.livora-shop__shell { max-width: 100%; width: 100%; padding-inline: var(--container-pad, clamp(20px, 3vw, 52px)); }
+.livora-hero-bar {
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  min-height: 665px;
+  margin: 76px 0 8px;
+  position: relative;
+}
+.livora-hero-bar__left { padding-block: 42px; padding-right: 12px; }
+.livora-hero-bar__title { font-size: clamp(3.5rem, 5vw, 5.1rem); line-height: .96; margin: 20px 0 22px; text-wrap: balance; }
+.livora-hero-bar__title em { color: #9a753d; }
+.livora-hero-bar__desc { max-width: 390px; font-size: 1.05rem; line-height: 1.7; margin-bottom: 30px; }
+.livora-hero-bar__buttons { margin-bottom: 30px; }
+.livora-hero-bar__proof { gap: 0; }
+.livora-hero-bar__avatars img { width: 38px; height: 38px; object-position: center; }
+.livora-hero-bar__proof-text { font-size: .8rem; }
+.livora-hero-bar__right { height: 638px; min-width: 0; width: calc(100% + 72px); margin-left: -72px; isolation: isolate; }
+.livora-hero-bar__right::before {
+  top: 1%; right: 2%; width: 92%; height: 94%;
+  border: 0; border-radius: 50%;
+  background: radial-gradient(circle, #eee0cd 2%, #f8f0e6 62%, transparent 71%);
+}
+.livora-hero-bar__arch-frame {
+  width: 100%; height: 100%; margin-left: auto;
+  border: 0; border-radius: 0; box-shadow: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.livora-hero-bar__arch-frame img { object-fit: contain; object-position: center; border-radius: 24px; }
+.livora-hero-bar__orbit { position: absolute; z-index: 2; width: 112%; height: 69%; border: 1px solid rgba(166, 101, 45, .36); border-radius: 50%; transform: rotate(-26deg); pointer-events: none; }
+.livora-hero-bar__orbit--one { top: 18%; left: -4%; }
+.livora-hero-bar__orbit--two { width: 108%; height: 67%; top: 20%; left: -2%; transform: rotate(21deg); opacity: .35; }
+.livora-hero-bar__spark { position: absolute; z-index: 3; color: #a45d24; font-size: 1.85rem; line-height: 1; pointer-events: none; }
+.livora-hero-bar__spark--one { left: 2%; top: 15%; }
+.livora-hero-bar__spark--two { right: 0; top: 18%; }
+.livora-hero-bar__floating-card { bottom: 48px; right: -10px; min-width: 236px; padding: 17px 20px; text-decoration: none; color: var(--ink); transition: transform .25s ease, box-shadow .25s ease; }
+.livora-hero-bar__floating-card:hover { transform: translateY(-4px); box-shadow: 0 17px 42px rgba(77, 46, 23, .17); }
+.livora-hero-bar__card-label { color: #8d7057; font-size: .61rem; letter-spacing: .15em; font-weight: 700; }
+.livora-hero-bar__card-title { display: flex; align-items: center; justify-content: space-between; margin: 5px 0 3px; font: 500 1.28rem var(--font-serif); }
+.livora-hero-bar__floating-card strong { margin-bottom: 8px; font-family: var(--font-numeric); font-variant-numeric: lining-nums tabular-nums; }
+.livora-hero-bar__card-detail { padding-top: 9px; border-top: 1px solid #ece5dc; font-size: .72rem; color: var(--muted); }
+
+.livora-dual-features { margin: 4px 0 18px; }
+.livora-dual-features__grid { gap: 18px; }
+.livora-feature-tile { position: relative; min-height: 218px; padding: 24px 30px; background: #f5eee5; border: 0; box-shadow: none; }
+.livora-feature-tile__copy { position: relative; z-index: 1; flex: 0 0 58%; }
+.livora-feature-tile__badge { width: 40px; height: 40px; margin-bottom: 15px; background: #d6b06a; color: #1e1c1a; box-shadow: none; }
+.livora-feature-tile h3 { font-size: 1.38rem; }
+.livora-feature-tile p { max-width: 235px; }
+.livora-feature-tile__media { position: absolute; inset: 0 0 0 auto; width: 45%; height: 100%; margin: 0; border-radius: 0 20px 20px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 26%); mask-image: linear-gradient(90deg, transparent, #000 26%); }
+
+.livora-catalog { padding: 8px 0 36px; }
+.livora-catalog__trending-head { margin-bottom: 23px; }
+.livora-trending-title-row h2 { font-size: clamp(2.2rem, 3vw, 2.75rem); }
+.livora-catalog__tools { margin: 0 0 14px; }
+.livora-catalog__search { display: block; width: min(100%, 480px); margin: 0 auto 12px; padding: 13px 19px; border: 1px solid #d7c8b7; border-radius: 100px; background: #fff; color: var(--ink); font: inherit; }
+.livora-catalog__saved-label { text-align: center; color: var(--muted); }
+.livora-catalog__empty { text-align: center; padding: 48px 12px; color: var(--muted); }
+.livora-catalog__more { display: flex; align-items: center; gap: 10px; margin: 22px auto 0; border: 0; border-bottom: 1px solid #9b6c3e; background: transparent; color: #8c4a26; padding: 7px 2px; cursor: pointer; font: 600 .84rem var(--font-sans); transition: gap .2s ease; }
+.livora-catalog__more:hover { gap: 16px; }
+.livora-grid { gap: 16px; }
+.livora-card { border: 0; border-radius: 13px; background: #fff; box-shadow: none; }
+.livora-card__media { aspect-ratio: 1 / .94; border-radius: 13px 13px 0 0; }
+.livora-card__body { padding: 13px 13px 14px; }
+.livora-card__title h3 { font-size: .98rem; font-family: var(--font-sans); font-weight: 600; }
+.livora-card__descriptor { margin: 1px 0 9px; color: #9b6734; font-size: .69rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.livora-card__price { font-family: var(--font-numeric); font-size: .9rem; font-variant-numeric: lining-nums tabular-nums; }
+
+.livora-ambient-promo { padding: 6px 0 28px; }
+.livora-ambient-promo__card { display: block; min-height: 292px; padding: 38px 58px; background: #f5ede2; border: 0; }
+.livora-ambient-promo__copy { position: relative; z-index: 2; width: 49%; }
+.livora-ambient-promo__copy h2 { font-size: clamp(2.5rem, 3.4vw, 3.8rem); }
+.livora-ambient-promo__copy p { font-size: .84rem; max-width: 340px; margin-bottom: 18px; }
+.livora-ambient-promo__visual { position: absolute; inset: 0 0 0 auto; width: 58%; height: 100%; border-radius: 0; box-shadow: none; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 28%); mask-image: linear-gradient(90deg, transparent 0%, #000 28%); }
+.livora-ambient-promo__visual img { object-position: center 49%; }
+.livora-promo-loop-bg { border-style: solid; }
+.livora-inspiration { padding: 5px 0 25px; }
+.livora-inspiration__header { margin-bottom: 16px; }
+.livora-inspiration__grid { gap: 18px; }
+.livora-inspo-card__media { aspect-ratio: 16 / 8.5; border-radius: 12px; }
+.livora-inspo-card h3 { font-size: 1.1rem; }
+.livora-usp { margin: 0; padding: 22px 0 28px; border-top: 1px solid #e7ddcf; border-bottom: 0; }
+.livora-usp__box { gap: 20px; }
+.livora-usp__item { gap: 9px; }
+.livora-usp__icon { width: 36px; height: 36px; }
+.livora-usp__item strong { font-size: .78rem; }
+.livora-usp__item small { font-size: .69rem; }
+
+@media (max-width: 900px) {
+  .livora-hero-bar { grid-template-columns: 1fr; gap: 10px; margin-top: 74px; min-height: 0; }
+  .livora-hero-bar__left { padding: 38px 0 5px; }
+  .livora-hero-bar__right { height: min(78vw, 570px); min-height: 360px; width: 100%; margin-left: 0; }
+  .livora-hero-bar__arch-frame { width: min(100%, 660px); height: 100%; }
+  .livora-hero-bar__floating-card { right: 3%; }
+  .livora-grid { grid-template-columns: repeat(3, 1fr); }
+  .livora-dual-features__grid { grid-template-columns: repeat(2, 1fr); }
+  .livora-feature-tile { min-height: 210px; }
+  .livora-ambient-promo__card { min-height: 305px; }
+  .livora-ambient-promo__copy { width: 57%; }
+  .livora-inspiration__grid { grid-template-columns: repeat(3, 1fr); }
+  .livora-usp__box { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .livora-shop__shell { padding-inline: 18px; }
+  .livora-hero-bar { margin-top: 68px; }
+  .livora-hero-bar__left { padding-top: 34px; }
+  .livora-hero-bar__title { font-size: clamp(3.05rem, 11.2vw, 4.15rem); }
+  .livora-hero-bar__desc { font-size: .96rem; }
+  .livora-hero-bar__buttons { flex-direction: row; }
+  .livora-hero-bar__buttons .livora-btn, .livora-btn-watch { width: auto; min-height: 44px; }
+  .livora-hero-bar__proof { flex-direction: row; align-items: center; }
+  .livora-hero-bar__right { height: 410px; min-height: 0; }
+  .livora-hero-bar__arch-frame { width: 100%; height: 94%; }
+  .livora-hero-bar__orbit { width: 106%; left: -3%; }
+  .livora-hero-bar__floating-card { right: 0; bottom: 13px; min-width: 178px; padding: 12px 14px; }
+  .livora-hero-bar__card-title { font-size: 1.08rem; }
+  .livora-dual-features__grid { grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 12px; }
+  .livora-feature-tile { height: 100%; min-height: 218px; flex-direction: row; }
+  .livora-feature-tile__media { width: 47%; height: 100%; margin: 0; }
+  .livora-grid { grid-template-columns: repeat(2, 1fr); gap: 11px; }
+  .livora-trending-line { width: 25px; }
+  .livora-trending-title-row { gap: 9px; }
+  .livora-trending-title-row h2 { font-size: 1.75rem; white-space: nowrap; }
+  .livora-ambient-promo__card { padding: 28px 24px 0; min-height: 470px; }
+  .livora-ambient-promo__copy { width: 100%; }
+  .livora-ambient-promo__visual { top: auto; bottom: 0; width: 100%; height: 53%; -webkit-mask-image: linear-gradient(180deg, transparent, #000 30%); mask-image: linear-gradient(180deg, transparent, #000 30%); }
+  .livora-inspiration__grid { grid-template-columns: 1fr; }
+  .livora-inspo-card__media { aspect-ratio: 16 / 9; }
+  .livora-usp__box { grid-template-columns: repeat(2, 1fr); }
+  .livora-usp__item { align-items: flex-start; }
+}
+
+/* Quiet footer in the same ivory and gold palette as the shop. */
+.shop-footer {
+  margin-top: 36px;
+  background: #faf6ee;
+  border-top: 1px solid #e3d9cb;
+  color: #1e1c1a;
+}
+.shop-footer__inner {
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 25px var(--container-pad, clamp(20px, 3vw, 52px)) 23px;
+}
+.shop-footer__benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding-bottom: 22px;
+  border-bottom: 1px solid #ded1bd;
+}
+.shop-footer__benefit {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding-inline: clamp(14px, 3vw, 48px);
+}
+.shop-footer__benefit:first-child { padding-left: 0; }
+.shop-footer__benefit + .shop-footer__benefit { border-left: 1px solid #e4d8c7; }
+.shop-footer__benefit svg { color: #b48a48; flex: none; }
+.shop-footer__benefit strong,
+.shop-footer__benefit small { display: block; }
+.shop-footer__benefit strong {
+  color: #3d352b;
+  font-size: .69rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+.shop-footer__benefit small { margin-top: 3px; color: #8f7d68; font-size: .68rem; }
+.shop-footer__benefit span { min-width: 0; }
+.shop-footer__benefit strong,
+.shop-footer__benefit small { overflow-wrap: anywhere; }
+.shop-footer__identity {
+  margin-top: 21px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.shop-footer__mark {
+  color: #1e1c1a;
+  font: 500 1.18rem var(--font-serif);
+  letter-spacing: .14em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.shop-footer__mark span { color: #b38b49; font-size: .76rem; }
+.shop-footer__tagline { color: #917b60; font: italic .86rem var(--font-serif); }
+.shop-footer__details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 17px;
+  padding-top: 17px;
+  border-top: 1px solid #e6dac9;
+}
+.shop-footer__nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 36px); }
+.shop-footer__nav a,
+.shop-footer__email {
+  color: #554b3f;
+  font-size: .78rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.shop-footer__copyright { color: #9e8b75; font-size: .68rem; white-space: nowrap; }
+.shop-footer__nav a:hover,
+.shop-footer__email:hover { color: #9a753d; }
+@media (max-width: 640px) {
+  .livora-hero-bar { margin-top: 78px; gap: 4px; }
+  .livora-hero-bar__left { padding: 25px 0 8px; }
+  .livora-hero-bar__title {
+    margin: 15px 0 18px;
+    font-size: clamp(2.85rem, 10.7vw, 3.6rem);
+    line-height: .98;
+  }
+  .livora-hero-bar__desc {
+    max-width: 345px;
+    margin-bottom: 24px;
+    font-size: .92rem;
+    line-height: 1.65;
+  }
+  .livora-hero-bar__buttons { gap: 10px; margin-bottom: 25px; }
+  .livora-hero-bar__buttons .livora-btn { padding-inline: 17px; font-size: .78rem; }
+  .livora-btn-watch { gap: 8px; font-size: .78rem; white-space: nowrap; }
+  .livora-play-icon { width: 37px; height: 37px; }
+  .livora-hero-bar__proof {
+    gap: 0;
+    border-top: 0;
+    padding-top: 0;
+  }
+  .livora-hero-bar__proof-text { font-size: .74rem; line-height: 1.4; }
+  .livora-hero-bar__floating-card {
+    right: 4px;
+    bottom: 14px;
+    min-width: 0;
+    width: 154px;
+    padding: 10px 12px;
+    border-radius: 14px;
+  }
+  .livora-hero-bar__card-label { font-size: .52rem; letter-spacing: .12em; }
+  .livora-hero-bar__card-title { margin: 4px 0 2px; font-size: 1rem; }
+  .livora-hero-bar__card-title svg { width: 14px; height: 14px; }
+  .livora-hero-bar__floating-card strong { margin-bottom: 5px; font-size: .98rem; }
+  .livora-hero-bar__card-detail { padding-top: 6px; font-size: .62rem; line-height: 1.25; }
+  .shop-footer__inner { padding: 21px 18px 24px; }
+  .shop-footer__benefits { padding-bottom: 17px; }
+  .shop-footer__benefit { gap: 7px; padding-inline: 10px; align-items: flex-start; }
+  .shop-footer__benefit svg { width: 17px; height: 17px; }
+  .shop-footer__benefit strong { font-size: .57rem; line-height: 1.3; }
+  .shop-footer__benefit small { display: none; }
+  .shop-footer__identity { margin-top: 19px; }
+  .shop-footer__identity { gap: 12px; }
+  .shop-footer__mark { font-size: 1.04rem; }
+  .shop-footer__tagline { font-size: .72rem; }
+  .shop-footer__details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 15px 10px;
+    margin-top: 15px;
+    padding-top: 15px;
+  }
+  .shop-footer__nav { grid-column: 1 / -1; gap: 23px; }
+  .shop-footer__nav a,
+  .shop-footer__email { font-size: .72rem; }
+  .shop-footer__copyright { font-size: .63rem; text-align: right; }
+}

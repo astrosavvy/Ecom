@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "3.0.0",
+  "totalSignKB": 830.8,
+  "runtimeBundleKB": 597.8,
+  "uniqueCuratedItems": 107,
+  "itemsWithDescription": 107,
+  "itemsWithHowToUse": 82,
+  "itemsWithPhoto": 64,
+  "itemsWithLivePrice": 12,
+  "itemsComingSoon": 95,
+  "dashaSlotsWithDesc": 126,
+  "dashaSlotsWithHowTo": 98,
+  "dashaSlotsPriced": 21,
+  "dashaSlotsComingSoon": 105,
+  "confirmedSetPrices": [
+    {
+      "sign": "gemini",
+      "dasha": "ketu",
+      "price": 4999
+    },
+    {
+      "sign": "gemini",
+      "dasha": "venus",
+      "price": 3499
+    },
+    {
+      "sign": "gemini",
+      "dasha": "sun",
+      "price": 3500
+    }
+  ],
+  "signs": [
+    {
+      "sign": "aries",
+      "status": "complete",
+      "complete": 9,
+      "partial": 0,
+      "fileKB": 98.9
+    },
+    {
+      "sign": "taurus",
+      "status": "complete",
+      "complete": 9,
+      "partial": 0,
+      "fileKB": 89.4
+    },
+    {
+      "sign": "gemini",
+      "status": "complete",
+      "complete": 9,
+      "partial": 0,
+      "fileKB": 99.0
+    },
+    {
+      "sign": "cancer",
+      "status": "complete",
+      "complete": 9,
+      "partial": 0,
+      "fileKB": 92.3
+    },
+    {
+      "sign": "leo",
+      "status": "complete",
+      "complete": 9,
+      "partial": 0,
+      "fileKB": 97.5
+    },
+    {
+      "sign": "virgo",
+      "status": "pending",
+      "complete": 0,
+      "partial": 0,
+      "fileKB": 25.9
+    },
+    {
+      "sign": "libra",
+      "status": "complete",
+      "complete": 9,
+      "partial": 0,
+      "fileKB": 117.3
+    },
+    {
+      "sign": "scorpio",
+      "status": "complete",
+      "complete": 9,
+      "partial": 0,
+      "fileKB": 106.7
+    },
+    {
+      "sign": "sagittarius",
+      "status": "pending",
+      "complete": 0,
+      "partial": 0,
+      "fileKB": 26.0
+    },
+    {
+      "sign": "capricorn",
+      "status": "pending",
+      "complete": 0,
+      "partial": 0,
+      "fileKB": 26.0
+    },
+    {
+      "sign": "aquarius",
+      "status": "pending",
+      "complete": 0,
+      "partial": 0,
+      "fileKB": 26.0
+    },
+    {
+      "sign": "pisces",
+      "status": "pending",
+      "complete": 0,
+      "partial": 0,
+      "fileKB": 25.9
+    }
+  ]
+}

@@ -1,0 +1,1246 @@
+/* ==========================================================================
+   YOUNOYA — Modern Minimal Luxury Checkout & Confirmation Experience
+   Inspired by Cartier-grade spatial design & Reference Comps (Images 2 & 3)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Base Canvas & Layout
+   -------------------------------------------------------------------------- */
+.checkout-page {
+  min-height: calc(100dvh - 76px);
+  padding: 104px var(--container-pad, clamp(20px, 3vw, 52px)) 72px;
+  background: var(--bg-ivory, #F7F3EB);
+  color: #24201D;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+
+.checkout-top,
+.checkout-page__grid,
+.checkout-paused,
+.checkout-page > .policy-links {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.checkout-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+  font-size: 13px;
+  color: #7A7065;
+}
+
+.checkout-top button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #8D683D;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.checkout-top button:hover {
+  color: #634725;
+}
+
+.checkout-secure-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #8E8377;
+}
+
+.checkout-paused {
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid #EAE3D8;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #736B61;
+  margin-bottom: 24px;
+}
+
+.checkout-paused a {
+  color: #8D683D;
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   2. Desktop 2-Column Grid (Image 3 Style)
+   -------------------------------------------------------------------------- */
+.checkout-page__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(360px, 0.95fr);
+  gap: clamp(28px, 4vw, 48px);
+  align-items: start;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+/* --------------------------------------------------------------------------
+   3. Modern Rounded Card Containers
+   -------------------------------------------------------------------------- */
+.checkout-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(44, 34, 28, 0.07);
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 4px 24px rgba(44, 34, 28, 0.03);
+  box-sizing: border-box;
+}
+
+.checkout-card__title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #1E1C1A;
+  margin: 0 0 22px;
+}
+
+/* --------------------------------------------------------------------------
+   4. Shipping Address Fields (Image 3 Squircle Styling)
+   -------------------------------------------------------------------------- */
+.checkout-fields-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 16px;
+}
+
+.checkout-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.checkout-field--full {
+  grid-column: 1 / -1;
+}
+
+.checkout-field__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4A423A;
+  letter-spacing: 0.01em;
+}
+
+.req-dot {
+  color: #C0392B;
+  margin-left: 2px;
+}
+
+.checkout-form input:not([type="checkbox"]):not([type="radio"]) {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 52px;
+  padding: 13px 18px;
+  border: 1px solid #E2DCD3;
+  border-radius: 14px;
+  background: #FAF9F6;
+  color: #24201D;
+  font: 14px 'Plus Jakarta Sans', sans-serif;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.checkout-form input:not([type="checkbox"]):not([type="radio"]):focus {
+  border-color: #B29263;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(178, 146, 99, 0.12);
+}
+
+.checkout-form input:not([type="checkbox"]):not([type="radio"])::placeholder {
+  color: #A3998D;
+  font-weight: 400;
+}
+
+.checkout-policies {
+  margin: 10px 0 4px;
+}
+
+.checkout-policies label {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+  cursor: pointer !important;
+  user-select: none !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  color: #5E5347 !important;
+}
+
+.checkout-policies input[type="checkbox"],
+.checkout-form input[type="checkbox"] {
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px !important;
+  min-height: 18px !important;
+  max-width: 18px !important;
+  max-height: 18px !important;
+  padding: 0 !important;
+  margin: 2px 0 0 0 !important;
+  border: 1.5px solid #C5A880 !important;
+  border-radius: 4px !important;
+  background: #FFFFFF !important;
+  cursor: pointer !important;
+  flex-shrink: 0 !important;
+  accent-color: #1B3D2F !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.checkout-policies a {
+  color: #1E1C1A;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.checkout-policies a:hover {
+  color: #8D683D;
+}
+
+.checkout-country-pill {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  border: 1px solid #E2DCD3;
+  border-radius: 14px;
+  background: #F4EFEB;
+  color: #5E5347;
+  font-size: 14px;
+  font-weight: 500;
+  box-sizing: border-box;
+}
+
+.checkout-location-status {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8D683D;
+  margin: 2px 0 0;
+}
+
+/* --------------------------------------------------------------------------
+   5. Payment Method Block (Image 3 Style)
+   -------------------------------------------------------------------------- */
+.checkout-payment-card {
+  padding-bottom: 24px;
+}
+
+.checkout-payment-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border: 1.5px solid #D9C6AA;
+  border-radius: 16px;
+  background: #FDFBF8;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.checkout-payment-option.is-selected {
+  border-color: #B29263;
+  background: #FDF9F2;
+  box-shadow: 0 2px 12px rgba(178, 146, 99, 0.08);
+}
+
+.checkout-payment-option__radio {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #B29263;
+}
+
+.checkout-payment-option__info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex-grow: 1;
+}
+
+.payment-provider-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1E1C1A;
+}
+
+.payment-provider-subtitle {
+  font-size: 12px;
+  color: #7A7065;
+}
+
+.checkout-payment-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.payment-method-badge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #EDE6DC;
+  color: #5C5042;
+}
+
+/* --------------------------------------------------------------------------
+   6. Submit Block & Full-Width Pill CTA
+   -------------------------------------------------------------------------- */
+.checkout-submit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 4px;
+}
+
+.checkout-place-order-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 56px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: 999px;
+  background: #1B3D2F; /* Rich botanical deep forest / obsidian */
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(27, 61, 47, 0.22);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.checkout-place-order-btn:hover:not(:disabled) {
+  background: #132E23;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(27, 61, 47, 0.28);
+}
+
+.checkout-place-order-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.checkout-place-order-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.checkout-place-order-btn:disabled:not([disabled=""]):has(span) {
+  opacity: 0.85;
+}
+
+.checkout-error {
+  color: #B03A2E;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #FDF2F0;
+  border: 1px solid #F5C6CB;
+}
+
+.checkout-finalizing-note {
+  color: #8D683D;
+  font-size: 13px;
+  text-align: center;
+  margin: 0;
+  font-weight: 500;
+}
+
+.checkout-availability {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #7A7065;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   7. Order Summary (Right Column — Image 3 Style)
+   -------------------------------------------------------------------------- */
+.checkout-summary-card {
+  position: sticky;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.checkout-summary__items {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #EFEAE3;
+}
+
+.checkout-item-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 14px;
+  background: #FAF9F6;
+  border: 1px solid #ECE7DE;
+  border-radius: 16px;
+}
+
+.checkout-item-card__media {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #F0ECE4;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.checkout-item-card__thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.checkout-item-card__placeholder {
+  color: #B29263;
+  font-size: 20px;
+}
+
+.checkout-item-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.checkout-item-card__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1E1C1A;
+  margin: 0;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.checkout-item-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.checkout-item-card__qty {
+  font-size: 12px;
+  color: #7A7065;
+  background: #ECE6DD;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.checkout-item-card__price {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E1C1A;
+}
+
+/* Coupon Row (Image 3 Inline Input & Pill Button) */
+.checkout-coupon-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #EFEAE3;
+}
+
+.checkout-coupon-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4A423A;
+}
+
+.checkout-coupon-input-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkout-coupon-input {
+  flex-grow: 1;
+  min-height: 46px !important;
+  padding: 10px 16px !important;
+  border-radius: 12px !important;
+  border: 1px solid #E0DAD0 !important;
+  background: #FAF9F6 !important;
+  font-size: 13px !important;
+}
+
+.checkout-coupon-btn {
+  flex-shrink: 0;
+  min-height: 46px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #1B3D2F;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.checkout-coupon-btn:hover {
+  background: #132E23;
+}
+
+/* Financial Totals Breakdown */
+.checkout-summary__totals {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.checkout-summary__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #5E5347;
+}
+
+.checkout-summary__row dt {
+  margin: 0;
+}
+
+.checkout-summary__row dd {
+  margin: 0;
+  font-weight: 600;
+  color: #1E1C1A;
+  font-variant-numeric: tabular-nums;
+}
+
+.checkout-shipping-free {
+  color: #277943 !important;
+  font-weight: 600;
+}
+
+.checkout-summary__discount {
+  color: #8D683D;
+}
+
+.checkout-summary__total-row {
+  padding-top: 14px;
+  margin-top: 4px;
+  border-top: 1px solid #EFEAE3;
+  font-size: 16px;
+}
+
+.checkout-summary__total-row dt {
+  font-weight: 700;
+  color: #1E1C1A;
+}
+
+.checkout-summary__total-row dd {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1E1C1A;
+}
+
+/* Trust Bar */
+.checkout-trust-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid #EFEAE3;
+  font-size: 11px;
+  color: #7A7065;
+}
+
+.checkout-trust-bar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.checkout-trust-bar svg {
+  color: #B29263;
+}
+
+/* --------------------------------------------------------------------------
+   8. Order Confirmation Experience (Reference Image 2)
+   -------------------------------------------------------------------------- */
+.checkout-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding-top: 130px;
+  padding-bottom: 80px;
+}
+
+.celebration-container {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+/* Confetti Canvas */
+.celebration-confetti-canvas {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 700px;
+  height: 420px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Emblem & Header */
+.celebration-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.celebration-emblem {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 4px;
+  display: grid;
+  place-items: center;
+}
+
+.celebration-emblem-glow {
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200, 168, 120, 0.34) 0%, rgba(200, 168, 120, 0) 70%);
+  animation: glowAura 2.6s ease-in-out infinite;
+}
+
+@keyframes glowAura {
+  0%, 100% { transform: scale(0.9); opacity: 0.6; }
+  50% { transform: scale(1.18); opacity: 1; }
+}
+
+.celebration-emblem-circle {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2C231D 0%, #1E1A17 100%);
+  border: 1px solid rgba(200, 168, 120, 0.55);
+  box-shadow: 0 8px 24px rgba(30, 26, 23, 0.22);
+  display: grid;
+  place-items: center;
+  color: #E8D5B5;
+}
+
+.celebration-check-icon {
+  stroke-width: 3.2px;
+}
+
+.celebration-title {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1E1C1A;
+  margin: 0;
+}
+
+.celebration-subtitle {
+  font-size: 14px;
+  color: #6E645A;
+  margin: 0;
+}
+
+/* Main Receipt Card (Image 2 Structure) */
+.celebration-receipt-card {
+  width: 100%;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid rgba(44, 34, 28, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 28px rgba(44, 34, 28, 0.04);
+}
+
+/* Top Banner with Champagne Tint */
+.receipt-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 26px;
+  background: #F4EDE0;
+  border-bottom: 1px solid rgba(200, 168, 120, 0.28);
+}
+
+.receipt-banner__left {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+}
+
+.receipt-order-id {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1E1C1A;
+  letter-spacing: -0.01em;
+}
+
+.receipt-order-date {
+  font-size: 12px;
+  color: #6E645A;
+}
+
+.receipt-banner__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.receipt-total-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6E645A;
+}
+
+.receipt-total-amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1E1C1A;
+}
+
+/* Itemized Products Section */
+.receipt-section {
+  padding: 22px 26px;
+  text-align: left;
+}
+
+.receipt-section-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E1C1A;
+  margin: 0 0 16px;
+}
+
+.receipt-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.receipt-item-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.receipt-item-media {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #F3EFE9;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.receipt-item-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.receipt-item-thumb-placeholder {
+  color: #B29263;
+  font-size: 16px;
+}
+
+.receipt-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex-grow: 1;
+}
+
+.receipt-item-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1E1C1A;
+}
+
+.receipt-item-qty {
+  font-size: 12px;
+  color: #7A7065;
+}
+
+.receipt-item-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1E1C1A;
+}
+
+/* Side-by-Side: Shipping Address vs Delivery Information */
+.receipt-grid-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 22px 26px;
+  border-top: 1px solid #F0ECE4;
+  text-align: left;
+}
+
+.receipt-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.receipt-address-details {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #5E5347;
+}
+
+.receipt-recipient {
+  font-weight: 600;
+  color: #1E1C1A;
+  margin-bottom: 2px;
+}
+
+.receipt-address-lines,
+.receipt-address-city,
+.receipt-address-country {
+  margin: 0;
+}
+
+/* Delivery Information & Milestone Stepper with Dots */
+.delivery-estimate-box {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 16px;
+}
+
+.delivery-estimate-label {
+  font-size: 12px;
+  color: #7A7065;
+}
+
+.delivery-estimate-date {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E1C1A;
+}
+
+.milestone-stepper {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.milestone-track {
+  position: relative;
+  width: 100%;
+}
+
+.milestone-track-line {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  right: 20px;
+  height: 3px;
+  background: #EAE5DD;
+  border-radius: 999px;
+  z-index: 1;
+}
+
+.milestone-track-fill {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  height: 3px;
+  background: linear-gradient(90deg, #9A784A 0%, #C8A878 100%);
+  border-radius: 999px;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.milestone-nodes {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.milestone-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+  max-width: 80px;
+}
+
+.milestone-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #FAF7F2;
+  border: 2px solid #D6CEC3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+.milestone-node.is-completed .milestone-dot {
+  background: #1E1A17;
+  border-color: #C8A878;
+  color: #E8D5B5;
+  box-shadow: 0 2px 8px rgba(30, 26, 23, 0.22);
+}
+
+.milestone-node.is-current .milestone-dot {
+  background: #FAF6EE;
+  border-color: #9A784A;
+  border-width: 2.5px;
+  box-shadow: 0 0 0 4px rgba(200, 168, 120, 0.2);
+}
+
+.milestone-dot-inner {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #9A784A;
+  animation: milestonePulse 2s ease-in-out infinite;
+}
+
+@keyframes milestonePulse {
+  0%, 100% { transform: scale(0.85); opacity: 0.8; }
+  50% { transform: scale(1.15); opacity: 1; }
+}
+
+.milestone-label {
+  font-size: 11px;
+  margin-top: 8px;
+  color: #8E8377;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.milestone-node.is-completed .milestone-label {
+  color: #1E1A17;
+  font-weight: 700;
+}
+
+.milestone-node.is-current .milestone-label {
+  color: #7D5E34;
+  font-weight: 700;
+}
+
+/* 3 Trust Cards (Image 2 Style) */
+.receipt-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 20px 26px 24px;
+  border-top: 1px solid #F0ECE4;
+  background: #FDFCFB;
+  text-align: left;
+}
+
+.receipt-trust-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.trust-icon-pill {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #F4EDE0;
+  color: #7D5E34;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.receipt-trust-card strong {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1E1C1A;
+  margin-bottom: 2px;
+}
+
+.receipt-trust-card span {
+  display: block;
+  font-size: 11px;
+  color: #7A7065;
+}
+
+/* Action Buttons (Image 2 Style) */
+.celebration-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.celebration-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 26px;
+  border-radius: 999px;
+  background: #1E1A17;
+  color: #FAF6EE;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid rgba(200, 168, 120, 0.35);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.celebration-btn-primary:hover {
+  background: #332B24;
+}
+
+.celebration-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 26px;
+  border-radius: 999px;
+  background: transparent;
+  color: #1E1A17;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #C8A878;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.celebration-btn-secondary:hover {
+  background: #F4EDE0;
+}
+
+/* --------------------------------------------------------------------------
+   9. Mobile Responsiveness (< 768px and < 430px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .checkout-page {
+    padding-top: 88px;
+    padding-inline: 18px;
+    background: #FAF7F2;
+  }
+
+  .checkout-page__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .checkout-summary-card {
+    position: static;
+    order: 2; /* Summary appears after address & payment or stacked cleanly */
+  }
+
+  .checkout-form {
+    order: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .checkout-card {
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+
+  .checkout-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .checkout-field--full {
+    grid-column: auto;
+  }
+
+  .checkout-form input {
+    font-size: 16px; /* Prevents auto-zoom in mobile Safari */
+    min-height: 50px;
+  }
+
+  .checkout-payment-option {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .checkout-payment-badges {
+    width: 100%;
+  }
+
+  .checkout-place-order-btn {
+    min-height: 54px;
+  }
+
+  /* Confirmation on Mobile */
+  .checkout-success {
+    padding-top: 112px;
+    padding-bottom: 56px;
+  }
+
+  .celebration-container {
+    gap: 22px;
+  }
+
+  .milestone-node {
+    max-width: 68px;
+  }
+
+  .milestone-label {
+    font-size: 10px;
+  }
+
+  .milestone-track-line,
+  .milestone-track-fill {
+    left: 14px;
+    right: 14px;
+  }
+
+  .receipt-banner {
+    padding: 16px 18px;
+  }
+
+  .receipt-section {
+    padding: 18px;
+  }
+
+  .receipt-grid-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 18px;
+  }
+
+  .receipt-trust-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .celebration-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .celebration-btn-primary,
+  .celebration-btn-secondary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .checkout-page {
+    padding-inline: 14px;
+  }
+
+  .checkout-card {
+    padding: 20px 16px;
+    border-radius: 16px;
+  }
+
+  .checkout-item-card {
+    padding: 10px 12px;
+  }
+
+  .checkout-item-card__media {
+    width: 60px;
+    height: 60px;
+  }
+
+  .receipt-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .receipt-banner__right {
+    align-items: flex-start;
+  }
+
+  .delivery-progress-labels {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .celebration-confetti-canvas {
+    display: none;
+  }
+  .celebration-emblem-glow {
+    animation: none;
+  }
+}

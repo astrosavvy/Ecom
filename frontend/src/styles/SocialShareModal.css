@@ -1,0 +1,338 @@
+/* ── YOUNOYA Social Share Card & Modal — Anthropic & Vercel Aesthetic ── */
+.social-share-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 8, 7, 0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Double-Bezel Architectural Modal Shell */
+.social-share-modal {
+  background: #110F0E;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  max-width: 500px;
+  width: 100%;
+  max-height: 94vh;
+  overflow-y: auto;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  color: #FAF4EB;
+  font-family: var(--font-sans, "Plus Jakarta Sans", sans-serif);
+  padding: 30px 26px;
+  position: relative;
+}
+
+.social-share-modal__close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #A39688;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.social-share-modal__close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FAF7F2;
+  transform: scale(1.04);
+}
+
+.social-share-modal__head {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.social-share-modal__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #C49A50;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.social-share-modal__title {
+  font-family: var(--font-serif, "Cormorant Garamond", Georgia, serif);
+  font-size: 27px;
+  font-weight: 400;
+  color: #FFF9F0;
+  letter-spacing: -0.3px;
+  margin-bottom: 8px;
+}
+
+.social-share-modal__desc {
+  font-size: 13px;
+  color: #9E9182;
+  max-width: 410px;
+  margin: 0 auto;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+/* Dual Controls: Format & Theme */
+.social-share-modal__controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+/* Vercel-Style Segmented Pill Controls */
+.social-share-modal__toggles {
+  display: inline-flex;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 100px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.social-share-modal__toggle-btn {
+  background: transparent;
+  border: none;
+  color: #8C7F72;
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.social-share-modal__toggle-btn:hover {
+  color: #E6D8C8;
+}
+
+.social-share-modal__toggle-btn.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FAF7F2;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Theme Selector */
+.social-share-modal__themes {
+  display: inline-flex;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 100px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.social-share-modal__theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  color: #8C7F72;
+  padding: 6px 13px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.social-share-modal__theme-btn:hover {
+  color: #E6D8C8;
+}
+
+.social-share-modal__theme-btn.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FAF7F2;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.theme-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.theme-dot--ivory {
+  background: #FAF7F2;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.theme-dot--noir {
+  background: #0D0B0A;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Exhibition Matting Preview */
+.social-share-modal__canvas-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  background: #080706;
+  border-radius: 14px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  min-height: 340px;
+}
+
+.social-share-modal__canvas {
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.social-share-modal__canvas--feed {
+  max-width: 320px;
+  max-height: 320px;
+  aspect-ratio: 1 / 1;
+}
+
+.social-share-modal__canvas--story {
+  max-width: 220px;
+  max-height: 390px;
+  aspect-ratio: 9 / 16;
+}
+
+/* Refined Luxury Action Controls */
+.social-share-modal__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Primary High-Contrast Action */
+.social-share-btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #FAF7F2;
+  color: #12100E;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 13px 20px;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.social-share-btn-primary:hover {
+  transform: translateY(-1px);
+  background: #FFFFFF;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.55);
+}
+
+.social-share-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.social-share-modal__actions-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Secondary Ghost Action */
+.social-share-btn-secondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #FAF4EB;
+  font-weight: 500;
+  font-size: 13px;
+  padding: 12px 14px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-share-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.social-share-btn-secondary:active {
+  transform: scale(0.98);
+}
+
+/* WhatsApp Refined Action — Zero Garish Neon */
+.social-share-btn-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #FAF4EB;
+  font-weight: 500;
+  font-size: 13px;
+  padding: 12px 14px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-share-btn-whatsapp__icon {
+  color: #34D399;
+}
+
+.social-share-btn-whatsapp:hover {
+  background: rgba(52, 211, 153, 0.08);
+  border-color: rgba(52, 211, 153, 0.3);
+  transform: translateY(-1px);
+}
+
+.social-share-btn-whatsapp:active {
+  transform: scale(0.98);
+}
+
+.social-share-modal__toast {
+  text-align: center;
+  font-size: 12px;
+  color: #C49A50;
+  margin-top: 12px;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 480px) {
+  .social-share-modal {
+    padding: 22px 18px;
+  }
+  .social-share-modal__actions-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.social-share-dialog{margin:auto;padding:0;border:0;background:transparent;width:min(500px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);color:#faf4eb;overflow:auto}.social-share-dialog::backdrop{background:#100c0999}.social-share-dialog .social-share-modal{max-height:none;overflow:visible;box-sizing:border-box}.social-share-dialog button{min-height:44px}.social-share-dialog .social-share-modal__close{width:44px;height:44px;top:10px;right:10px}.social-share-dialog button:focus-visible{outline:2px solid #b99558;outline-offset:3px}.social-share-dialog button:disabled{opacity:.6;cursor:wait}.social-share-dialog--gift{color:#241c17}.social-share-dialog--gift .social-share-modal{background:#faf7f2;color:#241c17;border:1px solid #dcd2c3;border-radius:8px;box-shadow:none}.social-share-dialog--gift :is(.social-share-modal__title,.social-share-modal__toggle-btn,.social-share-modal__theme-btn,.social-share-modal__close){color:#241c17}.social-share-dialog--gift :is(.social-share-modal__desc,.social-share-modal__eyebrow){color:#655b50}.social-share-dialog--gift :is(.social-share-modal__toggles,.social-share-modal__themes,.social-share-modal__close){background:transparent;border-color:#dcd2c3}.social-share-dialog--gift :is(.social-share-modal__toggle-btn.active,.social-share-modal__theme-btn.active){background:#e9e0d3;border-color:#b7a487;color:#241c17}.social-share-dialog--gift .social-share-modal__canvas-wrap{background:#eee7dc;border:0;box-shadow:none;padding:12px}.social-share-dialog--gift .social-share-btn-primary{background:#241c17;color:#faf7f2;border-color:#241c17;box-shadow:none}.social-share-dialog--gift :is(.social-share-btn-secondary,.social-share-btn-whatsapp){background:transparent;color:#241c17;border-color:#c5b8a5;box-shadow:none}.social-share-dialog--gift .social-share-modal__toast{color:#241c17;background:#eee7dc}.social-share-dialog .social-share-modal__head{padding-right:20px}@media(max-width:430px){.social-share-dialog .social-share-modal{padding:26px 18px}.social-share-dialog .social-share-modal__actions-row{flex-wrap:wrap}.social-share-dialog .social-share-modal__actions-row>button{flex:1;white-space:nowrap}}@media(prefers-reduced-motion:reduce){.social-share-dialog *{animation:none!important;transition:none!important}}
+
+.social-share-dialog .social-share-modal__canvas{width:100%;height:auto;max-width:320px}.social-share-dialog .social-share-modal__canvas--story{max-width:220px}.social-share-dialog .social-share-modal__canvas-wrap{min-height:0}.social-share-dialog--gift .social-share-modal__canvas{box-shadow:none;border-radius:0}.social-share-dialog--gift .social-share-modal__head{text-align:left}.social-share-dialog--gift .social-share-modal__controls{gap:16px}.social-share-dialog--gift :is(.social-share-modal__toggles,.social-share-modal__themes){box-shadow:none;border-radius:4px}.social-share-dialog--gift :is(.social-share-modal__toggle-btn,.social-share-modal__theme-btn){border-radius:3px;box-shadow:none}.social-share-dialog--gift :is(.social-share-btn-primary,.social-share-btn-secondary,.social-share-btn-whatsapp){border-radius:4px}.social-share-dialog--gift .social-share-btn-primary:hover{background:#4b3d30;color:#faf7f2;box-shadow:none}

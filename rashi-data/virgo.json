@@ -1,0 +1,937 @@
+{
+  "schemaVersion": "3.0.0",
+  "sign": "Virgo",
+  "signCode": "VIRGO",
+  "signSymbol": "♍",
+  "status": "pending",
+  "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+  "dashas": {
+    "ketu": {
+      "combinationId": "VIR-KET-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "venus": {
+      "combinationId": "VIR-VEN-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "sun": {
+      "combinationId": "VIR-SUN-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "moon": {
+      "combinationId": "VIR-MON-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "mars": {
+      "combinationId": "VIR-MAR-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "rahu": {
+      "combinationId": "VIR-RAH-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "jupiter": {
+      "combinationId": "VIR-JUP-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "saturn": {
+      "combinationId": "VIR-SAT-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    },
+    "mercury": {
+      "combinationId": "VIR-MER-HAMPER-01",
+      "status": "pending",
+      "editTitle": null,
+      "tagline": null,
+      "theme": null,
+      "keywords": [],
+      "productsSummary": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": null,
+          "slug": null,
+          "category": null,
+          "role": null,
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": null,
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": null,
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": null,
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": null,
+          "chapterSummary": null,
+          "whyChosen": null,
+          "whyChosenSummary": null,
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": null,
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Person You're Gifting",
+          "context": null,
+          "means": null,
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": null
+        },
+        "self": {
+          "lead": null,
+          "title": null,
+          "tagline": null,
+          "pair": null,
+          "contextLabel": "The Chapter You're In",
+          "context": null,
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": null
+        }
+      }
+    }
+  }
+}

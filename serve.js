@@ -3,8 +3,8 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = process.env.PORT || 3000;
-const DIST_DIR = fs.existsSync(path.join(__dirname, 'younoya-web', 'dist'))
-  ? path.join(__dirname, 'younoya-web', 'dist')
+const DIST_DIR = fs.existsSync(path.join(__dirname, 'frontend', 'dist'))
+  ? path.join(__dirname, 'frontend', 'dist')
   : path.join(__dirname, 'dist');
 
 const mimeTypes = {

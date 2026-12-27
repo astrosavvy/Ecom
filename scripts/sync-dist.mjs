@@ -3,10 +3,10 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const source = path.resolve(root, 'younoya-web', 'dist')
+const source = path.resolve(root, 'frontend', 'dist')
 const target = path.resolve(root, 'dist')
 
-if (target !== path.join(root, 'dist') || source !== path.join(root, 'younoya-web', 'dist')) {
+if (target !== path.join(root, 'dist') || source !== path.join(root, 'frontend', 'dist')) {
   throw new Error('Build output paths resolved outside the intended workspace.')
 }
 

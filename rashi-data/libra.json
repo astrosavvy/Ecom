@@ -1,0 +1,1032 @@
+{
+  "schemaVersion": "3.0.0",
+  "sign": "Libra",
+  "signCode": "LIBRA",
+  "signSymbol": "♎",
+  "status": "complete",
+  "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+  "dashas": {
+    "ketu": {
+      "combinationId": "LIB-KET-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF CLARITY",
+      "tagline": "For their imaginative spirit, thoughtful nature and the beautiful possibilities that come with a peaceful, open mind.",
+      "theme": "Mental clarity, emotional harmony, creative inspiration, optimistic thinking, peaceful reflection and the freedom to explore new perspectives.",
+      "keywords": [
+        "Mental Clarity",
+        "Emotional Harmony",
+        "Creative Inspiration",
+        "Optimistic Thinking",
+        "Peaceful Reflection"
+      ],
+      "productsSummary": "Clear Quartz Crystal Tower Glass Bottle + Fluorite-Infused Itr",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "Northeast",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Clear Quartz Crystal Tower Glass Bottle",
+          "slug": "clear-quartz-crystal-tower-glass-bottle",
+          "category": "usable",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/bottle-study-800.webp",
+          "description": "A transparent glass bottle featuring a clear quartz crystal tower displayed within a metallic holder, complemented by coordinated metallic detailing. The crystal's transparent appearance creates a distinctive visual element within a contemporary everyday accessory.",
+          "howToUse": "Incorporate the bottle into your everyday hydration routine, provided the crystal tower is completely isolated from the drinking water. When not in use, place it in the Northeast of your study, living room or personal reflection space, traditionally associated in Vastu with clarity, contemplation and peaceful surroundings.",
+          "careNote": "Incorporate the bottle into your everyday hydration routine, provided the crystal tower is completely isolated from the drinking water."
+        },
+        {
+          "slot": "secondary",
+          "name": "Fluorite-Infused Itr",
+          "slug": "fluorite-infused-itr",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/itr-study-800.webp",
+          "description": "A personal fragrance featuring fluorite crystal detailing, bringing together the gemstone's traditional associations with clarity and creativity and the sensory appeal of an intentional fragrance ritual.",
+          "howToUse": "Enjoy the fragrance during your morning routine, before a creative activity or while preparing for a meaningful occasion. Its aroma can become a personal cue to appreciate the present moment and welcome fresh inspiration. Apply only according to the product's verified skin-safety instructions.",
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a beautiful way of appreciating life's finer details. They find inspiration in thoughtful conversations, creative experiences and the harmony they bring to their surroundings. Their imaginative nature allows them to discover beauty in unexpected places, while their thoughtful perspective makes their ideas and expressions truly distinctive. They appreciate meaningful experiences, peaceful moments and the freedom to explore possibilities in their own unique way. This gift celebrates their creativity and thoughtful spirit, wishing them a life filled with uplifting experiences, inspiring ideas and wonderful new possibilities.",
+          "chapterSummary": "Some people have a beautiful way of appreciating life's finer details.",
+          "whyChosen": "Clear Quartz Crystal Tower Bottle: Clear quartz has traditionally been associated with clarity, purity of intention and harmonious energy. Its transparent appearance symbolises an open mind and the ability to appreciate situations from different perspectives. The upright crystal tower represents direction and clarity of purpose, while the bottle incorporates this symbolism into an everyday ritual. Fluorite-Infused Itr: Fluorite is associated in modern crystal traditions with mental organisation, creative thinking and balanced perspectives. Its varied colours symbolise the many dimensions of imagination and the beauty of approaching life with curiosity. Paired with fragrance, it represents the pleasure of taking a mindful moment, appreciating one's surroundings and welcoming fresh inspiration. Together, they celebrate the beauty of a peaceful mind, the freedom of creative expression and the joy of discovering new possibilities with optimism.",
+          "whyChosenSummary": "Clear Quartz Crystal Tower Bottle: Clear quartz has traditionally been associated with clarity, purity of intention and harmonious energy.",
+          "whatThisGiftMeans": "May your thoughts be filled with inspiring ideas, your days with peaceful moments and your journey with possibilities that bring you happiness. The clear quartz represents clarity, openness and harmonious intentions. The fluorite represents creativity, thoughtful perspectives and the beauty of an imaginative mind. Together, they carry a wish for uplifting experiences, meaningful inspiration and the freedom to enjoy life's possibilities with optimism.",
+          "meaningSummary": "May your thoughts be filled with inspiring ideas, your days with peaceful moments and your journey with possibilities that bring you happiness.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire your thoughtful nature, your creativity and the beautiful perspective you bring to life. May your days be filled with peaceful moments, your imagination lead you towards wonderful discoveries and every new experience bring you happiness, inspiration and exciting possibilities.”",
+          "intentionSummary": "I chose this for you because I admire your thoughtful nature, your creativity and the beautiful perspective you bring to life.",
+          "cardHeadline": "May your thoughts be filled with inspiring ideas, your days with peaceful moments and your journey with possibilities that bring you happiness.",
+          "howToUse": [
+            "Clear Quartz Tower Bottle: Incorporate the bottle into your everyday hydration routine, provided the crystal tower is completely isolated from the drinking water. When not in use, place it in the Northeast of your study, living room or personal reflection space, traditionally associated in Vastu with clarity, contemplation and peaceful surroundings. Fluorite Itr: Enjoy the fragrance during your morning routine, before a creative activity or while preparing for a meaningful occasion. Its aroma can become a personal cue to appreciate the present moment and welcome fresh inspiration. Apply only according to the product's verified skin-safety instructions."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're discovering the value of creating more space for peaceful reflection, imagination and experiences that genuinely inspire you. Perhaps you're becoming more interested in creative pursuits, exploring fresh perspectives or finding new ways to bring harmony into your everyday life. You may also be recognising how meaningful it can be to approach situations with an open mind, appreciate the possibilities within each experience and allow your thoughts to explore new directions. This chapter invites you to enjoy moments of calm, nurture your imagination and welcome a more optimistic outlook towards the opportunities ahead. Sometimes, a fresh perspective is all it takes to discover something beautiful in the familiar.",
+          "chapterSummary": "A chapter where you're discovering the value of creating more space for peaceful reflection, imagination and experiences that genuinely inspire you.",
+          "whyChosen": "Clear Quartz Crystal Tower Bottle: Clear quartz traditionally symbolises clarity, harmonious intentions and an open perspective. It's transparent appearance represents the beauty of approaching experiences with curiosity and thoughtful awareness. The upright crystal tower symbolises direction and purpose, making the bottle a meaningful everyday reminder to appreciate moments of calm and clarity. Fluorite-Infused Itr: Fluorite is traditionally associated with organised thinking, creativity and balanced perspectives. It's varied colours evoke imagination, versatility and the many possibilities that emerge when you explore different ideas. The fragrance introduces a sensory ritual into your routine, offering an opportunity to associate a familiar aroma with moments of reflection, creative exploration and optimistic intention. Together, they represent the balance between peaceful reflection, imaginative thinking and the freedom to approach life with clarity and optimism.",
+          "whyChosenSummary": "Clear Quartz Crystal Tower Bottle: Clear quartz traditionally symbolises clarity, harmonious intentions and an open perspective.",
+          "whatThisGiftMeans": "Your mind holds extraordinary possibilities, and every peaceful moment offers another opportunity to explore them.",
+          "meaningSummary": "Your mind holds extraordinary possibilities, and every peaceful moment offers another opportunity to explore them.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I welcome peaceful moments, inspiring ideas and fresh perspectives into my life. I approach new experiences with curiosity, appreciate the possibilities around me and give my creativity the freedom to flourish. I choose to nurture thoughts that inspire optimism, happiness and meaningful personal growth.”",
+          "intentionSummary": "I welcome peaceful moments, inspiring ideas and fresh perspectives into my life.",
+          "cardHeadline": "Your mind holds extraordinary possibilities, and every peaceful moment offers another opportunity to explore them.",
+          "howToUse": [
+            "Clear Quartz Tower Bottle: Use the bottle as part of your everyday hydration routine, ensuring that the crystal is completely isolated from drinking water. When not in use, place it in the Northeast of your workspace, study or personal reflection area, traditionally associated in Vastu with contemplation and clarity. Keep it near your journal, books or creative projects as a visual reminder to approach ideas with an open mind. Fluorite Itr: Incorporate the fragrance into your morning routine, before journaling or while beginning a creative activity."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF CLARITY",
+          "tagline": "For their imaginative spirit, thoughtful nature and the beautiful possibilities that come with a…",
+          "pair": "Clear Quartz Crystal Tower Glass Bottle + Fluorite-Infused Itr",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a beautiful way of appreciating life's finer details.",
+          "means": "May your thoughts be filled with inspiring ideas, your days with peaceful moments and your journey with possibilities that bring you happiness.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire your thoughtful nature, your creativity and the beautiful perspective you bring to life.",
+          "why": "Clear Quartz Crystal Tower Bottle: Clear quartz has traditionally been associated with clarity, purity of intention and harmonious energy."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF CLARITY",
+          "tagline": "For their imaginative spirit, thoughtful nature and the beautiful possibilities that come with a…",
+          "pair": "Clear Quartz Crystal Tower Glass Bottle + Fluorite-Infused Itr",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're discovering the value of creating more space for peaceful reflection, imagination and experiences that genuinely inspire you.",
+          "means": "Your mind holds extraordinary possibilities, and every peaceful moment offers another opportunity to explore them.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I welcome peaceful moments, inspiring ideas and fresh perspectives into my life.",
+          "why": "Clear Quartz Crystal Tower Bottle: Clear quartz traditionally symbolises clarity, harmonious intentions and an open perspective."
+        }
+      }
+    },
+    "venus": {
+      "combinationId": "LIB-VEN-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF CHARM",
+      "tagline": "For their graceful personality, appreciation of beauty and the wonderful connections that make life memorable.",
+      "theme": "Refined taste, harmonious relationships, affection, beauty, personal expression and the pleasure of life's meaningful experiences.",
+      "keywords": [
+        "Refined Taste",
+        "Harmonious Relationships",
+        "Affection",
+        "Beauty",
+        "Personal Expression"
+      ],
+      "productsSummary": "Elegant Round Crystal-studded Cufflinks + Apple-Aroma Scented Candle",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "Southwest",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Elegant Round Crystal-studded Cufflinks",
+          "slug": "elegant-round-crystal-studded-cufflinks",
+          "category": "wearable",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "An elegant pair of circular cufflinks adorned with crystals, featuring a refined silhouette that adds subtle brilliance to formal and occasion wear.",
+          "howToUse": "Wear them with a French-cuff shirt, tailored suit or formal ensemble during celebrations, professional events or special occasions. Their circular silhouette and crystal detailing offer an elegant finishing touch to refined personal styling.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Apple-Aroma Scented Candle",
+          "slug": "apple-aroma-scented-candle",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A scented candle featuring a fresh apple-inspired fragrance, combining bright fruity notes with a welcoming aromatic character. Designed to complement personal spaces and moments of celebration.",
+          "howToUse": "Place it in the Southwest of your living room or personal space, traditionally associated in Vastu with stable relationships and togetherness. Light it while enjoying a quiet evening, welcoming guests or celebrating a meaningful occasion. Always place the candle on a stable, heat-resistant surface, away from flammable materials, and never leave it burning unattended.",
+          "careNote": "Always place the candle on a stable, heat-resistant surface, away from flammable materials, and never leave it burning unattended."
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a natural appreciation for beauty, thoughtful gestures and the little details that make everyday experiences special. They enjoy meaningful conversations, harmonious surroundings and the pleasure of sharing memorable moments with people they cherish. Their refined taste and distinctive sense of style allow them to express their individuality with effortless elegance. This gift celebrates their charming personality and wishes them a life filled with affection, beautiful experiences, fulfilling relationships and occasions worth remembering.",
+          "chapterSummary": "Some people have a natural appreciation for beauty, thoughtful gestures and the little details that make everyday experiences special.",
+          "whyChosen": "Apple-Aroma Scented Candle: The apple has long appeared in cultural traditions as a symbol of affection, beauty, abundance and life's pleasures. Its fresh, fruity fragrance evokes the sweetness of joyful experiences and the warmth of welcoming surroundings. The candle's gentle flame adds a symbolic expression of affection and togetherness, making it a thoughtful accompaniment to moments of celebration and connection. Round Crystal-studded Cufflinks: The circular form traditionally symbolises continuity, unity and harmonious relationships. The crystal embellishments reflect an appreciation for beauty, fine detailing and sophisticated personal expression. As an accessory worn during meaningful occasions, the cufflinks represent the pleasure of dressing thoughtfully and celebrating life's special moments. Together, they celebrate the beauty of affectionate connections, refined individuality and the joy of creating memories that remain meaningful over time.",
+          "whyChosenSummary": "Apple-Aroma Scented Candle: The apple has long appeared in cultural traditions as a symbol of affection, beauty, abundance and life's pleasures.",
+          "whatThisGiftMeans": "May your life be filled with beautiful connections, joyful celebrations and countless moments that make ordinary days feel extraordinary. The apple candle represents affection, sweetness and the pleasure of shared experiences. The round crystal cufflinks symbolise harmony, continuity and the beauty of meaningful connections. Together, they carry a wish for fulfilling relationships, memorable occasions and happiness in every new chapter.",
+          "meaningSummary": "May your life be filled with beautiful connections, joyful celebrations and countless moments that make ordinary days feel extraordinary.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire your warmth, your wonderful sense of style and the thoughtful way you make moments special. May your life be filled with beautiful experiences, meaningful connections and celebrations that bring you endless reasons to smile.”",
+          "intentionSummary": "I chose this for you because I admire your warmth, your wonderful sense of style and the thoughtful way you make moments…",
+          "cardHeadline": "May your life be filled with beautiful connections, joyful celebrations and countless moments that make ordinary days feel extraordinary.",
+          "howToUse": [
+            "Apple-Aroma Scented Candle: Place it in the Southwest of your living room or personal space, traditionally associated in Vastu with stable relationships and togetherness. Light it while enjoying a quiet evening, welcoming guests or celebrating a meaningful occasion. Always place the candle on a stable, heat-resistant surface, away from flammable materials, and never leave it burning unattended. Round Crystal studded Cufflinks: Wear them with a French-cuff shirt, tailored suit or formal ensemble during celebrations, professional events or special occasions. Their circular silhouette and crystal detailing offer an elegant finishing touch to refined personal styling."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're discovering new ways to appreciate beauty, nurture meaningful relationships and bring more enjoyment into your everyday experiences. Perhaps you're refining your personal style, making more time for the people you cherish or exploring the pleasure of creating surroundings that reflect your taste. You may also be recognising how thoughtful details, shared celebrations and personal rituals can make familiar moments feel particularly memorable. This chapter invites you to enjoy life's pleasures, express your individuality and create experiences that bring warmth, affection and happiness into your world. Beauty becomes more meaningful when it is experienced, expressed and shared.",
+          "chapterSummary": "A chapter where you're discovering new ways to appreciate beauty, nurture meaningful relationships and bring more enjoyment into your everyday experiences.",
+          "whyChosen": "Apple-Aroma Scented Candle: The apple symbolises affection, abundance and the sweetness of life's experiences. Its fresh fruity fragrance creates a sensory association with welcoming surroundings, joyful moments and the pleasure of everyday rituals. The candle represents the intention to appreciate beautiful experiences and create moments worth remembering. Round Crystal-Studded Cufflinks: The circular design represents harmony, continuity and meaningful connections. The crystal embellishments symbolise elegance, individuality and an appreciation for thoughtful details. As a refined accessory, the cufflinks celebrate the pleasure of expressing your personal style and dressing for occasions that matter to you. Together, they represent the balance between affectionate connections, refined self-expression and the enjoyment of life's meaningful pleasures.",
+          "whyChosenSummary": "Apple-Aroma Scented Candle: The apple symbolises affection, abundance and the sweetness of life's experiences.",
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I welcome beauty, affection and meaningful experiences into my life. I celebrate my individuality, express my personal style with confidence and appreciate the people and moments that bring me happiness. I create a life filled with harmony, joyful connections and wonderful memories.”",
+          "intentionSummary": "I welcome beauty, affection and meaningful experiences into my life.",
+          "cardHeadline": null,
+          "howToUse": [
+            "Apple-Aroma Scented Candle: Place it in the Southwest of your living room or personal space, traditionally associated in Vastu with relationships and togetherness. Light it during an evening of reflection, while preparing for a special occasion or when enjoying a peaceful moment at home. Use a stable, heat-resistant surface and never leave a burning candle unattended. Round Crystal Studded Cufflinks: Wear them with a French-cuff shirt and tailored outfit for professional meetings, celebrations, formal dinners or special occasions. Let their elegant circular design serve as a personal reminder to appreciate beauty, express your individuality and celebrate life's meaningful moments."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF CHARM",
+          "tagline": "For their graceful personality, appreciation of beauty and the wonderful connections that make life…",
+          "pair": "Elegant Round Crystal-studded Cufflinks + Apple-Aroma Scented Candle",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a natural appreciation for beauty, thoughtful gestures and the little details that make everyday experiences special.",
+          "means": "May your life be filled with beautiful connections, joyful celebrations and countless moments that make ordinary days feel extraordinary.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire your warmth, your wonderful sense of style and the thoughtful way you make moments…",
+          "why": "Apple-Aroma Scented Candle: The apple has long appeared in cultural traditions as a symbol of affection, beauty, abundance and life's pleasures."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF CHARM",
+          "tagline": "For their graceful personality, appreciation of beauty and the wonderful connections that make life…",
+          "pair": "Elegant Round Crystal-studded Cufflinks + Apple-Aroma Scented Candle",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're discovering new ways to appreciate beauty, nurture meaningful relationships and bring more enjoyment into your everyday experiences.",
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I welcome beauty, affection and meaningful experiences into my life.",
+          "why": "Apple-Aroma Scented Candle: The apple symbolises affection, abundance and the sweetness of life's experiences."
+        }
+      }
+    },
+    "sun": {
+      "combinationId": "LIB-SUN-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF PRESENCE",
+      "tagline": "For their graceful personality, natural warmth and the remarkable impression they leave wherever they go.",
+      "theme": "Personal confidence, graceful leadership, harmonious relationships, individuality, recognition and the ability to express one's ambitions with warmth and conviction.",
+      "keywords": [
+        "Personal Confidence",
+        "Graceful Leadership",
+        "Harmonious Relationships",
+        "Individuality",
+        "Recognition",
+        "Conviction"
+      ],
+      "productsSummary": "Rose Quartz Hamsa Hand Keepsake + Golden Striding Lion Brooch",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "Southwest",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Rose Quartz Hamsa Hand Keepsake",
+          "slug": "rose-quartz-hamsa-hand-keepsake",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/rose-quartz-composition-800.webp",
+          "description": "A decorative Hamsa-hand-shaped keepsake crafted from rose quartz, distinguished by its soft pink tones and the traditional protective symbolism of the open palm. Designed as a meaningful display object for personal spaces.",
+          "howToUse": "Display it in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships, companionship and harmony. Place it on a clean shelf, console or personal display area as a symbol of affection and goodwill.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Golden Striding Lion Brooch",
+          "slug": "golden-striding-lion-brooch",
+          "category": "wearable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A metallic statement brooch featuring a lion in a purposeful walking stance, finished in a golden tone. Its sculptural detailing and expressive silhouette make it a distinctive accessory for formal and occasion styling.",
+          "howToUse": "Wear it on a blazer, jacket, saree or formal ensemble during professional occasions, celebrations or meaningful milestones. Its golden finish and distinctive silhouette make it a statement of leadership and individuality.",
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a remarkable ability to make their presence felt through warmth, thoughtful expression and a distinctive sense of individuality. They appreciate meaningful relationships, approach people with consideration and bring a natural sense of elegance to their personal and professional interactions. Their ability to combine graciousness with ambition makes their personality particularly memorable. This gift celebrates their warmth, individuality and leadership potential, wishing them a future filled with recognition, fulfilling relationships and achievements that reflect their aspirations.",
+          "chapterSummary": "Some people have a remarkable ability to make their presence felt through warmth, thoughtful expression and a distinctive sense of individuality.",
+          "whyChosen": "Rose Quartz Hamsa Hand Keepsake: The Hamsa hand is a traditional symbol of protection, blessings and goodwill across several cultural traditions. Rose quartz is associated in modern crystal symbolism with affection, compassion and harmonious relationships. Together, they represent the beauty of nurturing meaningful connections while welcoming goodwill and positive intentions into one's surroundings. Golden Striding Lion Brooch: The lion has long symbolised courage, leadership and authority. Its measured walking posture represents composed confidence and the ability to move towards one's ambitions with purpose. The golden finish evokes achievement, distinction and recognition, while the lion's expressive silhouette celebrates individuality and commanding presence. Together, they celebrate the beauty of graceful leadership, meaningful relationships and the confidence to make a lasting impression.",
+          "whyChosenSummary": "Rose Quartz Hamsa Hand Keepsake: The Hamsa hand is a traditional symbol of protection, blessings and goodwill across several cultural traditions.",
+          "whatThisGiftMeans": "May your presence bring warmth to every connection, your ambitions lead to remarkable achievements and your journey be filled with recognition, happiness and meaningful experiences. The rose quartz Hamsa represents affection, goodwill and harmonious connections. The golden lion celebrates leadership, confidence and purposeful ambition. Together, they carry a wish for a future filled with fulfilling relationships, memorable opportunities and achievements worthy of celebration.",
+          "meaningSummary": "May your presence bring warmth to every connection, your ambitions lead to remarkable achievements and your journey be filled with recognition, happiness…",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire your warmth, your individuality and the graceful confidence you bring to everything you do. May your presence continue to inspire wonderful connections, your talents receive the recognition they deserve and your ambitions lead you towards a future filled with happiness and success.”",
+          "intentionSummary": "I chose this for you because I admire your warmth, your individuality and the graceful confidence you bring to everything you do.",
+          "cardHeadline": null,
+          "howToUse": [
+            "Rose Quartz Hamsa Hand: Display it in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships, companionship and harmony. Place it on a clean shelf, console or personal display area as a symbol of affection and goodwill. Golden Striding Lion Brooch: Wear it on a blazer, jacket, saree or formal ensemble during professional occasions, celebrations or meaningful milestones. Its golden finish and distinctive silhouette make it a statement of leadership and individuality."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're becoming more intentional about how you express your ideas, pursue your ambitions and build meaningful connections. Perhaps you're stepping into new professional responsibilities, discovering opportunities to demonstrate your talents or developing a more distinctive personal style. You may also be recognising the value of combining thoughtful communication with confident decisions, allowing your individuality to become a natural part of your personal and professional journey. This chapter invites you to embrace your ambitions, nurture relationships that bring happiness and express your personality with warmth and confidence. A memorable presence is created through the way you connect, contribute and express what matters to you.",
+          "chapterSummary": "A chapter where you're becoming more intentional about how you express your ideas, pursue your ambitions and build meaningful connections.",
+          "whyChosen": "Rose Quartz Hamsa Hand Keepsake: The Hamsa hand traditionally symbolises protection, blessings and goodwill. Rose quartz is associated with affection, compassion and harmonious relationships. Together, they represent the intention to nurture meaningful connections and appreciate the warmth that relationships bring to everyday life. Golden Striding Lion Brooch: The lion symbolises leadership, courage and confidence. Its deliberate stride represents purposeful action and composed authority, while the golden finish evokes recognition and achievement. The brooch serves as an expressive symbol of your ambitions and the distinctive presence you bring to meaningful occasions. Together, they represent the balance between warm personal connections, confident self-expression and purposeful leadership.",
+          "whyChosenSummary": "Rose Quartz Hamsa Hand Keepsake: The Hamsa hand traditionally symbolises protection, blessings and goodwill. Rose quartz is associated with affection, compassion and harmonious relationships.",
+          "whatThisGiftMeans": "The rose quartz Hamsa represents affection, goodwill and harmonious relationships. The golden lion symbolises leadership, individuality and the confidence to pursue meaningful achievements.",
+          "meaningSummary": "The rose quartz Hamsa represents affection, goodwill and harmonious relationships.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I express my individuality with confidence, welcome meaningful connections and pursue my ambitions with purpose. I appreciate the warmth of relationships, celebrate my achievements and embrace opportunities that allow my talents and ideas to flourish. I create a life filled with harmony, happiness and fulfilling experiences.”",
+          "intentionSummary": "I express my individuality with confidence, welcome meaningful connections and pursue my ambitions with purpose.",
+          "cardHeadline": "Your presence becomes meaningful through the connections you create, the ideas you share and the ambitions you bring to life.",
+          "howToUse": [
+            "Rose Quartz Hamsa Hand: Place it in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships and harmony. Display it in a clean, dedicated area as a reminder to appreciate meaningful connections and welcome goodwill. Golden Striding Lion Brooch: Wear it during important meetings, professional milestones, celebrations or occasions when you want to express your individuality."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF PRESENCE",
+          "tagline": "For their graceful personality, natural warmth and the remarkable impression they leave wherever they…",
+          "pair": "Rose Quartz Hamsa Hand Keepsake + Golden Striding Lion Brooch",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a remarkable ability to make their presence felt through warmth, thoughtful expression and a distinctive sense of individuality.",
+          "means": "May your presence bring warmth to every connection, your ambitions lead to remarkable achievements and your journey be filled with recognition, happiness…",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire your warmth, your individuality and the graceful confidence you bring to everything you do.",
+          "why": "Rose Quartz Hamsa Hand Keepsake: The Hamsa hand is a traditional symbol of protection, blessings and goodwill across several cultural traditions."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF PRESENCE",
+          "tagline": "For their graceful personality, natural warmth and the remarkable impression they leave wherever they…",
+          "pair": "Rose Quartz Hamsa Hand Keepsake + Golden Striding Lion Brooch",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're becoming more intentional about how you express your ideas, pursue your ambitions and build meaningful connections.",
+          "means": "The rose quartz Hamsa represents affection, goodwill and harmonious relationships.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I express my individuality with confidence, welcome meaningful connections and pursue my ambitions with purpose.",
+          "why": "Rose Quartz Hamsa Hand Keepsake: The Hamsa hand traditionally symbolises protection, blessings and goodwill. Rose quartz is associated with affection, compassion and harmonious relationships."
+        }
+      }
+    },
+    "moon": {
+      "combinationId": "LIB-MON-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF TOGETHERNESS",
+      "tagline": "For their affectionate nature, the beautiful connections they create and the happiness they bring into the lives of others.",
+      "theme": "Affection, emotional harmony, companionship, meaningful relationships, peaceful surroundings and the joy of feeling connected to the people and experiences that matter.",
+      "keywords": [
+        "Affection",
+        "Emotional Harmony",
+        "Companionship",
+        "Meaningful Relationships",
+        "Peaceful Surroundings",
+        "Experiences That Matter"
+      ],
+      "productsSummary": "Pair of Rose Quartz Duck Keepsakes + Selenite Crystal Tower Glass Water Bottle",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "Southwest",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Pair of Rose Quartz Duck Keepsakes",
+          "slug": "pair-of-rose-quartz-duck-keepsakes",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "Two decorative duck-shaped keepsakes crafted from rose quartz, featuring the gemstone's characteristic soft pink colouring. Designed as a coordinated pair, their forms symbolise companionship, affection and togetherness.",
+          "howToUse": "Display the pair together in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships, companionship and harmony. Keep both ducks facing towards each other or positioned side by side as a symbolic representation of affection and togetherness.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Selenite Crystal Tower Glass Water Bottle",
+          "slug": "selenite-crystal-tower-glass-water-bottle",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/bottle-study-800.webp",
+          "description": "A transparent glass water bottle featuring a white selenite crystal tower secured within an internal metallic holder, complemented by coordinated metallic detailing. Its contemporary design showcases the crystal's distinctive pale appearance while incorporating it into an everyday accessory.",
+          "howToUse": "Incorporate the bottle into your daily hydration routine only if the selenite tower is completely sealed away from drinking water. When not in use, display it in the Northeast of your study or personal reflection space, traditionally associated with clarity and contemplation. Selenite is moisture-sensitive and must never come into direct contact with the water inside the bottle.",
+          "careNote": "Incorporate the bottle into your daily hydration routine only if the selenite tower is completely sealed away from drinking water. Selenite is moisture-sensitive and must never come into direct contact with the water inside the bottle."
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a natural appreciation for meaningful relationships, thoughtful gestures and the simple pleasures of sharing life's experiences. They find happiness in companionship, enjoy creating harmonious surroundings and value the warmth that comes from genuine connections. Their affectionate nature and thoughtful approach to relationships make the moments they share with others particularly memorable. This gift celebrates their warmth and wishes them a life filled with beautiful friendships, lasting companionship, joyful memories and relationships that continue to flourish.",
+          "chapterSummary": "Some people have a natural appreciation for meaningful relationships, thoughtful gestures and the simple pleasures of sharing life's experiences.",
+          "whyChosen": "Pair of Rose Quartz Duck Keepsakes: A pair of ducks represents companionship, partnership and the beauty of moving through life's experiences together. In decorative symbolism, paired birds are often associated with affection, togetherness and harmonious relationships. Rose quartz is traditionally associated in modern crystal symbolism with love, compassion and emotional warmth. Together, the paired ducks celebrate the joy of meaningful connections and the affection shared between people. Selenite Crystal Tower Glass Bottle: Selenite is associated in crystal traditions with purity, clarity and peaceful reflection. Its soft white appearance evokes calm surroundings and harmonious intentions, while the upright crystal tower symbolises clarity and balance. As an everyday accessory, the bottle brings this symbolism into a simple personal ritual. Together, they celebrate the beauty of affectionate relationships, peaceful moments and the happiness of sharing life's journey with people who matter.",
+          "whyChosenSummary": "Pair of Rose Quartz Duck Keepsakes: A pair of ducks represents companionship, partnership and the beauty of moving through life's experiences together.",
+          "whatThisGiftMeans": "May your life be filled with beautiful companionship, peaceful moments and relationships that bring you endless reasons to smile. The rose quartz ducks represent affection, partnership and meaningful connections. The selenite tower symbolises clarity, peaceful reflection and harmonious intentions. Together, they carry a wish for lasting relationships, joyful experiences and a life enriched by warmth and togetherness.",
+          "meaningSummary": "May your life be filled with beautiful companionship, peaceful moments and relationships that bring you endless reasons to smile.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire your warmth, your affectionate nature and the beautiful way you value the people in your life. May your days be filled with meaningful companionship, wonderful memories and relationships that bring you happiness. I hope every chapter of your life gives you more moments worth sharing.”",
+          "intentionSummary": "I chose this for you because I admire your warmth, your affectionate nature and the beautiful way you value the people in…",
+          "cardHeadline": "May your life be filled with beautiful companionship, peaceful moments and relationships that bring you endless reasons to smile.",
+          "howToUse": [
+            "Rose Quartz Duck Keepsakes: Display the pair together in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships, companionship and harmony. Keep both ducks facing towards each other or positioned side by side as a symbolic representation of affection and togetherness. Selenite Tower Glass Bottle: Incorporate the bottle into your daily hydration routine only if the selenite tower is completely sealed away from drinking water. When not in use, display it in the Northeast of your study or personal reflection space, traditionally associated with clarity and contemplation. Selenite is moisture-sensitive and must never come into direct contact with the water inside the bottle."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're appreciating the importance of meaningful relationships, shared experiences and the warmth of genuine companionship. Perhaps you're making more time for the people you cherish, creating a home environment that reflects your personal sense of harmony or discovering new ways to enjoy peaceful moments in everyday life. You may also be recognising how thoughtful conversations, shared celebrations and small gestures of affection can make ordinary experiences particularly meaningful. This chapter invites you to nurture beautiful connections, appreciate moments of togetherness and create a life filled with warmth, happiness and personal harmony. Some of life's most meaningful experiences become even more beautiful when they are shared.",
+          "chapterSummary": "A chapter where you're appreciating the importance of meaningful relationships, shared experiences and the warmth of genuine companionship.",
+          "whyChosen": "Pair of Rose Quartz Duck Keepsakes: Paired ducks represent companionship, partnership and the beauty of affectionate relationships. Their placement together symbolises continuity, shared experiences and the joy of meaningful connections. Rose quartz is associated with love, compassion and emotional warmth, making the pair a decorative expression of affection and togetherness. Selenite Crystal Tower Glass Bottle: Selenite traditionally symbolises clarity, purity and peaceful reflection. Its soft white appearance evokes calm surroundings, while the crystal tower represents clarity and harmonious intentions. The bottle introduces this symbolism into an everyday routine, offering a practical reminder to appreciate moments of peace and thoughtful reflection. Together, they represent the balance between affectionate relationships, peaceful personal moments and the happiness of creating meaningful experiences.",
+          "whyChosenSummary": "Pair of Rose Quartz Duck Keepsakes: Paired ducks represent companionship, partnership and the beauty of affectionate relationships.",
+          "whatThisGiftMeans": null,
+          "meaningSummary": null,
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I welcome meaningful companionship, joyful experiences and peaceful moments into my life. I nurture the relationships that bring me happiness, appreciate the beauty of shared experiences and create a life filled with affection, harmony and wonderful memories.”",
+          "intentionSummary": "I welcome meaningful companionship, joyful experiences and peaceful moments into my life.",
+          "cardHeadline": null,
+          "howToUse": [
+            "Rose Quartz Duck Keepsakes: Place the pair together in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships and companionship. Position them side by side or facing one another as a symbolic reminder to appreciate affection, partnership and meaningful connections. Selenite Tower Glass Bottle: Use the bottle during your daily routine only when the selenite tower is securely isolated from the drinking water. When not in use, place it in the Northeast of your workspace, study or personal reflection area, traditionally associated with clarity and peaceful contemplation. Keep the selenite completely dry, as direct contact with water can damage the crystal."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF TOGETHERNESS",
+          "tagline": "For their affectionate nature, the beautiful connections they create and the happiness they bring…",
+          "pair": "Pair of Rose Quartz Duck Keepsakes + Selenite Crystal Tower Glass Water Bottle",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a natural appreciation for meaningful relationships, thoughtful gestures and the simple pleasures of sharing life's experiences.",
+          "means": "May your life be filled with beautiful companionship, peaceful moments and relationships that bring you endless reasons to smile.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire your warmth, your affectionate nature and the beautiful way you value the people in…",
+          "why": "Pair of Rose Quartz Duck Keepsakes: A pair of ducks represents companionship, partnership and the beauty of moving through life's experiences together."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF TOGETHERNESS",
+          "tagline": "For their affectionate nature, the beautiful connections they create and the happiness they bring…",
+          "pair": "Pair of Rose Quartz Duck Keepsakes + Selenite Crystal Tower Glass Water Bottle",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're appreciating the importance of meaningful relationships, shared experiences and the warmth of genuine companionship.",
+          "means": null,
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I welcome meaningful companionship, joyful experiences and peaceful moments into my life.",
+          "why": "Pair of Rose Quartz Duck Keepsakes: Paired ducks represent companionship, partnership and the beauty of affectionate relationships."
+        }
+      }
+    },
+    "mars": {
+      "combinationId": "LIB-MAR-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF EQUILIBRIUM",
+      "tagline": "For their thoughtful spirit, creative individuality and the beautiful balance they bring to everything they pursue.",
+      "theme": "Emotional balance, purposeful action, creative transformation, peaceful reflection and the harmony between ambition and inner calm.",
+      "keywords": [
+        "Emotional Balance",
+        "Purposeful Action",
+        "Creative Transformation",
+        "Peaceful Reflection",
+        "Inner Calm"
+      ],
+      "productsSummary": "Moon-Shaped Bismuth Crystal Keepsake + Soft White Scented Candle",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "Northeast",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Moon-Shaped Bismuth Crystal Keepsake",
+          "slug": "moon-shaped-bismuth-crystal-keepsake",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A decorative crescent-moon-shaped bismuth sculpture featuring intricate geometric crystal formations and iridescent metallic colours. Its distinctive appearance combines the symbolism of the moon with the visual character of bismuth.",
+          "howToUse": "Display it in the Northwest of your living room, study or personal space, a direction traditionally associated in some Vastu interpretations with movement, adaptability and supportive connections. Place it on a clean shelf or console as a decorative reminder of thoughtful transformation and evolving possibilities.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Soft White Scented Candle",
+          "slug": "soft-white-scented-candle",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A white scented candle featuring a gentle fragrance profile, designed to accompany moments of reflection and create a welcoming atmosphere within personal spaces.",
+          "howToUse": "Place it in the Northeast of your living room or personal reflection space, traditionally associated with contemplation and clarity. Light it during a quiet evening, while journaling or when enjoying a peaceful moment at home. Always use a stable, heat-resistant surface away from flammable materials and never leave it burning unattended.",
+          "careNote": "Always use a stable, heat-resistant surface away from flammable materials and never leave it burning unattended."
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people possess a remarkable combination of thoughtful sensitivity and quiet determination. They appreciate harmony, approach relationships with consideration and bring a distinctive creative perspective to their ambitions. They enjoy meaningful experiences, recognise the beauty of thoughtful decisions and understand that life's most fulfilling moments often come from balancing personal aspirations with the pleasures of everyday living. Their ability to combine enthusiasm with consideration makes their personality particularly memorable. This gift celebrates their individuality and wishes them a future filled with peaceful moments, inspiring opportunities and achievements that bring genuine happiness.",
+          "chapterSummary": "Some people possess a remarkable combination of thoughtful sensitivity and quiet determination.",
+          "whyChosen": "Moon-Shaped Bismuth Crystal Keepsake: The moon has long symbolised reflection, intuition, emotional awareness and the natural rhythms of life. Bismuth, with its intricate geometric formations and iridescent colours, represents transformation, adaptability and the beauty of evolving perspectives in contemporary crystal symbolism. Together, the moon-shaped bismuth sculpture symbolises the harmony between thoughtful reflection and the willingness to embrace new possibilities. Soft White Scented Candle: White is traditionally associated with purity, peaceful intentions and simplicity. The candle's gentle flame represents inspiration, warmth and the beauty of directing one's energy towards meaningful experiences. Its soft fragrance introduces a sensory ritual that celebrates moments of calm and thoughtful appreciation. Together, they celebrate the beauty of balancing passionate ambitions with peaceful reflection, creative expression and harmonious living.",
+          "whyChosenSummary": "Moon-Shaped Bismuth Crystal Keepsake: The moon has long symbolised reflection, intuition, emotional awareness and the natural rhythms of life.",
+          "whatThisGiftMeans": "May your ambitions inspire wonderful achievements, your days be filled with peaceful moments and every new experience bring harmony, happiness and beautiful possibilities. The bismuth moon represents intuition, transformation and thoughtful growth. The white candle symbolises peaceful intentions, warmth and moments of reflection. Together, they carry a wish for a fulfilling life where ambition, creativity and personal happiness flourish together.",
+          "meaningSummary": "May your ambitions inspire wonderful achievements, your days be filled with peaceful moments and every new experience bring harmony, happiness and beautiful…",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire your thoughtful nature, your creativity and the wonderful balance you bring to life. May your ambitions lead to meaningful achievements, your days be filled with peaceful experiences and every new chapter bring you happiness, inspiration and beautiful opportunities.”",
+          "intentionSummary": "I chose this for you because I admire your thoughtful nature, your creativity and the wonderful balance you bring to life.",
+          "cardHeadline": null,
+          "howToUse": [
+            "Moon-Shaped Bismuth Keepsake: Display it in the Northwest of your living room, study or personal space, a direction traditionally associated in some Vastu interpretations with movement, adaptability and supportive connections. Place it on a clean shelf or console as a decorative reminder of thoughtful transformation and evolving possibilities. Soft White Scented Candle: Place it in the Northeast of your living room or personal reflection space, traditionally associated with contemplation and clarity. Light it during a quiet evening, while journaling or when enjoying a peaceful moment at home. Always use a stable, heat-resistant surface away from flammable materials and never leave it burning unattended."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're discovering new ways to bring your ambitions, creative interests and personal experiences into greater harmony. Perhaps you're pursuing an exciting goal, making an important decision or exploring opportunities that encourage you to express your individuality. You may also be recognising the value of allowing thoughtful reflection to accompany purposeful action, appreciating that meaningful progress can coexist with moments of enjoyment and peace. This chapter invites you to embrace your determination, nurture your creativity and create a rhythm that allows both your ambitions and personal happiness to flourish. The most fulfilling journey is one where your ambitions and your sense of harmony grow together.",
+          "chapterSummary": "A chapter where you're discovering new ways to bring your ambitions, creative interests and personal experiences into greater harmony.",
+          "whyChosen": "Moon-Shaped Bismuth Crystal Keepsake: The moon represents intuition, reflection and the changing rhythms of life. Bismuth's intricate geometric formations symbolise transformation and the beauty of discovering new perspectives. Together, they represent the ability to approach evolving experiences with thoughtful awareness while remaining open to creative possibilities. Soft White Scented Candle: White symbolises peaceful intentions, simplicity and clarity. The candle's flame represents inspiration and purposeful energy, while its gentle fragrance creates an opportunity to associate a familiar aroma with moments of reflection. Together, they represent the balance between purposeful ambition, emotional harmony and the freedom to appreciate each stage of your personal journey.",
+          "whyChosenSummary": "Moon-Shaped Bismuth Crystal Keepsake: The moon represents intuition, reflection and the changing rhythms of life.",
+          "whatThisGiftMeans": "The bismuth moon represents thoughtful transformation, intuition and evolving perspectives.",
+          "meaningSummary": "The bismuth moon represents thoughtful transformation, intuition and evolving perspectives.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I pursue my ambitions with purpose, welcome new experiences with an open mind and create space for peaceful reflection. I celebrate my creativity, appreciate the progress I'm making and allow my personal aspirations and happiness to flourish together.”",
+          "intentionSummary": "I pursue my ambitions with purpose, welcome new experiences with an open mind and create space for peaceful reflection.",
+          "cardHeadline": "Your ambitions give your journey direction, while the moments you appreciate along the way make that journey meaningful.",
+          "howToUse": [
+            "Moon-Shaped Bismuth Keepsake: Display it in the Northwest of your study, living room or personal space, traditionally associated in some Vastu interpretations with adaptability and movement. Keep it near your journal, creative projects or personal goals as a visual reminder of thoughtful transformation. Soft White Scented Candle: Place it in the Northeast of your living room or personal reflection area, traditionally associated with contemplation and clarity. Light it before journaling, while reflecting on an important decision or during a quiet evening. Use a stable, heat-resistant surface away from flammable materials and never leave a burning candle unattended."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF EQUILIBRIUM",
+          "tagline": "For their thoughtful spirit, creative individuality and the beautiful balance they bring to everything…",
+          "pair": "Moon-Shaped Bismuth Crystal Keepsake + Soft White Scented Candle",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people possess a remarkable combination of thoughtful sensitivity and quiet determination.",
+          "means": "May your ambitions inspire wonderful achievements, your days be filled with peaceful moments and every new experience bring harmony, happiness and beautiful…",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire your thoughtful nature, your creativity and the wonderful balance you bring to life.",
+          "why": "Moon-Shaped Bismuth Crystal Keepsake: The moon has long symbolised reflection, intuition, emotional awareness and the natural rhythms of life."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF EQUILIBRIUM",
+          "tagline": "For their thoughtful spirit, creative individuality and the beautiful balance they bring to everything…",
+          "pair": "Moon-Shaped Bismuth Crystal Keepsake + Soft White Scented Candle",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're discovering new ways to bring your ambitions, creative interests and personal experiences into greater harmony.",
+          "means": "The bismuth moon represents thoughtful transformation, intuition and evolving perspectives.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I pursue my ambitions with purpose, welcome new experiences with an open mind and create space for peaceful reflection.",
+          "why": "Moon-Shaped Bismuth Crystal Keepsake: The moon represents intuition, reflection and the changing rhythms of life."
+        }
+      }
+    },
+    "rahu": {
+      "combinationId": "LIB-RAH-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF STRATEGY",
+      "tagline": "For their perceptive mind, distinctive individuality and the remarkable opportunities their thoughtful decisions can create.",
+      "theme": "Strategic intelligence, adaptability, discernment, social awareness, ambition and the ability to recognise opportunities through thoughtful observation and decisive action.",
+      "keywords": [
+        "Strategic Intelligence",
+        "Adaptability",
+        "Discernment",
+        "Social Awareness",
+        "Ambition",
+        "Decisive Action"
+      ],
+      "productsSummary": "Metallic Crocodile Pocket Brooch + Garnet Crystal-Chunk Infused Itr",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "North",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Metallic Crocodile Pocket Brooch",
+          "slug": "metallic-crocodile-pocket-brooch",
+          "category": "wearable",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A sculptural metallic brooch featuring a crocodile-inspired silhouette, designed as a distinctive pocket or lapel accessory. Its detailed form captures the animal's recognisable features and expressive character.",
+          "howToUse": "Wear it on a blazer pocket, jacket lapel or structured outfit, allowing its sculptural silhouette to become a distinctive styling detail. It is particularly suited to professional occasions, formal events and celebrations.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Garnet Crystal-Chunk Infused Itr",
+          "slug": "garnet-crystal-chunk-infused-itr",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/itr-study-800.webp",
+          "description": "A personal fragrance presented with garnet crystal chunks, combining the gemstone's deep red tones and traditional symbolism of vitality with an intentional fragrance ritual.",
+          "howToUse": "Incorporate the fragrance into your daily routine or wear it before meaningful occasions as a personal symbol of passion and purposeful ambition. Apply only according to the product's verified skin-safety instructions. Vastu-Inspired Direction: When not in use, store the accessories in the North of your dressing area or workspace, traditionally associated in Vastu with career opportunities and professional growth.",
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a remarkable ability to understand situations, recognise subtle details and approach opportunities with thoughtful consideration. They combine social awareness with ambition, appreciating the importance of meaningful connections while remaining attentive to the possibilities around them. Their perceptive nature allows them to explore different perspectives, adapt to changing circumstances and make decisions with a clear sense of purpose. This gift celebrates their strategic intelligence and wishes them a future filled with exciting opportunities, rewarding experiences and achievements that reflect their aspirations.",
+          "chapterSummary": "Some people have a remarkable ability to understand situations, recognise subtle details and approach opportunities with thoughtful consideration.",
+          "whyChosen": "Metallic Crocodile Pocket Brooch: The crocodile is admired for its patience, adaptability and remarkable awareness of its surroundings. Its ability to remain observant and move with precision makes it a fitting symbol of strategic thinking, discernment and the importance of timing. As a statement accessory, the crocodile celebrates individuality and the confidence to approach opportunities with thoughtful judgement. Garnet Crystal-Chunk Infused Itr: Garnet has traditionally been associated with passion, vitality, commitment and determination. Its rich red colouring evokes purposeful energy and the enthusiasm to pursue meaningful ambitions. Paired with fragrance, it represents the pleasure of carrying personal intentions into everyday experiences. Together, they celebrate the balance between thoughtful strategy, passionate ambition and the ability to recognise the right opportunities at the right moment.",
+          "whyChosenSummary": "Metallic Crocodile Pocket Brooch: The crocodile is admired for its patience, adaptability and remarkable awareness of its surroundings.",
+          "whatThisGiftMeans": "May your instincts lead you towards wonderful opportunities, your thoughtful decisions create meaningful achievements and your ambitions bring you extraordinary experiences. The crocodile represents strategic patience, adaptability and perceptive thinking. The garnet symbolises passion, commitment and purposeful determination. Together, they carry a wish for fulfilling opportunities, meaningful progress and the confidence to pursue a distinctive path.",
+          "meaningSummary": "May your instincts lead you towards wonderful opportunities, your thoughtful decisions create meaningful achievements and your ambitions bring you extraordinary experiences.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire your perceptive nature, your thoughtful approach to life and the determination behind your ambitions. May you recognise wonderful opportunities, make decisions that bring you happiness and experience the excitement of turning your aspirations into meaningful achievements.”",
+          "intentionSummary": "I chose this for you because I admire your perceptive nature, your thoughtful approach to life and the determination behind your ambitions.",
+          "cardHeadline": null,
+          "howToUse": [
+            "Metallic Crocodile Pocket Brooch: Wear it on a blazer pocket, jacket lapel or structured outfit, allowing its sculptural silhouette to become a distinctive styling detail. It is particularly suited to professional occasions, formal events and celebrations. Garnet Itr: Incorporate the fragrance into your daily routine or wear it before meaningful occasions as a personal symbol of passion and purposeful ambition. Apply only according to the product's verified skin-safety instructions. Vastu-Inspired Direction: When not in use, store the accessories in the North of your dressing area or workspace, traditionally associated in Vastu with career opportunities and professional growth."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where your ambitions are expanding and you're discovering the value of observation, thoughtful planning and purposeful decisions. Perhaps you're exploring a new professional opportunity, developing an important idea or learning how different perspectives can help you recognise possibilities that genuinely inspire you. You may also be appreciating the importance of timing, meaningful connections and the ability to adapt your approach as new experiences unfold. This chapter invites you to combine your ambitions with strategic thinking, explore opportunities with curiosity and make decisions that reflect your long-term aspirations. The most meaningful opportunities often reveal themselves to those who observe thoughtfully and act with purpose.",
+          "chapterSummary": "A chapter where your ambitions are expanding and you're discovering the value of observation, thoughtful planning and purposeful decisions.",
+          "whyChosen": "Metallic Crocodile Pocket Brooch: The crocodile represents patience, adaptability and strategic intelligence. Its ability to observe its surroundings and move with precision symbolises the importance of recognising opportunities and choosing the right moment to act. As a distinctive statement accessory, it celebrates independent thinking and confident personal expression. Garnet Crystal-Chunk Infused Itr: Garnet traditionally symbolises passion, vitality and commitment. Its deep red colour evokes purposeful energy and the enthusiasm behind meaningful ambitions. The fragrance introduces a personal ritual that can serve as a reminder of the intentions and aspirations guiding your decisions. Together, they represent the balance between strategic patience, passionate ambition and the confidence to turn thoughtful decisions into meaningful action.",
+          "whyChosenSummary": "Metallic Crocodile Pocket Brooch: The crocodile represents patience, adaptability and strategic intelligence.",
+          "whatThisGiftMeans": "The crocodile represents observation, adaptability and strategic thinking. The garnet symbolises passion, commitment and purposeful energy.",
+          "meaningSummary": "The crocodile represents observation, adaptability and strategic thinking. The garnet symbolises passion, commitment and purposeful energy.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I recognise meaningful opportunities, approach every decision with thoughtful awareness and pursue my ambitions with purpose. I welcome new perspectives, adapt confidently to changing experiences and trust my ability to create a future filled with growth, achievement and fulfilment.”",
+          "intentionSummary": "I recognise meaningful opportunities, approach every decision with thoughtful awareness and pursue my ambitions with purpose.",
+          "cardHeadline": "Your ambitions become more meaningful when you combine the excitement of new possibilities with the wisdom to choose your direction.",
+          "howToUse": [
+            "Metallic Crocodile Pocket Brooch: Style it on a blazer pocket, jacket lapel or formal ensemble during meetings, professional milestones or meaningful occasions. Let its distinctive form serve as a reminder of strategic thinking and purposeful action. Garnet Itr: Wear the fragrance during your morning routine or before important occasions as a personal reminder of your ambitions and intentions. Follow the product's verified application and skin-safety instructions. Vastu-Inspired Direction: Keep the accessories in the North of your workspace or dressing area when not in use, traditionally associated with professional opportunities and career growth."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF STRATEGY",
+          "tagline": "For their perceptive mind, distinctive individuality and the remarkable opportunities their thoughtful decisions can…",
+          "pair": "Metallic Crocodile Pocket Brooch + Garnet Crystal-Chunk Infused Itr",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a remarkable ability to understand situations, recognise subtle details and approach opportunities with thoughtful consideration.",
+          "means": "May your instincts lead you towards wonderful opportunities, your thoughtful decisions create meaningful achievements and your ambitions bring you extraordinary experiences.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire your perceptive nature, your thoughtful approach to life and the determination behind your ambitions.",
+          "why": "Metallic Crocodile Pocket Brooch: The crocodile is admired for its patience, adaptability and remarkable awareness of its surroundings."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF STRATEGY",
+          "tagline": "For their perceptive mind, distinctive individuality and the remarkable opportunities their thoughtful decisions can…",
+          "pair": "Metallic Crocodile Pocket Brooch + Garnet Crystal-Chunk Infused Itr",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where your ambitions are expanding and you're discovering the value of observation, thoughtful planning and purposeful decisions.",
+          "means": "The crocodile represents observation, adaptability and strategic thinking. The garnet symbolises passion, commitment and purposeful energy.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I recognise meaningful opportunities, approach every decision with thoughtful awareness and pursue my ambitions with purpose.",
+          "why": "Metallic Crocodile Pocket Brooch: The crocodile represents patience, adaptability and strategic intelligence."
+        }
+      }
+    },
+    "jupiter": {
+      "combinationId": "LIB-JUP-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF PROSPERITY & PROTECTION",
+      "tagline": "For the wealth they aspire to create, the achievements they deserve and the prosperity you wish to see flourish in their life.",
+      "theme": "Wealth, financial growth, protection, abundance, stability and long-term prosperity.",
+      "keywords": [
+        "Wealth",
+        "Financial Growth",
+        "Protection",
+        "Abundance",
+        "Stability",
+        "Long-Term Prosperity"
+      ],
+      "productsSummary": "Turquoise Hamsa Hand + Aura Quartz Prosperity Tortoise",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "North",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Turquoise Hamsa Hand",
+          "slug": "turquoise-hamsa-hand",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A decorative turquoise Hamsa hand featuring the traditional open-palm silhouette, associated with protection, blessings and good fortune. Designed as a meaningful display piece for personal and professional spaces.",
+          "howToUse": "Display it near the entrance of your home or office, or in the North of your workspace, traditionally associated in Vastu with professional opportunities and prosperity. Position the palm outward as a symbolic gesture of protection and welcome.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Aura Quartz Prosperity Tortoise",
+          "slug": "aura-quartz-prosperity-tortoise",
+          "category": "keepsake",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A decorative tortoise-shaped piece featuring iridescent aura quartz. Its sculptural form combines traditional symbolism of longevity and financial stability with the luminous appearance of treated quartz.",
+          "howToUse": "Place it in the North of your office, study or living space, facing inward towards the room, as a symbolic representation of preserving accumulated prosperity. Both products may be displayed together as a coordinated reminder of wealth, protection and long-term growth.",
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a thoughtful approach to success. They appreciate financial independence, meaningful achievements and the opportunities that allow them to create a fulfilling future. Their balanced perspective helps them recognise the value of both ambition and stability. They understand that prosperity is not simply about acquiring wealth, but also about preserving what matters and enjoying the possibilities that financial freedom can offer. This gift celebrates their aspirations and carries a wish for growing prosperity, rewarding opportunities and lasting abundance.",
+          "chapterSummary": "Some people have a thoughtful approach to success.",
+          "whyChosen": "Turquoise Hamsa Hand: The Hamsa hand has traditionally represented protection, blessings and goodwill across several cultures. Turquoise is historically associated with protection and good fortune. Together, they symbolise the intention to safeguard meaningful achievements, preserve prosperity and welcome favourable opportunities. Aura Quartz Prosperity Tortoise: The tortoise is traditionally associated with longevity, stability, patience and the gradual accumulation of wealth. Its protective shell represents preservation, while its steady movement symbolises sustainable progress. The iridescent aura quartz adds a contemporary symbolic association with amplification, representing the wish for existing opportunities and achievements to continue growing. Together, they represent three intentions: welcoming wealth, protecting prosperity and encouraging lasting financial growth.",
+          "whyChosenSummary": "Turquoise Hamsa Hand: The Hamsa hand has traditionally represented protection, blessings and goodwill across several cultures.",
+          "whatThisGiftMeans": "May wealth find new ways to grow in your life, may your achievements remain a source of happiness and may every opportunity bring you closer to lasting prosperity. The turquoise Hamsa represents protection and goodwill. The aura quartz tortoise represents stability, wealth accumulation and the expansion of positive intentions. Together, they carry a wish for abundance that grows, achievements that endure and opportunities that create a fulfilling future.",
+          "meaningSummary": "May wealth find new ways to grow in your life, may your achievements remain a source of happiness and may every opportunity…",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you with a wish for prosperity in everything you pursue. May your efforts bring rewarding achievements, your opportunities continue to grow and everything meaningful you create become part of a beautiful and abundant future. I hope life brings you financial freedom, happiness and countless reasons to celebrate your success.”",
+          "intentionSummary": "I chose this for you with a wish for prosperity in everything you pursue.",
+          "cardHeadline": "May wealth find new ways to grow in your life, may your achievements remain a source of happiness and may every opportunity bring you closer to lasting prosperity.",
+          "howToUse": [
+            "Turquoise Hamsa Hand: Display it near the entrance of your home or office, or in the North of your workspace, traditionally associated in Vastu with professional opportunities and prosperity. Position the palm outward as a symbolic gesture of protection and welcome. Aura Quartz Prosperity Tortoise: Place it in the North of your office, study or living space, facing inward towards the room, as a symbolic representation of preserving accumulated prosperity. Both products may be displayed together as a coordinated reminder of wealth, protection and long-term growth."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where financial independence, professional growth and long-term prosperity are becoming important parts of your vision for the future. Perhaps you're exploring new sources of income, expanding your ambitions, building a business or becoming more intentional about the way you manage and grow your resources. You may also be recognising that financial success involves two equally important pursuits: creating new opportunities and preserving the value of what you've already achieved. This chapter invites you to approach wealth with optimism, make thoughtful financial decisions and create a future that offers greater freedom, stability and fulfilment. Prosperity is not only about creating more wealth. It is also about making what you create last.",
+          "chapterSummary": "A chapter where financial independence, professional growth and long-term prosperity are becoming important parts of your vision for the future.",
+          "whyChosen": "Turquoise Hamsa Hand: The Hamsa hand traditionally represents protection, blessings and goodwill. Turquoise carries historical associations with good fortune and protection. Together, they symbolise the intention to appreciate and preserve your achievements while welcoming new opportunities for financial growth. Aura Quartz Prosperity Tortoise: The tortoise represents stability, longevity and the steady accumulation of prosperity. Its protective shell symbolises preservation, while its measured movement reflects the importance of patience and consistency in pursuing long-term financial goals. Aura quartz, recognised for its iridescent appearance, is associated in contemporary crystal traditions with the amplification of intentions. Together, they represent the balance between growing your wealth, protecting your achievements and creating lasting financial stability.",
+          "whyChosenSummary": "Turquoise Hamsa Hand: The Hamsa hand traditionally represents protection, blessings and goodwill. Turquoise carries historical associations with good fortune and protection.",
+          "whatThisGiftMeans": "The turquoise Hamsa represents protection, blessings and the preservation of meaningful achievements. The aura quartz tortoise symbolises financial stability, steady growth and the aspiration for expanding prosperity. Together, they remind you to recognise new opportunities, appreciate the wealth you're building and make choices that support lasting financial fulfilment.",
+          "meaningSummary": "The turquoise Hamsa represents protection, blessings and the preservation of meaningful achievements.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I welcome prosperity and meaningful financial opportunities into my life. I make thoughtful decisions, create new possibilities for growth and appreciate the achievements I've already made. I build wealth with purpose, preserve what matters to me and work towards a future filled with abundance, stability and freedom.”",
+          "intentionSummary": "I welcome prosperity and meaningful financial opportunities into my life.",
+          "cardHeadline": "Every thoughtful decision you make today can become part of the prosperous future you envision.",
+          "howToUse": [
+            "Turquoise Hamsa Hand: Display it near the entrance of your workspace or in the North of your office or study, traditionally associated in Vastu with career opportunities and prosperity. Position the palm outward as a symbolic expression of protection and goodwill. Aura Quartz Prosperity Tortoise: Place it in the North of your workspace, facing inward towards the room, as a traditional symbolic representation of financial stability and accumulated prosperity. Display both products together near your financial planner, professional goals or personal aspirations as a visual reminder of the intentions to create, grow and preserve wealth. Clean the aura quartz gently with a soft, dry cloth to protect its decorative surface."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF PROSPERITY & PROTECTION",
+          "tagline": "For the wealth they aspire to create, the achievements they deserve and the prosperity…",
+          "pair": "Turquoise Hamsa Hand + Aura Quartz Prosperity Tortoise",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a thoughtful approach to success.",
+          "means": "May wealth find new ways to grow in your life, may your achievements remain a source of happiness and may every opportunity…",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you with a wish for prosperity in everything you pursue.",
+          "why": "Turquoise Hamsa Hand: The Hamsa hand has traditionally represented protection, blessings and goodwill across several cultures."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF PROSPERITY & PROTECTION",
+          "tagline": "For the wealth they aspire to create, the achievements they deserve and the prosperity…",
+          "pair": "Turquoise Hamsa Hand + Aura Quartz Prosperity Tortoise",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where financial independence, professional growth and long-term prosperity are becoming important parts of your vision for the future.",
+          "means": "The turquoise Hamsa represents protection, blessings and the preservation of meaningful achievements.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I welcome prosperity and meaningful financial opportunities into my life.",
+          "why": "Turquoise Hamsa Hand: The Hamsa hand traditionally represents protection, blessings and goodwill. Turquoise carries historical associations with good fortune and protection."
+        }
+      }
+    },
+    "saturn": {
+      "combinationId": "LIB-SAT-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF CALM & CLARITY",
+      "tagline": "For their thoughtful nature, peaceful spirit and the beautiful possibilities that come with a clear and balanced mind.",
+      "theme": "Mental calmness, patience, emotional balance, thoughtful decisions, steady progress and the ability to pursue meaningful ambitions with clarity and composure.",
+      "keywords": [
+        "Mental Calmness",
+        "Patience",
+        "Emotional Balance",
+        "Thoughtful Decisions",
+        "Steady Progress",
+        "Composure"
+      ],
+      "productsSummary": "Amethyst Cluster Brass Cup + Soft Blue Scented Candle",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "Northeast",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Amethyst Cluster Brass Cup",
+          "slug": "amethyst-cluster-brass-cup",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/amethyst-cup-800.webp",
+          "description": "A decorative brass cup featuring an amethyst crystal cluster, distinguished by its violet crystalline formations and warm metallic vessel. Its sculptural composition combines traditional symbolism with a distinctive display design.",
+          "howToUse": "Display it in the Northeast of your study, living room or personal reflection space, traditionally associated in Vastu with contemplation and clarity. Place it on a clean shelf or console as a decorative reminder of wisdom and thoughtful intentions.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Soft Blue Scented Candle",
+          "slug": "soft-blue-scented-candle",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A blue-toned scented candle featuring a gentle fragrance character, designed to complement peaceful personal spaces and moments of intentional reflection.",
+          "howToUse": "Place it in the West of your living room or personal space, traditionally associated in some Vastu interpretations with discipline, consistency and sustained effort. Light it during a quiet evening, while journaling or when reflecting on a meaningful goal. Always use a stable, heat-resistant surface away from flammable materials, and never leave it burning unattended.",
+          "careNote": "Always use a stable, heat-resistant surface away from flammable materials, and never leave it burning unattended."
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a remarkable ability to approach life with thoughtfulness, patience and a deep appreciation for harmony. They value meaningful relationships, consider different perspectives and understand the importance of making decisions that reflect their long-term aspirations. Their composed nature and appreciation for peaceful surroundings make their presence particularly comforting. This gift celebrates their thoughtful personality and wishes them a future filled with peaceful experiences, inspiring opportunities and achievements that bring lasting happiness.",
+          "chapterSummary": "Some people have a remarkable ability to approach life with thoughtfulness, patience and a deep appreciation for harmony.",
+          "whyChosen": "Amethyst Cluster Brass Cup: Amethyst has traditionally been associated with wisdom, peaceful reflection and clarity of thought. Its violet crystal formations symbolise contemplation and balanced perspectives, while the brass cup represents a vessel of intention and appreciation. Together, they evoke the beauty of thoughtful decisions and the importance of allowing wisdom to guide meaningful ambitions. Soft Blue Scented Candle: Blue is traditionally associated with tranquillity, harmony and thoughtful communication. The candle's gentle flame represents warmth and inspiration, while its soft fragrance introduces a sensory ritual that encourages moments of reflection. Together, they celebrate the beauty of a peaceful mind, thoughtful decisions and the patience to create meaningful achievements over time.",
+          "whyChosenSummary": "Amethyst Cluster Brass Cup: Amethyst has traditionally been associated with wisdom, peaceful reflection and clarity of thought.",
+          "whatThisGiftMeans": "May your thoughts be filled with clarity, your days with peaceful moments and your journey with achievements that bring you happiness and fulfilment. The amethyst represents wisdom, clarity and peaceful reflection. The blue candle symbolises tranquillity, harmony and thoughtful intentions. Together, they carry a wish for balanced experiences, meaningful progress and the happiness of creating a fulfilling future.",
+          "meaningSummary": "May your thoughts be filled with clarity, your days with peaceful moments and your journey with achievements that bring you happiness and…",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire your thoughtful nature, your patience and the beautiful sense of harmony you bring to life. May your days be filled with peaceful moments, your decisions lead towards wonderful opportunities and every new chapter bring you happiness, clarity and meaningful achievements.”",
+          "intentionSummary": "I chose this for you because I admire your thoughtful nature, your patience and the beautiful sense of harmony you bring to…",
+          "cardHeadline": "May your thoughts be filled with clarity, your days with peaceful moments and your journey with achievements that bring you happiness and fulfilment.",
+          "howToUse": [
+            "Amethyst Cluster Brass Cup: Display it in the Northeast of your study, living room or personal reflection space, traditionally associated in Vastu with contemplation and clarity. Place it on a clean shelf or console as a decorative reminder of wisdom and thoughtful intentions. Soft Blue Scented Candle: Place it in the West of your living room or personal space, traditionally associated in some Vastu interpretations with discipline, consistency and sustained effort. Light it during a quiet evening, while journaling or when reflecting on a meaningful goal. Always use a stable, heat-resistant surface away from flammable materials, and never leave it burning unattended."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're appreciating the importance of patience, thoughtful planning and creating a sense of harmony between your ambitions and everyday experiences. Perhaps you're working towards a long-term goal, considering an important decision or discovering how consistent effort can gradually create meaningful progress. You may also be recognising the value of peaceful reflection, allowing yourself time to appreciate your achievements while remaining open to new possibilities. This chapter invites you to approach your ambitions with clarity, embrace steady progress and create moments that bring calm and enjoyment into your everyday life. The most meaningful achievements often grow through patience, thoughtful choices and consistent effort.",
+          "chapterSummary": "A chapter where you're appreciating the importance of patience, thoughtful planning and creating a sense of harmony between your ambitions and everyday experiences.",
+          "whyChosen": "Amethyst Cluster Brass Cup: Amethyst traditionally symbolises wisdom, clarity and peaceful reflection. Its violet crystal formations evoke contemplation and thoughtful awareness, while the brass vessel represents intention and appreciation. Together, they symbolise the value of approaching important decisions with a clear perspective and a sense of purpose. Soft Blue Scented Candle: Blue represents tranquillity, harmony and thoughtful communication. The candle's flame symbolises inspiration and purposeful energy, while its fragrance creates an opportunity to associate a familiar aroma with peaceful reflection. Together, they represent the balance between mental clarity, patient determination and the ability to appreciate every stage of meaningful progress.",
+          "whyChosenSummary": "Amethyst Cluster Brass Cup: Amethyst traditionally symbolises wisdom, clarity and peaceful reflection.",
+          "whatThisGiftMeans": "The amethyst represents clarity, wisdom and peaceful reflection.",
+          "meaningSummary": "The amethyst represents clarity, wisdom and peaceful reflection.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I approach my ambitions with patience, clarity and thoughtful determination. I appreciate peaceful moments, make decisions that reflect my aspirations and celebrate the progress I'm creating. I welcome harmony, meaningful opportunities and fulfilling achievements into every new chapter of my life.”",
+          "intentionSummary": "I approach my ambitions with patience, clarity and thoughtful determination.",
+          "cardHeadline": "Every thoughtful decision and every purposeful step can bring you closer to the future you envision.",
+          "howToUse": [
+            "Amethyst Cluster Brass Cup: Place it in the Northeast of your workspace, study or personal reflection area, traditionally associated in Vastu with clarity and contemplation. Keep it near your journal, planner or personal goals as a visual reminder of thoughtful decisions and purposeful intentions. Soft Blue Scented Candle: Display it in the West of your living room or personal space, traditionally associated in some Vastu practices with patience and sustained effort. Light it before journaling, while reflecting on a long-term goal or during a peaceful evening. Use a stable, heat-resistant surface away from flammable materials and never leave a burning candle unattended."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF CALM & CLARITY",
+          "tagline": "For their thoughtful nature, peaceful spirit and the beautiful possibilities that come with a…",
+          "pair": "Amethyst Cluster Brass Cup + Soft Blue Scented Candle",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a remarkable ability to approach life with thoughtfulness, patience and a deep appreciation for harmony.",
+          "means": "May your thoughts be filled with clarity, your days with peaceful moments and your journey with achievements that bring you happiness and…",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire your thoughtful nature, your patience and the beautiful sense of harmony you bring to…",
+          "why": "Amethyst Cluster Brass Cup: Amethyst has traditionally been associated with wisdom, peaceful reflection and clarity of thought."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF CALM & CLARITY",
+          "tagline": "For their thoughtful nature, peaceful spirit and the beautiful possibilities that come with a…",
+          "pair": "Amethyst Cluster Brass Cup + Soft Blue Scented Candle",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're appreciating the importance of patience, thoughtful planning and creating a sense of harmony between your ambitions and everyday experiences.",
+          "means": "The amethyst represents clarity, wisdom and peaceful reflection.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I approach my ambitions with patience, clarity and thoughtful determination.",
+          "why": "Amethyst Cluster Brass Cup: Amethyst traditionally symbolises wisdom, clarity and peaceful reflection."
+        }
+      }
+    },
+    "mercury": {
+      "combinationId": "LIB-MER-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE ART OF WISDOM & EXPRESSION",
+      "tagline": "For their thoughtful ideas, distinctive personality and the wonderful possibilities their creativity can bring to life.",
+      "theme": "Intellectual growth, creative expression, communication, adaptability, social intelligence and the confidence to explore new opportunities.",
+      "keywords": [
+        "Intellectual Growth",
+        "Creative Expression",
+        "Communication",
+        "Adaptability",
+        "Social Intelligence"
+      ],
+      "productsSummary": "Green Crystal-Embellished Elephant Face Brooch + Sun Moonstone Crystal-Chunk Infused Itr",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": "North",
+        "room": "Personal sanctuary or reflection space"
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Green Crystal-Embellished Elephant Face Brooch",
+          "slug": "green-crystal-embellished-elephant-face-brooch",
+          "category": "wearable",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A statement brooch featuring an elephant-face silhouette adorned with green crystal embellishments. Its recognisable form combines sculptural character with a distinctive ornamental finish, suitable for formal and contemporary styling.",
+          "howToUse": "Style it on a blazer lapel, jacket, saree or stole as a distinctive accessory. It can also be worn during professional occasions, celebrations and events where personal expression takes centre stage. Vastu-Inspired Direction: When not in use, store the brooch in the North of your dressing area or workspace, traditionally associated in Vastu with opportunities and professional growth. Keep the itr in a cool, dry place away from direct sunlight and heat.",
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Sun Moonstone Crystal-Chunk Infused Itr",
+          "slug": "sun-moonstone-crystal-chunk-infused-itr",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/itr-study-800.webp",
+          "description": "A personal fragrance featuring sun moonstone crystal chunks, bringing together the gemstone's luminous visual character and traditional-inspired symbolism with an intentional fragrance experience.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a natural ability to connect ideas, appreciate different perspectives and bring thoughtful expression into everyday conversations. They enjoy meaningful interactions, recognise the value of knowledge and often approach new experiences with curiosity and imagination. Their appreciation for beauty, intelligent conversation and personal expression makes their individuality especially distinctive. This gift celebrates their perceptive mind and creative personality, carrying a wish for inspiring experiences, rewarding connections and opportunities that allow their ideas to flourish.",
+          "chapterSummary": "Some people have a natural ability to connect ideas, appreciate different perspectives and bring thoughtful expression into everyday conversations.",
+          "whyChosen": "Sun Moonstone Crystal-Chunk Infused Itr: Sun moonstone is associated in contemporary crystal traditions with intuition, creative inspiration and the balance between reflective and expressive qualities. Its luminous appearance symbolises the meeting of thoughtful awareness and confident self-expression. Paired with fragrance, it represents a personal ritual celebrating fresh perspectives, creativity and the pleasure of expressing one's individuality. Green Crystal-Embellished Elephant Face Brooch: The elephant has traditionally symbolised wisdom, intelligence, patience and good fortune across several cultures. Its remarkable memory and social nature also make it a fitting symbol of meaningful connections and thoughtful communication. Green is commonly associated with renewal, growth and fresh possibilities. Together, the elephant motif and green crystal embellishments represent the wish for expanding knowledge, rewarding opportunities and thoughtful achievements. Together, these pieces celebrate the harmony between wisdom, creative expression and the ability to turn meaningful ideas into exciting possibilities.",
+          "whyChosenSummary": "Sun Moonstone Crystal-Chunk Infused Itr: Sun moonstone is associated in contemporary crystal traditions with intuition, creative inspiration and the balance between reflective and expressive…",
+          "whatThisGiftMeans": "May your ideas lead you towards extraordinary possibilities, your words create meaningful connections and your wisdom guide you towards a beautiful future. The sun moonstone symbolises intuition, creative inspiration and thoughtful expression. The elephant represents wisdom, intelligence and good fortune. Together, they carry a wish for intellectual growth, inspiring opportunities and achievements shaped by creativity and meaningful connections.",
+          "meaningSummary": "May your ideas lead you towards extraordinary possibilities, your words create meaningful connections and your wisdom guide you towards a beautiful future.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": "“I chose this for you because I admire the way you think, the ideas you bring into the world and the individuality that makes you who you are. May your curiosity lead you towards wonderful discoveries, your creativity open new doors and every meaningful connection bring you happiness and exciting possibilities.”",
+          "intentionSummary": "I chose this for you because I admire the way you think, the ideas you bring into the world and the individuality…",
+          "cardHeadline": "May your ideas lead you towards extraordinary possibilities, your words create meaningful connections and your wisdom guide you towards a beautiful future.",
+          "howToUse": [
+            "Sun Moonstone Itr: Incorporate the fragrance into your everyday routine or wear it before creative activities, important conversations or meaningful occasions as a personal symbol of inspiration and expression. Apply only according to the product's verified skin-safety instructions. Green Crystal-Embellished Elephant Face Brooch: Style it on a blazer lapel, jacket, saree or stole as a distinctive accessory. It can also be worn during professional occasions, celebrations and events where personal expression takes centre stage. Vastu-Inspired Direction: When not in use, store the brooch in the North of your dressing area or workspace, traditionally associated in Vastu with opportunities and professional growth. Keep the itr in a cool, dry place away from direct sunlight and heat."
+          ]
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where communication, creativity and intellectual curiosity are becoming increasingly important to your aspirations. Perhaps you're exploring a new professional direction, developing an idea, expanding your knowledge or discovering different ways to express your individuality. You may also be recognising how meaningful conversations, fresh perspectives and the willingness to explore unfamiliar opportunities can contribute to personal and professional growth. This chapter invites you to trust your curiosity, express your ideas thoughtfully and remain open to the possibilities that new experiences and connections can create. Sometimes, the next meaningful opportunity begins with an idea you're finally ready to express.",
+          "chapterSummary": "A chapter where communication, creativity and intellectual curiosity are becoming increasingly important to your aspirations.",
+          "whyChosen": "Sun Moonstone Crystal-Chunk Infused Itr: Sun moonstone is associated in contemporary crystal symbolism with intuition, inspiration and the balance between reflection and confident expression. Its luminous character evokes the relationship between thoughtful awareness and the willingness to explore new possibilities. The fragrance introduces a personal ritual that can serve as a reminder of your creativity, individuality and aspirations. Green Crystal-Embellished Elephant Face Brooch: The elephant traditionally represents wisdom, intelligence, patience and good fortune. Its strong social bonds and remarkable memory make it a fitting symbol of meaningful communication and the value of knowledge. The green crystal embellishments evoke renewal, growth and fresh beginnings. Together, these pieces represent the balance between thoughtful intelligence, expressive confidence and the curiosity to discover new opportunities.",
+          "whyChosenSummary": "Sun Moonstone Crystal-Chunk Infused Itr: Sun moonstone is associated in contemporary crystal symbolism with intuition, inspiration and the balance between reflection and confident expression.",
+          "whatThisGiftMeans": "The sun moonstone represents creative inspiration, intuition and thoughtful expression. The elephant symbolises wisdom, intelligence and meaningful opportunities.",
+          "meaningSummary": "The sun moonstone represents creative inspiration, intuition and thoughtful expression. The elephant symbolises wisdom, intelligence and meaningful opportunities.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": "“I welcome fresh ideas, meaningful connections and opportunities that inspire me. I express my thoughts with clarity, explore new perspectives with curiosity and approach every experience with wisdom and creativity. I trust my ability to learn, adapt and create a future filled with discovery, growth and fulfilment.”",
+          "intentionSummary": "I welcome fresh ideas, meaningful connections and opportunities that inspire me.",
+          "cardHeadline": "Your ideas deserve exploration, your curiosity deserves expression and your future holds possibilities you have yet to discover.",
+          "howToUse": [
+            "Sun Moonstone Itr: Wear the fragrance as part of your morning routine or before creative projects, professional conversations or meaningful occasions. Let the fragrance serve as a personal reminder of the ideas and aspirations you wish to pursue. Follow the product's verified application and skin-safety instructions. Green Crystal-Embellished Elephant Face Brooch: Wear it on a blazer lapel, jacket, saree or stole to add a distinctive element to your personal style. Choose it for meetings, creative events or celebrations as a symbolic reminder of wisdom and expressive individuality. Vastu-Inspired Direction: Store the brooch in the North of your workspace or dressing area when not in use, traditionally associated in Vastu with career opportunities and growth."
+          ]
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE ART OF WISDOM & EXPRESSION",
+          "tagline": "For their thoughtful ideas, distinctive personality and the wonderful possibilities their creativity can bring…",
+          "pair": "Green Crystal-Embellished Elephant Face Brooch + Sun Moonstone Crystal-Chunk Infused Itr",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a natural ability to connect ideas, appreciate different perspectives and bring thoughtful expression into everyday conversations.",
+          "means": "May your ideas lead you towards extraordinary possibilities, your words create meaningful connections and your wisdom guide you towards a beautiful future.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": "I chose this for you because I admire the way you think, the ideas you bring into the world and the individuality…",
+          "why": "Sun Moonstone Crystal-Chunk Infused Itr: Sun moonstone is associated in contemporary crystal traditions with intuition, creative inspiration and the balance between reflective and expressive…"
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE ART OF WISDOM & EXPRESSION",
+          "tagline": "For their thoughtful ideas, distinctive personality and the wonderful possibilities their creativity can bring…",
+          "pair": "Green Crystal-Embellished Elephant Face Brooch + Sun Moonstone Crystal-Chunk Infused Itr",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where communication, creativity and intellectual curiosity are becoming increasingly important to your aspirations.",
+          "means": "The sun moonstone represents creative inspiration, intuition and thoughtful expression. The elephant symbolises wisdom, intelligence and meaningful opportunities.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": "I welcome fresh ideas, meaningful connections and opportunities that inspire me.",
+          "why": "Sun Moonstone Crystal-Chunk Infused Itr: Sun moonstone is associated in contemporary crystal symbolism with intuition, inspiration and the balance between reflection and confident expression."
+        }
+      }
+    }
+  }
+}

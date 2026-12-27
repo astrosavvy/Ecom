@@ -1,0 +1,982 @@
+{
+  "schemaVersion": "3.0.0",
+  "sign": "Gemini",
+  "signCode": "GEMINI",
+  "signSymbol": "♊",
+  "status": "complete",
+  "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+  "dashas": {
+    "ketu": {
+      "combinationId": "GEM-KET-HAMPER-01",
+      "status": "complete",
+      "editTitle": "CLARITY & PROTECTION",
+      "tagline": "For a curious mind, thoughtful choices and a world of beautiful possibilities.",
+      "theme": "Wisdom, discernment, mental clarity, peaceful surroundings and thoughtful communication.",
+      "keywords": [
+        "Wisdom",
+        "Discernment",
+        "Mental clarity",
+        "Peaceful surroundings"
+      ],
+      "productsSummary": "Evil Eye Wall Hanging — Selenite, Black Tourmaline, Blue Apatite & Lapis Lazuli + Howlite Crystal Tower Glass Bottle",
+      "price": 4999,
+      "priceLabel": "₹4,999",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Evil Eye Wall Hanging — Selenite, Black Tourmaline, Blue Apatite & Lapis Lazuli",
+          "slug": "evil-eye-wall-hanging-selenite-black-tourmaline-blue-apatite-and-lapis-l",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/nazar-wall-800.webp",
+          "description": "A distinctive evil eye-shaped wall hanging featuring selenite, black tourmaline, blue apatite and lapis lazuli. Combining the traditional symbolism of the evil eye with the contrasting colours and textures of natural crystals, it makes a meaningful statement for an entrance, study or personal space.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Howlite Crystal Tower Glass Bottle",
+          "slug": "howlite-crystal-tower-glass-bottle",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/bottle-study-800.webp",
+          "description": "A reusable glass water bottle featuring a howlite crystal tower and metal base. Its contemporary silhouette combines everyday functionality with howlite's traditional associations with patience and reflection.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a wonderful ability to see possibilities where others see the ordinary. They're curious about the world, enjoy meaningful conversations and often bring a refreshing perspective to the people around them. Their minds are filled with ideas, observations and an appreciation for everything life has yet to reveal. The person you're gifting may have this natural combination of curiosity, adaptability and thoughtful intelligence. This gift celebrates their individuality and expresses a wish that their journey continues to be filled with inspiring discoveries, meaningful connections and opportunities worthy of their attention.",
+          "chapterSummary": "Some people have a wonderful ability to see possibilities where others see the ordinary.",
+          "whyChosen": "The Evil Eye Crystal Wall Hanging Across different cultures, the evil eye has long represented a symbolic wish for protection from negativity and unwanted influences. This wall hanging brings together four crystals, each carrying its own traditional associations: • Selenite: Clarity, harmony and peaceful surroundings. • Black Tourmaline: Grounding, protection and personal boundaries. • Blue Apatite: Inspiration, curiosity and communication. • Lapis Lazuli: Wisdom, knowledge and thoughtful expression. Together, they symbolise the importance of welcoming new possibilities while recognising what truly deserves one's attention. The Howlite Crystal Tower Glass Bottle Howlite is traditionally associated with patience, composure and mindful reflection. Incorporated into an everyday glass water bottle, it becomes a symbolic reminder that even the busiest and most curious minds can appreciate moments of quiet consideration. Together, these products represent the wish for a life guided by wisdom, enriched by curiosity and surrounded by positive influences.",
+          "whyChosenSummary": "The Evil Eye Crystal Wall Hanging Across different cultures, the evil eye has long represented a symbolic wish for protection from negativity and unwanted…",
+          "whatThisGiftMeans": "A wish for beautiful discoveries, thoughtful decisions and a life surrounded by goodwill. The Evil Eye Wall Hanging represents protection, wisdom and discernment. The Howlite Crystal Tower Bottle represents patience, peaceful reflection and the value of intentional everyday moments. Together, they celebrate the balance between an open, curious mind and the wisdom to recognise what matters most.",
+          "meaningSummary": "A wish for beautiful discoveries, thoughtful decisions and a life surrounded by goodwill.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For a curious mind, thoughtful choices and a world of beautiful possibilities.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where your interests are expanding, your perspective is evolving and you're discovering new possibilities for the life you want to create. Perhaps you're exploring a different professional direction, meeting people who introduce you to new ideas or simply becoming more aware of the experiences that genuinely interest you. You appreciate variety, intellectual stimulation and the freedom to explore more than one possibility. And as your world becomes richer with experiences, you may also be recognising the value of choosing more intentionally. Not every opportunity requires an immediate decision. Not every conversation needs to influence your perspective. Sometimes, the most meaningful progress comes from recognising which ideas deserve to become part of your journey. This chapter is about remaining curious while allowing your own wisdom to guide where that curiosity takes you.",
+          "chapterSummary": "A chapter where your interests are expanding, your perspective is evolving and you're discovering new possibilities for the life you want to create.",
+          "whyChosen": "The Evil Eye Crystal Wall Hanging The traditional evil eye motif symbolises protection and awareness. Its four crystals bring together complementary symbolic associations: • Selenite: Clarity and peaceful reflection. • Black Tourmaline: Grounding and protection from unwanted influences. • Blue Apatite: Intellectual curiosity, inspiration and communication. • Lapis Lazuli: Wisdom, knowledge and discernment. Together, they represent your intention to remain receptive to new experiences while becoming increasingly thoughtful about what you welcome into your life. The wall hanging serves as a visible reminder that curiosity and discernment can exist together. The Howlite Crystal Tower Glass Bottle Howlite is traditionally associated with patience, composure and reflection. Paired with an everyday water bottle, it introduces a small opportunity for intention into your daily routine. Whether you're preparing for a meeting, developing a new idea or navigating a particularly busy day, the bottle can remind you to make space for a thoughtful pause. Together, these products symbolise a chapter of intellectual discovery, intentional choices and a deeper appreciation of your own judgment.",
+          "whyChosenSummary": "The Evil Eye Crystal Wall Hanging The traditional evil eye motif symbolises protection and awareness.",
+          "whatThisGiftMeans": "An invitation to explore freely, choose thoughtfully and appreciate the wisdom you're developing along the way. The Evil Eye Wall Hanging represents your intention to welcome experiences and influences that align with your aspirations. The Howlite Crystal Tower Bottle symbolises patience, reflection and the importance of creating peaceful moments within an active life. Together, they reflect the idea that you can remain open to new possibilities while choosing your direction with greater intention.",
+          "meaningSummary": "An invitation to explore freely, choose thoughtfully and appreciate the wisdom you're developing along the way.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the possibilities you're exploring and the choices that shape your journey.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "CLARITY & PROTECTION",
+          "tagline": "For a curious mind, thoughtful choices and a world of beautiful possibilities.",
+          "pair": "Evil Eye Wall Hanging — Selenite, Black Tourmaline, Blue Apatite & Lapis Lazuli + Howlite Crystal Tower Glass Bottle",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a wonderful ability to see possibilities where others see the ordinary.",
+          "means": "A wish for beautiful discoveries, thoughtful decisions and a life surrounded by goodwill.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Evil Eye Crystal Wall Hanging Across different cultures, the evil eye has long represented a symbolic wish for protection from negativity and unwanted…"
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "CLARITY & PROTECTION",
+          "tagline": "For a curious mind, thoughtful choices and a world of beautiful possibilities.",
+          "pair": "Evil Eye Wall Hanging — Selenite, Black Tourmaline, Blue Apatite & Lapis Lazuli + Howlite Crystal Tower Glass Bottle",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where your interests are expanding, your perspective is evolving and you're discovering new possibilities for the life you want to create.",
+          "means": "An invitation to explore freely, choose thoughtfully and appreciate the wisdom you're developing along the way.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Evil Eye Crystal Wall Hanging The traditional evil eye motif symbolises protection and awareness."
+        }
+      }
+    },
+    "venus": {
+      "combinationId": "GEM-VEN-HAMPER-01",
+      "status": "complete",
+      "editTitle": "BONDS THAT BLOOM",
+      "tagline": "For the connections that make life beautiful and the individuality that makes someone unforgettable.",
+      "theme": "Meaningful relationships, joyful communication, social harmony, individuality and the beauty of shared experiences.",
+      "keywords": [
+        "Meaningful relationships",
+        "Joyful communication",
+        "Social harmony",
+        "Individuality"
+      ],
+      "productsSummary": "Metal-Base Tree with Seven-Colour Crystal Balls Attached to Its Branch + Miniature Sparrow-Shaped Cufflink Set with Crystal Embellishments",
+      "price": 3499,
+      "priceLabel": "₹3,499",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Metal-Base Tree with Seven-Colour Crystal Balls Attached to Its Branch",
+          "slug": "metal-base-tree-with-seven-colour-crystal-balls-attached-to-its-branch",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "Seven-Colour Crystal Ball Tree A decorative tree featuring a metallic base and seven differently coloured crystal balls attached to its branches. Its sculptural silhouette and colourful details make it a distinctive accent for a desk, shelf or personal space, combining the traditional symbolism of growth and connection with a contemporary decorative form. Crystal-Embellished Sparrow Cufflinks A pair of miniature sparrow-shaped cufflinks featuring crystal embellishments. Their detailed bird-inspired design brings personality to formal and occasion wear, offering a distinctive alternative to conventional cufflinks.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Miniature Sparrow-Shaped Cufflink Set with Crystal Embellishments",
+          "slug": "miniature-sparrow-shaped-cufflink-set-with-crystal-embellishments",
+          "category": "wearable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A pair of miniature sparrow-shaped cufflinks featuring crystal embellishments. Their detailed bird-inspired design brings personality to formal and occasion wear, offering a distinctive alternative to conventional cufflinks.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a natural gift for making the world around them feel more interesting, welcoming and alive. They enjoy conversations that move effortlessly from one subject to another, appreciate different perspectives and have a way of bringing people together through their curiosity, humour and warmth. The person you're gifting may be someone who values both meaningful relationships and the freedom to express their individuality. They find joy in shared experiences, appreciate thoughtful gestures and bring their own distinctive personality into every connection they make. This gift celebrates their ability to connect with others while remaining wonderfully themselves. It carries a wish for their life to be filled with enriching relationships, memorable experiences and opportunities to express everything that makes them unique.",
+          "chapterSummary": "Some people have a natural gift for making the world around them feel more interesting, welcoming and alive.",
+          "whyChosen": "The Seven-Colour Crystal Ball Tree Trees have long symbolised growth, connection and continuity. With seven differently coloured crystal balls attached to its branches, this piece brings together the symbolism of a flourishing tree and the visual richness of multiple colours. The branches represent the different relationships, experiences and opportunities that become part of a person's life. The seven colours symbolise variety, harmony and the beauty of different qualities existing together. It was selected to express a wish for a life that continues to grow through meaningful connections, diverse experiences and joyful possibilities. The Crystal-Embellished Sparrow Cufflinks Sparrows have traditionally been associated with companionship, sociability, freedom and the simple pleasures of everyday life. Their lively nature and familiar presence make them a fitting symbol of connection without the loss of individuality. These miniature sparrow-shaped cufflinks introduce that symbolism into a refined fashion accessory. The crystal embellishments bring a distinctive detail to the design, allowing the wearer to express personality through a subtle yet memorable styling choice. Together, these products celebrate the beauty of meaningful relationships, personal expression and a life enriched by different experiences.",
+          "whyChosenSummary": "The Seven-Colour Crystal Ball Tree Trees have long symbolised growth, connection and continuity.",
+          "whatThisGiftMeans": "A wish for beautiful connections, joyful experiences and a life that continues to flourish. The Seven-Colour Crystal Ball Tree symbolises growth, harmony and the many relationships and experiences that enrich a person's journey. The Sparrow Cufflinks represent companionship, freedom and the joy of expressing one's individuality. Together, they celebrate the idea that life's most memorable chapters are shaped by the people we meet, the experiences we share and the unique qualities we bring into the world.",
+          "meaningSummary": "A wish for beautiful connections, joyful experiences and a life that continues to flourish.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the connections that make life beautiful and the individuality that makes someone unforgettable.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're discovering how much richness different people, experiences and perspectives can bring into your life. Perhaps your social circle is expanding, you're meeting people who inspire new ideas or you're finding greater joy in expressing different sides of your personality. You appreciate meaningful conversations, shared laughter and the freedom to connect with people who see the world differently. At the same time, you may be becoming more intentional about the relationships you nurture and the experiences you want to create. This chapter isn't necessarily about having more people around you. It may be about recognising the value of connections that feel engaging, reciprocal and genuinely enjoyable. You can appreciate companionship while continuing to explore your own interests, style and individuality. This is a chapter of meaningful connection, personal expression and enjoying the many dimensions of the life you're creating.",
+          "chapterSummary": "A chapter where you're discovering how much richness different people, experiences and perspectives can bring into your life.",
+          "whyChosen": "The Seven-Colour Crystal Ball Tree A tree represents growth, continuity and the connections that develop throughout life. Its seven differently coloured crystal balls offer a visual expression of diversity and harmony. Each colour can serve as a reminder of the different qualities, experiences and relationships that contribute to your personal journey. The branching structure reflects the idea that life can expand in many directions while remaining connected to what matters most. It was selected to symbolise your intention to welcome enriching experiences, nurture meaningful relationships and appreciate the variety that makes life interesting. The Crystal-Embellished Sparrow Cufflinks Sparrows are traditionally associated with companionship, freedom and sociability. Their symbolism reflects the balance between enjoying connection and maintaining individuality. The miniature sparrow design brings these associations into an accessory that can become part of your personal style. Whether worn for an important meeting, a celebration or a special occasion, the cufflinks offer a distinctive detail that expresses personality without requiring an elaborate statement. Together, these products symbolise a life enriched by meaningful connections and shaped by your own individual expression.",
+          "whyChosenSummary": "The Seven-Colour Crystal Ball Tree A tree represents growth, continuity and the connections that develop throughout life.",
+          "whatThisGiftMeans": "A celebration of the people, experiences and personal choices that make your journey uniquely yours. The Seven-Colour Crystal Ball Tree represents your intention to welcome growth, harmony and enriching connections into your life. The Sparrow Cufflinks symbolise companionship, individuality and the freedom to express yourself through the details you choose. Together, they represent the beauty of building a life that feels socially fulfilling while remaining unmistakably your own.",
+          "meaningSummary": "A celebration of the people, experiences and personal choices that make your journey uniquely yours.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the relationships you're nurturing and the individuality you're celebrating.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "BONDS THAT BLOOM",
+          "tagline": "For the connections that make life beautiful and the individuality that makes someone unforgettable.",
+          "pair": "Metal-Base Tree with Seven-Colour Crystal Balls Attached to Its Branch + Miniature Sparrow-Shaped Cufflink Set with Crystal Embellishments",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a natural gift for making the world around them feel more interesting, welcoming and alive.",
+          "means": "A wish for beautiful connections, joyful experiences and a life that continues to flourish.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Seven-Colour Crystal Ball Tree Trees have long symbolised growth, connection and continuity."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "BONDS THAT BLOOM",
+          "tagline": "For the connections that make life beautiful and the individuality that makes someone unforgettable.",
+          "pair": "Metal-Base Tree with Seven-Colour Crystal Balls Attached to Its Branch + Miniature Sparrow-Shaped Cufflink Set with Crystal Embellishments",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're discovering how much richness different people, experiences and perspectives can bring into your life.",
+          "means": "A celebration of the people, experiences and personal choices that make your journey uniquely yours.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Seven-Colour Crystal Ball Tree A tree represents growth, continuity and the connections that develop throughout life."
+        }
+      }
+    },
+    "sun": {
+      "combinationId": "GEM-SUN-HAMPER-01",
+      "status": "complete",
+      "editTitle": "VISION & RECOGNITION",
+      "tagline": "For a mind that sees possibilities and a personality that deserves to be celebrated.",
+      "theme": "Intellectual leadership, clarity of vision, meaningful recognition, purposeful ambition and the confidence to pursue new opportunities.",
+      "keywords": [
+        "Intellectual leadership",
+        "Clarity of vision",
+        "Meaningful recognition",
+        "Purposeful ambition"
+      ],
+      "productsSummary": "Copper Kalash with Apatite Crystal Embellishments + Copper-Coloured Metallic Flying Eagle Brooch",
+      "price": 3500,
+      "priceLabel": "₹3,500",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Copper Kalash with Apatite Crystal Embellishments",
+          "slug": "copper-kalash-with-apatite-crystal-embellishments",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A traditional copper Kalash adorned externally with apatite crystal embellishments. Combining the familiar silhouette of a culturally significant vessel with the distinctive colour and texture of crystals, it serves as a symbolic decorative accent for a home, office or personal space. Copper-Coloured Flying Eagle Brooch A metallic brooch featuring a flying eagle silhouette in a copper-coloured finish. Its dynamic winged form creates a distinctive statement, making it suitable for styling on blazers, jackets, structured shirts and occasion wear.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Copper-Coloured Metallic Flying Eagle Brooch",
+          "slug": "copper-coloured-metallic-flying-eagle-brooch",
+          "category": "wearable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A metallic brooch featuring a flying eagle silhouette in a copper-coloured finish. Its dynamic winged form creates a distinctive statement, making it suitable for styling on blazers, jackets, structured shirts and occasion wear.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a remarkable ability to look at the world from a different perspective. They're curious, articulate and naturally drawn toward ideas that challenge conventional thinking. They enjoy discovering new possibilities, exchanging knowledge and bringing fresh perspectives into the conversations and spaces they become part of. The person you're gifting may be someone whose intelligence is complemented by a strong sense of individuality. They appreciate the freedom to explore different interests, express their opinions and pursue opportunities that genuinely excite them. Whether they're building something meaningful, stepping into greater responsibilities or simply exploring the next chapter of their journey, their ability to think independently is something worth celebrating. This gift is a wish for their ideas to find expression, their efforts to receive meaningful recognition and their journey to continue opening doors to exciting possibilities.",
+          "chapterSummary": "Some people have a remarkable ability to look at the world from a different perspective.",
+          "whyChosen": "The Copper Kalash with Apatite Crystal Embellishments The Kalash holds a longstanding place in Indian tradition as a symbol of auspicious beginnings, abundance, hospitality and fulfilment. Its copper form reflects this traditional symbolism, while the apatite crystal embellishments introduce a distinctive contemporary element. Blue apatite is traditionally associated with knowledge, inspiration, communication and intellectual exploration. Together, these elements symbolise the wish that the recipient's ideas continue to develop into meaningful opportunities and accomplishments. The Copper-Coloured Flying Eagle Brooch The eagle has long represented vision, courage, independence and the ability to recognise possibilities from a broader perspective. Its soaring form is associated with ambition, leadership and purposeful movement. Crafted in a copper-coloured metallic finish, the flying eagle brooch translates these associations into a distinctive statement accessory. It was selected to celebrate someone who values independent thought, embraces new perspectives and has the potential to make a memorable impression through their ideas and actions. Together, these products represent a wish for inspired thinking, purposeful achievements and recognition that reflects the recipient's unique contribution.",
+          "whyChosenSummary": "The Copper Kalash with Apatite Crystal Embellishments The Kalash holds a longstanding place in Indian tradition as a symbol of auspicious beginnings, abundance, hospitality…",
+          "whatThisGiftMeans": "A wish for inspired ideas, meaningful opportunities and achievements worth celebrating. The Copper Kalash symbolises auspicious beginnings, abundance and the possibility of fulfilment. Its apatite embellishments represent intellectual curiosity, inspiration and thoughtful communication. The Flying Eagle Brooch symbolises vision, ambition and the courage to pursue a direction of one's own. Together, they celebrate the ability to imagine new possibilities and turn personal aspirations into meaningful accomplishments.",
+          "meaningSummary": "A wish for inspired ideas, meaningful opportunities and achievements worth celebrating.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For a mind that sees possibilities and a personality that deserves to be celebrated.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where your ideas are becoming more closely connected to the direction you want your life to take. Perhaps you're exploring a new professional opportunity, developing a project of your own or discovering that your interests and abilities can contribute to something larger than you initially imagined. You enjoy learning, exchanging perspectives and exploring different possibilities. Your curiosity allows you to recognise connections between ideas, while your adaptability helps you approach unfamiliar situations with an open mind. Now, you may be feeling increasingly inspired to give those ideas a more visible place in your life. This could mean sharing your perspective more openly, taking ownership of an important project or choosing opportunities that allow your individual strengths to be recognised. You don't have to pursue every possibility to create something meaningful. Sometimes, the most exciting chapter begins when you identify an idea that matters to you and decide to give it your attention, creativity and commitment. This is a chapter of purposeful expression, expanding vision and recognising the value of what you bring to the world.",
+          "chapterSummary": "A chapter where your ideas are becoming more closely connected to the direction you want your life to take.",
+          "whyChosen": "The Copper Kalash with Apatite Crystal Embellishments In Indian tradition, the Kalash represents auspicious beginnings, abundance and fulfilment. Its familiar form carries the symbolism of welcoming positive possibilities into one's surroundings. The apatite crystal embellishments introduce associations with knowledge, inspiration and communication. Together, they represent your intention to welcome new opportunities while allowing your ideas and abilities to develop into meaningful accomplishments. Placed in your personal environment, the Kalash can become a symbolic reminder of the possibilities you wish to explore and the aspirations you're choosing to pursue. The Copper-Coloured Flying Eagle Brooch The eagle symbolises vision, independence and purposeful ambition. Its ability to observe the landscape from above has made it a longstanding representation of perspective and leadership. The flying eagle silhouette reflects the idea of looking beyond immediate circumstances to recognise the wider possibilities available to you. As a statement accessory, the brooch allows you to carry this symbolism into your personal style. Whether you're attending an important meeting, presenting an idea or celebrating a milestone, it represents your intention to express your individuality and pursue opportunities with purpose. Together, these products symbolise a chapter of intellectual growth, meaningful ambition and the desire to turn your vision into something tangible.",
+          "whyChosenSummary": "The Copper Kalash with Apatite Crystal Embellishments In Indian tradition, the Kalash represents auspicious beginnings, abundance and fulfilment.",
+          "whatThisGiftMeans": "A celebration of your ideas, your ambitions and the possibilities waiting to be explored. The Copper Kalash represents your intention to welcome meaningful opportunities, growth and new beginnings. Its apatite embellishments symbolise inspiration, knowledge and the value of expressing your ideas. The Flying Eagle Brooch represents perspective, purposeful ambition and the freedom to pursue a direction that reflects your individuality. Together, they celebrate the journey from imagining what is possible to taking meaningful steps toward creating it.",
+          "meaningSummary": "A celebration of your ideas, your ambitions and the possibilities waiting to be explored.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the ideas you're ready to express and the possibilities you're ready to pursue.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "VISION & RECOGNITION",
+          "tagline": "For a mind that sees possibilities and a personality that deserves to be celebrated.",
+          "pair": "Copper Kalash with Apatite Crystal Embellishments + Copper-Coloured Metallic Flying Eagle Brooch",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a remarkable ability to look at the world from a different perspective.",
+          "means": "A wish for inspired ideas, meaningful opportunities and achievements worth celebrating.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Copper Kalash with Apatite Crystal Embellishments The Kalash holds a longstanding place in Indian tradition as a symbol of auspicious beginnings, abundance, hospitality…"
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "VISION & RECOGNITION",
+          "tagline": "For a mind that sees possibilities and a personality that deserves to be celebrated.",
+          "pair": "Copper Kalash with Apatite Crystal Embellishments + Copper-Coloured Metallic Flying Eagle Brooch",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where your ideas are becoming more closely connected to the direction you want your life to take.",
+          "means": "A celebration of your ideas, your ambitions and the possibilities waiting to be explored.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Copper Kalash with Apatite Crystal Embellishments In Indian tradition, the Kalash represents auspicious beginnings, abundance and fulfilment."
+        }
+      }
+    },
+    "moon": {
+      "combinationId": "GEM-MON-HAMPER-01",
+      "status": "complete",
+      "editTitle": "HARMONY & DISCOVERY",
+      "tagline": "For a beautiful mind, a warm heart and all the meaningful moments yet to come.",
+      "theme": "Emotional harmony, meaningful connections, thoughtful expression, personal growth and peaceful reflection.",
+      "keywords": [
+        "Emotional harmony",
+        "Meaningful connections",
+        "Thoughtful expression",
+        "Personal growth"
+      ],
+      "productsSummary": "Fluorite Butterfly on Metal Stand + Selenite Crystal Tower Glass Bottle",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Fluorite Butterfly on Metal Stand",
+          "slug": "fluorite-butterfly-on-metal-stand",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/fluorite-butterfly-800.webp",
+          "description": "A decorative fluorite butterfly mounted on a metal stand, combining the distinctive colours and natural character of fluorite with the graceful silhouette of a butterfly. Traditionally associated with transformation and intellectual clarity, this sculptural piece makes a meaningful accent for a desk, bookshelf or personal space.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Selenite Crystal Tower Glass Bottle",
+          "slug": "selenite-crystal-tower-glass-bottle",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/bottle-study-800.webp",
+          "description": "A glass water bottle featuring a selenite crystal tower and metal base. Its transparent construction highlights the pale, luminous appearance of selenite, creating a refined contrast between natural crystal and contemporary materials. The bottle combines practical everyday use with the traditional symbolism of harmony and reflection.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a wonderful way of making conversations feel effortless and ordinary moments more memorable. They're curious, expressive and naturally interested in the people and experiences around them. They appreciate thoughtful conversations, enjoy exchanging ideas and often have a special ability to bring warmth and freshness into their relationships. The person you're gifting may be someone who values companionship while also appreciating their independence. They enjoy discovering new things, sharing experiences and finding happiness in the little details that make everyday life interesting. Their personality brings together an inquisitive mind and an appreciation for meaningful human connections. This gift celebrates their ability to connect, discover and grow, carrying a wish for their life to be filled with joyful experiences, affectionate relationships and moments of peaceful reflection.",
+          "chapterSummary": "Some people have a wonderful way of making conversations feel effortless and ordinary moments more memorable.",
+          "whyChosen": "The Fluorite Butterfly on Metal Stand Butterflies have long symbolised transformation, renewal and the beauty of life's changing chapters. Their delicate appearance and natural movement also evoke freedom, lightness and the joy of discovery. Fluorite is traditionally associated with clarity, thoughtful communication and intellectual exploration. Together, the butterfly and fluorite represent the beauty of a personality that continues to evolve through curiosity, relationships and new experiences. This piece was selected to celebrate the recipient's individuality and express a wish that every new chapter brings opportunities for happiness, growth and meaningful discovery. The Selenite Crystal Tower Glass Bottle Selenite is traditionally associated with harmony, clarity and peaceful surroundings. Its soft white appearance complements the symbolism of quiet reflection and thoughtful everyday living. Incorporated into a glass water bottle, the selenite tower introduces a symbolic element into a familiar daily activity. The bottle represents a wish for the recipient to enjoy life's quieter moments alongside its many exciting experiences. Together, these products celebrate a life enriched by meaningful connections, joyful discoveries and the harmony of everyday moments.",
+          "whyChosenSummary": "The Fluorite Butterfly on Metal Stand Butterflies have long symbolised transformation, renewal and the beauty of life's changing chapters.",
+          "whatThisGiftMeans": "A wish for a life filled with warmth, beautiful connections and discoveries worth remembering. The Fluorite Butterfly symbolises growth, curiosity and the beauty of discovering new possibilities. The Selenite Crystal Tower Bottle represents harmony, peaceful reflection and the appreciation of everyday moments. Together, they celebrate the idea that happiness can be found in both life's exciting experiences and its simplest, most meaningful moments.",
+          "meaningSummary": "A wish for a life filled with warmth, beautiful connections and discoveries worth remembering.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For a beautiful mind, a warm heart and all the meaningful moments yet to come.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're becoming more appreciative of the people, experiences and everyday moments that make your life feel fulfilling. Perhaps you're discovering new interests, enjoying meaningful conversations or recognising how much your relationships contribute to your personal growth. You enjoy variety, intellectual stimulation and the freedom to explore different perspectives. Your curiosity encourages you to keep discovering new possibilities, while your appreciation for human connection brings warmth and meaning to those experiences. At this stage, you may also be finding greater pleasure in creating an environment that reflects your personality. A thoughtfully arranged workspace, a peaceful corner of your home or a familiar daily routine can become an expression of the life you're building. You may be discovering that fulfilment isn't always connected to the next big achievement or exciting opportunity. Sometimes, it's found in a conversation that stays with you, an idea that changes your perspective or a quiet moment that allows you to appreciate how much you've grown. This chapter is about finding beauty in everyday experiences while remaining open to the discoveries and connections that lie ahead.",
+          "chapterSummary": "A chapter where you're becoming more appreciative of the people, experiences and everyday moments that make your life feel fulfilling.",
+          "whyChosen": "The Fluorite Butterfly on Metal Stand The butterfly has long represented transformation, freedom and personal evolution. Its journey through different stages of life symbolises the beauty of continuous discovery. Fluorite is traditionally associated with clarity, thoughtful expression and intellectual curiosity. Together, these symbolic associations reflect your appreciation for learning, exploring new perspectives and growing through different experiences. The butterfly becomes a visual reminder that every chapter of life can introduce something new and meaningful. It represents the freedom to evolve while appreciating the qualities and experiences that make your journey uniquely yours. The Selenite Crystal Tower Glass Bottle Selenite is traditionally associated with harmony, reflection and peaceful surroundings. Its symbolism complements a chapter in which you're becoming more intentional about the atmosphere you create around yourself and the moments you choose to appreciate. Incorporated into a reusable glass water bottle, the selenite tower brings symbolic meaning into an everyday activity. Whether you're beginning your morning, working on an interesting idea or taking a short break between responsibilities, the bottle can serve as a reminder to appreciate the present moment. Together, these products symbolise a life that continues to evolve through curiosity, meaningful relationships and the quiet satisfaction of everyday experiences.",
+          "whyChosenSummary": "The Fluorite Butterfly on Metal Stand The butterfly has long represented transformation, freedom and personal evolution.",
+          "whatThisGiftMeans": "An invitation to appreciate the beauty of the present while remaining excited about everything still to come. The Fluorite Butterfly represents your curiosity, individuality and willingness to discover new dimensions of life. The Selenite Crystal Tower Bottle symbolises harmony, thoughtful reflection and the importance of appreciating simple everyday moments. Together, they celebrate a journey shaped not only by what you accomplish but also by the connections, experiences and memories that make it meaningful.",
+          "meaningSummary": "An invitation to appreciate the beauty of the present while remaining excited about everything still to come.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the connections you're nurturing and the little moments that make life meaningful.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "HARMONY & DISCOVERY",
+          "tagline": "For a beautiful mind, a warm heart and all the meaningful moments yet to…",
+          "pair": "Fluorite Butterfly on Metal Stand + Selenite Crystal Tower Glass Bottle",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a wonderful way of making conversations feel effortless and ordinary moments more memorable.",
+          "means": "A wish for a life filled with warmth, beautiful connections and discoveries worth remembering.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Fluorite Butterfly on Metal Stand Butterflies have long symbolised transformation, renewal and the beauty of life's changing chapters."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "HARMONY & DISCOVERY",
+          "tagline": "For a beautiful mind, a warm heart and all the meaningful moments yet to…",
+          "pair": "Fluorite Butterfly on Metal Stand + Selenite Crystal Tower Glass Bottle",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're becoming more appreciative of the people, experiences and everyday moments that make your life feel fulfilling.",
+          "means": "An invitation to appreciate the beauty of the present while remaining excited about everything still to come.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Fluorite Butterfly on Metal Stand The butterfly has long represented transformation, freedom and personal evolution."
+        }
+      }
+    },
+    "mars": {
+      "combinationId": "GEM-MAR-HAMPER-01",
+      "status": "complete",
+      "editTitle": "AMBITION & MOMENTUM",
+      "tagline": "For the ideas that deserve to become extraordinary stories.",
+      "theme": "Purposeful ambition, decisive action, intellectual courage, individuality and the excitement of turning possibilities into achievements.",
+      "keywords": [
+        "Purposeful ambition",
+        "Decisive action",
+        "Intellectual courage",
+        "Individuality"
+      ],
+      "productsSummary": "Black Horse Sculpture with a Striking Red Stone + Carnelian Crystal-Chunk Scented Itr, 10 ml",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Black Horse Sculpture with a Striking Red Stone",
+          "slug": "black-horse-sculpture-with-a-striking-red-stone",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/black-horse-800.webp",
+          "description": "The Obsedian Embellished Horse A striking sculptural interpretation of a horse in motion, finished in black with a vivid red embellishment that draws the eye. Its dynamic silhouette creates a sense of movement, while the contrast between the dark finish and crimson detail gives the piece a distinctive visual presence. Inspired by the traditional symbolism of freedom, strength and determination, it makes a statement on a desk, console or personal display shelf. Carnelian Crystal Scented Itr | 10 ml A concentrated scented itr presented with natural carnelian crystal chunks, combining the intimacy of personal fragrance with a crystal traditionally associated with vitality, creativity and courage. Designed to complement memorable occasions and everyday moments of intention, it offers a personal sensory counterpart to the sculptural running horse.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Carnelian Crystal-Chunk Scented Itr, 10 ml",
+          "slug": "carnelian-crystal-chunk-scented-itr-10-ml",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/itr-study-800.webp",
+          "description": "Inspired by the traditional symbolism of freedom, strength and determination, it makes a statement on a desk, console or personal display shelf. Carnelian Crystal Scented Itr | 10 ml A concentrated scented itr presented with natural carnelian crystal chunks, combining the intimacy of personal fragrance with a crystal traditionally associated with vitality, creativity and courage. Designed to complement memorable occasions and everyday moments of intention, it offers a personal sensory counterpart to the sculptural running horse.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "There are people who don't simply admire possibilities. They become fascinated by what those possibilities could become. They're quick-thinking, expressive and naturally drawn towards experiences that challenge their imagination. They enjoy the excitement of new ideas, the energy of interesting conversations and the satisfaction of seeing something they've envisioned begin to take shape. The person you're gifting may be someone whose curiosity is matched by an adventurous spirit. They appreciate originality, think independently and bring a distinctive sense of energy to the things they pursue. Whether it's a new venture, a personal ambition or an experience they've always wanted to explore, there's something memorable about the enthusiasm they bring to their journey. This gift celebrates that spirit. It's a wish for their ideas to find direction, their ambitions to become meaningful accomplishments and their life to remain filled with opportunities worth pursuing.",
+          "chapterSummary": "There are people who don't simply admire possibilities. They become fascinated by what those possibilities could become.",
+          "whyChosen": "The red crystal embellished black horse — The Spirit of Ambition Imagine the moment just before something extraordinary begins. There's anticipation, movement and a sense that the next chapter holds something worth discovering. The running horse captures that feeling. Across cultures, horses have represented freedom, vitality, perseverance and the determination to move forward. Its powerful silhouette embodies movement, while the black finish and striking red accent create a dramatic expression of strength and individuality. This sculpture was selected to celebrate someone who has the imagination to see possibilities and the determination to explore them. It's more than an object to display. It's a symbol of the exciting journey between having an idea and bringing it to life. The Carnelian Itr — A Signature for New Beginnings Certain fragrances become inseparable from the memories we make while wearing them. An important celebration. The beginning of a new venture. A moment when everything feels full of possibility. This scented itr is intended to become part of those experiences. Carnelian has traditionally been associated with vitality, creativity, courage and purposeful action. Its warm, fiery character complements the symbolism of the running horse, creating a pairing that celebrates enthusiasm and individuality. A small fragrance ritual before an important occasion becomes a personal way of marking the moment. Together, these pieces celebrate the beauty of ambition — the excitement of imagining something meaningful and the experience of pursuing it.",
+          "whyChosenSummary": "The red crystal embellished black horse — The Spirit of Ambition Imagine the moment just before something extraordinary begins.",
+          "whatThisGiftMeans": "For every dream worth exploring and every milestone waiting to be celebrated. The Black Running Horse represents freedom, determination and the excitement of moving towards meaningful aspirations. The Carnelian Itr symbolises creative energy, individuality and the memorable moments that accompany new beginnings. One becomes a visible expression of ambition. The other becomes a personal fragrance ritual associated with the experiences that shape a journey. Together, they express a wish for a life filled with purpose, remarkable experiences and achievements worth remembering.",
+          "meaningSummary": "For every dream worth exploring and every milestone waiting to be celebrated.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the ideas that deserve to become extraordinary stories.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "There comes a point when an idea begins to feel like more than something interesting to think about. You start imagining what it would look like in the real world. A project you could build. A professional direction you could explore. A personal ambition you could finally give more of your time and attention. You may be entering that chapter now. Your curiosity has always allowed you to recognise different possibilities. You enjoy learning, exchanging perspectives and finding unconventional ways of approaching familiar things. But lately, you may be especially interested in seeing where your ideas can take you. Perhaps you're developing something independently, preparing for a new responsibility or becoming more selective about the opportunities that genuinely excite you. You're discovering that ambition doesn't have to mean following someone else's definition of success. It can mean choosing something that matters to you and enjoying the process of bringing it to life. This is a chapter of movement, experimentation and meaningful action. A chapter where the possibilities you've imagined begin to take a more tangible form.",
+          "chapterSummary": "There comes a point when an idea begins to feel like more than something interesting to think about.",
+          "whyChosen": "The Obsedian embellished Horse — A Symbol of Your Direction A running horse is a powerful expression of movement. It represents the freedom to explore, the determination to continue and the energy of a journey that is actively unfolding. Its sculptural form captures that sense of momentum. The dramatic black finish introduces visual strength, while the red accent adds a distinctive focal point. Traditionally associated with vitality, perseverance and forward movement, the horse reflects your intention to pursue ideas that deserve your attention. Placed in your personal space, it becomes a symbol of the direction you're choosing. Not a promise of achievement, but a reminder that the journey itself is worth experiencing. The Carnelian Itr — The Fragrance of Your Next Chapter Think about the fragrances you associate with important memories. Sometimes, a familiar scent can bring back the atmosphere of an entire experience. A city you visited. A celebration. A day that marked the beginning of something new. This itr is designed to become part of the moments you're creating now. Carnelian has traditionally symbolised vitality, creativity and courage. Paired with a personal fragrance ritual, its symbolism becomes an expression of your enthusiasm for new experiences and the ambitions you're choosing to pursue. Wear it before an occasion that matters to you. Allow the fragrance to become a familiar detail of the chapter you're creating. Together, these products celebrate the relationship between ambition and experience — the things you aspire to create and the moments you live while pursuing them.",
+          "whyChosenSummary": "The Obsedian embellished Horse — A Symbol of Your Direction A running horse is a powerful expression of movement.",
+          "whatThisGiftMeans": "An invitation to enjoy the journey between imagining something and bringing it to life. The Black Running Horse represents the ambitions you choose to pursue and the freedom to shape your own direction. The Carnelian Itr represents individuality, creative enthusiasm and the memories formed through meaningful experiences. One gives your aspirations a visible place in your surroundings. The other introduces a personal sensory ritual into the moments that matter to you. Together, they celebrate your ability to imagine, explore, create and experience life on your own terms.",
+          "meaningSummary": "An invitation to enjoy the journey between imagining something and bringing it to life.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the moment your ideas begin to become your reality.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "AMBITION & MOMENTUM",
+          "tagline": "For the ideas that deserve to become extraordinary stories.",
+          "pair": "Black Horse Sculpture with a Striking Red Stone + Carnelian Crystal-Chunk Scented Itr, 10 ml",
+          "contextLabel": "The Person You're Gifting",
+          "context": "There are people who don't simply admire possibilities. They become fascinated by what those possibilities could become.",
+          "means": "For every dream worth exploring and every milestone waiting to be celebrated.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The red crystal embellished black horse — The Spirit of Ambition Imagine the moment just before something extraordinary begins."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "AMBITION & MOMENTUM",
+          "tagline": "For the ideas that deserve to become extraordinary stories.",
+          "pair": "Black Horse Sculpture with a Striking Red Stone + Carnelian Crystal-Chunk Scented Itr, 10 ml",
+          "contextLabel": "The Chapter You're In",
+          "context": "There comes a point when an idea begins to feel like more than something interesting to think about.",
+          "means": "An invitation to enjoy the journey between imagining something and bringing it to life.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Obsedian embellished Horse — A Symbol of Your Direction A running horse is a powerful expression of movement."
+        }
+      }
+    },
+    "rahu": {
+      "combinationId": "GEM-RAH-HAMPER-01",
+      "status": "complete",
+      "editTitle": "INSTINCT & INFLUENCE",
+      "tagline": "For those who know that the right move matters more than the fastest one.",
+      "theme": "Strategic intelligence, adaptability, discernment, calculated ambition and the ability to recognise opportunities at the right moment.",
+      "keywords": [
+        "Strategic intelligence",
+        "Adaptability",
+        "Discernment",
+        "Calculated ambition"
+      ],
+      "productsSummary": "Tiger Eye Crystal Tower Glass Bottle + Silver Metallic Alligator Pocket Brooch",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Tiger Eye Crystal Tower Glass Bottle",
+          "slug": "tiger-eye-crystal-tower-glass-bottle",
+          "category": "usable",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/bottle-study-800.webp",
+          "description": "A contemporary glass water bottle featuring a tiger eye crystal tower and metal base. The stone's characteristic golden-brown bands create a striking visual contrast against transparent glass and metallic detailing.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Silver Metallic Alligator Pocket Brooch",
+          "slug": "silver-edge",
+          "category": "wearable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": "silver-edge",
+          "price": 1999,
+          "priceLabel": "₹1,999",
+          "photo": "/media/products/silver-edge-01.webp",
+          "description": "A contemporary glass water bottle featuring a tiger eye crystal tower and metal base. The stone's characteristic golden-brown bands create a striking visual contrast against transparent glass and metallic detailing.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a remarkable ability to read situations, recognise opportunities and think several steps ahead. They're observant, adaptable and naturally curious, combining intellectual agility with a distinctive sense of individuality. The person you're gifting may be someone who appreciates intelligent conversations, unconventional ideas and the art of making thoughtful decisions. This gift celebrates their strategic mind and carries a wish for meaningful opportunities, exciting achievements and a future shaped by their own vision.",
+          "chapterSummary": "Some people have a remarkable ability to read situations, recognise opportunities and think several steps ahead.",
+          "whyChosen": "The Alligator Statement Brooch The alligator represents patience, instinct and strategic precision. Its ability to observe its surroundings and act at the appropriate moment makes it a compelling symbol of calculated ambition. Rendered in silver-toned metal, the alligator becomes an unconventional fashion statement, celebrating intelligence that doesn't need to announce itself. The Tiger Eye Crystal Tower Bottle Tiger eye is traditionally associated with courage, focus and discernment. Its distinctive golden-brown bands bring warmth and depth to the glass bottle, turning an everyday essential into an object of personal intention. Together, these pieces represent the balance between recognising an opportunity and knowing when to pursue it.",
+          "whyChosenSummary": "The Alligator Statement Brooch The alligator represents patience, instinct and strategic precision.",
+          "whatThisGiftMeans": "A celebration of intelligence, patience and the instinct to recognise meaningful opportunities. The alligator represents strategic awareness, while tiger eye symbolises focus and purposeful ambition. Together, they express a wish for thoughtful decisions and achievements worth celebrating.",
+          "meaningSummary": "A celebration of intelligence, patience and the instinct to recognise meaningful opportunities.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For those who know that the right move matters more than the fastest one.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where new opportunities are inviting you to think beyond familiar boundaries. Perhaps you're exploring an unconventional professional direction, building new connections or discovering possibilities that require a more strategic approach. Your curiosity encourages you to consider different paths, while your adaptability allows you to navigate changing circumstances. You're recognising that meaningful progress isn't always about moving quickly. Sometimes, it's about understanding the bigger picture and choosing the right moment to act. This chapter is about trusting your intelligence, refining your priorities and pursuing ambitions that genuinely interest you.",
+          "chapterSummary": "A chapter where new opportunities are inviting you to think beyond familiar boundaries.",
+          "whyChosen": "The Alligator Statement Brooch The alligator symbolises patience, instinct and calculated action. Its distinctive silhouette reflects the ability to remain observant, adapt to changing circumstances and recognise opportunities with precision. As a statement accessory, it becomes an expression of your individuality and appreciation for unconventional design. The Tiger Eye Crystal Tower Bottle Tiger eye is traditionally associated with focus, courage and discernment. Its warm golden-brown appearance brings a distinctive visual character to the bottle, while its symbolism complements a chapter of thoughtful ambition. Incorporated into your everyday routine, it can serve as a reminder to approach important decisions with intention. Together, these pieces represent the relationship between strategic thinking and purposeful action.",
+          "whyChosenSummary": "The Alligator Statement Brooch The alligator symbolises patience, instinct and calculated action.",
+          "whatThisGiftMeans": "An expression of your strategic instincts, individuality and ability to recognise meaningful possibilities. The alligator represents observation and calculated action, while tiger eye symbolises focus and discernment. Together, they celebrate the value of choosing your direction with intention.",
+          "meaningSummary": "An expression of your strategic instincts, individuality and ability to recognise meaningful possibilities.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the opportunities you're recognising and the moves you're choosing to make.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "INSTINCT & INFLUENCE",
+          "tagline": "For those who know that the right move matters more than the fastest one.",
+          "pair": "Tiger Eye Crystal Tower Glass Bottle + Silver Metallic Alligator Pocket Brooch",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a remarkable ability to read situations, recognise opportunities and think several steps ahead.",
+          "means": "A celebration of intelligence, patience and the instinct to recognise meaningful opportunities.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Alligator Statement Brooch The alligator represents patience, instinct and strategic precision."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "INSTINCT & INFLUENCE",
+          "tagline": "For those who know that the right move matters more than the fastest one.",
+          "pair": "Tiger Eye Crystal Tower Glass Bottle + Silver Metallic Alligator Pocket Brooch",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where new opportunities are inviting you to think beyond familiar boundaries.",
+          "means": "An expression of your strategic instincts, individuality and ability to recognise meaningful possibilities.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Alligator Statement Brooch The alligator symbolises patience, instinct and calculated action."
+        }
+      }
+    },
+    "jupiter": {
+      "combinationId": "GEM-JUP-HAMPER-01",
+      "status": "complete",
+      "editTitle": "WISDOM & PROSPERITY",
+      "tagline": "For a brilliant mind and a future filled with possibilities.",
+      "theme": "Intellectual growth, prosperity, meaningful opportunities, wise decisions and lasting accomplishments.",
+      "keywords": [
+        "Intellectual growth",
+        "Prosperity",
+        "Meaningful opportunities",
+        "Wise decisions"
+      ],
+      "productsSummary": "Citrine-Amethyst Crystal on Golden Tortoise Lamp Base + Golden Two-Horse-Face Brooch with Green Stone Embellishments",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Citrine-Amethyst Crystal on Golden Tortoise Lamp Base",
+          "slug": "citrine-amethyst-crystal-on-golden-tortoise-lamp-base",
+          "category": "usable",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/citrine-tortoise-800.webp",
+          "description": "Citrine-Amethyst Tortoise Lamp A sculptural composition of natural citrine and amethyst displayed on a golden tortoise-shaped lamp base. The contrast of golden and violet crystal tones creates a distinctive statement piece, combining traditional prosperity symbolism with decorative artistry. Golden Twin-Horse Statement Brooch An elegant gold-toned metallic brooch featuring two horse faces accented with green stones. Its distinctive dual-horse composition and contrasting embellishments create a refined statement accessory for blazers, jackets and occasion wear.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Golden Two-Horse-Face Brooch with Green Stone Embellishments",
+          "slug": "golden-two-horse-face-brooch-with-green-stone-embellishments",
+          "category": "wearable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "An elegant gold-toned metallic brooch featuring two horse faces accented with green stones. Its distinctive dual-horse composition and contrasting embellishments create a refined statement accessory for blazers, jackets and occasion wear.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people possess a natural curiosity that makes every conversation interesting and every experience an opportunity to learn. They're intelligent, expressive and open to different perspectives. They appreciate knowledge, meaningful connections and opportunities that allow their ideas to flourish. The person you're gifting may have this wonderful combination of intellectual curiosity and an ambitious outlook. This gift celebrates their individuality and carries a wish for continued growth, fulfilling achievements and a prosperous journey ahead.",
+          "chapterSummary": "Some people possess a natural curiosity that makes every conversation interesting and every experience an opportunity to learn.",
+          "whyChosen": "The Citrine-Amethyst Tortoise Lamp The tortoise has traditionally symbolised longevity, stability and enduring prosperity. Citrine is associated with abundance and optimism, while amethyst represents wisdom, reflection and thoughtful judgment. Together, these crystals rest upon a golden tortoise lamp base, symbolising the beauty of prosperity guided by wisdom and patience. The Golden Twin-Horse Brooch Horses have long represented freedom, vitality and forward movement. Featuring two horse faces adorned with green stones, this distinctive golden brooch symbolises shared progress, meaningful partnerships and the excitement of new opportunities. Together, these pieces express a wish for success that continues to grow through knowledge, valuable connections and purposeful choices.",
+          "whyChosenSummary": "The Citrine-Amethyst Tortoise Lamp The tortoise has traditionally symbolised longevity, stability and enduring prosperity.",
+          "whatThisGiftMeans": "A wish for prosperity, wisdom and accomplishments that stand the test of time. The crystal tortoise symbolises enduring abundance and thoughtful growth, while the twin horses represent progress, opportunity and meaningful partnerships.",
+          "meaningSummary": "A wish for prosperity, wisdom and accomplishments that stand the test of time.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For a brilliant mind and a future filled with possibilities.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where your curiosity is beginning to translate into meaningful opportunities. Perhaps you're expanding your professional knowledge, exploring a new venture or building connections that introduce you to different possibilities. You're discovering the value of combining your ideas with experience, thoughtful planning and a broader perspective. Success may be taking on a more personal meaning — one that includes financial progress, intellectual fulfilment and the freedom to pursue what genuinely interests you. This chapter is about creating opportunities that offer both immediate excitement and lasting value.",
+          "chapterSummary": "A chapter where your curiosity is beginning to translate into meaningful opportunities.",
+          "whyChosen": "The Citrine-Amethyst Tortoise Lamp The tortoise represents patience, stability and longevity, while citrine and amethyst are traditionally associated with prosperity and wisdom. Their combination symbolises the importance of building something meaningful through knowledge, thoughtful decisions and consistent effort. Its golden sculptural form becomes a visual expression of the future you're choosing to create. The Golden Twin-Horse Brooch The two horses represent movement, ambition and the possibilities created through shared journeys. Their paired composition symbolises progress supported by meaningful relationships, collaboration and mutual growth. As a statement accessory, the brooch reflects your appreciation for individuality, achievement and distinctive personal style. Together, these pieces celebrate prosperity built upon wisdom, experience and purposeful ambition.",
+          "whyChosenSummary": "The Citrine-Amethyst Tortoise Lamp The tortoise represents patience, stability and longevity, while citrine and amethyst are linked to prosperity and wisdom.",
+          "whatThisGiftMeans": "An expression of your growing wisdom, evolving ambitions and the prosperity you aspire to create. The crystal tortoise represents enduring growth, while the twin horses symbolise progress and the value of meaningful partnerships.",
+          "meaningSummary": "An expression of your growing wisdom, evolving ambitions and the prosperity you aspire to create.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the knowledge you're gaining and the future you're creating.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "WISDOM & PROSPERITY",
+          "tagline": "For a brilliant mind and a future filled with possibilities.",
+          "pair": "Citrine-Amethyst Crystal on Golden Tortoise Lamp Base + Golden Two-Horse-Face Brooch with Green Stone Embellishments",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people possess a natural curiosity that makes every conversation interesting and every experience an opportunity to learn.",
+          "means": "A wish for prosperity, wisdom and accomplishments that stand the test of time.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Citrine-Amethyst Tortoise Lamp The tortoise has traditionally symbolised longevity, stability and enduring prosperity."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "WISDOM & PROSPERITY",
+          "tagline": "For a brilliant mind and a future filled with possibilities.",
+          "pair": "Citrine-Amethyst Crystal on Golden Tortoise Lamp Base + Golden Two-Horse-Face Brooch with Green Stone Embellishments",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where your curiosity is beginning to translate into meaningful opportunities.",
+          "means": "An expression of your growing wisdom, evolving ambitions and the prosperity you aspire to create.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Citrine-Amethyst Tortoise Lamp The tortoise represents patience, stability and longevity, while citrine and amethyst are linked to prosperity and wisdom."
+        }
+      }
+    },
+    "saturn": {
+      "combinationId": "GEM-SAT-HAMPER-01",
+      "status": "complete",
+      "editTitle": "GRACE & PROGRESS",
+      "tagline": "For a beautiful journey built on wisdom, warmth and meaningful achievements.",
+      "theme": "Steady progress, emotional harmony, thoughtful decisions, enduring",
+      "keywords": [
+        "Steady progress",
+        "Emotional harmony",
+        "Thoughtful decisions",
+        "Enduring"
+      ],
+      "productsSummary": "Seven Running Horses Wall Hanging in Rose Quartz & Selenite + Amethyst Crystal-Infused Scented Itr, 10 ml",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Seven Running Horses Wall Hanging in Rose Quartz & Selenite",
+          "slug": "seven-running-horses-wall-hanging-in-rose-quartz-and-selenite",
+          "category": "keepsake",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/horse-study-800.webp",
+          "description": "Seven Horses Crystal Wall Hanging A statement wall hanging featuring seven running horses crafted with rose quartz and selenite. Its sculptural composition combines the traditional symbolism of progress with the delicate pink and luminous white character of natural crystals. Amethyst Crystal Scented Itr | 10 ml A concentrated scented itr presented with natural amethyst crystal chunks. Combining the sensory appeal of fine fragrance with amethyst's traditional symbolism of wisdom and composure, it offers a distinctive personal fragrance experience.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Amethyst Crystal-Infused Scented Itr, 10 ml",
+          "slug": "amethyst-crystal-infused-scented-itr-10-ml",
+          "category": "usable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/itr-study-800.webp",
+          "description": "A concentrated scented itr presented with natural amethyst crystal chunks. Combining the sensory appeal of fine fragrance with amethyst's traditional symbolism of wisdom and composure, it offers a distinctive personal fragrance experience.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people bring together a curious mind, thoughtful intelligence and a natural appreciation for meaningful relationships. They're expressive, adaptable and constantly discovering new perspectives. Yet, beneath their enthusiasm for new experiences lies an appreciation for the people and accomplishments that give life lasting meaning. The person you're gifting may possess this combination of intellectual curiosity and thoughtful ambition. This gift celebrates their individuality and carries a wish for fulfilling relationships, steady accomplishments and a future that continues to unfold beautifully.",
+          "chapterSummary": "Some people bring together a curious mind, thoughtful intelligence and a natural appreciation for meaningful relationships. They're expressive, adaptable and constantly discovering new perspectives.",
+          "whyChosen": "The Seven Horses Wall Hanging Seven running horses have traditionally symbolised progress, vitality and forward movement. Crafted with rose quartz and selenite, this piece brings together the symbolism of purposeful advancement with the traditional associations of love, harmony and clarity. It represents the wish for a journey where meaningful achievements and fulfilling relationships grow together. The Amethyst Scented Itr Amethyst is traditionally associated with wisdom, composure and thoughtful reflection. Paired with the intimacy of a personal fragrance, it introduces a sensory experience that can become part of memorable occasions and everyday moments. Together, these pieces celebrate the beauty of moving forward with purpose while appreciating everything that makes the journey meaningful.",
+          "whyChosenSummary": "The Seven Horses Wall Hanging Seven running horses have traditionally symbolised progress, vitality and forward movement.",
+          "whatThisGiftMeans": "A wish for progress that brings fulfilment, relationships that bring warmth and achievements that create lasting happiness. The seven horses represent forward movement, while rose quartz, selenite and amethyst symbolise harmony, clarity and wisdom.",
+          "meaningSummary": "A wish for progress that brings fulfilment, relationships that bring warmth and achievements that create lasting happiness.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For a beautiful journey built on wisdom, warmth and meaningful achievements.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where you're becoming more intentional about the future you want to create. Your curiosity continues to introduce you to new ideas and possibilities, but you're also appreciating the value of consistency, meaningful relationships and accomplishments that endure. Perhaps you're developing a long-term ambition, refining your professional direction or investing more thoughtfully in the experiences and connections that matter to you. You're discovering that progress doesn't always have to be dramatic to be significant. Sometimes, it's the satisfaction of watching your efforts take shape while enjoying the life you're creating along the way.",
+          "chapterSummary": "A chapter where you're becoming more intentional about the future you want to create.",
+          "whyChosen": "The Seven Horses Wall Hanging The seven running horses symbolise momentum, ambition and purposeful progress. Rose quartz is traditionally associated with affection and harmony, while selenite represents clarity and peaceful reflection. Together, they symbolise your intention to build a fulfilling future without overlooking the relationships and experiences that enrich your present. The Amethyst Scented Itr Amethyst has traditionally represented wisdom, reflection and composure. Presented within a personal fragrance experience, it becomes a symbolic companion to the meaningful moments of your journey. A familiar scent can become part of the memories you create while pursuing something important to you. Together, these products represent the balance between personal ambition, thoughtful choices and a life rich in meaningful experiences.",
+          "whyChosenSummary": "The Seven Horses Wall Hanging The seven running horses symbolise momentum, ambition and purposeful progress.",
+          "whatThisGiftMeans": "A celebration of the future you're creating and the experiences that make your journey meaningful. The seven horses represent steady progress, while rose quartz, selenite and amethyst symbolise harmony, clarity and thoughtful ambition.",
+          "meaningSummary": "A celebration of the future you're creating and the experiences that make your journey meaningful.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the life you're thoughtfully building and the moments that make it worthwhile.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "GRACE & PROGRESS",
+          "tagline": "For a beautiful journey built on wisdom, warmth and meaningful achievements.",
+          "pair": "Seven Running Horses Wall Hanging in Rose Quartz & Selenite + Amethyst Crystal-Infused Scented Itr, 10 ml",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people bring together a curious mind, thoughtful intelligence and a natural appreciation for meaningful relationships. They're expressive, adaptable and constantly discovering new perspectives.",
+          "means": "A wish for progress that brings fulfilment, relationships that bring warmth and achievements that create lasting happiness.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Seven Horses Wall Hanging Seven running horses have traditionally symbolised progress, vitality and forward movement."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "GRACE & PROGRESS",
+          "tagline": "For a beautiful journey built on wisdom, warmth and meaningful achievements.",
+          "pair": "Seven Running Horses Wall Hanging in Rose Quartz & Selenite + Amethyst Crystal-Infused Scented Itr, 10 ml",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where you're becoming more intentional about the future you want to create.",
+          "means": "A celebration of the future you're creating and the experiences that make your journey meaningful.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Seven Horses Wall Hanging The seven running horses symbolise momentum, ambition and purposeful progress."
+        }
+      }
+    },
+    "mercury": {
+      "combinationId": "GEM-MER-HAMPER-01",
+      "status": "complete",
+      "editTitle": "THE CURIOUS EDGE",
+      "tagline": "For a curious mind, a quick wit and ideas worth sharing.",
+      "theme": "Intellectual curiosity, articulate expression, resourcefulness, creative thinking and the ability to turn ideas into opportunities.",
+      "keywords": [
+        "Intellectual curiosity",
+        "Articulate expression",
+        "Resourcefulness",
+        "Creative thinking"
+      ],
+      "productsSummary": "Lapis Lazuli Crystal Tower Glass Water Bottle + Golden Squirrel Brooch with Black and Golden Crystal Embellishments",
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "vastu": {
+        "direction": null,
+        "room": null
+      },
+      "items": [
+        {
+          "slot": "primary",
+          "name": "Lapis Lazuli Crystal Tower Glass Water Bottle",
+          "slug": "lapis-lazuli-crystal-tower-glass-water-bottle",
+          "category": "usable",
+          "role": "Sacred Keepsake Anchor",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": "/media/reveal/bottle-study-800.webp",
+          "description": "Golden Squirrel Statement Brooch A distinctive gold-toned squirrel brooch adorned with black and golden crystal embellishments. Its expressive silhouette and intricate detailing bring a playful sophistication to tailored blazers, jackets and contemporary occasion wear. Lapis Lazuli Crystal Tower Glass Bottle A contemporary glass water bottle featuring a deep-blue lapis lazuli crystal tower and metal base. Its rich natural colour creates an elegant contrast against transparent glass, combining refined design with traditional symbolism.",
+          "howToUse": null,
+          "careNote": null
+        },
+        {
+          "slot": "secondary",
+          "name": "Golden Squirrel Brooch with Black and Golden Crystal Embellishments",
+          "slug": "golden-squirrel-brooch-with-black-and-golden-crystal-embellishments",
+          "category": "wearable",
+          "role": "Sensory Daily Ritual",
+          "skuHandle": null,
+          "price": null,
+          "priceLabel": "Coming Soon",
+          "photo": null,
+          "description": "A contemporary glass water bottle featuring a deep-blue lapis lazuli crystal tower and metal base. Its rich natural colour creates an elegant contrast against transparent glass, combining refined design with traditional symbolism.",
+          "howToUse": null,
+          "careNote": null
+        }
+      ],
+      "journeys": {
+        "gifting": {
+          "leadLine": "This gift was chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "chapterTitle": "The Person You're Gifting",
+          "chapterText": "Some people have a natural talent for making even the simplest conversations interesting. They're witty, observant and endlessly curious. Their minds move effortlessly between ideas, discovering connections and possibilities that others might overlook. The person you're gifting may possess this wonderful combination of intelligence, humour and originality. This gift celebrates their distinctive way of thinking and carries a wish for inspiring discoveries, meaningful connections and opportunities that bring their ideas to life.",
+          "chapterSummary": "Some people have a natural talent for making even the simplest conversations interesting. They're witty, observant and endlessly curious.",
+          "whyChosen": "The Golden Squirrel Brooch The squirrel is traditionally associated with curiosity, resourcefulness and clever thinking. Its lively character reflects the beauty of an inquisitive mind that finds possibilities in unexpected places. With its golden finish and contrasting crystal embellishments, the brooch transforms this playful symbolism into a sophisticated expression of individuality. The Lapis Lazuli Crystal Tower Bottle Long associated with wisdom, knowledge and articulate expression, lapis lazuli symbolises the value of ideas that deserve to be heard. Its rich blue colour brings a distinctive elegance to the glass bottle, turning an everyday essential into a thoughtful personal ritual. Together, these pieces celebrate intelligence, originality and the joy of expressing one's ideas.",
+          "whyChosenSummary": "The Golden Squirrel Brooch The squirrel is linked to curiosity, resourcefulness and clever thinking.",
+          "whatThisGiftMeans": "A celebration of curiosity, clever thinking and the wonderful possibilities created through knowledge and communication. The squirrel represents resourcefulness and originality, while lapis lazuli symbolises wisdom and meaningful expression.",
+          "meaningSummary": "A celebration of curiosity, clever thinking and the wonderful possibilities created through knowledge and communication.",
+          "intentionHeading": "The Giver's Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For a curious mind, a quick wit and ideas worth sharing.",
+          "howToUse": []
+        },
+        "self": {
+          "leadLine": "This gift was chosen to honour the chapter you're in and the person you're becoming.",
+          "chapterTitle": "The Chapter You're In",
+          "chapterText": "You may be entering a chapter where your curiosity is introducing you to exciting ideas, interesting people and unfamiliar possibilities. Perhaps you're learning something new, developing a creative project or discovering opportunities to express your knowledge and abilities. You enjoy intellectual stimulation, meaningful conversations and the freedom to explore different interests. Now, you may be finding new ways to turn that curiosity into something tangible. This chapter is about embracing your originality, sharing your perspective and discovering where your ideas can take you.",
+          "chapterSummary": "A chapter where your curiosity is introducing you to exciting ideas, interesting people and unfamiliar possibilities.",
+          "whyChosen": "The Golden Squirrel Brooch The squirrel symbolises curiosity, resourcefulness and the intelligence to recognise possibilities. Its lively silhouette reflects your appreciation for exploration, quick thinking and unconventional ideas. With its contrasting black and golden embellishments, the brooch becomes a distinctive expression of your personality and individual style. The Lapis Lazuli Crystal Tower Bottle Traditionally associated with wisdom, knowledge and communication, lapis lazuli represents the value of thoughtful expression. Its deep-blue tower introduces a meaningful detail into your daily routine, serving as a symbolic reminder to give your ideas the attention they deserve. Together, these pieces celebrate your intellectual curiosity, creative individuality and freedom to express yourself.",
+          "whyChosenSummary": "The Golden Squirrel Brooch The squirrel symbolises curiosity, resourcefulness and the intelligence to recognise possibilities.",
+          "whatThisGiftMeans": "An expression of your curiosity, originality and the possibilities created through your ideas. The squirrel symbolises resourcefulness and intellectual agility, while lapis lazuli represents wisdom and thoughtful communication.",
+          "meaningSummary": "An expression of your curiosity, originality and the possibilities created through your ideas.",
+          "intentionHeading": "Your Personal Intention",
+          "intentionQuote": null,
+          "intentionSummary": null,
+          "cardHeadline": "For the ideas you're exploring and the voice that's uniquely yours.",
+          "howToUse": []
+        }
+      },
+      "tile": {
+        "gifting": {
+          "lead": "Chosen to celebrate who they are today, and all the wonderful possibilities that lie ahead.",
+          "title": "THE CURIOUS EDGE",
+          "tagline": "For a curious mind, a quick wit and ideas worth sharing.",
+          "pair": "Lapis Lazuli Crystal Tower Glass Water Bottle + Golden Squirrel Brooch with Black and Golden Crystal Embellishments",
+          "contextLabel": "The Person You're Gifting",
+          "context": "Some people have a natural talent for making even the simplest conversations interesting. They're witty, observant and endlessly curious.",
+          "means": "A celebration of curiosity, clever thinking and the wonderful possibilities created through knowledge and communication.",
+          "intentionLabel": "The Giver's Intention",
+          "intention": null,
+          "why": "The Golden Squirrel Brooch The squirrel is linked to curiosity, resourcefulness and clever thinking."
+        },
+        "self": {
+          "lead": "Chosen to honour the chapter you're in and the person you're becoming.",
+          "title": "THE CURIOUS EDGE",
+          "tagline": "For a curious mind, a quick wit and ideas worth sharing.",
+          "pair": "Lapis Lazuli Crystal Tower Glass Water Bottle + Golden Squirrel Brooch with Black and Golden Crystal Embellishments",
+          "contextLabel": "The Chapter You're In",
+          "context": "A chapter where your curiosity is introducing you to exciting ideas, interesting people and unfamiliar possibilities.",
+          "means": "An expression of your curiosity, originality and the possibilities created through your ideas.",
+          "intentionLabel": "Your Personal Intention",
+          "intention": null,
+          "why": "The Golden Squirrel Brooch The squirrel symbolises curiosity, resourcefulness and the intelligence to recognise possibilities."
+        }
+      }
+    }
+  }
+}

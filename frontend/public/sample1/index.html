@@ -1,0 +1,3209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>YOUNOYA — Sample 1 · Gift Guide (Dark to Light)</title>
+  <meta name="description" content="An interactive astrology-backed gifting journey — curated keepsakes floating in a luminous obsidian orbit guided by Aster." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       YOUNOYA — Concept 2: Floating Keepsake Orbit
+       Cartier Obsidian Space × MotionSites.ai Free-Flow Choreography
+       ===================================================================== */
+
+    :root {
+      --obsidian: #09070B;
+      --obsidian-deep: #050407;
+      --ivory: #F8F3EA;
+      --ivory-soft: rgba(248, 243, 234, 0.72);
+      --ivory-muted: rgba(248, 243, 234, 0.46);
+      --champagne: #D9BC84;
+      --champagne-bright: #EFE0BE;
+      --hairline: rgba(217, 188, 132, 0.22);
+      --hairline-strong: rgba(239, 224, 190, 0.46);
+      --glass: rgba(250, 245, 236, 0.038);
+      --glass-hover: rgba(250, 245, 236, 0.085);
+
+      /* Dynamic Aurora Palette (morphs per chapter & hovered intention) */
+      --aurora-a: rgba(201, 164, 98, 0.42);
+      --aurora-b: rgba(114, 78, 42, 0.34);
+      --aurora-c: rgba(74, 52, 92, 0.36);
+      --aurora-accent: #DFC289;
+      --aurora-glow: rgba(217, 188, 132, 0.28);
+
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+      /* Top clearance reserved for parent switcher pill */
+      --top-clear: 12px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--obsidian);
+      color: var(--ivory);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    body {
+      min-height: 100svh;
+      background: var(--obsidian);
+      color: var(--ivory);
+      overflow-x: clip;
+      position: relative;
+    }
+
+    ::selection {
+      background: rgba(217, 188, 132, 0.35);
+      color: var(--ivory);
+    }
+
+    button, input {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button:focus-visible,
+    input:focus-visible {
+      outline: 1.5px solid var(--champagne-bright);
+      outline-offset: 4px;
+    }
+
+    /* =====================================================================
+       AMBIENT LAYER: Aurora Mesh, Intention Plate, Film Grain, Star Canvas
+       ===================================================================== */
+
+    .atmosphere {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 90% 70% at 50% 42%, rgba(28, 22, 34, 0.55) 0%, var(--obsidian) 68%, var(--obsidian-deep) 100%);
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      will-change: transform, background;
+      transition: background 1.15s var(--ease-lux), opacity 1.15s var(--ease-lux);
+      transform: translate3d(0, 0, 0);
+    }
+
+    .aurora-orb--a {
+      width: 56vw;
+      height: 56vw;
+      min-width: 420px;
+      min-height: 420px;
+      top: -16vw;
+      right: -8vw;
+      background: radial-gradient(circle, var(--aurora-a) 0%, transparent 70%);
+      animation: auroraDriftA 22s ease-in-out infinite alternate;
+    }
+
+    .aurora-orb--b {
+      width: 52vw;
+      height: 52vw;
+      min-width: 380px;
+      min-height: 380px;
+      bottom: -18vw;
+      left: -10vw;
+      background: radial-gradient(circle, var(--aurora-b) 0%, transparent 70%);
+      animation: auroraDriftB 26s ease-in-out infinite alternate;
+    }
+
+    .aurora-orb--c {
+      width: 44vw;
+      height: 44vw;
+      min-width: 320px;
+      min-height: 320px;
+      top: 22vh;
+      left: 24vw;
+      background: radial-gradient(circle, var(--aurora-c) 0%, transparent 72%);
+      animation: auroraDriftC 19s ease-in-out infinite alternate;
+    }
+
+    @keyframes auroraDriftA {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-7vw, 6vh, 0) scale(1.16); }
+    }
+
+    @keyframes auroraDriftB {
+      0% { transform: translate3d(0, 0, 0) scale(1.04); }
+      100% { transform: translate3d(8vw, -5vh, 0) scale(0.92); }
+    }
+
+    @keyframes auroraDriftC {
+      0% { transform: translate3d(0, 0, 0) scale(0.95); }
+      100% { transform: translate3d(-5vw, -7vh, 0) scale(1.14); }
+    }
+
+    /* Ambient color plate wash for hovered/selected intention */
+    .intention-wash {
+      position: absolute;
+      inset: -6%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transform: scale(1.08);
+      filter: blur(26px) saturate(1.15) brightness(0.65);
+      mix-blend-mode: screen;
+      transition: opacity 0.9s var(--ease-lux), transform 1.4s var(--ease-out-expo);
+      will-change: opacity, transform;
+    }
+
+    .intention-wash.is-active {
+      opacity: 0.19;
+      transform: scale(1.02);
+    }
+
+    /* Subtle velvet vignette + optical film grain */
+    .atmosphere::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 50%, transparent 32%, rgba(5, 4, 7, 0.78) 100%);
+      pointer-events: none;
+    }
+
+    .grain-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 220px 220px;
+    }
+
+    #starCanvas {
+      position: fixed;
+      inset: 0;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+
+    /* Delicate spinning orbital rings */
+    .orbital-rings {
+      position: fixed;
+      left: 50%;
+      top: 52%;
+      width: min(104vw, 1340px);
+      height: min(104vw, 1340px);
+      transform: translate(-50%, -50%) rotateX(68deg);
+      transform-style: preserve-3d;
+      pointer-events: none;
+      z-index: 3;
+      opacity: 0.42;
+      transition: opacity 0.9s var(--ease-lux), transform 1.2s var(--ease-lux);
+    }
+
+    body[data-phase="converging"] .orbital-rings {
+      opacity: 0.85;
+      transform: translate(-50%, -50%) rotateX(64deg) scale(0.72);
+    }
+
+    body[data-phase="reveal"] .orbital-rings {
+      opacity: 0.24;
+      transform: translate(-50%, -50%) rotateX(70deg) scale(1.12);
+    }
+
+    .orbital-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px solid rgba(217, 188, 132, 0.16);
+      box-shadow: inset 0 0 40px rgba(217, 188, 132, 0.03);
+    }
+
+    .orbital-ring--inner {
+      inset: 14%;
+      border-style: dashed;
+      border-color: rgba(217, 188, 132, 0.14);
+      animation: ringSpin 68s linear infinite;
+    }
+
+    .orbital-ring--outer {
+      inset: 0%;
+      border-color: rgba(217, 188, 132, 0.1);
+      animation: ringSpinReverse 92s linear infinite;
+    }
+
+    .orbital-ring--outer::after {
+      content: '';
+      position: absolute;
+      top: -3px;
+      left: 50%;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--champagne-bright);
+      box-shadow: 0 0 18px 4px var(--aurora-glow);
+      transform: translateX(-50%);
+    }
+
+    @keyframes ringSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes ringSpinReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    /* =====================================================================
+       TRUE 3D SPATIAL KEEPSAKE ORBIT
+       ===================================================================== */
+
+    .keepsake-orbit {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .orbit-piece {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      width: clamp(114px, 12vw, 184px);
+      aspect-ratio: 4 / 5;
+      border-radius: 16px;
+      overflow: hidden;
+      transform-origin: center center;
+      will-change: transform, opacity;
+      background: #231d19;
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.56),
+        0 0 0 1px rgba(239, 224, 190, 0.24),
+        inset 0 1px 0 rgba(255, 250, 240, 0.22);
+      opacity: 0;
+    }
+
+    .orbit-piece::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        140deg,
+        rgba(255, 248, 232, 0.22) 0%,
+        rgba(255, 248, 232, 0) 36%,
+        rgba(9, 7, 11, 0.28) 100%
+      );
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.72;
+    }
+
+    .orbit-piece::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(239, 224, 190, 0.22);
+      pointer-events: none;
+      z-index: 3;
+      transition: box-shadow 0.6s var(--ease-lux);
+    }
+
+    .orbit-piece.is-spotlight {
+      filter: none !important;
+      opacity: 1 !important;
+      z-index: 25 !important;
+      box-shadow:
+        0 42px 96px rgba(0, 0, 0, 0.74),
+        0 0 64px var(--aurora-glow),
+        0 0 0 1px rgba(239, 224, 190, 0.42);
+    }
+
+    .orbit-piece.is-spotlight::after {
+      box-shadow: inset 0 0 0 1px rgba(239, 224, 190, 0.55);
+    }
+
+    .orbit-piece img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      opacity: 1;
+      transform: scale(1.02);
+      transition: transform 0.9s var(--ease-lux);
+    }
+
+    .orbit-piece.is-spotlight img {
+      transform: scale(1.07);
+    }
+
+    .orbit-piece__caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 4;
+      padding: 32px 13px 11px;
+      background: linear-gradient(to top, rgba(12, 9, 8, 0.86) 0%, rgba(12, 9, 8, 0.42) 56%, transparent 100%);
+      opacity: 0.94;
+      transform: translateY(0);
+      transition: opacity 0.45s var(--ease-lux), transform 0.45s var(--ease-lux);
+    }
+
+    .orbit-piece.is-spotlight .orbit-piece__caption {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .orbit-piece__kicker {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--aurora-accent);
+      margin-bottom: 3px;
+    }
+
+    .orbit-piece__title {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--ivory);
+      line-height: 1.1;
+    }
+
+    /* =====================================================================
+       ASTER'S LUMINOUS MOVING CHARACTER PORTAL
+       ===================================================================== */
+
+    .aster-portal {
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      z-index: 6;
+      width: clamp(230px, 24vw, 356px);
+      aspect-ratio: 3 / 4.05;
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      transition:
+        transform 1.15s var(--ease-out-expo),
+        opacity 0.9s var(--ease-lux),
+        filter 0.9s var(--ease-lux);
+      will-change: transform, opacity;
+    }
+
+    /* Desktop Choreography per step */
+    body[data-phase="flow"][data-step="0"] .aster-portal {
+      transform: translate(calc(-50% + 22vw), calc(-50% + 4vh)) scale(1.06);
+    }
+    body[data-phase="flow"][data-step="1"] .aster-portal {
+      transform: translate(calc(-50% + 26vw), calc(-50% + 2vh)) scale(0.94);
+    }
+    body[data-phase="flow"][data-step="2"] .aster-portal {
+      transform: translate(calc(-50% + 27vw), calc(-50% + 1vh)) scale(0.9);
+    }
+    body[data-phase="flow"][data-step="3"] .aster-portal {
+      transform: translate(calc(-50% + 27vw), calc(-50% + 4vh)) scale(0.84);
+      opacity: 0.72;
+    }
+    body[data-phase="flow"][data-step="3"].has-spotlight .aster-portal {
+      transform: translate(calc(-50% + 33vw), calc(-50% + 8vh)) scale(0.68);
+      opacity: 0.34;
+      filter: blur(2.5px);
+    }
+    body[data-phase="flow"][data-step="4"] .aster-portal {
+      transform: translate(calc(-50% + 25vw), calc(-50% + 2vh)) scale(0.96);
+    }
+    body[data-phase="converging"] .aster-portal {
+      transform: translate(-50%, -50%) scale(1.08);
+      opacity: 1;
+      filter: none;
+    }
+    body[data-phase="reveal"] .aster-portal {
+      transform: translate(calc(-50% - 35vw), calc(-50% - 14vh)) scale(0.46);
+      opacity: 0.78;
+      filter: none;
+    }
+
+    .aster-portal__float {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      animation: asterBreathe 7.2s ease-in-out infinite;
+    }
+
+    @keyframes asterBreathe {
+      0%, 100% { transform: translate3d(0, 0px, 0); }
+      50% { transform: translate3d(0, -12px, 0); }
+    }
+
+    .aster-portal__halo {
+      position: absolute;
+      inset: -18% -24%;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--aurora-glow) 0%, rgba(217, 188, 132, 0.06) 44%, transparent 72%);
+      filter: blur(36px);
+      animation: haloPulse 6s ease-in-out infinite;
+      transition: background 1s var(--ease-lux);
+    }
+
+    @keyframes haloPulse {
+      0%, 100% { opacity: 0.68; transform: scale(0.96); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+
+    .aster-portal__frame {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 999px 999px 44px 44px;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 35%, #231926 0%, #0D0A11 100%);
+      box-shadow:
+        0 34px 80px rgba(0, 0, 0, 0.62),
+        0 0 0 1px rgba(239, 224, 190, 0.2),
+        inset 0 0 36px rgba(217, 188, 132, 0.12);
+      /* Soft luminous edge mask so portal melts gracefully into obsidian space */
+      -webkit-mask-image: radial-gradient(ellipse 92% 96% at 50% 48%, #000 66%, rgba(0,0,0,0.45) 86%, transparent 100%);
+      mask-image: radial-gradient(ellipse 92% 96% at 50% 48%, #000 66%, rgba(0,0,0,0.45) 86%, transparent 100%);
+    }
+
+    .aster-portal__arch-ring {
+      position: absolute;
+      inset: -10px;
+      border-radius: 999px 999px 52px 52px;
+      border: 1px solid rgba(239, 224, 190, 0.18);
+      pointer-events: none;
+      transition: border-color 0.9s var(--ease-lux), transform 0.9s var(--ease-lux);
+    }
+
+    body[data-phase="converging"] .aster-portal__arch-ring {
+      border-color: rgba(239, 224, 190, 0.56);
+      transform: scale(1.045);
+    }
+
+    .aster-portal__media {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
+      filter: contrast(1.03) saturate(1.04);
+    }
+
+    .aster-portal__fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 16%;
+    }
+
+    .aster-portal__vignette {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to top, rgba(9, 7, 11, 0.72) 0%, transparent 32%),
+        linear-gradient(to bottom, rgba(217, 188, 132, 0.12) 0%, transparent 24%);
+      pointer-events: none;
+    }
+
+    .aster-portal__tag {
+      position: absolute;
+      bottom: -28px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      font-size: 10px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+      transition: opacity 0.6s var(--ease-lux);
+    }
+
+    .aster-portal__dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--aurora-accent);
+      box-shadow: 0 0 10px var(--aurora-accent);
+      animation: dotPulse 2.8s ease-in-out infinite;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+
+    body[data-phase="reveal"] .aster-portal__tag {
+      opacity: 0;
+    }
+
+    /* =====================================================================
+       TOP MASTHEAD (Cleared below top: 66px for parent switcher pill!)
+       ===================================================================== */
+
+    .masthead {
+      position: fixed;
+      top: var(--top-clear);
+      left: 0;
+      right: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px clamp(20px, 5vw, 64px);
+      pointer-events: none;
+    }
+
+    .masthead > * {
+      pointer-events: auto;
+    }
+
+    .brand-mark {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      letter-spacing: 0.28em;
+      font-weight: 400;
+      color: var(--champagne-bright);
+      text-decoration: none;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px 0;
+    }
+
+    .brand-mark__gem {
+      width: 6px;
+      height: 6px;
+      background: var(--aurora-accent);
+      transform: rotate(45deg);
+      box-shadow: 0 0 12px var(--aurora-accent);
+      transition: background 0.8s var(--ease-lux), box-shadow 0.8s var(--ease-lux);
+    }
+
+    .chapter-rail {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .chapter-pips {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .chapter-pip {
+      width: 18px;
+      height: 1.5px;
+      background: rgba(248, 243, 234, 0.2);
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+      transition: width 0.55s var(--ease-out-expo), background 0.55s var(--ease-lux);
+    }
+
+    .chapter-pip.is-done {
+      background: rgba(217, 188, 132, 0.55);
+    }
+
+    .chapter-pip.is-active {
+      width: 34px;
+      background: var(--champagne-bright);
+      box-shadow: 0 0 12px var(--aurora-glow);
+    }
+
+    .chapter-count {
+      font-size: 10.5px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 54px;
+      text-align: right;
+    }
+
+    /* =====================================================================
+       MAIN STAGE & FREE-FLOW TYPOGRAPHY
+       ===================================================================== */
+
+    .stage {
+      position: relative;
+      z-index: 18;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: calc(var(--top-clear) + 64px) clamp(20px, 5vw, 64px) 64px;
+    }
+
+    .flow-column {
+      width: min(100%, 620px);
+      position: relative;
+      z-index: 19;
+      transition: opacity 0.55s var(--ease-lux), transform 0.7s var(--ease-out-expo);
+    }
+
+    body[data-phase="converging"] .flow-column,
+    body[data-phase="reveal"] .flow-column {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-18px);
+      position: absolute;
+    }
+
+    .preface {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--aurora-accent);
+      margin-bottom: 18px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.7s var(--ease-lux), transform 0.7s var(--ease-out-expo), color 0.9s var(--ease-lux);
+    }
+
+    .preface::before {
+      content: '';
+      width: 28px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.65;
+    }
+
+    .preface.is-in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .headline {
+      font-family: var(--font-serif);
+      font-size: clamp(2.45rem, 5.1vw, 4.45rem);
+      font-weight: 300;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      color: var(--ivory);
+      margin-bottom: 36px;
+      text-shadow: 0 8px 36px rgba(9, 7, 11, 0.48);
+    }
+
+    /* Word-by-word masked slide-up reveal */
+    .word-mask {
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: bottom;
+      padding-bottom: 0.08em;
+      margin-bottom: -0.08em;
+      margin-right: 0.22em;
+    }
+
+    .word-inner {
+      display: inline-block;
+      transform: translateY(112%) rotate(1.6deg);
+      opacity: 0;
+      transition:
+        transform 0.92s var(--ease-out-expo),
+        opacity 0.6s var(--ease-lux);
+      will-change: transform, opacity;
+    }
+
+    .word-inner.is-italic {
+      font-style: italic;
+      color: var(--champagne-bright);
+    }
+
+    .headline.is-in .word-inner {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+    }
+
+    /* =====================================================================
+       OPEN MAGNETIC CAPSULE CHOICES
+       ===================================================================== */
+
+    .replies {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 510px;
+    }
+
+    .replies--duo {
+      gap: 14px;
+    }
+
+    .replies--intentions {
+      gap: 11px;
+    }
+
+    .capsule-choice {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      width: 100%;
+      min-height: 64px;
+      padding: 15px 16px 15px 26px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      cursor: pointer;
+      text-align: left;
+      overflow: hidden;
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+      transition:
+        border-color 0.45s var(--ease-lux),
+        background 0.45s var(--ease-lux),
+        box-shadow 0.45s var(--ease-lux),
+        opacity 0.65s var(--ease-lux),
+        transform 0.28s var(--ease-lux);
+      will-change: transform, opacity;
+    }
+
+    .capsule-choice.is-in {
+      opacity: 1;
+      transform: translate3d(var(--mag-x, 0px), var(--mag-y, 0px), 0);
+    }
+
+    /* Diagonal hover sheen beam */
+    .capsule-choice::before {
+      content: '';
+      position: absolute;
+      inset: -40% -20%;
+      background: linear-gradient(
+        112deg,
+        transparent 34%,
+        rgba(255, 245, 224, 0.14) 50%,
+        transparent 66%
+      );
+      transform: translateX(-110%);
+      transition: transform 0.85s var(--ease-out-expo);
+      pointer-events: none;
+    }
+
+    .capsule-choice:hover::before,
+    .capsule-choice:focus-visible::before {
+      transform: translateX(110%);
+    }
+
+    .capsule-choice:hover,
+    .capsule-choice:focus-visible {
+      border-color: var(--hairline-strong);
+      background: var(--glass-hover);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.34), 0 0 28px var(--aurora-glow);
+    }
+
+    .capsule-choice.is-selected {
+      border-color: var(--aurora-accent);
+      background: rgba(217, 188, 132, 0.11);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.38), 0 0 32px var(--aurora-glow);
+    }
+
+    .capsule-choice__copy {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .capsule-choice__label {
+      font-family: var(--font-serif);
+      font-size: clamp(1.22rem, 1.8vw, 1.48rem);
+      font-weight: 400;
+      letter-spacing: 0.005em;
+      color: var(--ivory);
+      line-height: 1.15;
+    }
+
+    .capsule-choice__note {
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--ivory-muted);
+      letter-spacing: 0.02em;
+      transition: color 0.4s var(--ease-lux);
+    }
+
+    .capsule-choice:hover .capsule-choice__note {
+      color: var(--ivory-soft);
+    }
+
+    .capsule-choice__swatch {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 10px;
+      vertical-align: middle;
+      box-shadow: 0 0 12px currentColor;
+      opacity: 0.85;
+    }
+
+    /* Button-in-button sliding arrow circle */
+    .arrow-orb {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(239, 224, 190, 0.28);
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+      background: rgba(217, 188, 132, 0.05);
+      transition: border-color 0.45s var(--ease-lux), background 0.45s var(--ease-lux), transform 0.45s var(--ease-spring);
+    }
+
+    .capsule-choice:hover .arrow-orb,
+    .capsule-choice:focus-visible .arrow-orb,
+    .primary-cta:hover .arrow-orb {
+      border-color: var(--champagne-bright);
+      background: var(--champagne-bright);
+      color: var(--obsidian);
+      transform: scale(1.06);
+    }
+
+    .arrow-orb svg {
+      width: 15px;
+      height: 15px;
+      position: absolute;
+      transition: transform 0.48s var(--ease-out-expo), opacity 0.35s ease;
+    }
+
+    .arrow-orb .arrow-exit {
+      transform: translateX(0);
+      opacity: 1;
+    }
+
+    .arrow-orb .arrow-enter {
+      transform: translateX(-18px);
+      opacity: 0;
+    }
+
+    .capsule-choice:hover .arrow-orb .arrow-exit,
+    .primary-cta:hover .arrow-orb .arrow-exit {
+      transform: translateX(18px);
+      opacity: 0;
+    }
+
+    .capsule-choice:hover .arrow-orb .arrow-enter,
+    .primary-cta:hover .arrow-orb .arrow-enter {
+      transform: translateX(0);
+      opacity: 1;
+    }
+
+    /* Sculpted underline name input */
+    .open-field {
+      position: relative;
+      margin-bottom: 24px;
+    }
+
+    .open-field__label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+      margin-bottom: 10px;
+    }
+
+    .open-field__row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid rgba(239, 224, 190, 0.32);
+      padding-bottom: 10px;
+      transition: border-color 0.4s var(--ease-lux);
+    }
+
+    .open-field__row:focus-within {
+      border-color: var(--champagne-bright);
+    }
+
+    .open-input {
+      flex: 1;
+      min-width: 0;
+      background: transparent;
+      border: none;
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      font-style: italic;
+      font-weight: 300;
+      color: var(--ivory);
+      outline: none;
+      padding: 4px 0;
+    }
+
+    .open-input::placeholder {
+      color: rgba(248, 243, 234, 0.28);
+    }
+
+    .open-input::-webkit-calendar-picker-indicator {
+      filter: invert(0.86) sepia(0.28) saturate(0.8);
+      opacity: 0.65;
+      cursor: pointer;
+    }
+
+    .chip-legend {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+      margin-bottom: 12px;
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 24px;
+    }
+
+    .mini-pill {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      color: var(--ivory-soft);
+      transition: all 0.4s var(--ease-lux);
+    }
+
+    .mini-pill:hover {
+      border-color: var(--hairline-strong);
+      color: var(--ivory);
+      transform: translateY(-1px);
+    }
+
+    .mini-pill.is-selected {
+      border-color: var(--champagne-bright);
+      background: rgba(217, 188, 132, 0.16);
+      color: var(--champagne-bright);
+      box-shadow: 0 0 22px var(--aurora-glow);
+    }
+
+    /* Optional Birth Details Grid (open hairline underlines, zero boxes!) */
+    .birth-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px 26px;
+      margin-bottom: 30px;
+    }
+
+    .birth-grid .open-field--full {
+      grid-column: 1 / -1;
+    }
+
+    .birth-grid .open-field {
+      margin-bottom: 0;
+    }
+
+    .birth-grid .open-input {
+      font-family: var(--font-sans);
+      font-style: normal;
+      font-size: 0.96rem;
+      font-weight: 300;
+      letter-spacing: 0.02em;
+    }
+
+    /* Primary radiant CTA pill */
+    .primary-cta {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 58px;
+      padding: 10px 12px 10px 28px;
+      border-radius: 999px;
+      border: 1px solid rgba(239, 224, 190, 0.54);
+      background: linear-gradient(125deg, rgba(217, 188, 132, 0.22) 0%, rgba(217, 188, 132, 0.07) 100%);
+      backdrop-filter: blur(18px);
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--champagne-bright);
+      cursor: pointer;
+      overflow: hidden;
+      transition: all 0.45s var(--ease-lux);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.42), 0 0 34px var(--aurora-glow);
+    }
+
+    .primary-cta::before {
+      content: '';
+      position: absolute;
+      inset: -40% -20%;
+      background: linear-gradient(112deg, transparent 34%, rgba(255, 248, 232, 0.26) 50%, transparent 66%);
+      transform: translateX(-110%);
+      transition: transform 0.85s var(--ease-out-expo);
+      pointer-events: none;
+    }
+
+    .primary-cta:hover::before {
+      transform: translateX(110%);
+    }
+
+    .primary-cta:hover {
+      border-color: var(--champagne-bright);
+      background: linear-gradient(125deg, rgba(239, 224, 190, 0.3) 0%, rgba(217, 188, 132, 0.14) 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.5), 0 0 46px var(--aurora-glow);
+    }
+
+    .primary-cta:disabled {
+      opacity: 0.38;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .primary-cta .arrow-orb {
+      background: var(--champagne-bright);
+      border-color: var(--champagne-bright);
+      color: var(--obsidian);
+    }
+
+    .cta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .ghost-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 26px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+      padding: 8px 0;
+      transition: color 0.35s var(--ease-lux), transform 0.35s var(--ease-lux);
+    }
+
+    .ghost-link:hover {
+      color: var(--champagne-bright);
+      transform: translateX(-3px);
+    }
+
+    .ghost-link--inline {
+      margin-top: 0;
+    }
+
+    .ghost-link svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .quiet-note {
+      font-size: 12px;
+      color: var(--ivory-muted);
+      font-weight: 300;
+      line-height: 1.55;
+      margin-top: 14px;
+      max-width: 440px;
+    }
+
+    /* Micro status hint on Step 3 */
+    .spotlight-hint {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      margin-top: 18px;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+    }
+
+    @media (hover: hover) and (pointer: fine) and (min-width: 960px) {
+      .spotlight-hint {
+        display: inline-flex;
+      }
+    }
+
+    /* =====================================================================
+       CONVERGING RITUAL OVERLAY
+       ===================================================================== */
+
+    /* Ensure copy always stays above the spotlighted keepsake on narrow screens */
+    .converge-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 22;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 0 24px clamp(52px, 11vh, 108px);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.65s var(--ease-lux);
+    }
+
+    body[data-phase="converging"] .converge-stage {
+      opacity: 1;
+    }
+
+    .converge-caption {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.5rem, 3vw, 2.3rem);
+      font-weight: 300;
+      letter-spacing: 0.01em;
+      color: var(--champagne-bright);
+      text-align: center;
+      text-shadow: 0 10px 40px rgba(0, 0, 0, 0.72);
+      transition: opacity 0.45s ease, transform 0.6s var(--ease-out-expo);
+    }
+
+    .converge-sub {
+      margin-top: 10px;
+      font-size: 10.5px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+    }
+
+    /* =====================================================================
+       REVEAL STAGE: 3D-TILTING HERO KEEPSAKE PLATE
+       ===================================================================== */
+
+    .reveal-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 24;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: calc(var(--top-clear) + 46px) clamp(20px, 5vw, 64px) 44px;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.85s var(--ease-lux), visibility 0.85s;
+      overflow-y: auto;
+    }
+
+    body[data-phase="reveal"] .reveal-stage {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .reveal-layout {
+      width: min(100%, 1080px);
+      display: grid;
+      grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+      gap: clamp(32px, 5.5vw, 84px);
+      align-items: center;
+      margin: auto;
+    }
+
+    .tilt-shell {
+      perspective: 1400px;
+      width: 100%;
+    }
+
+    .hero-plate {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #141016;
+      transform-style: preserve-3d;
+      transform: translate3d(0, 26px, 0) scale(0.92) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+      transition: transform 0.22s ease-out, box-shadow 0.8s var(--ease-lux);
+      box-shadow:
+        0 44px 110px rgba(0, 0, 0, 0.72),
+        0 0 80px var(--aurora-glow),
+        0 0 0 1px rgba(239, 224, 190, 0.32);
+      will-change: transform;
+    }
+
+    body[data-phase="reveal"] .hero-plate {
+      transform: translate3d(0, 0, 0) scale(1) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+    }
+
+    .hero-plate img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: scale(1.03);
+    }
+
+    /* Interactive cursor-following sheen over 3D reveal plate */
+    .hero-plate__sheen {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        circle at var(--sheen-x, 50%) var(--sheen-y, 35%),
+        rgba(255, 248, 232, 0.28) 0%,
+        rgba(255, 248, 232, 0.06) 28%,
+        transparent 60%
+      );
+      mix-blend-mode: screen;
+      pointer-events: none;
+      opacity: 0.7;
+      transition: opacity 0.4s ease;
+    }
+
+    .hero-plate__rim {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(239, 224, 190, 0.32);
+      pointer-events: none;
+    }
+
+    .hero-plate__badge {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: rgba(9, 7, 11, 0.68);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(239, 224, 190, 0.2);
+      transform: translateZ(26px);
+    }
+
+    .hero-plate__badge-kicker {
+      font-size: 9.5px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--aurora-accent);
+      margin-bottom: 4px;
+    }
+
+    .hero-plate__badge-name {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--ivory);
+    }
+
+    .reveal-copy {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.9s 0.16s var(--ease-lux), transform 0.9s 0.16s var(--ease-out-expo);
+    }
+
+    body[data-phase="reveal"] .reveal-copy {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--aurora-accent);
+      margin-bottom: 16px;
+    }
+
+    .reveal-kicker::before {
+      content: '';
+      width: 26px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    .reveal-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 4.6vw, 4rem);
+      font-weight: 300;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+
+    .reveal-title em {
+      font-style: italic;
+      color: var(--champagne-bright);
+    }
+
+    .reveal-story {
+      font-size: 0.98rem;
+      line-height: 1.72;
+      font-weight: 300;
+      color: var(--ivory-soft);
+      max-width: 50ch;
+      margin-bottom: 28px;
+    }
+
+    .reveal-echo {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      padding: 18px 0;
+      border-top: 1px solid rgba(217, 188, 132, 0.18);
+      border-bottom: 1px solid rgba(217, 188, 132, 0.18);
+      margin-bottom: 28px;
+    }
+
+    .echo-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .echo-item__label {
+      font-size: 9.5px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+    }
+
+    .echo-item__val {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: var(--ivory);
+    }
+
+    /* Companion pieces strip */
+    .companions {
+      margin-bottom: 30px;
+    }
+
+    .companions__label {
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+      margin-bottom: 12px;
+    }
+
+    .companions__row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .companion-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 16px 6px 6px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+    }
+
+    .companion-chip img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .companion-chip span {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      color: var(--ivory-soft);
+      white-space: nowrap;
+    }
+
+    .reveal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    /* =====================================================================
+       RESPONSIVE LAYOUT (Tablet & 390×844 Mobile — Zero Overflow!)
+       ===================================================================== */
+
+    @media (max-width: 959px) {
+      .masthead {
+        top: var(--top-clear);
+        padding: 8px 20px;
+      }
+
+      /* On mobile, Aster floats gracefully at the top of the document and scrolls with content */
+      .aster-portal {
+        position: absolute;
+        left: 50%;
+        top: calc(var(--top-clear) + 48px);
+        width: 136px;
+        aspect-ratio: 3 / 3.6;
+        margin: 0;
+        transform: translateX(-50%) !important;
+        opacity: 1 !important;
+        filter: none !important;
+        z-index: 10;
+      }
+
+      .stage {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        padding: calc(var(--top-clear) + 252px) 20px 56px;
+      }
+
+      body[data-phase="converging"] .aster-portal {
+        position: fixed;
+        left: 50%;
+        top: 44%;
+        width: 210px;
+        transform: translate(-50%, -50%) scale(1.04) !important;
+        margin: 0;
+      }
+
+      body[data-phase="reveal"] .aster-portal {
+        display: none;
+      }
+
+      .aster-portal__tag {
+        bottom: -20px;
+        font-size: 9px;
+      }
+
+      .flow-column {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .preface {
+        margin-bottom: 12px;
+        font-size: 10px;
+      }
+
+      .headline {
+        font-size: clamp(2.05rem, 9.2vw, 2.85rem);
+        margin-bottom: 24px;
+      }
+
+      .replies {
+        max-width: 100%;
+      }
+
+      .capsule-choice {
+        min-height: 58px;
+        padding: 13px 13px 13px 20px;
+      }
+
+      .capsule-choice__label {
+        font-size: 1.18rem;
+      }
+
+      .orbit-piece {
+        width: 78px;
+        border-radius: 11px;
+      }
+
+      .orbit-piece__caption {
+        display: none;
+      }
+
+      .birth-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .reveal-stage {
+        align-items: flex-start;
+        padding: calc(var(--top-clear) + 52px) 20px 56px;
+      }
+
+      .reveal-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin: 0;
+      }
+
+      .hero-plate {
+        max-width: 310px;
+        margin: 0 auto;
+      }
+
+      .hero-plate__badge {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        padding: 12px 14px;
+      }
+
+      .companions__row {
+        flex-wrap: wrap;
+      }
+
+      .reveal-actions {
+        gap: 14px;
+      }
+
+      .primary-cta {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .chapter-pips {
+        gap: 5px;
+      }
+      .chapter-pip {
+        width: 12px;
+      }
+      .chapter-pip.is-active {
+        width: 22px;
+      }
+      .chapter-count {
+        display: none;
+      }
+    }
+
+    /* =====================================================================
+       PREFERS REDUCED MOTION
+       ===================================================================== */
+
+    @media (prefers-reduced-motion: reduce) {
+      .aurora-orb,
+      .orbital-ring--inner,
+      .orbital-ring--outer,
+      .aster-portal__float,
+      .aster-portal__halo,
+      .aster-portal__dot {
+        animation: none !important;
+      }
+
+      .word-inner,
+      .preface,
+      .capsule-choice,
+      .aster-portal,
+      .hero-plate,
+      .reveal-copy,
+      .intention-wash {
+        transition-duration: 0.01ms !important;
+      }
+
+      .capsule-choice.is-in {
+        transform: none !important;
+      }
+    }
+    /* =====================================================================
+       DARK → LIGHT DAWN CHOREOGRAPHY (Exact Mirror of Concept 3)
+       Step 0 Obsidian (#09070B) → Step 1 Midnight Plum (#19121B)
+       → Step 2 Bronze Dusk (#2E231B) → Step 3 Champagne Linen (#E9E0D3)
+       → Step 4 Morning Alabaster (#F3ECE2) → Ceremony Dawn (#F7F1E7)
+       → Reveal Radiant Ivory (#FAF6EE)
+       ===================================================================== */
+    html, body, .atmosphere, .atmosphere::after, #starCanvas,
+    .orbital-rings, .orbital-ring, .flow-column, .mini-pill,
+    .hero-plate__badge, .companion-chip, .orbit-piece__caption {
+      transition:
+        background 1.05s var(--ease-lux),
+        background-color 1.05s var(--ease-lux),
+        color 0.85s var(--ease-lux),
+        border-color 0.9s var(--ease-lux),
+        box-shadow 0.9s var(--ease-lux),
+        opacity 0.95s var(--ease-lux),
+        transform 1.1s var(--ease-lux);
+    }
+
+    body[data-phase="flow"][data-step="1"] {
+      --obsidian: #18111B;
+      --obsidian-deep: #0F0A12;
+      --hairline: rgba(226, 198, 146, 0.25);
+    }
+    body[data-phase="flow"][data-step="1"] .atmosphere {
+      background: radial-gradient(ellipse 92% 72% at 52% 40%, rgba(56, 36, 58, 0.58) 0%, #18111B 68%, #0F0A12 100%);
+    }
+    body[data-phase="flow"][data-step="1"] #starCanvas { opacity: 0.62; }
+
+    body[data-phase="flow"][data-step="2"] {
+      --obsidian: #2F231B;
+      --obsidian-deep: #1E1611;
+      --ivory: #FCF7EF;
+      --ivory-soft: rgba(252, 247, 239, 0.78);
+      --ivory-muted: rgba(252, 247, 239, 0.54);
+      --hairline: rgba(235, 206, 152, 0.30);
+    }
+    body[data-phase="flow"][data-step="2"] .atmosphere {
+      background:
+        radial-gradient(ellipse 85% 65% at 72% 28%, rgba(196, 150, 88, 0.28) 0%, transparent 65%),
+        radial-gradient(ellipse 92% 75% at 50% 44%, #3D2D22 0%, #2F231B 64%, #1E1611 100%);
+    }
+    body[data-phase="flow"][data-step="2"] .atmosphere::after {
+      background: radial-gradient(circle at 50% 50%, transparent 42%, rgba(28, 20, 14, 0.52) 100%);
+    }
+    body[data-phase="flow"][data-step="2"] #starCanvas { opacity: 0.32; }
+
+    /* Pivot to Light — Step 3: Champagne Linen */
+    body[data-phase="flow"][data-step="3"] {
+      --obsidian: #EAE1D3;
+      --obsidian-deep: #DDD1BF;
+      --ivory: #1F1914;
+      --ivory-soft: rgba(31, 25, 20, 0.78);
+      --ivory-muted: rgba(31, 25, 20, 0.54);
+      --champagne: #8F6C36;
+      --champagne-bright: #6F5022;
+      --aurora-accent: #8F6C36;
+      --aurora-glow: rgba(168, 128, 66, 0.22);
+      --hairline: rgba(111, 80, 34, 0.24);
+      --hairline-strong: rgba(111, 80, 34, 0.52);
+      --glass: rgba(255, 251, 245, 0.62);
+      --glass-hover: rgba(255, 251, 245, 0.88);
+    }
+    body[data-phase="flow"][data-step="3"] .atmosphere {
+      background:
+        radial-gradient(ellipse 75% 60% at 78% 22%, rgba(255, 244, 218, 0.78) 0%, transparent 64%),
+        radial-gradient(ellipse 95% 80% at 50% 45%, #F2EADF 0%, #EAE1D3 64%, #DDD1BF 100%);
+    }
+    body[data-phase="flow"][data-step="3"] .atmosphere::after {
+      background: radial-gradient(circle at 50% 50%, transparent 48%, rgba(188, 170, 144, 0.28) 100%);
+    }
+    body[data-phase="flow"][data-step="3"] #starCanvas { opacity: 0.14; }
+    body[data-phase="flow"][data-step="3"] .intention-wash { mix-blend-mode: multiply; opacity: 0.08 !important; }
+
+    /* Step 4: Morning Alabaster */
+    body[data-phase="flow"][data-step="4"] {
+      --obsidian: #F3ECE2;
+      --obsidian-deep: #E8DECf;
+      --ivory: #1A1511;
+      --ivory-soft: rgba(26, 21, 17, 0.78);
+      --ivory-muted: rgba(26, 21, 17, 0.54);
+      --champagne: #8D6933;
+      --champagne-bright: #6B4C1F;
+      --aurora-accent: #8D6933;
+      --aurora-glow: rgba(168, 128, 66, 0.18);
+      --hairline: rgba(111, 80, 34, 0.22);
+      --hairline-strong: rgba(111, 80, 34, 0.5);
+      --glass: rgba(255, 253, 249, 0.72);
+      --glass-hover: rgba(255, 253, 249, 0.94);
+    }
+    body[data-phase="flow"][data-step="4"] .atmosphere {
+      background:
+        radial-gradient(ellipse 80% 62% at 50% 18%, rgba(255, 250, 240, 0.95) 0%, transparent 66%),
+        radial-gradient(ellipse 100% 85% at 50% 50%, #F7F2EA 0%, #F3ECE2 62%, #E8DECF 100%);
+    }
+    body[data-phase="flow"][data-step="4"] .atmosphere::after {
+      background: radial-gradient(circle at 50% 50%, transparent 52%, rgba(206, 192, 170, 0.22) 100%);
+    }
+    body[data-phase="flow"][data-step="4"] #starCanvas { opacity: 0.08; }
+
+    /* Ceremony & Reveal: Radiant Warm Ivory Sanctuary */
+    body[data-phase="converging"],
+    body[data-phase="reveal"] {
+      --obsidian: #FAF6EE;
+      --obsidian-deep: #F0E8DA;
+      --ivory: #18130F;
+      --ivory-soft: rgba(24, 19, 15, 0.78);
+      --ivory-muted: rgba(24, 19, 15, 0.52);
+      --champagne: #947038;
+      --champagne-bright: #6F4F20;
+      --aurora-accent: #947038;
+      --aurora-glow: rgba(196, 156, 86, 0.22);
+      --hairline: rgba(111, 80, 34, 0.22);
+      --hairline-strong: rgba(111, 80, 34, 0.54);
+      --glass: rgba(255, 255, 255, 0.74);
+      --glass-hover: rgba(255, 255, 255, 0.95);
+    }
+    body[data-phase="converging"] .atmosphere,
+    body[data-phase="reveal"] .atmosphere {
+      background:
+        radial-gradient(ellipse 72% 58% at 50% 34%, rgba(255, 248, 228, 0.95) 0%, transparent 64%),
+        radial-gradient(ellipse 100% 85% at 50% 50%, #FCF9F3 0%, #FAF6EE 60%, #EFE6D6 100%);
+    }
+    body[data-phase="converging"] .atmosphere::after,
+    body[data-phase="reveal"] .atmosphere::after {
+      background: radial-gradient(circle at 50% 50%, transparent 56%, rgba(214, 198, 172, 0.24) 100%);
+    }
+    body[data-phase="converging"] #starCanvas,
+    body[data-phase="reveal"] #starCanvas { opacity: 0.05; }
+
+    /* Shared Light-Phase Component Refinements (Steps 3, 4, Ceremony, Reveal) */
+    body[data-phase="flow"][data-step="3"] .hero-title,
+    body[data-phase="flow"][data-step="4"] .hero-title,
+    body[data-phase="converging"] .hero-title,
+    body[data-phase="reveal"] .hero-title,
+    body[data-phase="flow"][data-step="3"] .prompt-heading,
+    body[data-phase="flow"][data-step="4"] .prompt-heading {
+      text-shadow: none !important;
+    }
+    body[data-phase="flow"][data-step="3"] .orbital-ring,
+    body[data-phase="flow"][data-step="4"] .orbital-ring,
+    body[data-phase="converging"] .orbital-ring,
+    body[data-phase="reveal"] .orbital-ring {
+      border-color: rgba(143, 108, 54, 0.24) !important;
+      box-shadow: inset 0 0 36px rgba(168, 128, 66, 0.06) !important;
+    }
+    body[data-phase="flow"][data-step="3"] .aster-portal__arch-ring,
+    body[data-phase="flow"][data-step="4"] .aster-portal__arch-ring,
+    body[data-phase="converging"] .aster-portal__arch-ring,
+    body[data-phase="reveal"] .aster-portal__arch-ring {
+      border-color: rgba(143, 108, 54, 0.42) !important;
+    }
+    body[data-phase="flow"][data-step="3"] .aster-portal__tag,
+    body[data-phase="flow"][data-step="4"] .aster-portal__tag,
+    body[data-phase="converging"] .aster-portal__tag {
+      background: rgba(250, 246, 238, 0.88) !important;
+      color: #1F1914 !important;
+      border-color: rgba(143, 108, 54, 0.34) !important;
+    }
+    body[data-phase="flow"][data-step="3"] .choice-card,
+    body[data-phase="flow"][data-step="4"] .choice-card,
+    body[data-phase="flow"][data-step="3"] .orbit-btn,
+    body[data-phase="flow"][data-step="4"] .orbit-btn,
+    body[data-phase="flow"][data-step="3"] .mini-pill,
+    body[data-phase="flow"][data-step="4"] .mini-pill,
+    body[data-phase="reveal"] .companion-chip {
+      box-shadow: 0 8px 26px rgba(82, 60, 32, 0.07) !important;
+    }
+    body[data-phase="flow"][data-step="3"] .choice-card:hover,
+    body[data-phase="flow"][data-step="4"] .choice-card:hover,
+    body[data-phase="flow"][data-step="3"] .orbit-btn:hover,
+    body[data-phase="flow"][data-step="4"] .orbit-btn:hover {
+      box-shadow: 0 14px 36px rgba(82, 60, 32, 0.13), 0 0 24px rgba(168, 128, 66, 0.16) !important;
+    }
+    body[data-phase="flow"][data-step="4"] input[type="date"],
+    body[data-phase="flow"][data-step="4"] input[type="time"],
+    body[data-phase="flow"][data-step="4"] input[type="text"] {
+      color: #1A1511 !important;
+      color-scheme: light !important;
+    }
+    body[data-phase="flow"][data-step="4"] input[type="date"]::-webkit-calendar-picker-indicator,
+    body[data-phase="flow"][data-step="4"] input[type="time"]::-webkit-calendar-picker-indicator {
+      filter: none !important;
+      opacity: 0.72;
+    }
+    body[data-phase="reveal"] .hero-plate {
+      box-shadow: 0 34px 90px rgba(72, 52, 26, 0.22), 0 0 70px rgba(217, 188, 132, 0.28) !important;
+    }
+    body[data-phase="reveal"] .hero-plate__badge {
+      background: rgba(250, 246, 238, 0.88) !important;
+      border-color: rgba(143, 108, 54, 0.32) !important;
+    }
+    body[data-phase="reveal"] .hero-plate__badge-name {
+      color: #18130F !important;
+    }
+    body[data-phase="reveal"] .hero-plate__rim {
+      box-shadow: inset 0 0 0 1px rgba(143, 108, 54, 0.36) !important;
+    }
+    body[data-phase="flow"][data-step="3"] .orbit-piece__caption,
+    body[data-phase="flow"][data-step="4"] .orbit-piece__caption {
+      background: linear-gradient(to top, rgba(18, 14, 10, 0.88) 0%, rgba(18, 14, 10, 0.36) 58%, transparent 100%);
+    }
+    .orbit-piece__kicker { color: #EFE0BE !important; }
+    .orbit-piece__title { color: #FAF6EE !important; }
+    /* Fix spotlight card sharpness & reduce dark drop shadows in light phases */
+    .orbit-piece.is-spotlight {
+      filter: none !important;
+      opacity: 1 !important;
+      z-index: 25 !important;
+    }
+    /* Unified YOUNOYA Ombré Melt (Dark → Light: #08060A → #18111B → #2F231B → #C9B295 → #EAE1D3 → #FAF6EE) */
+    body[data-phase="flow"][data-step="0"] .atmosphere {
+      background: linear-gradient(180deg, #08060A 0%, #120D15 55%, #18111B 100%) !important;
+    }
+    body[data-phase="flow"][data-step="1"] .atmosphere {
+      background: linear-gradient(180deg, #100B14 0%, #18111B 52%, #2F231B 100%) !important;
+    }
+    body[data-phase="flow"][data-step="2"] .atmosphere {
+      background: linear-gradient(180deg, #1D1518 0%, #2F231B 48%, #8E7354 100%) !important;
+    }
+    body[data-phase="flow"][data-step="3"] .atmosphere {
+      background: linear-gradient(180deg, #D5C3AA 0%, #EAE1D3 48%, #F6EFE4 100%) !important;
+    }
+    body[data-phase="flow"][data-step="4"] .atmosphere {
+      background: linear-gradient(180deg, #EAE1D3 0%, #F3ECE2 50%, #FAF6EE 100%) !important;
+    }
+    body[data-phase="converging"] .atmosphere,
+    body[data-phase="reveal"] .atmosphere {
+      background: linear-gradient(180deg, #F3ECE2 0%, #FAF6EE 52%, #EFE5D3 100%) !important;
+    }
+  </style>
+</head>
+<body data-phase="flow" data-step="0">
+
+  <!-- Deep Velvet Obsidian & Color-Shifting Aurora Mesh -->
+  <div class="atmosphere" aria-hidden="true">
+    <div class="aurora-orb aurora-orb--a"></div>
+    <div class="aurora-orb aurora-orb--b"></div>
+    <div class="aurora-orb aurora-orb--c"></div>
+    <div class="intention-wash" id="intentionWash"></div>
+  </div>
+  <div class="grain-layer" aria-hidden="true"></div>
+  <canvas id="starCanvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Spinning 3D Orbital Rings -->
+  <div class="orbital-rings" aria-hidden="true">
+    <div class="orbital-ring orbital-ring--outer"></div>
+    <div class="orbital-ring orbital-ring--inner"></div>
+  </div>
+
+  <!-- 3D Spatial Keepsake Orbit (8 Real Keepsakes) -->
+  <div class="keepsake-orbit" id="keepsakeOrbit" aria-hidden="true"></div>
+
+  <!-- Aster's Live Moving Character Portal (direct sibling so 3D keepsakes orbit behind & in front!) -->
+  <div class="aster-portal" id="asterPortal" aria-hidden="true">
+    <div class="aster-portal__float">
+      <div class="aster-portal__halo"></div>
+      <div class="aster-portal__arch-ring"></div>
+      <div class="aster-portal__frame">
+        <video
+          id="asterVideo"
+          class="aster-portal__media"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="/media/aster-lady-loop-poster-desktop-v3.webp"
+        >
+          <source src="/media/aster-lady-loop-desktop-v3.mp4" type="video/mp4" />
+        </video>
+        <img
+          id="asterFallback"
+          class="aster-portal__fallback"
+          src="/media/aster-3d-guide.webp"
+          alt="Aster, your YOUNOYA gifting guide"
+        />
+        <div class="aster-portal__vignette"></div>
+      </div>
+      <div class="aster-portal__tag">
+        <span class="aster-portal__dot"></span>
+        <span>Aster · Your Guide</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimalist Masthead (top: 66px clearance for parent switcher pill) -->
+  <header class="masthead">
+    <button type="button" class="brand-mark" id="brandHome" aria-label="YOUNOYA — begin again">
+      <span class="brand-mark__gem" aria-hidden="true"></span>
+      <span>YOUNOYA</span>
+    </button>
+    <div class="chapter-rail" aria-hidden="true">
+      <div class="chapter-pips" id="chapterPips">
+        <span class="chapter-pip is-active"></span>
+        <span class="chapter-pip"></span>
+        <span class="chapter-pip"></span>
+        <span class="chapter-pip"></span>
+        <span class="chapter-pip"></span>
+      </div>
+      <span class="chapter-count" id="chapterCount">01 / 05</span>
+    </div>
+  </header>
+
+  <!-- Main Stage -->
+  <main class="stage" id="mainStage">
+    <!-- Free-Flow Kinetic Typography & Interactive Controls -->
+    <section class="flow-column" id="flowColumn" aria-live="polite">
+      <span class="preface" id="stepPreface"></span>
+      <h1 class="headline" id="stepHeadline" tabindex="-1"></h1>
+      <div class="replies" id="stepReplies"></div>
+    </section>
+  </main>
+
+  <!-- Orbital Convergence Ceremony Overlay -->
+  <div class="converge-stage" id="convergeStage" aria-live="polite" aria-hidden="true">
+    <p class="converge-caption" id="convergeCaption">Listening to your intention…</p>
+    <p class="converge-sub">Aligning keepsakes in orbit</p>
+  </div>
+
+  <!-- 3D-Tilting Hero Reveal Plate -->
+  <section class="reveal-stage" id="revealStage" aria-label="Your curated keepsake">
+    <div class="reveal-layout">
+      <div class="tilt-shell" id="tiltShell">
+        <div class="hero-plate" id="heroPlate">
+          <img id="revealHeroImg" src="/media/shop-the-golden-flight-card.webp" alt="" />
+          <div class="hero-plate__sheen" id="heroSheen"></div>
+          <div class="hero-plate__rim"></div>
+          <div class="hero-plate__badge">
+            <div class="hero-plate__badge-kicker" id="revealBadgeKicker"></div>
+            <div class="hero-plate__badge-name" id="revealBadgeName"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-copy">
+        <span class="reveal-kicker" id="revealKicker">Curated for your chapter</span>
+        <h2 class="reveal-title" id="revealTitle"></h2>
+        <p class="reveal-story" id="revealStory"></p>
+
+        <div class="reveal-echo" id="revealEcho"></div>
+
+        <div class="companions">
+          <p class="companions__label">Completing the keepsake pairing</p>
+          <div class="companions__row" id="companionsRow"></div>
+        </div>
+
+        <div class="reveal-actions">
+          <button type="button" class="primary-cta" id="beginAgainBtn">
+            <span>Begin again</span>
+            <span class="arrow-orb" aria-hidden="true">
+              <svg class="arrow-exit" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <svg class="arrow-enter" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+          <button type="button" class="ghost-link ghost-link--inline" id="adjustAnswersBtn">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M13 8H3M7 4L3 8l4 4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Adjust choices</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* =================================================================
+         EXACT guideCopy.js COPY & DOMAIN DATA
+         ================================================================= */
+
+      const relations = ['Partner', 'Friend', 'Family', 'Colleague', 'Other'];
+
+      const moments = {
+        self: [
+          'A fresh start or new chapter',
+          'Celebrating a personal milestone',
+          'Finding calm & inner balance',
+          'A birthday celebration',
+          'A meaningful daily ritual',
+        ],
+        other: [
+          'Birthday celebration',
+          'Wedding or anniversary',
+          'Career milestone or new venture',
+          'New home or housewarming',
+          'Just because & gratitude',
+        ],
+      };
+
+      const intentions = [
+        {
+          id: 'love-connection',
+          name: 'Love & Connection',
+          note: 'Affection and closeness',
+          swatch: '#E07A97',
+          wash: '/media/love-connection.webp',
+          aurora: {
+            a: 'rgba(178, 58, 92, 0.5)',
+            b: 'rgba(98, 28, 58, 0.44)',
+            c: 'rgba(218, 152, 128, 0.34)',
+            accent: '#E89EB2',
+            glow: 'rgba(196, 82, 114, 0.36)',
+          },
+          heroId: 'flamingo-grace',
+          revealHeadline: 'Flamingo <em>Grace</em>',
+          revealStory:
+            'Chosen for warmth, unspoken affection, and devotion that stays soft over time. Flamingo Grace carries a poised rose-gold presence — a luminous keepsake meant to honour closeness without excess.',
+          companions: ['sacred-beetle', 'the-verdant-rising'],
+        },
+        {
+          id: 'confidence-power',
+          name: 'Career & Confidence',
+          note: 'Clarity and self-belief',
+          swatch: '#E8A44F',
+          wash: '/media/confidence-personal-power.webp',
+          aurora: {
+            a: 'rgba(210, 122, 42, 0.5)',
+            b: 'rgba(116, 56, 20, 0.42)',
+            c: 'rgba(232, 190, 108, 0.32)',
+            accent: '#F0BC72',
+            glow: 'rgba(218, 140, 62, 0.36)',
+          },
+          heroId: 'wild-poise',
+          revealHeadline: 'Wild <em>Poise</em>',
+          revealStory:
+            'Crafted for bold beginnings, sharpened focus, and quiet conviction. Wild Poise holds grounded amber energy — a talismanic companion for stepping into new rooms and owning the chapter ahead.',
+          companions: ['jaguar-poise', 'vivid-toucan'],
+        },
+        {
+          id: 'vitality-balance',
+          name: 'Peace & Inner Balance',
+          note: 'Calm and grounding',
+          swatch: '#57B894',
+          wash: '/media/vitality-inner-balance.webp',
+          aurora: {
+            a: 'rgba(34, 134, 98, 0.48)',
+            b: 'rgba(16, 68, 56, 0.44)',
+            c: 'rgba(156, 204, 178, 0.28)',
+            accent: '#7BD1B0',
+            glow: 'rgba(56, 168, 128, 0.34)',
+          },
+          heroId: 'the-verdant-rising',
+          revealHeadline: 'The Verdant <em>Rising</em>',
+          revealStory:
+            'Selected to invite stillness, renewal, and steady breath. The Verdant Rising mirrors calm botanical strength — an unhurried keepsake that restores equilibrium to every daily ritual.',
+          companions: ['sacred-beetle', 'toucan-muse'],
+        },
+        {
+          id: 'wealth-prosperity',
+          name: 'Abundance & Good Fortune',
+          note: 'Growth and possibility',
+          swatch: '#E4C36A',
+          wash: '/media/wealth-prosperity.webp',
+          aurora: {
+            a: 'rgba(212, 162, 46, 0.5)',
+            b: 'rgba(118, 82, 22, 0.42)',
+            c: 'rgba(238, 212, 134, 0.32)',
+            accent: '#EED183',
+            glow: 'rgba(218, 174, 68, 0.38)',
+          },
+          heroId: 'the-golden-flight',
+          revealHeadline: 'The Golden <em>Flight</em>',
+          revealStory:
+            'Curated for expansive horizons, radiant gratitude, and welcoming fortune. The Golden Flight catches warm honey light from every angle — an heirloom piece designed to mark meaningful prosperity.',
+          companions: ['vivid-toucan', 'jaguar-poise'],
+        },
+      ];
+
+      const DEFAULT_AURORA = {
+        a: 'rgba(201, 164, 98, 0.42)',
+        b: 'rgba(114, 78, 42, 0.34)',
+        c: 'rgba(74, 52, 92, 0.36)',
+        accent: '#DFC289',
+        glow: 'rgba(217, 188, 132, 0.28)',
+      };
+
+      const questions = (self) => [
+        'Who are we choosing for?',
+        self ? 'What may I call you?' : 'What may I call them?',
+        self ? 'What moment are we celebrating?' : 'What occasion are we celebrating?',
+        'What feeling would you like this gift to carry?',
+        self ? 'Shall we make it more personal?' : 'Shall we make their gift more personal?',
+      ];
+
+      const prefaces = [
+        'Every thoughtful gift begins with someone.',
+        'Let’s put a name to this chapter.',
+        'Tell me a little about the moment.',
+        'Choose the intention behind your gift.',
+        'Birth details are completely optional.',
+      ];
+
+      /* 8 Real Keepsake Photo Plates Orbiting in 3D Space */
+      const keepsakes = [
+        {
+          id: 'flamingo-grace',
+          title: 'Flamingo Grace',
+          kicker: 'Love & Connection',
+          src: '/media/shop-flamingo-grace-card.webp',
+          intention: 'love-connection',
+          angle: 0.25,
+          rx: 0.39,
+          ry: 0.31,
+          rz: 260,
+          speed: 0.088,
+          wobbleX: 28,
+          wobbleY: 22,
+          phase: 0.4,
+        },
+        {
+          id: 'wild-poise',
+          title: 'Wild Poise',
+          kicker: 'Career & Confidence',
+          src: '/media/shop-wild-poise-card.webp',
+          intention: 'confidence-power',
+          angle: 1.05,
+          rx: 0.43,
+          ry: 0.27,
+          rz: 240,
+          speed: 0.076,
+          wobbleX: 24,
+          wobbleY: 30,
+          phase: 1.9,
+        },
+        {
+          id: 'the-golden-flight',
+          title: 'The Golden Flight',
+          kicker: 'Abundance & Good Fortune',
+          src: '/media/shop-the-golden-flight-card.webp',
+          intention: 'wealth-prosperity',
+          angle: 1.9,
+          rx: 0.36,
+          ry: 0.35,
+          rz: 270,
+          speed: 0.095,
+          wobbleX: 32,
+          wobbleY: 20,
+          phase: 2.7,
+        },
+        {
+          id: 'the-verdant-rising',
+          title: 'The Verdant Rising',
+          kicker: 'Peace & Inner Balance',
+          src: '/media/shop-the-verdant-rising-card.webp',
+          intention: 'vitality-balance',
+          angle: 2.72,
+          rx: 0.44,
+          ry: 0.32,
+          rz: 220,
+          speed: 0.072,
+          wobbleX: 22,
+          wobbleY: 26,
+          phase: 3.5,
+        },
+        {
+          id: 'vivid-toucan',
+          title: 'Vivid Toucan Muse',
+          kicker: 'Radiance',
+          src: '/media/shop-vivid-toucan-muse-card.webp',
+          intention: null,
+          angle: 3.55,
+          rx: 0.38,
+          ry: 0.28,
+          rz: 290,
+          speed: 0.082,
+          wobbleX: 26,
+          wobbleY: 24,
+          phase: 4.3,
+        },
+        {
+          id: 'sacred-beetle',
+          title: 'Sacred Beetle',
+          kicker: 'Renewal',
+          src: '/media/beetle-keepsake.webp',
+          intention: null,
+          angle: 4.35,
+          rx: 0.46,
+          ry: 0.34,
+          rz: 250,
+          speed: 0.068,
+          wobbleX: 30,
+          wobbleY: 18,
+          phase: 5.1,
+        },
+        {
+          id: 'jaguar-poise',
+          title: 'Jaguar Poise',
+          kicker: 'Strength',
+          src: '/media/leopard-keepsake.webp',
+          intention: null,
+          angle: 5.15,
+          rx: 0.35,
+          ry: 0.33,
+          rz: 235,
+          speed: 0.091,
+          wobbleX: 20,
+          wobbleY: 28,
+          phase: 0.9,
+        },
+        {
+          id: 'toucan-muse',
+          title: 'Toucan Muse',
+          kicker: 'Expression',
+          src: '/media/toucan-keepsake.webp',
+          intention: null,
+          angle: 5.88,
+          rx: 0.41,
+          ry: 0.26,
+          rz: 265,
+          speed: 0.079,
+          wobbleX: 24,
+          wobbleY: 22,
+          phase: 2.2,
+        },
+      ];
+
+      /* =================================================================
+         STATE & DOM REFERENCES
+         ================================================================= */
+
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      const state = {
+        phase: 'flow', // 'flow' | 'converging' | 'reveal'
+        step: 0,
+        hoveredIntention: null,
+        values: {
+          forWhom: 'self',
+          name: '',
+          relation: '',
+          moment: '',
+          intention: '',
+          birthDate: '',
+          birthTime: '',
+          birthCity: '',
+        },
+      };
+
+      const body = document.body;
+      const root = document.documentElement;
+      const orbitContainer = document.getElementById('keepsakeOrbit');
+      const intentionWash = document.getElementById('intentionWash');
+      const stepPreface = document.getElementById('stepPreface');
+      const stepHeadline = document.getElementById('stepHeadline');
+      const stepReplies = document.getElementById('stepReplies');
+      const chapterPips = Array.from(document.querySelectorAll('#chapterPips .chapter-pip'));
+      const chapterCount = document.getElementById('chapterCount');
+      const convergeCaption = document.getElementById('convergeCaption');
+      const asterVideo = document.getElementById('asterVideo');
+      const asterFallback = document.getElementById('asterFallback');
+      const heroPlate = document.getElementById('heroPlate');
+      const heroSheen = document.getElementById('heroSheen');
+      const tiltShell = document.getElementById('tiltShell');
+      const revealHeroImg = document.getElementById('revealHeroImg');
+      const revealBadgeKicker = document.getElementById('revealBadgeKicker');
+      const revealBadgeName = document.getElementById('revealBadgeName');
+      const revealKicker = document.getElementById('revealKicker');
+      const revealTitle = document.getElementById('revealTitle');
+      const revealStory = document.getElementById('revealStory');
+      const revealEcho = document.getElementById('revealEcho');
+      const companionsRow = document.getElementById('companionsRow');
+
+      /* Video graceful fallback & reduced motion handling */
+      if (asterVideo) {
+        const showFallback = () => {
+          asterVideo.style.display = 'none';
+          asterFallback.style.display = 'block';
+        };
+        asterVideo.addEventListener('error', showFallback, true);
+        if (prefersReduced) {
+          asterVideo.pause();
+          asterVideo.removeAttribute('autoplay');
+        } else {
+          asterVideo.play().catch(() => {});
+        }
+      }
+
+      /* =================================================================
+         AURORA MORPHING
+         ================================================================= */
+
+      function applyAurora(intentionId) {
+        const found = intentions.find((i) => i.id === intentionId);
+        const palette = found ? found.aurora : DEFAULT_AURORA;
+
+        root.style.setProperty('--aurora-a', palette.a);
+        root.style.setProperty('--aurora-b', palette.b);
+        root.style.setProperty('--aurora-c', palette.c);
+        root.style.setProperty('--aurora-accent', palette.accent);
+        root.style.setProperty('--aurora-glow', palette.glow);
+
+        if (found) {
+          intentionWash.style.backgroundImage = `url("${found.wash}")`;
+          intentionWash.classList.add('is-active');
+        } else {
+          intentionWash.classList.remove('is-active');
+        }
+      }
+
+      function syncActiveIntentionAtmosphere() {
+        const activeId = state.hoveredIntention || state.values.intention || null;
+        applyAurora(activeId);
+        const spotlightActive = Boolean(
+          state.phase === 'flow' &&
+          state.step === 3 &&
+          state.hoveredIntention &&
+          window.innerWidth >= 960
+        );
+        body.classList.toggle('has-spotlight', spotlightActive);
+      }
+
+      /* =================================================================
+         3D SPATIAL KEEPSAKE ORBIT ENGINE (Damped Mouse-Reactive rAF!)
+         ================================================================= */
+
+      const pieceNodes = keepsakes.map((piece) => {
+        const el = document.createElement('div');
+        el.className = 'orbit-piece';
+        el.dataset.id = piece.id;
+        el.innerHTML = `
+          <img src="${piece.src}" alt="${piece.title}" loading="eager" decoding="sync" fetchpriority="high" />
+          <div class="orbit-piece__caption">
+            <span class="orbit-piece__kicker">${piece.kicker}</span>
+            <span class="orbit-piece__title">${piece.title}</span>
+          </div>
+        `;
+        orbitContainer.appendChild(el);
+        return {
+          ...piece,
+          el,
+          curX: 0,
+          curY: 0,
+          curScale: 0.75,
+          curOpacity: 0,
+          curBlur: 0,
+          curRotY: 0,
+          curRotX: 0,
+          curRotZ: 0,
+          spotMix: 0,
+        };
+      });
+
+      const pointer = { x: 0, y: 0, smoothX: 0, smoothY: 0 };
+      let convergeMix = 0;
+      let swirlAngle = 0;
+      let simTime = 0;
+      let lastTs = performance.now();
+
+      if (isFinePointer && !prefersReduced) {
+        window.addEventListener(
+          'pointermove',
+          (e) => {
+            pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
+            pointer.y = (e.clientY / window.innerHeight) * 2 - 1;
+          },
+          { passive: true }
+        );
+      }
+
+      function updateOrbit(now) {
+        const dt = Math.min(0.05, (now - lastTs) / 1000);
+        lastTs = now;
+
+        const isMobile = window.innerWidth < 960;
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+
+        if (!prefersReduced) {
+          simTime += dt;
+          pointer.smoothX += (pointer.x - pointer.smoothX) * 0.055;
+          pointer.smoothY += (pointer.y - pointer.smoothY) * 0.055;
+        }
+
+        const targetConverge = state.phase === 'converging' ? 1 : 0;
+        convergeMix += (targetConverge - convergeMix) * (prefersReduced ? 1 : 0.048);
+
+        if (state.phase === 'converging' && !prefersReduced) {
+          swirlAngle += dt * 1.65;
+        } else {
+          swirlAngle += dt * 0.0;
+        }
+
+        const spotlightIntentionId =
+          state.phase === 'flow' && state.step === 3 && !isMobile
+            ? state.hoveredIntention
+            : null;
+        const anySpotlight = Boolean(spotlightIntentionId);
+
+        const radiusFactor = state.phase === 'reveal' ? 1.24 : anySpotlight ? 1.15 : 1;
+
+        for (let i = 0; i < pieceNodes.length; i++) {
+          const p = pieceNodes[i];
+          const isSpotlight = Boolean(spotlightIntentionId && p.intention === spotlightIntentionId);
+          const spotTarget = isSpotlight ? 1 : 0;
+          p.spotMix += (spotTarget - p.spotMix) * (prefersReduced ? 1 : 0.09);
+
+          p.el.classList.toggle('is-spotlight', p.spotMix > 0.42);
+
+          // Organic 3D sinusoidal elliptical trajectory
+          const theta = p.angle + simTime * p.speed + swirlAngle * (1 + i * 0.03);
+          const baseRx = vw * (isMobile ? p.rx * 1.08 : p.rx) * radiusFactor;
+          const baseRy = vh * (isMobile ? p.ry * 1.18 : p.ry) * radiusFactor;
+
+          const wobbleX = prefersReduced ? 0 : Math.sin(simTime * 0.55 + p.phase) * p.wobbleX;
+          const wobbleY = prefersReduced ? 0 : Math.cos(simTime * 0.48 + p.phase * 1.2) * p.wobbleY;
+
+          let tx = Math.cos(theta) * baseRx + wobbleX;
+          let ty = Math.sin(theta) * baseRy + wobbleY;
+          let tz = Math.sin(theta) * p.rz;
+
+          // Keep orbit centered slightly right of the headline on desktop for open breathing room
+          if (!isMobile && state.phase === 'flow') {
+            tx += vw * 0.08;
+          }
+
+          // Damped mouse parallax proportional to depth
+          const depthNorm = (tz + p.rz) / (2 * p.rz); // 0 (back) -> 1 (front)
+          tx += pointer.smoothX * (18 + depthNorm * 36);
+          ty += pointer.smoothY * (14 + depthNorm * 28);
+
+          // Scale, opacity, blur from z-depth
+          let tScale = isMobile
+            ? 0.52 + depthNorm * 0.3
+            : 0.62 + depthNorm * 0.44;
+          let tOpacity = isMobile
+            ? 0.14 + depthNorm * 0.22
+            : 0.24 + depthNorm * 0.54;
+          let tBlur = (1 - depthNorm) * (isMobile ? 2.4 : 3.2);
+
+          // Gentle 3D tilt following orbit tangent & cursor
+          let tRotY = -Math.cos(theta) * 18 + pointer.smoothX * 14;
+          let tRotX = Math.sin(theta) * 8 - pointer.smoothY * 10;
+          let tRotZ = Math.sin(simTime * 0.4 + p.phase) * 5;
+
+          // Dim & soften background orbiters when spotlighting or revealing
+          if (anySpotlight && !isSpotlight) {
+            tOpacity *= 0.34;
+            tBlur += 2.6;
+            tScale *= 0.88;
+          }
+
+          if (state.phase === 'reveal') {
+            tOpacity *= 0.34;
+            tBlur += 2.2;
+          }
+
+          // Converging golden-ratio inward vortex!
+          if (convergeMix > 0.005) {
+            const tightAngle = p.angle + simTime * 1.45 + i * 0.12;
+            const ringR = (isMobile ? 118 : 225) * (1 - convergeMix * 0.56);
+            const cx = Math.cos(tightAngle) * ringR;
+            const cy = Math.sin(tightAngle) * (ringR * 0.72);
+            tx = tx * (1 - convergeMix) + cx * convergeMix;
+            ty = ty * (1 - convergeMix) + cy * convergeMix;
+            tScale = tScale * (1 - convergeMix) + 0.62 * convergeMix;
+            tOpacity = tOpacity * (1 - convergeMix) + 0.86 * convergeMix;
+            tBlur = tBlur * (1 - convergeMix);
+            tRotZ = tRotZ * (1 - convergeMix) + Math.sin(tightAngle) * 14 * convergeMix;
+          }
+
+          // Spotlight pull-forward to right-center hero showcase (never covers headline!)
+          if (p.spotMix > 0.004) {
+            const sm = p.spotMix;
+            const sx = vw * 0.22 + pointer.smoothX * 18;
+            const sy = -vh * 0.02 + pointer.smoothY * 14;
+            tx = tx * (1 - sm) + sx * sm;
+            ty = ty * (1 - sm) + sy * sm;
+            tScale = tScale * (1 - sm) + 1.82 * sm;
+            tOpacity = tOpacity * (1 - sm) + 1.0 * sm;
+            tBlur = tBlur * (1 - sm);
+            tRotY = tRotY * (1 - sm) + pointer.smoothX * 16 * sm;
+            tRotX = tRotX * (1 - sm) - pointer.smoothY * 12 * sm;
+            tRotZ = tRotZ * (1 - sm) * 0.2;
+          }
+
+          // Smooth exponential interpolation
+          const k = prefersReduced ? 1 : 0.12;
+          p.curX += (tx - p.curX) * k;
+          p.curY += (ty - p.curY) * k;
+          p.curScale += (tScale - p.curScale) * k;
+          p.curOpacity += (tOpacity - p.curOpacity) * k;
+          p.curBlur += (tBlur - p.curBlur) * k;
+          p.curRotY += (tRotY - p.curRotY) * k;
+          p.curRotX += (tRotX - p.curRotX) * k;
+          p.curRotZ += (tRotZ - p.curRotZ) * k;
+
+          // Keep GPU textures crisp — avoid per-frame CSS blur() which causes Chromium tile drop/blank dark boxes
+          p.el.style.transform = `translate3d(calc(-50% + ${p.curX.toFixed(1)}px), calc(-50% + ${p.curY.toFixed(1)}px), 0) scale(${p.curScale.toFixed(3)}) rotateZ(${p.curRotZ.toFixed(2)}deg)`;
+          p.el.style.opacity = Math.max(0.28, p.curOpacity).toFixed(3);
+          p.el.style.filter = 'none';
+          if (isMobile) {
+            p.el.style.zIndex = '3';
+          } else if (p.spotMix > 0.35) {
+            p.el.style.zIndex = '16';
+          } else if (state.phase === 'converging') {
+            p.el.style.zIndex = depthNorm > 0.5 ? '9' : '4';
+          } else {
+            p.el.style.zIndex = depthNorm > 0.62 ? '8' : '4';
+          }
+        }
+
+        requestAnimationFrame(updateOrbit);
+      }
+
+      /* =================================================================
+         AMBIENT STARLIGHT DUST CANVAS
+         ================================================================= */
+
+      const canvas = document.getElementById('starCanvas');
+      const ctx = canvas.getContext('2d');
+      let stars = [];
+
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = window.innerWidth * dpr;
+        canvas.height = window.innerHeight * dpr;
+        canvas.style.width = `${window.innerWidth}px`;
+        canvas.style.height = `${window.innerHeight}px`;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const count = window.innerWidth < 768 ? 34 : 68;
+        stars = Array.from({ length: count }, () => ({
+          x: Math.random() * window.innerWidth,
+          y: Math.random() * window.innerHeight,
+          r: 0.6 + Math.random() * 1.4,
+          vy: -0.06 - Math.random() * 0.14,
+          vx: (Math.random() - 0.5) * 0.08,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.18 + Math.random() * 0.45,
+        }));
+      }
+
+      function drawStars(now) {
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        const t = now * 0.001;
+        for (const s of stars) {
+          if (!prefersReduced) {
+            s.y += s.vy * (state.phase === 'converging' ? 2.4 : 1);
+            s.x += s.vx;
+            if (s.y < -4) s.y = window.innerHeight + 4;
+            if (s.x < -4) s.x = window.innerWidth + 4;
+            if (s.x > window.innerWidth + 4) s.x = -4;
+          }
+          const twinkle = 0.55 + 0.45 * Math.sin(t * 1.6 + s.phase);
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(240, 224, 186, ${(s.alpha * twinkle).toFixed(3)})`;
+          ctx.fill();
+        }
+        if (!prefersReduced) {
+          requestAnimationFrame(drawStars);
+        }
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+      requestAnimationFrame(drawStars);
+      requestAnimationFrame(updateOrbit);
+
+      /* =================================================================
+         MAGNETIC CURSOR PULL ON CAPSULE BUTTONS
+         ================================================================= */
+
+      function attachMagnetic(btn) {
+        if (!isFinePointer || prefersReduced) return;
+        btn.addEventListener('pointermove', (e) => {
+          const rect = btn.getBoundingClientRect();
+          const dx = (e.clientX - (rect.left + rect.width / 2)) / (rect.width / 2);
+          const dy = (e.clientY - (rect.top + rect.height / 2)) / (rect.height / 2);
+          btn.style.setProperty('--mag-x', `${(dx * 6).toFixed(1)}px`);
+          btn.style.setProperty('--mag-y', `${(dy * 4).toFixed(1)}px`);
+        });
+        btn.addEventListener('pointerleave', () => {
+          btn.style.setProperty('--mag-x', '0px');
+          btn.style.setProperty('--mag-y', '0px');
+        });
+      }
+
+      /* =================================================================
+         ARROW ICON HTML
+         ================================================================= */
+
+      const ARROW_ORB = `
+        <span class="arrow-orb" aria-hidden="true">
+          <svg class="arrow-exit" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg class="arrow-enter" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2.5 8h11M9 3.5L13.5 8 9 12.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+      `;
+
+      const BACK_ARROW = `
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M13 8H3M7 4L3 8l4 4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      `;
+
+      /* =================================================================
+         KINETIC WORD-BY-WORD HEADLINE REVEAL
+         ================================================================= */
+
+      function renderKineticHeadline(text) {
+        const italicKeywords = new Set([
+          'choosing',
+          'chapter?',
+          'call',
+          'celebrating?',
+          'feeling',
+          'carry?',
+          'personal?',
+          'moment',
+          'occasion',
+        ]);
+        const words = text.split(' ');
+        stepHeadline.classList.remove('is-in');
+        stepHeadline.innerHTML = words
+          .map((w, i) => {
+            const isItalic = italicKeywords.has(w.toLowerCase()) || i >= words.length - 1;
+            const delay = prefersReduced ? 0 : i * 52;
+            return `<span class="word-mask"><span class="word-inner${isItalic ? ' is-italic' : ''}" style="transition-delay:${delay}ms">${w}</span></span>`;
+          })
+          .join('');
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            stepHeadline.classList.add('is-in');
+          });
+        });
+      }
+
+      /* =================================================================
+         UPDATE PROGRESS RAIL
+         ================================================================= */
+
+      function updateProgress() {
+        const displayIdx = state.phase === 'flow' ? state.step : 4;
+        chapterPips.forEach((pip, i) => {
+          pip.classList.toggle('is-active', state.phase === 'flow' && i === state.step);
+          pip.classList.toggle('is-done', state.phase !== 'flow' || i < state.step);
+        });
+        chapterCount.textContent =
+          state.phase === 'reveal' ? 'Curated' : `0${displayIdx + 1} / 05`;
+      }
+
+      /* =================================================================
+         RENDER CURRENT STEP
+         ================================================================= */
+
+      function addBackLink(parent) {
+        if (state.step === 0) return;
+        const back = document.createElement('button');
+        back.type = 'button';
+        back.className = 'ghost-link';
+        back.innerHTML = `${BACK_ARROW}<span>Go back</span>`;
+        back.addEventListener('click', () => goToStep(state.step - 1));
+        parent.appendChild(back);
+      }
+
+      function revealCapsules() {
+        const items = stepReplies.querySelectorAll('.capsule-choice');
+        items.forEach((el, i) => {
+          el.style.transitionDelay = prefersReduced ? '0ms' : `${110 + i * 65}ms`;
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              el.classList.add('is-in');
+            });
+          });
+          // Remove stagger delay after initial entrance so hover feels instantaneous
+          setTimeout(() => {
+            el.style.transitionDelay = '0ms';
+          }, prefersReduced ? 0 : 750 + i * 65);
+        });
+      }
+
+      function goToStep(nextStep) {
+        state.phase = 'flow';
+        state.step = Math.max(0, Math.min(4, nextStep));
+        state.hoveredIntention = null;
+        body.dataset.phase = 'flow';
+        body.dataset.step = String(state.step);
+        syncActiveIntentionAtmosphere();
+        renderStep();
+      }
+
+      function renderStep() {
+        const self = state.values.forWhom === 'self';
+        const titles = questions(self);
+
+        updateProgress();
+
+        stepPreface.classList.remove('is-in');
+        stepPreface.textContent = prefaces[state.step];
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => stepPreface.classList.add('is-in'));
+        });
+
+        renderKineticHeadline(titles[state.step]);
+
+        stepReplies.className = 'replies';
+        stepReplies.innerHTML = '';
+
+        /* ---------------- STEP 0: For myself / For someone I cherish ---------------- */
+        if (state.step === 0) {
+          stepReplies.classList.add('replies--duo');
+          const opts = [
+            { value: 'self', label: 'For myself', note: 'A piece for my own chapter' },
+            { value: 'other', label: 'For someone I cherish', note: 'A thoughtful gift, chosen just for them' },
+          ];
+          opts.forEach((opt) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `capsule-choice${state.values.forWhom === opt.value ? ' is-selected' : ''}`;
+            btn.setAttribute('aria-pressed', String(state.values.forWhom === opt.value));
+            btn.innerHTML = `
+              <span class="capsule-choice__copy">
+                <span class="capsule-choice__label">${opt.label}</span>
+                <span class="capsule-choice__note">${opt.note}</span>
+              </span>
+              ${ARROW_ORB}
+            `;
+            attachMagnetic(btn);
+            btn.addEventListener('click', () => {
+              state.values.forWhom = opt.value;
+              if (opt.value === 'self') state.values.relation = '';
+              state.values.moment = '';
+              goToStep(1);
+            });
+            stepReplies.appendChild(btn);
+          });
+          revealCapsules();
+        }
+
+        /* ---------------- STEP 1: Name + Optional Relation ---------------- */
+        if (state.step === 1) {
+          const form = document.createElement('form');
+          form.noValidate = true;
+
+          const nameField = document.createElement('div');
+          nameField.className = 'open-field';
+          nameField.innerHTML = `
+            <label class="open-field__label" for="guideName">${self ? 'Your name' : 'Their name'}</label>
+            <div class="open-field__row">
+              <input
+                id="guideName"
+                class="open-input"
+                type="text"
+                maxlength="70"
+                autocomplete="given-name"
+                placeholder="${self ? 'You can call me…' : 'Their first name…'}"
+                value="${escapeAttr(state.values.name)}"
+              />
+            </div>
+          `;
+          form.appendChild(nameField);
+
+          let relationInputWrap = null;
+          if (!self) {
+            relationInputWrap = document.createElement('div');
+            relationInputWrap.innerHTML = `<p class="chip-legend">Your connection</p>`;
+            const group = document.createElement('div');
+            group.className = 'chip-group';
+            relations.forEach((rel) => {
+              const chip = document.createElement('button');
+              chip.type = 'button';
+              chip.className = `mini-pill${state.values.relation === rel ? ' is-selected' : ''}`;
+              chip.setAttribute('aria-pressed', String(state.values.relation === rel));
+              chip.textContent = rel;
+              chip.addEventListener('click', () => {
+                state.values.relation = rel;
+                group.querySelectorAll('.mini-pill').forEach((c) => {
+                  const active = c.textContent === rel;
+                  c.classList.toggle('is-selected', active);
+                  c.setAttribute('aria-pressed', String(active));
+                });
+                syncContinueBtn();
+              });
+              group.appendChild(chip);
+            });
+            relationInputWrap.appendChild(group);
+            form.appendChild(relationInputWrap);
+          }
+
+          const cta = document.createElement('button');
+          cta.type = 'submit';
+          cta.className = 'primary-cta';
+          cta.innerHTML = `<span>Continue</span>${ARROW_ORB}`;
+          attachMagnetic(cta);
+          form.appendChild(cta);
+
+          const input = nameField.querySelector('input');
+          const syncContinueBtn = () => {
+            cta.disabled = !state.values.name.trim() || (!self && !state.values.relation);
+          };
+          input.addEventListener('input', (e) => {
+            state.values.name = e.target.value;
+            syncContinueBtn();
+          });
+          syncContinueBtn();
+
+          form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (!state.values.name.trim() || (!self && !state.values.relation)) return;
+            goToStep(2);
+          });
+
+          stepReplies.appendChild(form);
+          addBackLink(stepReplies);
+          setTimeout(() => input.focus({ preventScroll: true }), 140);
+        }
+
+        /* ---------------- STEP 2: Occasion / Moment ---------------- */
+        if (state.step === 2) {
+          const list = moments[state.values.forWhom];
+          list.forEach((momentLabel) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `capsule-choice${state.values.moment === momentLabel ? ' is-selected' : ''}`;
+            btn.setAttribute('aria-pressed', String(state.values.moment === momentLabel));
+            btn.innerHTML = `
+              <span class="capsule-choice__copy">
+                <span class="capsule-choice__label">${momentLabel}</span>
+              </span>
+              ${ARROW_ORB}
+            `;
+            attachMagnetic(btn);
+            btn.addEventListener('click', () => {
+              state.values.moment = momentLabel;
+              goToStep(3);
+            });
+            stepReplies.appendChild(btn);
+          });
+          addBackLink(stepReplies);
+          revealCapsules();
+        }
+
+        /* ---------------- STEP 3: Intention (Flying Keepsake Spotlight!) ---------------- */
+        if (state.step === 3) {
+          stepReplies.classList.add('replies--intentions');
+          intentions.forEach((item) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `capsule-choice${state.values.intention === item.id ? ' is-selected' : ''}`;
+            btn.setAttribute('aria-pressed', String(state.values.intention === item.id));
+            btn.innerHTML = `
+              <span class="capsule-choice__copy">
+                <span class="capsule-choice__label">
+                  <span class="capsule-choice__swatch" style="background:${item.swatch};color:${item.swatch}"></span>${item.name}
+                </span>
+                <span class="capsule-choice__note">${item.note}</span>
+              </span>
+              ${ARROW_ORB}
+            `;
+            attachMagnetic(btn);
+
+            const enter = () => {
+              state.hoveredIntention = item.id;
+              syncActiveIntentionAtmosphere();
+            };
+            const leave = () => {
+              if (state.hoveredIntention === item.id) {
+                state.hoveredIntention = null;
+                syncActiveIntentionAtmosphere();
+              }
+            };
+
+            btn.addEventListener('pointerenter', enter);
+            btn.addEventListener('focus', enter);
+            btn.addEventListener('pointerleave', leave);
+            btn.addEventListener('blur', leave);
+
+            btn.addEventListener('click', () => {
+              state.values.intention = item.id;
+              state.hoveredIntention = null;
+              goToStep(4);
+            });
+            stepReplies.appendChild(btn);
+          });
+
+          const hint = document.createElement('p');
+          hint.className = 'spotlight-hint';
+          hint.textContent = 'Hover an intention to draw its keepsake from orbit';
+          stepReplies.appendChild(hint);
+
+          addBackLink(stepReplies);
+          revealCapsules();
+        }
+
+        /* ---------------- STEP 4: Optional Birth Details ---------------- */
+        if (state.step === 4) {
+          const form = document.createElement('form');
+          form.noValidate = true;
+
+          const grid = document.createElement('div');
+          grid.className = 'birth-grid';
+          grid.innerHTML = `
+            <div class="open-field">
+              <label class="open-field__label" for="birthDate">Date of birth</label>
+              <div class="open-field__row">
+                <input id="birthDate" class="open-input" type="date" value="${escapeAttr(state.values.birthDate)}" />
+              </div>
+            </div>
+            <div class="open-field">
+              <label class="open-field__label" for="birthTime">Time of birth</label>
+              <div class="open-field__row">
+                <input id="birthTime" class="open-input" type="time" value="${escapeAttr(state.values.birthTime)}" />
+              </div>
+            </div>
+            <div class="open-field open-field--full">
+              <label class="open-field__label" for="birthCity">City of birth</label>
+              <div class="open-field__row">
+                <input id="birthCity" class="open-input" type="text" placeholder="Optional — for a deeper planetary reading" value="${escapeAttr(state.values.birthCity)}" />
+              </div>
+            </div>
+          `;
+          form.appendChild(grid);
+
+          grid.querySelector('#birthDate').addEventListener('input', (e) => {
+            state.values.birthDate = e.target.value;
+          });
+          grid.querySelector('#birthTime').addEventListener('input', (e) => {
+            state.values.birthTime = e.target.value;
+          });
+          grid.querySelector('#birthCity').addEventListener('input', (e) => {
+            state.values.birthCity = e.target.value;
+          });
+
+          const row = document.createElement('div');
+          row.className = 'cta-row';
+          const recipientName = self ? 'you' : state.values.name.trim() || 'them';
+          const revealBtn = document.createElement('button');
+          revealBtn.type = 'submit';
+          revealBtn.className = 'primary-cta';
+          revealBtn.innerHTML = `<span>Find a piece for ${escapeHtml(recipientName)}</span>${ARROW_ORB}`;
+          attachMagnetic(revealBtn);
+          row.appendChild(revealBtn);
+          form.appendChild(row);
+
+          const note = document.createElement('p');
+          note.className = 'quiet-note';
+          note.textContent = 'Leave blank if you prefer — your chosen intention already guides Aster’s selection.';
+          form.appendChild(note);
+
+          form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            startConvergenceCeremony();
+          });
+
+          stepReplies.appendChild(form);
+          addBackLink(stepReplies);
+        }
+      }
+
+      /* =================================================================
+         ORBITAL CONVERGENCE CEREMONY & REVEAL
+         ================================================================= */
+
+      let ceremonyTimers = [];
+
+      function clearCeremonyTimers() {
+        ceremonyTimers.forEach((id) => clearTimeout(id));
+        ceremonyTimers = [];
+      }
+
+      function startConvergenceCeremony() {
+        clearCeremonyTimers();
+        state.phase = 'converging';
+        state.hoveredIntention = null;
+        body.dataset.phase = 'converging';
+        body.classList.remove('has-spotlight');
+        updateProgress();
+
+        const selectedIntention =
+          intentions.find((i) => i.id === state.values.intention) || intentions[3];
+        applyAurora(selectedIntention.id);
+
+        if (prefersReduced) {
+          showReveal();
+          return;
+        }
+
+        const lines = [
+          'Listening to your intention…',
+          'Drawing the keepsakes together…',
+          `Unveiling a piece for ${state.values.forWhom === 'self' ? 'you' : state.values.name.trim() || 'them'}…`,
+        ];
+
+        convergeCaption.textContent = lines[0];
+        ceremonyTimers.push(
+          setTimeout(() => {
+            convergeCaption.style.opacity = '0';
+            setTimeout(() => {
+              convergeCaption.textContent = lines[1];
+              convergeCaption.style.opacity = '1';
+            }, 220);
+          }, 760)
+        );
+        ceremonyTimers.push(
+          setTimeout(() => {
+            convergeCaption.style.opacity = '0';
+            setTimeout(() => {
+              convergeCaption.textContent = lines[2];
+              convergeCaption.style.opacity = '1';
+            }, 220);
+          }, 1520)
+        );
+        ceremonyTimers.push(
+          setTimeout(() => {
+            showReveal();
+          }, 2350)
+        );
+      }
+
+      function showReveal() {
+        state.phase = 'reveal';
+        body.dataset.phase = 'reveal';
+        updateProgress();
+
+        const chosen =
+          intentions.find((i) => i.id === state.values.intention) || intentions[3];
+        const hero = keepsakes.find((k) => k.id === chosen.heroId) || keepsakes[2];
+        const self = state.values.forWhom === 'self';
+        const displayName = state.values.name.trim() || (self ? 'you' : 'someone cherished');
+
+        revealHeroImg.src = hero.src;
+        revealHeroImg.alt = hero.title;
+        revealBadgeKicker.textContent = chosen.name;
+        revealBadgeName.textContent = hero.title;
+
+        revealKicker.textContent = self
+          ? `Chosen for ${displayName}`
+          : `Chosen for ${displayName}${state.values.relation ? ` · ${state.values.relation}` : ''}`;
+        revealTitle.innerHTML = chosen.revealHeadline;
+        revealStory.textContent = chosen.revealStory;
+
+        // Echo selected details cleanly
+        const echoes = [];
+        if (state.values.moment) {
+          echoes.push({ label: self ? 'Chapter' : 'Occasion', val: state.values.moment });
+        }
+        echoes.push({ label: 'Intention', val: chosen.name });
+        if (state.values.birthCity.trim()) {
+          echoes.push({ label: 'Birth City', val: state.values.birthCity.trim() });
+        } else if (state.values.birthDate) {
+          echoes.push({ label: 'Birth Date', val: formatDateNice(state.values.birthDate) });
+        }
+        revealEcho.innerHTML = echoes
+          .map(
+            (e) => `
+            <div class="echo-item">
+              <span class="echo-item__label">${escapeHtml(e.label)}</span>
+              <span class="echo-item__val">${escapeHtml(e.val)}</span>
+            </div>
+          `
+          )
+          .join('');
+
+        // Companion keepsakes
+        companionsRow.innerHTML = chosen.companions
+          .map((id) => keepsakes.find((k) => k.id === id))
+          .filter(Boolean)
+          .map(
+            (comp) => `
+            <div class="companion-chip">
+              <img src="${comp.src}" alt="${escapeAttr(comp.title)}" />
+              <span>${escapeHtml(comp.title)}</span>
+            </div>
+          `
+          )
+          .join('');
+
+        // Reset tilt smoothly
+        heroPlate.style.setProperty('--tilt-x', '0deg');
+        heroPlate.style.setProperty('--tilt-y', '0deg');
+      }
+
+      /* Interactive 3D Tilt & Specular Sheen on Reveal Plate */
+      if (isFinePointer && !prefersReduced) {
+        tiltShell.addEventListener('pointermove', (e) => {
+          if (state.phase !== 'reveal') return;
+          const rect = heroPlate.getBoundingClientRect();
+          const px = (e.clientX - rect.left) / rect.width;
+          const py = (e.clientY - rect.top) / rect.height;
+          const rotY = (px - 0.5) * 18;
+          const rotX = (0.5 - py) * 14;
+          heroPlate.style.setProperty('--tilt-x', `${rotX.toFixed(2)}deg`);
+          heroPlate.style.setProperty('--tilt-y', `${rotY.toFixed(2)}deg`);
+          heroSheen.style.setProperty('--sheen-x', `${(px * 100).toFixed(1)}%`);
+          heroSheen.style.setProperty('--sheen-y', `${(py * 100).toFixed(1)}%`);
+        });
+        tiltShell.addEventListener('pointerleave', () => {
+          heroPlate.style.setProperty('--tilt-x', '0deg');
+          heroPlate.style.setProperty('--tilt-y', '0deg');
+          heroSheen.style.setProperty('--sheen-x', '50%');
+          heroSheen.style.setProperty('--sheen-y', '35%');
+        });
+      }
+
+      /* Reset & Navigation Controls */
+      function resetJourney() {
+        clearCeremonyTimers();
+        state.values = {
+          forWhom: 'self',
+          name: '',
+          relation: '',
+          moment: '',
+          intention: '',
+          birthDate: '',
+          birthTime: '',
+          birthCity: '',
+        };
+        goToStep(0);
+      }
+
+      document.getElementById('beginAgainBtn').addEventListener('click', resetJourney);
+      document.getElementById('brandHome').addEventListener('click', resetJourney);
+      document.getElementById('adjustAnswersBtn').addEventListener('click', () => {
+        clearCeremonyTimers();
+        goToStep(3);
+      });
+
+      attachMagnetic(document.getElementById('beginAgainBtn'));
+
+      /* Helpers */
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;');
+      }
+
+      function escapeAttr(str) {
+        return escapeHtml(str).replace(/"/g, '&quot;');
+      }
+
+      function formatDateNice(iso) {
+        const parts = iso.split('-');
+        if (parts.length !== 3) return iso;
+        const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        if (Number.isNaN(d.getTime())) return iso;
+        return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+      }
+
+      /* Kickoff */
+      renderStep();
+    })();
+  </script>
+</body>
+</html>

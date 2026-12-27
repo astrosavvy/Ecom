@@ -1,0 +1,1844 @@
+{
+  "schemaVersion": "3.0.0",
+  "count": 107,
+  "items": {
+    "amethyst-cluster-brass-cup": {
+      "slug": "amethyst-cluster-brass-cup",
+      "name": "Amethyst Cluster Brass Cup",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/amethyst-cup-800.webp",
+      "description": "A decorative brass cup featuring an amethyst crystal cluster, distinguished by its violet crystalline formations and warm metallic vessel. Its sculptural composition combines traditional symbolism with a distinctive display design.",
+      "howToUse": "Display it in the Northeast of your study, living room or personal reflection space, traditionally associated in Vastu with contemplation and clarity. Place it on a clean shelf or console as a decorative reminder of wisdom and thoughtful intentions.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:saturn"
+      ]
+    },
+    "amethyst-crystal-brass-cup": {
+      "slug": "amethyst-crystal-brass-cup",
+      "name": "Amethyst Crystal Brass Cup",
+      "category": "keepsake",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/amethyst-cup-800.webp",
+      "description": "A decorative brass cup holding amethyst crystals, combining the calming symbolism of purple crystal with the traditional association of a vessel ready to receive abundance and treasured opportunities.",
+      "howToUse": "Place it in the North of your study or workspace, traditionally associated in Vastu with opportunities and prosperity. Keep the cup clean and dry as a symbol of welcoming abundance.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:saturn"
+      ]
+    },
+    "amethyst-crystal-brass-cup-keepsake": {
+      "slug": "amethyst-crystal-brass-cup-keepsake",
+      "name": "Amethyst Crystal Brass Cup Keepsake",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/amethyst-cup-800.webp",
+      "description": "A decorative brass cup featuring an amethyst crystal formation, bringing together the rich purple tones of amethyst and the warm metallic finish of brass in a distinctive display keepsake.",
+      "howToUse": "Display it in the East of your study, office or living room, traditionally associated in Vastu with recognition and new beginnings. Use it as a decorative keepsake and a reminder of the qualities you wish to carry into future achievements.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:sun"
+      ]
+    },
+    "amethyst-crystal-chunk-attar": {
+      "slug": "amethyst-crystal-chunk-attar",
+      "name": "Amethyst Crystal-Chunk Attar",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance presented with amethyst crystal chunks, bringing together the traditional symbolism of clarity and composure with a refined fragrance ritual.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:saturn"
+      ]
+    },
+    "amethyst-crystal-chunk-infused-itr": {
+      "slug": "amethyst-crystal-chunk-infused-itr",
+      "name": "Amethyst Crystal-Chunk Infused Itr",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A refined fragrance oil presented with purple amethyst crystal elements. The combination of rich violet tones and an elegant fragrance experience transforms an everyday personal ritual into something memorable.",
+      "howToUse": "Apply a small amount to the wrists or other pulse points, following the product's skin-safety instructions. Incorporate its fragrance into quiet mornings, special occasions or evening rituals.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:moon"
+      ]
+    },
+    "amethyst-crystal-infused-scented-itr-10-ml": {
+      "slug": "amethyst-crystal-infused-scented-itr-10-ml",
+      "name": "Amethyst Crystal-Infused Scented Itr, 10 ml",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A concentrated scented itr presented with natural amethyst crystal chunks. Combining the sensory appeal of fine fragrance with amethyst's traditional symbolism of wisdom and composure, it offers a distinctive personal fragrance experience.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:saturn"
+      ]
+    },
+    "apatite-bejewelled-copper-kalash": {
+      "slug": "apatite-bejewelled-copper-kalash",
+      "name": "Apatite-Bejewelled Copper Kalash",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A copper kalash adorned with apatite crystal embellishments, bringing together a traditional sculptural silhouette and distinctive mineral detailing. Designed as a decorative keepsake for a thoughtfully curated home or workspace.",
+      "howToUse": "Display on a clean, stable surface in the living room, entrance console or workspace. The East is traditionally associated with the Sun, recognition and new beginnings in Vastu. Use as a decorative keepsake unless specifically manufactured for holding liquids.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:sun"
+      ]
+    },
+    "apple-aroma-scented-candle": {
+      "slug": "apple-aroma-scented-candle",
+      "name": "Apple-Aroma Scented Candle",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A scented candle featuring a fresh apple-inspired fragrance, combining bright fruity notes with a welcoming aromatic character. Designed to complement personal spaces and moments of celebration.",
+      "howToUse": "Place it in the Southwest of your living room or personal space, traditionally associated in Vastu with stable relationships and togetherness. Light it while enjoying a quiet evening, welcoming guests or celebrating a meaningful occasion. Always place the candle on a stable, heat-resistant surface, away from flammable materials, and never leave it burning unattended.",
+      "careNote": "Always place the candle on a stable, heat-resistant surface, away from flammable materials, and never leave it burning unattended.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:venus"
+      ]
+    },
+    "aura-quartz-prosperity-tortoise": {
+      "slug": "aura-quartz-prosperity-tortoise",
+      "name": "Aura Quartz Prosperity Tortoise",
+      "category": "keepsake",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A decorative tortoise-shaped piece featuring iridescent aura quartz. Its sculptural form combines traditional symbolism of longevity and financial stability with the luminous appearance of treated quartz.",
+      "howToUse": "Place it in the North of your office, study or living space, facing inward towards the room, as a symbolic representation of preserving accumulated prosperity. Both products may be displayed together as a coordinated reminder of wealth, protection and long-term growth.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:jupiter"
+      ]
+    },
+    "bismuth-crescent-moon-wall-hanging": {
+      "slug": "bismuth-crescent-moon-wall-hanging",
+      "name": "Bismuth Crescent Moon Wall Hanging",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A distinctive wall-mounted keepsake featuring a crescent moon design in bismuth, celebrated for its intricate geometric formations and iridescent metallic colours. Its sculptural character makes it an unconventional decorative statement.",
+      "howToUse": "Display on a secure wall in a living room, study or personal space. The Northwest is traditionally associated with movement and change in Vastu. Keep the piece dry and away from direct sunlight.",
+      "careNote": "Keep the piece dry and away from direct sunlight.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:rahu"
+      ]
+    },
+    "black-horse-sculpture-with-a-striking-red-stone": {
+      "slug": "black-horse-sculpture-with-a-striking-red-stone",
+      "name": "Black Horse Sculpture with a Striking Red Stone",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/black-horse-800.webp",
+      "description": "The Obsedian Embellished Horse A striking sculptural interpretation of a horse in motion, finished in black with a vivid red embellishment that draws the eye. Its dynamic silhouette creates a sense of movement, while the contrast between the dark finish and crimson detail gives the piece a distinctive visual presence. Inspired by the traditional symbolism of freedom, strength and determination, it makes a statement on a desk, console or personal display shelf. Carnelian Crystal Scented Itr | 10 ml A concentrated scented itr presented with natural carnelian crystal chunks, combining the intimacy of personal fragrance with a crystal traditionally associated with vitality, creativity and courage. Designed to complement memorable occasions and everyday moments of intention, it offers a personal sensory counterpart to the sculptural running horse.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:mars"
+      ]
+    },
+    "black-leather-tiger-eye-protection-bracelet": {
+      "slug": "black-leather-tiger-eye-protection-bracelet",
+      "name": "Black Leather Tiger Eye Protection Bracelet",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A black leather bracelet featuring tiger eye gemstone detailing, combining the stone's distinctive golden-brown bands with a contemporary leather design. Its traditional protective symbolism complements its versatile styling.",
+      "howToUse": "Wear it on your wrist during everyday activities, professional occasions or important moments as a personal symbol of focus, courage and traditional protection. Keep the leather away from prolonged moisture and harsh chemicals.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:rahu"
+      ]
+    },
+    "black-metallic-running-jaguar-brooch": {
+      "slug": "black-metallic-running-jaguar-brooch",
+      "name": "Black Metallic Running Jaguar Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A striking statement accessory sculpted in the form of a running jaguar. Its elongated black metallic silhouette, dark crystal embellishments and distinctive double-chain detailing capture the strength and fluidity of the animal in motion. Bold yet sophisticated, it adds an unmistakable edge to contemporary and traditional styling.",
+      "howToUse": "Style on a tailored blazer, bandhgala, structured jacket or formal shirt. Pair with ivory, charcoal, beige or deep burgundy fabrics to highlight its sculptural black metallic detailing.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:mars"
+      ]
+    },
+    "black-stone-studded-walking-lion-brooch": {
+      "slug": "black-stone-studded-walking-lion-brooch",
+      "name": "Black Stone-Studded Walking Lion Brooch",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A sculptural metallic brooch featuring a lion in a poised walking stance, embellished with black stones. Its commanding silhouette conveys dignity, confidence and understated authority.",
+      "howToUse": "Wear it on a blazer, jacket or formal outfit as a statement of confidence, dignity and thoughtful leadership. Vastu-Inspired Direction: Store the gift in the West of your dressing area or workspace, a direction associated in some Vastu traditions with discipline, consistency and sustained effort.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:saturn"
+      ]
+    },
+    "black-tourmaline-crystal-tower-water-bottle": {
+      "slug": "black-tourmaline-crystal-tower-water-bottle",
+      "name": "Black Tourmaline Crystal Tower Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A sophisticated transparent glass bottle featuring a striking black tourmaline crystal tower. Its silver metallic base and coordinating cap complement the deep mineral tones, creating a refined contrast between natural texture and contemporary design.",
+      "howToUse": "Incorporate into your daily hydration routine at home or work. When displayed, place it towards the Southwest of your workspace, traditionally associated with stability in Vastu. Keep the crystal physically isolated from drinking water.",
+      "careNote": "Keep the crystal physically isolated from drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:rahu"
+      ]
+    },
+    "black-walking-lion-brooch": {
+      "slug": "black-walking-lion-brooch",
+      "name": "Black Walking Lion Brooch",
+      "category": "wearable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A sculptural black metal lion embellished with dark stones. Its poised walking silhouette expresses quiet authority and individuality, making it a meaningful statement accessory for tailored clothing and special occasions.",
+      "howToUse": "Wear it on a blazer, jacket or formal shirt as a personal symbol of courage and self-respect.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:sun"
+      ]
+    },
+    "blue-perfume-bottle-shaped-scented-candle": {
+      "slug": "blue-perfume-bottle-shaped-scented-candle",
+      "name": "Blue Perfume-Bottle-Shaped Scented Candle",
+      "category": "usable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A sculptural blue scented candle inspired by a perfume bottle, offering a fragrant moment of reflection through its distinctive form and calming colour.",
+      "howToUse": "Light it during a quiet evening or moment of reflection, on a heat-resistant surface away from the crystal cup and flammable materials. Never leave it unattended.",
+      "careNote": "Light it during a quiet evening or moment of reflection, on a heat-resistant surface away from the crystal cup and flammable materials.",
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:saturn"
+      ]
+    },
+    "carnelian-crystal-chunk-scented-itr-10-ml": {
+      "slug": "carnelian-crystal-chunk-scented-itr-10-ml",
+      "name": "Carnelian Crystal-Chunk Scented Itr, 10 ml",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "Inspired by the traditional symbolism of freedom, strength and determination, it makes a statement on a desk, console or personal display shelf. Carnelian Crystal Scented Itr | 10 ml A concentrated scented itr presented with natural carnelian crystal chunks, combining the intimacy of personal fragrance with a crystal traditionally associated with vitality, creativity and courage. Designed to complement memorable occasions and everyday moments of intention, it offers a personal sensory counterpart to the sculptural running horse.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:mars"
+      ]
+    },
+    "carnelian-crystal-tower-glass-water-bottle": {
+      "slug": "carnelian-crystal-tower-glass-water-bottle",
+      "name": "Carnelian Crystal Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle featuring a warm orange-red carnelian crystal tower housed within a dedicated internal holder. Its polished metallic base and coordinating cap complement the crystal's rich natural tones, creating a distinctive everyday accessory. Multicoloured Toucan Brooch A playful yet sophisticated statement brooch featuring a sculptural toucan silhouette embellished with colourful crystals. Its vibrant detailing and distinctive form bring personality to tailored clothing, occasion wear and contemporary styling.",
+      "howToUse": "Incorporate into an everyday hydration routine at home or work. When displayed, the South is traditionally associated with Mars, determination and purposeful action in Vastu. Ensure the crystal remains securely isolated from drinking water.",
+      "careNote": "Ensure the crystal remains securely isolated from drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:mars",
+        "leo:mars"
+      ]
+    },
+    "cats-eye": {
+      "slug": "cats-eye",
+      "name": "Crystal-Embellished Cat Brooch",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": "cats-eye",
+      "price": 2099,
+      "priceLabel": "₹2,099",
+      "photo": "/media/products/cats-eye-01.webp",
+      "description": "A metallic statement brooch featuring a cat-inspired silhouette adorned with crystals, combining playful individuality with the symbolism of intuition, independence and affection.",
+      "howToUse": "Wear it on a blazer, jacket, scarf or structured outfit as a symbol of intuition, independence and joyful self-expression.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:moon",
+        "scorpio:moon"
+      ]
+    },
+    "citrine-amethyst-crystal-on-golden-tortoise-lamp-base": {
+      "slug": "citrine-amethyst-crystal-on-golden-tortoise-lamp-base",
+      "name": "Citrine-Amethyst Crystal on Golden Tortoise Lamp Base",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/citrine-tortoise-800.webp",
+      "description": "Citrine-Amethyst Tortoise Lamp A sculptural composition of natural citrine and amethyst displayed on a golden tortoise-shaped lamp base. The contrast of golden and violet crystal tones creates a distinctive statement piece, combining traditional prosperity symbolism with decorative artistry. Golden Twin-Horse Statement Brooch An elegant gold-toned metallic brooch featuring two horse faces accented with green stones. Its distinctive dual-horse composition and contrasting embellishments create a refined statement accessory for blazers, jackets and occasion wear.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:jupiter"
+      ]
+    },
+    "citrine-cluster-kurma-lamp": {
+      "slug": "citrine-cluster-kurma-lamp",
+      "name": "Citrine Cluster Kurma Lamp",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/citrine-cup-800.webp",
+      "description": "An exquisite composition featuring a raw citrine crystal cluster mounted on a golden tortoise-shaped lamp base. The irregular crystal formations, warm golden hues and sculptural metallic detailing create a distinctive decorative centrepiece for sophisticated interiors.",
+      "howToUse": "Display on an office console, study shelf or living room side table in the Northeast, traditionally associated with wisdom and spiritual growth in Vastu. Alternatively, place it in the North as a symbolic expression of prosperity and opportunity.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:jupiter"
+      ]
+    },
+    "citrine-crystal-brass-cup": {
+      "slug": "citrine-crystal-brass-cup",
+      "name": "Citrine Crystal Brass Cup",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/citrine-cup-800.webp",
+      "description": "A decorative brass cup featuring a natural-looking citrine crystal cluster, combining warm golden tones with the traditional symbolism of prosperity and abundance.",
+      "howToUse": "Display it in the Southeast of your study, office or living space, traditionally associated in Vastu with prosperity and financial activity. Use it as a decorative keepsake or a place for small, dry tokens of gratitude and achievement.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:jupiter"
+      ]
+    },
+    "citrine-crystal-brass-cup-keepsake": {
+      "slug": "citrine-crystal-brass-cup-keepsake",
+      "name": "Citrine Crystal Brass Cup Keepsake",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/citrine-cup-800.webp",
+      "description": "A decorative brass cup featuring a citrine crystal cluster, combining warm golden crystal tones with a polished metallic vessel. Its distinctive composition reflects traditional associations with prosperity and abundance.",
+      "howToUse": "Display it in the North of your office, study or living space, traditionally associated in Vastu with career opportunities and prosperity. Use it as a decorative keepsake or to hold small, dry tokens representing meaningful achievements.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:jupiter"
+      ]
+    },
+    "citrine-crystal-chunk-infused-itr": {
+      "slug": "citrine-crystal-chunk-infused-itr",
+      "name": "Citrine Crystal-Chunk Infused Itr",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance presented with natural citrine crystal chunks. Its warm, inviting character and citrine's traditional associations with prosperity create a distinctive sensory ritual for everyday use.",
+      "howToUse": "Incorporate into your morning routine or wear on special occasions. Use only as directed for the finished, skin-safe formulation and patch-test before application. Store away from heat and direct sunlight.",
+      "careNote": "Use only as directed for the finished, skin-safe formulation and patch-test before application. Store away from heat and direct sunlight.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:jupiter"
+      ]
+    },
+    "clear-quartz-crystal-tower-glass-bottle": {
+      "slug": "clear-quartz-crystal-tower-glass-bottle",
+      "name": "Clear Quartz Crystal Tower Glass Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle featuring a clear quartz crystal tower displayed within a metallic holder, complemented by coordinated metallic detailing. The crystal's transparent appearance creates a distinctive visual element within a contemporary everyday accessory.",
+      "howToUse": "Incorporate the bottle into your everyday hydration routine, provided the crystal tower is completely isolated from the drinking water. When not in use, place it in the Northeast of your study, living room or personal reflection space, traditionally associated in Vastu with clarity, contemplation and peaceful surroundings.",
+      "careNote": "Incorporate the bottle into your everyday hydration routine, provided the crystal tower is completely isolated from the drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:ketu"
+      ]
+    },
+    "clear-quartz-tower-glass-water-bottle": {
+      "slug": "clear-quartz-tower-glass-water-bottle",
+      "name": "Clear Quartz Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle featuring an upright clear quartz crystal tower secured within a metallic holder, complemented by a matching metallic base and cap. Its design highlights the crystal's natural transparency.",
+      "howToUse": "Incorporate it into your daily hydration routine, provided the crystal tower remains completely isolated from drinking water. When not in use, place it in the Northeast of your study or living space, traditionally associated in Vastu with clarity and contemplation.",
+      "careNote": "Incorporate it into your daily hydration routine, provided the crystal tower remains completely isolated from drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:moon"
+      ]
+    },
+    "copper-coloured-metallic-flying-eagle-brooch": {
+      "slug": "copper-coloured-metallic-flying-eagle-brooch",
+      "name": "Copper-Coloured Metallic Flying Eagle Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A metallic brooch featuring a flying eagle silhouette in a copper-coloured finish. Its dynamic winged form creates a distinctive statement, making it suitable for styling on blazers, jackets, structured shirts and occasion wear.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:sun"
+      ]
+    },
+    "copper-kalash-with-apatite-crystal-embellishments": {
+      "slug": "copper-kalash-with-apatite-crystal-embellishments",
+      "name": "Copper Kalash with Apatite Crystal Embellishments",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A traditional copper Kalash adorned externally with apatite crystal embellishments. Combining the familiar silhouette of a culturally significant vessel with the distinctive colour and texture of crystals, it serves as a symbolic decorative accent for a home, office or personal space. Copper-Coloured Flying Eagle Brooch A metallic brooch featuring a flying eagle silhouette in a copper-coloured finish. Its dynamic winged form creates a distinctive statement, making it suitable for styling on blazers, jackets, structured shirts and occasion wear.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:sun"
+      ]
+    },
+    "copper-metallic-flying-eagle-brooch": {
+      "slug": "copper-metallic-flying-eagle-brooch",
+      "name": "Copper Metallic Flying Eagle Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A refined statement accessory featuring an eagle captured in flight. Its expansive wings, sculptural feather detailing and rich copper-toned metallic finish create an elegant expression of wisdom, independence and visionary thinking. Its understated metallic character makes it suitable for both contemporary tailoring and traditional occasion wear.",
+      "howToUse": "Wear on a tailored blazer, bandhgala, structured jacket or stole. Its warm metallic finish pairs beautifully with ivory, olive green, navy, chocolate brown and deep burgundy.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:jupiter"
+      ]
+    },
+    "copper-toned-dual-elephant-and-lotus-brooch": {
+      "slug": "copper-toned-dual-elephant-and-lotus-brooch",
+      "name": "Copper-Toned Dual Elephant & Lotus Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "An intricately designed metallic brooch featuring two elephants positioned around a central lotus. Its copper-toned finish, balanced composition and sculptural detailing make it a statement accessory with a heritage-inspired aesthetic.",
+      "howToUse": "Pin onto a blazer lapel, structured jacket, stole or formal ensemble. Its copper-toned detailing pairs especially well with neutral and earthy fabrics.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:sun"
+      ]
+    },
+    "copper-toned-dual-peacock-brooch": {
+      "slug": "copper-toned-dual-peacock-brooch",
+      "name": "Copper-Toned Dual Peacock Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A sculptural metallic brooch featuring two peacocks facing one another. Its symmetrical composition, copper-toned finish and intricate detailing create a graceful statement piece with a timeless, heritage-inspired appeal.",
+      "howToUse": "Pin onto a blazer lapel, jacket, stole or formal outfit. Style against solid colours to let its sculptural silhouette stand out.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:moon"
+      ]
+    },
+    "crescent-shaped-bismuth-crystal-sculpture": {
+      "slug": "crescent-shaped-bismuth-crystal-sculpture",
+      "name": "Crescent-Shaped Bismuth Crystal Sculpture",
+      "category": "usable",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A crescent moon made from bismuth, featuring distinctive geometric formations and naturally iridescent colours. Associated with transformation in contemporary crystal spirituality, it represents the beauty of personal evolution.",
+      "howToUse": "Place it in the South of your study or living room, a traditional Vastu-inspired direction associated with courage and purposeful action. The North is an alternative symbolic placement for new beginnings.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:mars"
+      ]
+    },
+    "crocodile-pocket-brooch": {
+      "slug": "crocodile-pocket-brooch",
+      "name": "Crocodile Pocket Brooch",
+      "category": "wearable",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A distinctive crocodile-inspired pocket accessory, translating the animal's powerful silhouette and tactical character into an unconventional statement of personal style.",
+      "howToUse": "Wear it on a blazer pocket or jacket as a reminder of patience, confidence and thoughtful action. Vastu-Inspired Direction: Keep the set in the North of your dressing area, traditionally associated with career opportunities and growth.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:rahu"
+      ]
+    },
+    "crystal-embellished-lotus-elephant-brooch": {
+      "slug": "crystal-embellished-lotus-elephant-brooch",
+      "name": "Crystal-Embellished Lotus Elephant Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A metallic statement brooch combining the elephant and lotus motifs, embellished with crystals to express strength, wisdom and individuality through a distinctive jewellery design.",
+      "howToUse": "Wear it on a blazer, jacket or formal outfit during important occasions as a symbol of wise leadership, confidence and good fortune.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:sun",
+        "scorpio:sun"
+      ]
+    },
+    "elegant-round-crystal-studded-cufflinks": {
+      "slug": "elegant-round-crystal-studded-cufflinks",
+      "name": "Elegant Round Crystal-studded Cufflinks",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "An elegant pair of circular cufflinks adorned with crystals, featuring a refined silhouette that adds subtle brilliance to formal and occasion wear.",
+      "howToUse": "Wear them with a French-cuff shirt, tailored suit or formal ensemble during celebrations, professional events or special occasions. Their circular silhouette and crystal detailing offer an elegant finishing touch to refined personal styling.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:venus"
+      ]
+    },
+    "element-balancing-crystal-wall-hanging": {
+      "slug": "element-balancing-crystal-wall-hanging",
+      "name": "Element-Balancing Crystal Wall Hanging",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A decorative wall hanging featuring an arrangement of natural crystal tumbles on a selenite base. Its contrasting mineral colours and considered composition create an expressive keepsake inspired by elemental harmony.",
+      "howToUse": "Display securely in your study, living room or personal space. The West is traditionally associated with Saturn, discipline and long-term commitments in Vastu. Keep the selenite and other crystals dry.",
+      "careNote": "Keep the selenite and other crystals dry.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:saturn"
+      ]
+    },
+    "evil-eye-crystal-wall-hanging-selenite-black-tourmaline-blue-apatite-and": {
+      "slug": "evil-eye-crystal-wall-hanging-selenite-black-tourmaline-blue-apatite-and",
+      "name": "Evil Eye Crystal Wall Hanging — Selenite, Black Tourmaline, Blue Apatite & Lapis Lazuli",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/nazar-wall-800.webp",
+      "description": "Evil Eye Crystal Wall Hanging A distinctive evil eye-inspired wall hanging featuring selenite, black tourmaline, blue apatite and lapis lazuli. Its contrasting crystal colours and symbolic silhouette make it a meaningful decorative accent for a thoughtfully curated space. Moonstone Crystal-Infused Itr A personal fragrance presented with natural moonstone crystal chunks. Combining the intimacy of scent with moonstone's traditional symbolism, it offers a distinctive addition to everyday rituals and special occasions.",
+      "howToUse": "Display near the entrance, in a living room or personal space. The Northeast is traditionally associated with reflection and harmony in Vastu. Mount securely and keep the crystals dry.",
+      "careNote": "Mount securely and keep the crystals dry.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:ketu"
+      ]
+    },
+    "evil-eye-wall-hanging-selenite-black-tourmaline-blue-apatite-and-lapis-l": {
+      "slug": "evil-eye-wall-hanging-selenite-black-tourmaline-blue-apatite-and-lapis-l",
+      "name": "Evil Eye Wall Hanging — Selenite, Black Tourmaline, Blue Apatite & Lapis Lazuli",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/nazar-wall-800.webp",
+      "description": "A distinctive evil eye-shaped wall hanging featuring selenite, black tourmaline, blue apatite and lapis lazuli. Combining the traditional symbolism of the evil eye with the contrasting colours and textures of natural crystals, it makes a meaningful statement for an entrance, study or personal space.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:ketu"
+      ]
+    },
+    "fire-and-radiance": {
+      "slug": "fire-and-radiance",
+      "name": "Crystal-Embellished Scorpion Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "fire-and-radiance",
+      "price": 2099,
+      "priceLabel": "₹2,099",
+      "photo": "/media/products/fire-and-radiance-01.webp",
+      "description": "A sculptural statement accessory featuring an intricately detailed scorpion adorned with luminous red and orange crystals. Its distinctive curved silhouette and rich jewel tones create an expressive piece of wearable artistry that captures attention through its unconventional design.",
+      "howToUse": "Style on a tailored blazer, bandhgala, structured jacket or evening ensemble. Pair with black, charcoal, ivory or deep burgundy fabrics to accentuate its vibrant crystal detailing.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:rahu"
+      ]
+    },
+    "flamingo-aura": {
+      "slug": "flamingo-aura",
+      "name": "Purple Stone-Embellished Flamingo Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "flamingo-aura",
+      "price": 2550,
+      "priceLabel": "₹2,550",
+      "photo": "/media/products/flamingo-aura-01.webp",
+      "description": "An expressive statement brooch featuring the graceful silhouette of a flamingo, adorned with a prominent purple centre stone. Its elongated form, jeweled detailing and rich violet tones lend a sophisticated character to contemporary and occasion dressing.",
+      "howToUse": "Style on a blazer lapel, structured jacket, stole or occasion outfit. Pair with ivory, charcoal, beige or black fabrics to accentuate its rich purple embellishment.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:ketu"
+      ]
+    },
+    "flamingo-grace": {
+      "slug": "flamingo-grace",
+      "name": "Red Crystal-Embellished Flamingo Brooch",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": "flamingo-grace",
+      "price": 2550,
+      "priceLabel": "₹2,550",
+      "photo": "/media/products/flamingo-grace-01.webp",
+      "description": "A metallic flamingo-inspired statement brooch adorned with red crystals, capturing the bird's distinctive silhouette and expressive character.",
+      "howToUse": "Wear it on a blazer, jacket, scarf or structured outfit as a symbol of confidence, companionship and joyful self-expression. Vastu-Inspired Direction: Keep the gift in the Southwest of your dressing space, traditionally associated with relationship stability and lasting affection.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:venus",
+        "leo:venus",
+        "scorpio:venus"
+      ]
+    },
+    "fluorite-butterfly-on-metal-stand": {
+      "slug": "fluorite-butterfly-on-metal-stand",
+      "name": "Fluorite Butterfly on Metal Stand",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/fluorite-butterfly-800.webp",
+      "description": "A decorative fluorite butterfly mounted on a metal stand, combining the distinctive colours and natural character of fluorite with the graceful silhouette of a butterfly. Traditionally associated with transformation and intellectual clarity, this sculptural piece makes a meaningful accent for a desk, bookshelf or personal space.",
+      "howToUse": "Display on a study desk, bookshelf or workspace. The North is traditionally associated with Mercury, communication and intellectual pursuits in some Vastu interpretations. Keep away from prolonged direct sunlight and handle the crystal wings carefully. Squirrel Brooch: Wear on a blazer lapel, jacket, structured shirt or stole. Pair with ivory, beige, black or earthy tones to highlight its golden-and-black crystal detailing.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:moon",
+        "cancer:mercury"
+      ]
+    },
+    "fluorite-infused-itr": {
+      "slug": "fluorite-infused-itr",
+      "name": "Fluorite-Infused Itr",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance featuring fluorite crystal detailing, bringing together the gemstone's traditional associations with clarity and creativity and the sensory appeal of an intentional fragrance ritual.",
+      "howToUse": "Enjoy the fragrance during your morning routine, before a creative activity or while preparing for a meaningful occasion. Its aroma can become a personal cue to appreciate the present moment and welcome fresh inspiration. Apply only according to the product's verified skin-safety instructions.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:ketu"
+      ]
+    },
+    "garnet-crystal-chunk-infused-itr": {
+      "slug": "garnet-crystal-chunk-infused-itr",
+      "name": "Garnet Crystal-Chunk Infused Itr",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A refined fragrance oil presented with rich garnet crystal elements. The deep jewel tones and intimate fragrance experience bring together traditional symbolism and understated sophistication.",
+      "howToUse": "Apply a small amount to your wrists or other pulse points, following the product's skin-safety instructions. Enjoy its fragrance before beginning your workday, attending important meetings or celebrating personal milestones.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:saturn",
+        "libra:rahu",
+        "scorpio:saturn"
+      ]
+    },
+    "garnet-crystal-infused-attar": {
+      "slug": "garnet-crystal-infused-attar",
+      "name": "Garnet Crystal-Infused Attar",
+      "category": "usable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance infused with garnet crystals, carrying traditional symbolism of vitality, devotion and protection.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:rahu"
+      ]
+    },
+    "golden-and-black-crystal-studded-squirrel-brooch": {
+      "slug": "golden-and-black-crystal-studded-squirrel-brooch",
+      "name": "Golden-and-Black Crystal-Studded Squirrel Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A statement brooch featuring a charming squirrel silhouette embellished with golden and black crystals. Its contrasting tones, detailed ornamentation and playful form bring a sophisticated yet unconventional touch to personal styling.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:mercury"
+      ]
+    },
+    "golden-seven-running-horses-on-rose-quartz-with-selenite-border": {
+      "slug": "golden-seven-running-horses-on-rose-quartz-with-selenite-border",
+      "name": "Golden Seven Running Horses on Rose Quartz with Selenite Border",
+      "category": "keepsake",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/horse-study-800.webp",
+      "description": "Seven running horses engraved in gold upon rose quartz, framed by an embellished selenite border, balancing momentum with tranquility.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:ketu"
+      ]
+    },
+    "golden-squirrel-brooch-with-black-and-golden-crystal-embellishments": {
+      "slug": "golden-squirrel-brooch-with-black-and-golden-crystal-embellishments",
+      "name": "Golden Squirrel Brooch with Black and Golden Crystal Embellishments",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A contemporary glass water bottle featuring a deep-blue lapis lazuli crystal tower and metal base. Its rich natural colour creates an elegant contrast against transparent glass, combining refined design with traditional symbolism.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:mercury"
+      ]
+    },
+    "golden-striding-lion-brooch": {
+      "slug": "golden-striding-lion-brooch",
+      "name": "Golden Striding Lion Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A metallic statement brooch featuring a lion in a purposeful walking stance, finished in a golden tone. Its sculptural detailing and expressive silhouette make it a distinctive accessory for formal and occasion styling.",
+      "howToUse": "Wear it on a blazer, jacket, saree or formal ensemble during professional occasions, celebrations or meaningful milestones. Its golden finish and distinctive silhouette make it a statement of leadership and individuality.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:sun"
+      ]
+    },
+    "golden-two-horse-face-brooch-with-green-stone-embellishments": {
+      "slug": "golden-two-horse-face-brooch-with-green-stone-embellishments",
+      "name": "Golden Two-Horse-Face Brooch with Green Stone Embellishments",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "An elegant gold-toned metallic brooch featuring two horse faces accented with green stones. Its distinctive dual-horse composition and contrasting embellishments create a refined statement accessory for blazers, jackets and occasion wear.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:jupiter"
+      ]
+    },
+    "golden-walking-lion-brooch": {
+      "slug": "golden-walking-lion-brooch",
+      "name": "Golden Walking Lion Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A sculptural metallic brooch depicting a lion in a confident walking stance. Its golden-toned finish, detailed contours and distinctive silhouette create a statement accessory that complements refined tailoring and occasion wear.",
+      "howToUse": "Wear on a blazer lapel, structured jacket or formal ensemble. Pair with navy, black, ivory or earthy fabrics to highlight its golden finish.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:saturn"
+      ]
+    },
+    "green-aventurine-crystal-tower-glass-bottle": {
+      "slug": "green-aventurine-crystal-tower-glass-bottle",
+      "name": "Green Aventurine Crystal Tower Glass Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle featuring a green aventurine crystal tower secured within a metallic holder, complemented by coordinated metallic detailing. The gemstone's natural green tones create a distinctive visual feature within a contemporary everyday accessory.",
+      "howToUse": "Use the bottle during your everyday routine, provided the crystal tower is completely isolated from drinking water within its protective holder. When not in use, display it in the North of your study or workspace, traditionally associated in Vastu with opportunities and professional growth.",
+      "careNote": "Use the bottle during your everyday routine, provided the crystal tower is completely isolated from drinking water within its protective holder.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:mercury"
+      ]
+    },
+    "green-crystal-embellished-elephant-face-brooch": {
+      "slug": "green-crystal-embellished-elephant-face-brooch",
+      "name": "Green Crystal-Embellished Elephant Face Brooch",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A statement brooch featuring an elephant-face silhouette adorned with green crystal embellishments. Its recognisable form combines sculptural character with a distinctive ornamental finish, suitable for formal and contemporary styling.",
+      "howToUse": "Style it on a blazer lapel, jacket, saree or stole as a distinctive accessory. It can also be worn during professional occasions, celebrations and events where personal expression takes centre stage. Vastu-Inspired Direction: When not in use, store the brooch in the North of your dressing area or workspace, traditionally associated in Vastu with opportunities and professional growth. Keep the itr in a cool, dry place away from direct sunlight and heat.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:mercury"
+      ]
+    },
+    "heart-shaped-bismuth-crystal-bowl": {
+      "slug": "heart-shaped-bismuth-crystal-bowl",
+      "name": "Heart-Shaped Bismuth Crystal Bowl",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bismuth-heart-800.webp",
+      "description": "A decorative heart-shaped bowl featuring bismuth's distinctive geometric crystal formations and iridescent colours, symbolising transformation, adaptability and an open heart.",
+      "howToUse": "Display it in the East of your study or living room, traditionally associated in Vastu with recognition, confidence and new beginnings. Use it as a keepsake for small, dry mementos.",
+      "careNote": "Use it as a keepsake for small, dry mementos.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:sun",
+        "aries:mars",
+        "leo:moon"
+      ]
+    },
+    "howlite-crystal-tower-glass-bottle": {
+      "slug": "howlite-crystal-tower-glass-bottle",
+      "name": "Howlite Crystal Tower Glass Bottle",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A reusable glass water bottle featuring a howlite crystal tower and metal base. Its contemporary silhouette combines everyday functionality with howlite's traditional associations with patience and reflection.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:ketu"
+      ]
+    },
+    "howlite-crystal-tower-glass-water-bottle": {
+      "slug": "howlite-crystal-tower-glass-water-bottle",
+      "name": "Howlite Crystal Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle featuring a white howlite tower with distinctive grey veining. Its refined metallic base and coordinating cap complement the crystal's understated appearance, creating an elegant everyday essential.",
+      "howToUse": "Make it part of your morning or everyday hydration routine. When displayed, place it in the Northeast of your personal space, traditionally associated with clarity and contemplation in Vastu. Keep the crystal isolated from drinking water.",
+      "careNote": "Keep the crystal isolated from drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:ketu"
+      ]
+    },
+    "lapis-lazuli-crystal-tower-glass-water-bottle": {
+      "slug": "lapis-lazuli-crystal-tower-glass-water-bottle",
+      "name": "Lapis Lazuli Crystal Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "Golden Squirrel Statement Brooch A distinctive gold-toned squirrel brooch adorned with black and golden crystal embellishments. Its expressive silhouette and intricate detailing bring a playful sophistication to tailored blazers, jackets and contemporary occasion wear. Lapis Lazuli Crystal Tower Glass Bottle A contemporary glass water bottle featuring a deep-blue lapis lazuli crystal tower and metal base. Its rich natural colour creates an elegant contrast against transparent glass, combining refined design with traditional symbolism.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:mercury"
+      ]
+    },
+    "lapis-lazuli-crystal-tower-water-bottle": {
+      "slug": "lapis-lazuli-crystal-tower-water-bottle",
+      "name": "Lapis Lazuli Crystal Tower Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A contemporary transparent glass bottle showcasing a deep-blue lapis lazuli tower, complemented by a sleek silver metallic base and coordinating cap. Its rich mineral tones introduce understated luxury into an everyday essential. Rare Instinct — Red & Golden Squirrel Brooch A distinctive statement accessory featuring an expressive squirrel-shaped silhouette, enriched with vibrant red crystal detailing and a golden metallic finish. Its playful character, warm jewel tones and sculptural design create an unconventional piece of wearable artistry that brings personality to sophisticated styling.",
+      "howToUse": "Incorporate into your daily hydration routine at work or home. When displayed, place it towards the North of your study or workspace, traditionally associated with commerce and opportunity in Vastu. Keep the crystal physically isolated from drinking water.",
+      "careNote": "Keep the crystal physically isolated from drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:mercury"
+      ]
+    },
+    "long-chain-running-jaguar-brooch": {
+      "slug": "long-chain-running-jaguar-brooch",
+      "name": "Long-Chain Running Jaguar Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A metallic statement brooch featuring a jaguar captured mid-stride, complemented by an extended decorative chain. Its dynamic silhouette expresses movement, agility and confident individuality.",
+      "howToUse": "Style it on a blazer, jacket or structured outfit, allowing the extended chain to drape across the lapel or pocket as a statement of movement and individuality. Vastu-Inspired Direction: When not in use, store the accessories in the North of your dressing area or workspace, traditionally associated in Vastu with professional opportunities and career growth.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:rahu"
+      ]
+    },
+    "metal-base-tree-with-seven-colour-crystal-balls-attached-to-its-branch": {
+      "slug": "metal-base-tree-with-seven-colour-crystal-balls-attached-to-its-branch",
+      "name": "Metal-Base Tree with Seven-Colour Crystal Balls Attached to Its Branch",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "Seven-Colour Crystal Ball Tree A decorative tree featuring a metallic base and seven differently coloured crystal balls attached to its branches. Its sculptural silhouette and colourful details make it a distinctive accent for a desk, shelf or personal space, combining the traditional symbolism of growth and connection with a contemporary decorative form. Crystal-Embellished Sparrow Cufflinks A pair of miniature sparrow-shaped cufflinks featuring crystal embellishments. Their detailed bird-inspired design brings personality to formal and occasion wear, offering a distinctive alternative to conventional cufflinks.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:venus"
+      ]
+    },
+    "metallic-crocodile-pocket-brooch": {
+      "slug": "metallic-crocodile-pocket-brooch",
+      "name": "Metallic Crocodile Pocket Brooch",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A sculptural metallic brooch featuring a crocodile-inspired silhouette, designed as a distinctive pocket or lapel accessory. Its detailed form captures the animal's recognisable features and expressive character.",
+      "howToUse": "Wear it on a blazer pocket, jacket lapel or structured outfit, allowing its sculptural silhouette to become a distinctive styling detail. It is particularly suited to professional occasions, formal events and celebrations.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:rahu"
+      ]
+    },
+    "metallic-toucan-brooch": {
+      "slug": "metallic-toucan-brooch",
+      "name": "Metallic Toucan Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A statement brooch inspired by the toucan's unmistakable silhouette, translating its distinctive beak and expressive character into an unconventional jewellery accessory.",
+      "howToUse": "Wear it on a blazer, jacket or structured outfit during celebrations, professional occasions or new experiences as a symbol of individuality and adventurous confidence.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:mars"
+      ]
+    },
+    "miniature-sparrow-shaped-cufflink-set-with-crystal-embellishments": {
+      "slug": "miniature-sparrow-shaped-cufflink-set-with-crystal-embellishments",
+      "name": "Miniature Sparrow-Shaped Cufflink Set with Crystal Embellishments",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A pair of miniature sparrow-shaped cufflinks featuring crystal embellishments. Their detailed bird-inspired design brings personality to formal and occasion wear, offering a distinctive alternative to conventional cufflinks.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:venus"
+      ]
+    },
+    "money-amplifier-protector-set": {
+      "slug": "money-amplifier-protector-set",
+      "name": "Firoza Hamsa Hand with Aura Quartz Tortoise",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": "money-amplifier-protector-set",
+      "price": 7799,
+      "priceLabel": "₹7,799",
+      "photo": "/media/money-amplifier/card.webp",
+      "description": "A sculptural firoza-coloured Hamsa hand paired with an iridescent aura quartz tortoise. Its vibrant turquoise tones, luminous crystal finish and intricate detailing create a distinctive keepsake that brings traditional symbolism into contemporary spaces. Citrine Crystal-Infused Itr A personal fragrance presented with natural citrine crystal chunks. Its warm, inviting character and citrine's traditional associations with prosperity create a distinctive sensory ritual for everyday use.",
+      "howToUse": "Display together on a desk, entrance console or living room shelf. The Northeast is traditionally associated with wisdom and auspicious beginnings in Vastu, while the North is associated with prosperity.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:jupiter"
+      ]
+    },
+    "moon-shaped-bismuth-crystal-keepsake": {
+      "slug": "moon-shaped-bismuth-crystal-keepsake",
+      "name": "Moon-Shaped Bismuth Crystal Keepsake",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A decorative crescent-moon-shaped bismuth sculpture featuring intricate geometric crystal formations and iridescent metallic colours. Its distinctive appearance combines the symbolism of the moon with the visual character of bismuth.",
+      "howToUse": "Display it in the Northwest of your living room, study or personal space, a direction traditionally associated in some Vastu interpretations with movement, adaptability and supportive connections. Place it on a clean shelf or console as a decorative reminder of thoughtful transformation and evolving possibilities.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:mars"
+      ]
+    },
+    "moon-shaped-bismuth-crystal-sculpture": {
+      "slug": "moon-shaped-bismuth-crystal-sculpture",
+      "name": "Moon-Shaped Bismuth Crystal Sculpture",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A decorative crescent-moon sculpture featuring bismuth's distinctive geometric formations and iridescent colours, combining an unconventional crystal appearance with the symbolism of imagination and transformation.",
+      "howToUse": "Display it in the North of your study, office or creative workspace, traditionally associated in Vastu with opportunities and professional growth. Let it serve as a visual reminder to remain curious and open to new perspectives.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:mercury"
+      ]
+    },
+    "moonstone-crystal-chunk-infused-itr": {
+      "slug": "moonstone-crystal-chunk-infused-itr",
+      "name": "Moonstone Crystal-Chunk Infused Itr",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance presented with natural moonstone crystal chunks. Combining the intimacy of scent with moonstone's traditional symbolism, it offers a distinctive addition to everyday rituals and special occasions.",
+      "howToUse": "Incorporate the fragrance into your daily routine or special occasions. Apply only if the finished formulation is approved for skin use, following its directions and patch-testing first. Store away from direct sunlight.",
+      "careNote": "Apply only if the finished formulation is approved for skin use, following its directions and patch-testing first. Store away from direct sunlight.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:ketu"
+      ]
+    },
+    "multicoloured-crystal-embellished-jewellery-cufflinks": {
+      "slug": "multicoloured-crystal-embellished-jewellery-cufflinks",
+      "name": "Multicoloured Crystal-Embellished Jewellery Cufflinks",
+      "category": "wearable",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A sophisticated gifting duo that pairs the intimacy of personal fragrance with the brilliance of statement jewellery. The rose quartz-infused itr introduces a refined fragrance ritual, complemented by the delicate appearance of its natural crystal chunks. The accompanying cufflinks feature multicoloured crystal embellishments that catch the light from different angles, creating an ornamental finish with distinctive visual character. Designed to elevate formal shirts, tailored suits and occasion wear, the cufflinks transform a functional accessory into an expressive jewellery statement. Together, the two pieces celebrate elegance through both fragrance and personal style.",
+      "howToUse": "Apply the rose quartz-infused itr as a personal fragrance, following its application instructions. Avoid direct contact between loose crystal pieces and skin, and check fragrance compatibility before use. Wear the multicoloured crystal-embellished cufflinks with French-cuff or compatible double-cuff shirts, pairing them with tailored suits, blazers and occasion outfits. The cufflinks can be styled as a focal accessory, allowing their multicoloured ornamentation to complement an otherwise understated ensemble.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:venus"
+      ]
+    },
+    "pair-of-rose-quartz-duck-keepsakes": {
+      "slug": "pair-of-rose-quartz-duck-keepsakes",
+      "name": "Pair of Rose Quartz Duck Keepsakes",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "Two decorative duck-shaped keepsakes crafted from rose quartz, featuring the gemstone's characteristic soft pink colouring. Designed as a coordinated pair, their forms symbolise companionship, affection and togetherness.",
+      "howToUse": "Display the pair together in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships, companionship and harmony. Keep both ducks facing towards each other or positioned side by side as a symbolic representation of affection and togetherness.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:moon"
+      ]
+    },
+    "pink-scented-candle": {
+      "slug": "pink-scented-candle",
+      "name": "Pink Scented Candle",
+      "category": "wearable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "complements the artwork through its gentle colour and fragrant presence, turning the collection into an inviting addition to a beautifully curated personal space.",
+      "howToUse": "during an evening of relaxation, while reading or whenever you wish to create a welcoming atmosphere. Keep the candle on a heat-resistant surface, away from the crystal artwork, flammable materials, children and pets. Never leave it burning unattended. Keep the crystal artwork dry and dust gently with a soft cloth.",
+      "careNote": "Keep the candle on a heat-resistant surface, away from the crystal artwork, flammable materials, children and pets.",
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:ketu"
+      ]
+    },
+    "rare-sun-moonstone-crystal-infused-attar": {
+      "slug": "rare-sun-moonstone-crystal-infused-attar",
+      "name": "Rare Sun-Moonstone Crystal-Infused Attar",
+      "category": "usable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance infused with distinctive sun-moonstone crystal chunks, combining the symbolism of confidence, intuition and emotional harmony.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:mercury"
+      ]
+    },
+    "rose-quartz-crystal-chunks-infused-itr": {
+      "slug": "rose-quartz-crystal-chunks-infused-itr",
+      "name": "Rose Quartz Crystal Chunks-Infused Itr",
+      "category": "usable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A refined personal fragrance infused with genuine rose quartz crystal chunks, creating an intimate sensory ritual.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:venus"
+      ]
+    },
+    "rose-quartz-crystal-infused-attar": {
+      "slug": "rose-quartz-crystal-infused-attar",
+      "name": "Rose Quartz Crystal-Infused Attar",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance infused with rose quartz crystal chunks, combining the sensory experience of fragrance with the traditional symbolism of affection and harmony.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:venus"
+      ]
+    },
+    "rose-quartz-hamsa-hand-keepsake": {
+      "slug": "rose-quartz-hamsa-hand-keepsake",
+      "name": "Rose Quartz Hamsa Hand Keepsake",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/rose-quartz-composition-800.webp",
+      "description": "A decorative Hamsa-hand-shaped keepsake crafted from rose quartz, distinguished by its soft pink tones and the traditional protective symbolism of the open palm. Designed as a meaningful display object for personal spaces.",
+      "howToUse": "Display it in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationships, companionship and harmony. Place it on a clean shelf, console or personal display area as a symbol of affection and goodwill.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:sun"
+      ]
+    },
+    "rose-quartz-hamsa-hand-with-a-pair-of-ducks": {
+      "slug": "rose-quartz-hamsa-hand-with-a-pair-of-ducks",
+      "name": "Rose Quartz Hamsa Hand with a Pair of Ducks",
+      "category": "keepsake",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/rose-quartz-composition-800.webp",
+      "description": "A rose quartz crystal keepsake combining the protective symbolism of an open Hamsa hand with two ducks representing companionship and lasting affection.",
+      "howToUse": "Place it in the Southwest area of your bedroom or living room, a direction traditionally associated in Vastu with stability and lasting relationships. Keep the pair of ducks together as a symbol of companionship.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:moon"
+      ]
+    },
+    "rose-quartz-hamsa-hand-with-engraved-evil-eye": {
+      "slug": "rose-quartz-hamsa-hand-with-engraved-evil-eye",
+      "name": "Rose Quartz Hamsa Hand with Engraved Evil Eye",
+      "category": "keepsake",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/rose-quartz-composition-800.webp",
+      "description": "A crystal-carved open palm featuring an engraved evil eye, bringing together traditional symbols of goodwill, protection and compassion.",
+      "howToUse": "Place it in the East of your living room or study, a direction traditionally associated with the rising Sun, confidence and recognition. The Northeast is an alternative for a quiet reflection space.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:sun"
+      ]
+    },
+    "rose-quartz-hamsa-hand-with-rose-quartz-lotus": {
+      "slug": "rose-quartz-hamsa-hand-with-rose-quartz-lotus",
+      "name": "Rose Quartz Hamsa Hand with Rose Quartz Lotus",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/rose-quartz-composition-800.webp",
+      "description": "A sculptural rose quartz Hamsa hand paired with a delicately crafted rose quartz lotus. The soft pink tones and graceful forms create an elegant keepsake, combining traditional symbolism with understated beauty.",
+      "howToUse": "Display together on a bedside table, console or personal shelf. The Southwest is traditionally associated with relationships and harmony in Vastu. Crystal Cufflinks: Wear with French-cuff or compatible formal shirts. Pair with tailored suits, blazers or occasion wear for an understated statement of elegance.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:venus"
+      ]
+    },
+    "rose-quartz-hamsa-hand-with-rose-quartz-lotus-keepsake": {
+      "slug": "rose-quartz-hamsa-hand-with-rose-quartz-lotus-keepsake",
+      "name": "Rose Quartz Hamsa Hand with Rose Quartz Lotus Keepsake",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/rose-quartz-composition-800.webp",
+      "description": "A decorative rose quartz hand sculpture accompanied by a rose quartz lotus, combining the traditional symbolism of affection, blessings and emotional harmony in a coordinated keepsake arrangement.",
+      "howToUse": "Display the keepsake in the Southwest of your bedroom or living space, traditionally associated in Vastu with relationship stability and lasting companionship. Arrange the lotus beside the hand as a symbol of affection and growth.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:venus"
+      ]
+    },
+    "rose-quartz-tower-glass-water-bottle": {
+      "slug": "rose-quartz-tower-glass-water-bottle",
+      "name": "Rose Quartz Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass water bottle featuring a soft pink rose quartz tower secured within a separate internal holder. Finished with a metallic base and coordinating cap, it combines a practical everyday essential with an elegant crystal display.",
+      "howToUse": "Enjoy as part of your daily hydration routine. When displayed, the Southwest is traditionally associated with relationships and harmony in Vastu. Keep the crystal isolated from drinking water and follow the bottle's cleaning instructions.",
+      "careNote": "Keep the crystal isolated from drinking water and follow the bottle's cleaning instructions.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:moon"
+      ]
+    },
+    "ruby-red-squirrel": {
+      "slug": "ruby-red-squirrel",
+      "name": "Rare Instinct — Red and Golden Squirrel Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "ruby-red-squirrel",
+      "price": 2250,
+      "priceLabel": "₹2,250",
+      "photo": "/media/products/ruby-red-squirrel-01.webp",
+      "description": "A distinctive statement accessory featuring an expressive squirrel-shaped silhouette, enriched with vibrant red crystal detailing and a golden metallic finish. Its playful character, warm jewel tones and sculptural design create an unconventional piece of wearable artistry that brings personality to sophisticated styling.",
+      "howToUse": "Style on a tailored blazer, structured jacket, bandhgala or formal shirt. Pair with navy, ivory, charcoal or olive green to highlight its rich red and golden detailing.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:mercury"
+      ]
+    },
+    "scented-candle": {
+      "slug": "scented-candle",
+      "name": "Scented Candle",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A fragrant candle designed to accompany moments of relaxation, reflection and intentional everyday rituals.",
+      "howToUse": "Place it in the Northeast of your living room or personal space, traditionally associated in Vastu with reflection and clarity. Light it during a quiet evening or personal ritual, using a heat-resistant holder and never leaving it unattended.",
+      "careNote": "Light it during a quiet evening or personal ritual, using a heat-resistant holder and never leaving it unattended.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:moon",
+        "scorpio:ketu",
+        "scorpio:mars"
+      ]
+    },
+    "selenite-crystal-tower-glass-bottle": {
+      "slug": "selenite-crystal-tower-glass-bottle",
+      "name": "Selenite Crystal Tower Glass Bottle",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A glass water bottle featuring a selenite crystal tower and metal base. Its transparent construction highlights the pale, luminous appearance of selenite, creating a refined contrast between natural crystal and contemporary materials. The bottle combines practical everyday use with the traditional symbolism of harmony and reflection.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:moon"
+      ]
+    },
+    "selenite-crystal-tower-glass-water-bottle": {
+      "slug": "selenite-crystal-tower-glass-water-bottle",
+      "name": "Selenite Crystal Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass water bottle featuring a white selenite crystal tower secured within an internal metallic holder, complemented by coordinated metallic detailing. Its contemporary design showcases the crystal's distinctive pale appearance while incorporating it into an everyday accessory.",
+      "howToUse": "Incorporate the bottle into your daily hydration routine only if the selenite tower is completely sealed away from drinking water. When not in use, display it in the Northeast of your study or personal reflection space, traditionally associated with clarity and contemplation. Selenite is moisture-sensitive and must never come into direct contact with the water inside the bottle.",
+      "careNote": "Incorporate the bottle into your daily hydration routine only if the selenite tower is completely sealed away from drinking water. Selenite is moisture-sensitive and must never come into direct contact with the water inside the bottle.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:moon"
+      ]
+    },
+    "selenite-tower-glass-bottle": {
+      "slug": "selenite-tower-glass-bottle",
+      "name": "Selenite Tower Glass Bottle",
+      "category": "usable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle with a silver metallic base, featuring a selenite crystal tower. Its design brings together the symbolism of clarity and serenity with an everyday hydration accessory.",
+      "howToUse": "Use it during your daily hydration routine, following the manufacturer's care instructions. The Northeast of your study or personal space is a traditional symbolic location for keeping it when not in use, associated with clarity and reflection. Ensure the crystal is securely isolated from drinking water and never immerse exposed selenite.",
+      "careNote": "Use it during your daily hydration routine, following the manufacturer's care instructions. Ensure the crystal is securely isolated from drinking water and never immerse exposed selenite.",
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:moon"
+      ]
+    },
+    "selenite-tower-glass-water-bottle": {
+      "slug": "selenite-tower-glass-water-bottle",
+      "name": "Selenite Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle featuring an upright selenite crystal tower secured within a silver metallic holder, complemented by a matching silver base and cap.",
+      "howToUse": "Incorporate it into your daily hydration routine, provided the selenite remains completely isolated from drinking water. When not in use, place it in the East of your study or personal space, traditionally associated in Vastu with fresh beginnings.",
+      "careNote": "Incorporate it into your daily hydration routine, provided the selenite remains completely isolated from drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:ketu"
+      ]
+    },
+    "seven-chakra-crystal-clock": {
+      "slug": "seven-chakra-crystal-clock",
+      "name": "Seven-Chakra Crystal Clock",
+      "category": "keepsake",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A decorative timepiece featuring seven chakra-associated crystals, bringing together spiritual symbolism and the practical purpose of tracking time. A meaningful addition to a study, office or personal workspace.",
+      "howToUse": "Place it in the North or Northeast of your study or workspace, traditionally associated in Vastu with opportunities, learning and clarity. Use the clock as a reminder to organise your priorities, dedicate time to developing your skills and maintain a healthy balance between productivity and personal wellbeing.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:mercury"
+      ]
+    },
+    "seven-chakra-manifestation-crystal-ball-tree": {
+      "slug": "seven-chakra-manifestation-crystal-ball-tree",
+      "name": "Seven Chakra Manifestation Crystal Ball Tree",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "An artistic metallic tree adorned with seven different coloured crystal spheres. Its branching silhouette and vibrant crystal arrangement create a contemporary interpretation of the Tree of Life, combining traditional symbolism with distinctive craftsmanship.",
+      "howToUse": "Display on a living room console, personal shelf or in the Southwest of your home, traditionally associated with love and relationships in Vastu. Let each coloured crystal represent an intention you wish to nurture.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:venus"
+      ]
+    },
+    "seven-chakra-running-horses-wall-hanging": {
+      "slug": "seven-chakra-running-horses-wall-hanging",
+      "name": "Seven Chakra Running Horses Wall Hanging",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/horse-study-800.webp",
+      "description": "An expressive decorative composition featuring seven horses captured in forward motion, complemented by chakra-inspired crystal detailing. Its dynamic imagery and natural mineral elements create a distinctive statement piece for professional and personal interiors.",
+      "howToUse": "Display on the South wall of your office, study or professional workspace, following traditional Vastu associations with career and recognition. Choose a position where the horses appear to move towards the interior of the space.",
+      "careNote": "Display on the South wall of your office, study or professional workspace, following traditional Vastu associations with career and recognition.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:saturn"
+      ]
+    },
+    "seven-running-horses-wall-hanging-in-rose-quartz-and-selenite": {
+      "slug": "seven-running-horses-wall-hanging-in-rose-quartz-and-selenite",
+      "name": "Seven Running Horses Wall Hanging in Rose Quartz & Selenite",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/horse-study-800.webp",
+      "description": "Seven Horses Crystal Wall Hanging A statement wall hanging featuring seven running horses crafted with rose quartz and selenite. Its sculptural composition combines the traditional symbolism of progress with the delicate pink and luminous white character of natural crystals. Amethyst Crystal Scented Itr | 10 ml A concentrated scented itr presented with natural amethyst crystal chunks. Combining the sensory appeal of fine fragrance with amethyst's traditional symbolism of wisdom and composure, it offers a distinctive personal fragrance experience.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:saturn"
+      ]
+    },
+    "silver-edge": {
+      "slug": "silver-edge",
+      "name": "Silver Metallic Alligator Pocket Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "silver-edge",
+      "price": 1999,
+      "priceLabel": "₹1,999",
+      "photo": "/media/products/silver-edge-01.webp",
+      "description": "A contemporary glass water bottle featuring a tiger eye crystal tower and metal base. The stone's characteristic golden-brown bands create a striking visual contrast against transparent glass and metallic detailing.",
+      "howToUse": "Style on a blazer pocket, lapel or structured jacket. Pair with monochrome tailoring or a contrasting pocket square to highlight its sculptural silhouette.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:rahu",
+        "cancer:rahu"
+      ]
+    },
+    "soft-blue-scented-candle": {
+      "slug": "soft-blue-scented-candle",
+      "name": "Soft Blue Scented Candle",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A blue-toned scented candle featuring a gentle fragrance character, designed to complement peaceful personal spaces and moments of intentional reflection.",
+      "howToUse": "Place it in the West of your living room or personal space, traditionally associated in some Vastu interpretations with discipline, consistency and sustained effort. Light it during a quiet evening, while journaling or when reflecting on a meaningful goal. Always use a stable, heat-resistant surface away from flammable materials, and never leave it burning unattended.",
+      "careNote": "Always use a stable, heat-resistant surface away from flammable materials, and never leave it burning unattended.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:saturn"
+      ]
+    },
+    "soft-white-scented-candle": {
+      "slug": "soft-white-scented-candle",
+      "name": "Soft White Scented Candle",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A white scented candle featuring a gentle fragrance profile, designed to accompany moments of reflection and create a welcoming atmosphere within personal spaces.",
+      "howToUse": "Place it in the Northeast of your living room or personal reflection space, traditionally associated with contemplation and clarity. Light it during a quiet evening, while journaling or when enjoying a peaceful moment at home. Always use a stable, heat-resistant surface away from flammable materials and never leave it burning unattended.",
+      "careNote": "Always use a stable, heat-resistant surface away from flammable materials and never leave it burning unattended.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:mars"
+      ]
+    },
+    "striding-lion-brooch": {
+      "slug": "striding-lion-brooch",
+      "name": "Striding Lion Brooch",
+      "category": "wearable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A sculptural metallic statement brooch featuring a lion in a purposeful walking stance. Its detailed silhouette captures the animal's strength, poised movement and commanding presence.",
+      "howToUse": "Wear it on a blazer, jacket, saree or formal outfit during professional occasions, celebrations or significant milestones as a symbol of confidence, determination and leadership. Vastu-Inspired Direction: Store the gift in the West of your dressing area or workspace, traditionally associated in some Vastu interpretations with discipline, consistency and sustained effort.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "scorpio:saturn"
+      ]
+    },
+    "sun-moonstone-crystal-chunk-infused-itr": {
+      "slug": "sun-moonstone-crystal-chunk-infused-itr",
+      "name": "Sun Moonstone Crystal-Chunk Infused Itr",
+      "category": "usable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A personal fragrance featuring sun moonstone crystal chunks, bringing together the gemstone's luminous visual character and traditional-inspired symbolism with an intentional fragrance experience.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:mercury"
+      ]
+    },
+    "the-golden-flight": {
+      "slug": "the-golden-flight",
+      "name": "Red Phoenix Crystal-Embellished Metallic Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "the-golden-flight",
+      "price": 2350,
+      "priceLabel": "₹2,350",
+      "photo": "/media/products/the-golden-flight-01.webp",
+      "description": "A sculptural Phoenix-inspired metallic brooch adorned with red crystals, representing transformation, courage and individuality.",
+      "howToUse": "Wear it on a blazer, jacket or formal outfit as a symbol of courage, renewal and personal expression.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:ketu",
+        "scorpio:ketu"
+      ]
+    },
+    "the-verdant-rising": {
+      "slug": "the-verdant-rising",
+      "name": "Green Crystal-Embellished Phoenix Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "the-verdant-rising",
+      "price": 2350,
+      "priceLabel": "₹2,350",
+      "photo": "/media/products/the-verdant-rising-01.webp",
+      "description": "A metallic statement brooch featuring a phoenix with expressive wings and green crystal embellishments. Its sculptural silhouette captures the symbolism of renewal, growth and individuality.",
+      "howToUse": "Wear it on a blazer, jacket, scarf or formal outfit during creative events, professional occasions or celebrations as a symbol of originality, renewal and confident self-expression.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:mercury",
+        "scorpio:mercury"
+      ]
+    },
+    "tiger-eye-crystal-tower-glass-bottle": {
+      "slug": "tiger-eye-crystal-tower-glass-bottle",
+      "name": "Tiger Eye Crystal Tower Glass Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A contemporary glass water bottle featuring a tiger eye crystal tower and metal base. The stone's characteristic golden-brown bands create a striking visual contrast against transparent glass and metallic detailing.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "gemini:rahu"
+      ]
+    },
+    "tiger-eye-crystal-tower-glass-water-bottle": {
+      "slug": "tiger-eye-crystal-tower-glass-water-bottle",
+      "name": "Tiger Eye Crystal Tower Glass Water Bottle",
+      "category": "usable",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/bottle-study-800.webp",
+      "description": "A transparent glass bottle featuring an upright tiger eye crystal tower, complemented by metallic detailing. Its distinctive golden-brown crystal patterns symbolise courage, focus and grounded confidence.",
+      "howToUse": "Incorporate it into your daily hydration routine, provided the crystal remains completely isolated from drinking water. When not in use, place it in the North of your study or workspace, traditionally associated in Vastu with opportunities and professional growth.",
+      "careNote": "Incorporate it into your daily hydration routine, provided the crystal remains completely isolated from drinking water.",
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:rahu"
+      ]
+    },
+    "turquoise-hamsa-hand": {
+      "slug": "turquoise-hamsa-hand",
+      "name": "Turquoise Hamsa Hand",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A decorative turquoise Hamsa hand featuring the traditional open-palm silhouette, associated with protection, blessings and good fortune. Designed as a meaningful display piece for personal and professional spaces.",
+      "howToUse": "Display it near the entrance of your home or office, or in the North of your workspace, traditionally associated in Vastu with professional opportunities and prosperity. Position the palm outward as a symbolic gesture of protection and welcome.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "libra:jupiter"
+      ]
+    },
+    "turquoise-hamsa-hand-with-aura-quartz-oyster-shell": {
+      "slug": "turquoise-hamsa-hand-with-aura-quartz-oyster-shell",
+      "name": "Turquoise Hamsa Hand with Aura Quartz Oyster Shell",
+      "category": "keepsake",
+      "role": "KEEPSAKE",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A decorative Hamsa hand featuring turquoise and an oyster-shell element with luminous aura quartz, combining traditional symbols of protection, clarity and possibility.",
+      "howToUse": "Display it in the Northeast of your living room or personal space, traditionally associated in Vastu with wisdom, reflection and clarity.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:jupiter"
+      ]
+    },
+    "vivid-toucan-muse": {
+      "slug": "vivid-toucan-muse",
+      "name": "Multicoloured Crystal-Embellished Toucan Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "vivid-toucan-muse",
+      "price": 2450,
+      "priceLabel": "₹2,450",
+      "photo": "/media/products/vivid-toucan-muse-01.webp",
+      "description": "A playful yet sophisticated statement brooch featuring a sculptural toucan silhouette embellished with colourful crystals. Its vibrant detailing and distinctive form bring personality to tailored clothing, occasion wear and contemporary styling.",
+      "howToUse": "Style on a blazer lapel, jacket, stole or structured shirt. Pair with solid-coloured fabrics to highlight its vibrant crystal embellishments.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:mars",
+        "scorpio:mars"
+      ]
+    },
+    "white-crystal-studded-circular-cufflinks": {
+      "slug": "white-crystal-studded-circular-cufflinks",
+      "name": "White Crystal-Studded Circular Cufflinks",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": null,
+      "description": "A refined pair of circular cufflinks embellished with shimmering white crystals. Their polished finish and symmetrical arrangement create a timeless accessory, equally suited to formal occasions and elevated everyday dressing.",
+      "howToUse": null,
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "cancer:venus"
+      ]
+    },
+    "white-perfume-bottle-shaped-scented-candle": {
+      "slug": "white-perfume-bottle-shaped-scented-candle",
+      "name": "White Perfume-Bottle-Shaped Scented Candle",
+      "category": "usable",
+      "role": "RITUAL",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/itr-study-800.webp",
+      "description": "A sculptural white scented candle inspired by the silhouette of a perfume bottle. Its fragrance and form introduce a symbolic moment of calm, reflection and renewal.",
+      "howToUse": "Place it in the Northeast of your personal space as a symbolic reminder of clarity and calm. Light it during a quiet evening or reflection ritual, on a heat-resistant surface away from the crystal sculpture and flammable objects. Never leave it unattended.",
+      "careNote": "Light it during a quiet evening or reflection ritual, on a heat-resistant surface away from the crystal sculpture and flammable objects.",
+      "disclaimer": "YOUNOYA products are curated for their craftsmanship, traditional symbolism and ability to encourage personal expression and meaningful everyday rituals. Crystal associations are symbolic and do not guarantee emotional, relationship, health or other outcomes.",
+      "editions": [
+        "taurus:mars",
+        "taurus:jupiter"
+      ]
+    },
+    "wild-poise": {
+      "slug": "wild-poise",
+      "name": "Running Jaguar Crystal-Embellished Brooch with Extended Chain",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "wild-poise",
+      "price": 2499,
+      "priceLabel": "₹2,499",
+      "photo": "/media/products/wild-poise-01.webp",
+      "description": "A metallic statement brooch featuring a jaguar captured mid-stride, adorned with crystals and an extended decorative chain. Its dynamic silhouette expresses movement, independence and fearless individuality.",
+      "howToUse": "Wear it on a blazer, jacket or structured outfit. Style its extended chain across the lapel or pocket to create a distinctive statement, symbolising confidence and forward movement.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:rahu"
+      ]
+    },
+    "wings-of-glory": {
+      "slug": "wings-of-glory",
+      "name": "Golden Crystal-Embellished Flying Eagle Brooch",
+      "category": "wearable",
+      "role": "Sensory Daily Ritual",
+      "skuHandle": "wings-of-glory",
+      "price": 2199,
+      "priceLabel": "₹2,199",
+      "photo": "/media/products/wings-of-glory-01.webp",
+      "description": "A metallic statement brooch featuring an eagle with outstretched wings, adorned with golden crystals. Its commanding silhouette captures the elegance of flight, vision and leadership.",
+      "howToUse": "Wear it on a blazer, jacket or formal outfit during professional milestones, celebrations or important occasions as a symbol of vision, confidence and leadership.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "aries:jupiter",
+        "leo:sun",
+        "scorpio:jupiter"
+      ]
+    },
+    "yellow-crystal-embellished-white-running-horse": {
+      "slug": "yellow-crystal-embellished-white-running-horse",
+      "name": "Yellow Crystal-Embellished White Running Horse",
+      "category": "keepsake",
+      "role": "Sacred Keepsake Anchor",
+      "skuHandle": null,
+      "price": null,
+      "priceLabel": "Coming Soon",
+      "photo": "/media/reveal/white-horse-800.webp",
+      "description": "A sculptural white horse captured in a dynamic running posture, accentuated with luminous yellow crystal embellishments. Its expressive contours, graceful movement and contrasting crystal detailing create a commanding keepsake for refined interiors and professional spaces.",
+      "howToUse": "Display on an office console, work desk or prominent shelf in the South zone of your workspace, traditionally associated with recognition and achievement in Vastu. Position the horse so that its movement appears directed towards the interior of the room.",
+      "careNote": null,
+      "disclaimer": "YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.",
+      "editions": [
+        "leo:sun"
+      ]
+    }
+  }
+}

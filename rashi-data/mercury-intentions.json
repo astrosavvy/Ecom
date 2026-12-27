@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": "3.0.0",
+  "matrix": "mercury-antardasha-x-zodiacs",
+  "signCount": 12,
+  "signs": {
+    "aries": {
+      "sign": "Aries",
+      "theme": "Quick Mind • Direct Expression • Adaptability • Intelligent Action",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": "ARI-MER-LOV-01",
+          "setTitle": "The Thoughtful Connection Set",
+          "keywords": [
+            "Listening",
+            "Emotional Intelligence",
+            "Thoughtful Expression"
+          ],
+          "narrative": "For the chapter where saying exactly what you think isn’t always the same as saying what the relationship needs. You may know what you feel quickly and express it just as quickly. In close relationships, speed and directness can leave too little room for listening and interpretation.",
+          "whyChosen": "The Fluorite Butterfly is the Mercury-exclusive anchor, representing flexibility and willingness to see something differently. Moonstone Itr turns that intention into a private sensory ritual before emotionally important interactions.",
+          "items": [
+            "Metal Stand with a Fluorite Butterfly Attached — KEEPSAKE / MERCURY EXCLUSIVE",
+            "10 ml Scented Itr Oil with Raw Moonstone Crystal Chunks — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": "ARI-MER-CON-01",
+          "setTitle": "The Precision Set",
+          "keywords": [
+            "Precision",
+            "Direction",
+            "Strategic Action"
+          ],
+          "narrative": "For the chapter where moving quickly isn’t the problem—moving in too many directions can be. Aries can initiate; Mercury can multiply ideas and decisions. The advantage is not becoming faster, but becoming precise.",
+          "whyChosen": "The 7 Chakra Body Massager becomes the Mercury-exclusive ritual, using physical interaction to interrupt mental acceleration. The Black Running Horse retains Aries-compatible movement and boldness.",
+          "items": [
+            "Black Running Horse Showpiece with Single Red Embellishment — KEEPSAKE",
+            "7 Chakra Stimulating Body Massager with Wooden Base — RITUAL / MERCURY EXCLUSIVE"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": "ARI-MER-VIT-01",
+          "setTitle": "The Mental Quiet Set",
+          "keywords": [
+            "Decompression",
+            "Calm",
+            "Emotional Space"
+          ],
+          "narrative": "For the chapter where your body may stop before your mind does. The objective is not to eliminate mental energy, but to create somewhere for it to stop temporarily.",
+          "whyChosen": "The Rose Quartz Hamsa composition becomes the Mercury-exclusive environmental anchor, while the Howlite Water Bottle creates a simple recurring physical routine.",
+          "items": [
+            "Rose Quartz Hamsa + Lotus + Love Ducks — KEEPSAKE / MERCURY EXCLUSIVE",
+            "Metal-Base Glass Water Bottle with Howlite Crystal Tower — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": "ARI-MER-WEA-01",
+          "setTitle": "The Smart Opportunity Set",
+          "keywords": [
+            "Discernment",
+            "Opportunity",
+            "Timing",
+            "Execution"
+          ],
+          "narrative": "For the chapter where seeing an opportunity quickly is useful—but knowing which opportunity deserves action is more valuable. Speed becomes expensive when possibility is mistaken for potential.",
+          "whyChosen": "The Citrine Tortoise introduces measured progress; Lapis Itr becomes a decision ritual before financially significant actions.",
+          "items": [
+            "Raw Citrine Cluster on Golden Tortoise Lamp Base — KEEPSAKE / MERCURY EXCLUSIVE",
+            "10 ml Scented Itr Oil with Raw Lapis Lazuli Crystal Chunks — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "Aries Moon × Mercury Dasha Luxury Piece Antique Metallic Flying Eagle Brooch Selected for its movement, strength and visible character. Mercury shifts the interpretation toward perspective, observation, intelligence and strategic movement. Selected for Their Personal Style — The Flight Brooch Suggested Luxury Add-On: + ₹2,499–₹3,499, subject to final construction and finishing. ♈ ARIES × MERCURY — FINAL PRODUCT ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 2499,
+          "max": 3499,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "taurus": {
+      "sign": "Taurus",
+      "theme": "Practical Intelligence • Flexible Thinking • Deliberate Communication • Considered Decisions",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Evolving Together Set",
+          "keywords": [
+            "Openness",
+            "Communication",
+            "Adaptability",
+            "Reciprocity"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#24 Rose Quartz Hamsa + Ducks + Lotus — KEEPSAKE",
+            "#34 Fluorite Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Adaptive Confidence Set",
+          "keywords": [
+            "Adaptability",
+            "Expression",
+            "Perspective",
+            "Intelligent Action"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#54 Lapis Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Release the Routine Set",
+          "keywords": [
+            "Release",
+            "Decompression",
+            "Movement",
+            "Restoration"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#44 Element-Balancing Wall Hanging — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Considered Growth Set",
+          "keywords": [
+            "Discernment",
+            "Patience",
+            "Adaptability",
+            "Sustainable Growth"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise — KEEPSAKE",
+            "#50 Tiger Eye Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#15 Antique Metallic Walking Lion Brooch — The Stride Brooch — Suggested Luxury Add-On ₹2,499–₹3,499 ♉ TAURUS × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 2499,
+          "max": 3499,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "gemini": {
+      "sign": "Gemini",
+      "theme": "Mental Agility • Expression • Curiosity • Focused Intelligence",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Stay in the Conversation Set",
+          "keywords": [
+            "Presence",
+            "Listening",
+            "Depth",
+            "Emotional Consistency"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#30 Heart-Shaped Bismuth Bowl — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The One Brilliant Thing Set",
+          "keywords": [
+            "Focus",
+            "Articulation",
+            "Direction",
+            "Completion"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise — KEEPSAKE",
+            "#59 Clear Quartz Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Less Noise Set",
+          "keywords": [
+            "Quiet",
+            "Grounding",
+            "Decompression",
+            "Mental Space"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#56 Howlite Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Idea to Income Set",
+          "keywords": [
+            "Discernment",
+            "Prioritisation",
+            "Consistency",
+            "Commercial Clarity"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#24 Rose Quartz Hamsa + Ducks + Lotus — KEEPSAKE",
+            "#50 Tiger Eye Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#25 Purple-Stone Flamingo Brooch — The Conversation Starter — Suggested Luxury Add-On ₹2,499–₹3,499 ♊ GEMINI × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 2499,
+          "max": 3499,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "cancer": {
+      "sign": "Cancer",
+      "theme": "Emotional Intelligence • Clear Expression • Perspective • Thoughtful Decisions",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Say It Gently Set",
+          "keywords": [
+            "Expression",
+            "Reassurance",
+            "Understanding",
+            "Reciprocity"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#24 Rose Quartz Hamsa + Ducks + Lotus — KEEPSAKE",
+            "#1 Garnet Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Perspective Set",
+          "keywords": [
+            "Perspective",
+            "Self-Trust",
+            "Objectivity",
+            "Adaptability"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#55 Carnelian Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Feel, Then Release Set",
+          "keywords": [
+            "Release",
+            "Grounding",
+            "Decompression",
+            "Presence"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#33 Amethyst Cluster in Brass Cup — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Secure Decision Set",
+          "keywords": [
+            "Security",
+            "Evaluation",
+            "Stability",
+            "Informed Growth"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise — KEEPSAKE",
+            "#57 Green Aventurine Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#66 Mother-of-Pearl Ring + Bracelet Set — The Pearl Poise Set — Suggested Luxury Add-On ₹3,999–₹5,499 ♋ CANCER × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 3999,
+          "max": 5499,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "leo": {
+      "sign": "Leo",
+      "theme": "Intelligent Leadership • Persuasive Expression • Perspective • Strategic Visibility",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Hear Them Too Set",
+          "keywords": [
+            "Listening",
+            "Reciprocity",
+            "Warmth",
+            "Perspective"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#10 Moonstone Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Strategic Voice Set",
+          "keywords": [
+            "Influence",
+            "Strategy",
+            "Articulation",
+            "Direction"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise — KEEPSAKE",
+            "#54 Lapis Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Off-Stage Set",
+          "keywords": [
+            "Decompression",
+            "Privacy",
+            "Release",
+            "Restoration"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#24 Rose Quartz Hamsa + Ducks + Lotus — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Smart Expansion Set",
+          "keywords": [
+            "Evaluation",
+            "Discernment",
+            "Timing",
+            "Sustainable Growth"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#8 Citrine Cluster in Brass Cup — KEEPSAKE",
+            "#23 Amethyst Chunk Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#67 Tiger-Eye + Gold Cufflinks — The Imperial Cufflinks — Suggested Luxury Add-On ₹3,499–₹4,999 ♌ LEO × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 3499,
+          "max": 4999,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "virgo": {
+      "sign": "Virgo",
+      "theme": "Discernment • Precision • Mental Order • Flexible Excellence",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Leave Room for Human Set",
+          "keywords": [
+            "Acceptance",
+            "Warmth",
+            "Listening",
+            "Constructive Communication"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#11 Amethyst Cluster Brass Cup — KEEPSAKE",
+            "#23 Amethyst Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Good Enough to Go Set",
+          "keywords": [
+            "Completion",
+            "Self-Trust",
+            "Direction",
+            "Execution"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise — KEEPSAKE",
+            "#59 Clear Quartz Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Simplify the Day Set",
+          "keywords": [
+            "Simplicity",
+            "Grounding",
+            "Pause",
+            "Mental Space"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#61 Copper Kalash — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Decision Filter Set",
+          "keywords": [
+            "Evaluation",
+            "Efficiency",
+            "Discernment",
+            "Execution"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#8 Citrine Cluster in Brass Cup — KEEPSAKE",
+            "#34 Fluorite Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#68 Premium Writing Instrument Set — The Editor’s Set — Suggested Luxury Add-On ₹3,499–₹5,499 ♍ VIRGO × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 3499,
+          "max": 5499,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "libra": {
+      "sign": "Libra",
+      "theme": "Decisiveness • Authentic Expression • Balanced Judgement • Clear Choice",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Honest Harmony Set",
+          "keywords": [
+            "Honesty",
+            "Reciprocity",
+            "Expression",
+            "Healthy Harmony"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#11 Jade Hexagon + Bismuth Tray — KEEPSAKE",
+            "#23 Amethyst Chunk Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Choose Yourself Set",
+          "keywords": [
+            "Choice",
+            "Self-Trust",
+            "Direction",
+            "Independent Judgement"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#55 Carnelian Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Return to Yourself Set",
+          "keywords": [
+            "Quiet",
+            "Boundaries",
+            "Decompression",
+            "Recentring"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#24 Rose Quartz Hamsa + Ducks + Lotus — KEEPSAKE",
+            "Sage + Palo Santo Ritual — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Clear Choice Set",
+          "keywords": [
+            "Discernment",
+            "Criteria",
+            "Decision",
+            "Consistency"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#8 Citrine Cluster in Brass Cup — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#69 Pure-Silk Two-Tone Stole — The Duality Stole — Suggested Luxury Add-On ₹3,999–₹5,999 ♎ LIBRA × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 3999,
+          "max": 5999,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "scorpio": {
+      "sign": "Scorpio",
+      "theme": "Strategic Clarity • Trust • Controlled Expression • Discernment",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Ask, Don’t Assume Set",
+          "keywords": [
+            "Trust",
+            "Transparency",
+            "Vulnerability",
+            "Direct Communication"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#35 Lapis Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Controlled Power Set",
+          "keywords": [
+            "Composure",
+            "Strategy",
+            "Expression",
+            "Decisiveness"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#38 Black Running Horse — KEEPSAKE",
+            "#23 Amethyst Chunk Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Lower Your Guard Set",
+          "keywords": [
+            "Release",
+            "Detachment",
+            "Quiet",
+            "Recentring"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#12 Nazar Mineral Wall Hanging — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Due Diligence Set",
+          "keywords": [
+            "Evidence",
+            "Strategy",
+            "Discernment",
+            "Controlled Risk"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#30 Heart-Shaped Bismuth Bowl — KEEPSAKE",
+            "#34 Fluorite Chunk Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#70 Black Onyx Ring + Cuff Set — The Obsidian Line — Suggested Luxury Add-On ₹3,999–₹5,499 ♏ SCORPIO × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 3999,
+          "max": 5499,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "sagittarius": {
+      "sign": "Sagittarius",
+      "theme": "Focused Expansion • Considered Communication • Discernment • Follow-Through",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Truth With Warmth Set",
+          "keywords": [
+            "Consideration",
+            "Perspective",
+            "Warmth",
+            "Thoughtful Honesty"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#24 Rose Quartz Hamsa + Lotus + Ducks — KEEPSAKE",
+            "#18 Carnelian Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Make It Real Set",
+          "keywords": [
+            "Direction",
+            "Completion",
+            "Focus",
+            "Credibility"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#50 Tiger Eye Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Come Back to Now Set",
+          "keywords": [
+            "Grounding",
+            "Presence",
+            "Decompression",
+            "Mental Rest"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#11 Jade + Bismuth Tray — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Opportunity Filter Set",
+          "keywords": [
+            "Opportunity",
+            "Evidence",
+            "Selection",
+            "Follow-Through"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise — KEEPSAKE",
+            "#54 Lapis Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "Bracelet and Ring Set / Jewellery — Optional Mercury-exclusive luxury ♐ SAGITTARIUS × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": null,
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "capricorn": {
+      "sign": "Capricorn",
+      "theme": "Strategic Adaptability • Clear Communication • Sustainable Ambition • Intelligent Decisions",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Say What Matters Set",
+          "keywords": [
+            "Expression",
+            "Availability",
+            "Reciprocity",
+            "Emotional Clarity"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#30 Heart-Shaped Bismuth Bowl — KEEPSAKE",
+            "#23 Amethyst Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Adapt Without Losing Direction Set",
+          "keywords": [
+            "Adaptability",
+            "Authority",
+            "Action",
+            "Strategic Flexibility"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#55 Carnelian Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Nothing to Prove Tonight Set",
+          "keywords": [
+            "Release",
+            "Boundaries",
+            "Rest",
+            "Mental Space"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise — KEEPSAKE",
+            "Sage + Palo Santo Ritual — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Flexible Strategy Set",
+          "keywords": [
+            "Evaluation",
+            "Agility",
+            "Structure",
+            "Intelligent Growth"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#8 Citrine Cluster in Brass Cup — KEEPSAKE",
+            "#34 Fluorite Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#72 Executive Leather Folio — The Executive Folio — Suggested Luxury Add-On ₹4,999–₹6,499 ♑ CAPRICORN × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 4999,
+          "max": 6499,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "aquarius": {
+      "sign": "Aquarius",
+      "theme": "Original Thinking • Human Connection • Mental Grounding • Selective Innovation",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Beyond the Conversation Set",
+          "keywords": [
+            "Presence",
+            "Curiosity",
+            "Reciprocity",
+            "Emotional Participation"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#4 Seven-Colour Crystal Tree — KEEPSAKE",
+            "#23 Amethyst Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Make Them See It Set",
+          "keywords": [
+            "Originality",
+            "Translation",
+            "Influence",
+            "Credibility"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#38 Black Running Horse — KEEPSAKE",
+            "#34 Fluorite Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Get Out of Your Head Set",
+          "keywords": [
+            "Grounding",
+            "Simplicity",
+            "Presence",
+            "Disengagement"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#51 Selenite Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Future That Works Set",
+          "keywords": [
+            "Innovation",
+            "Validation",
+            "Adaptability",
+            "Commercial Reality"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#11 Jade + Bismuth Tray — KEEPSAKE",
+            "#17 7 Chakra Massager — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "Signature luxury SKU: To be finalised ♒ AQUARIUS × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": null,
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    },
+    "pisces": {
+      "sign": "Pisces",
+      "theme": "Emotional Clarity • Grounded Imagination • Gentle Discernment • Practical Intuition",
+      "sets": {
+        "love-connection": {
+          "world": "LOVE & CONNECTION",
+          "combinationId": null,
+          "setTitle": "The Feel Without Carrying Set",
+          "keywords": [
+            "Boundaries",
+            "Understanding",
+            "Expression",
+            "Reciprocity"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#3 Selenite + Rose Quartz Horses — KEEPSAKE",
+            "#23 Amethyst Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "confidence-power": {
+          "world": "CONFIDENCE & PERSONAL POWER",
+          "combinationId": null,
+          "setTitle": "The Give the Idea a Shape Set",
+          "keywords": [
+            "Articulation",
+            "Direction",
+            "Expression",
+            "Follow-Through"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#39 White Running Horse — KEEPSAKE",
+            "#34 Fluorite Itr — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "vitality-balance": {
+          "world": "VITALITY & INNER BALANCE",
+          "combinationId": null,
+          "setTitle": "The Quiet Mind Set",
+          "keywords": [
+            "Quiet",
+            "Grounding",
+            "Separation",
+            "Mental Space"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#2 Fluorite Butterfly — KEEPSAKE",
+            "#58 Amethyst Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        },
+        "wealth-prosperity": {
+          "world": "WEALTH & PROSPERITY",
+          "combinationId": null,
+          "setTitle": "The Intuition With Evidence Set",
+          "keywords": [
+            "Discernment",
+            "Evidence",
+            "Boundaries",
+            "Sustainable Opportunity"
+          ],
+          "narrative": null,
+          "whyChosen": null,
+          "items": [
+            "#26 Citrine Tortoise Lamp — KEEPSAKE",
+            "#52 Citrine Bottle — RITUAL"
+          ],
+          "price": null,
+          "priceLabel": "Coming Soon"
+        }
+      },
+      "signatureAddOn": {
+        "description": "#74 Mother-of-Pearl Dial Dress Watch — THE ÉLAN WATCH — Suggested Signature Price ₹5,999–₹6,999 ♓ PISCES × MERCURY — FINAL ARCHITECTURE",
+        "suggestedPriceRange": {
+          "min": 5999,
+          "max": 6999,
+          "currency": "INR",
+          "confirmed": false
+        },
+        "price": null,
+        "priceLabel": "Coming Soon"
+      }
+    }
+  }
+}

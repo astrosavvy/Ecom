@@ -8,14 +8,15 @@ node_modules/
 # dist is tracked as the production frontend for Cloudflare Pages
 !dist/
 !dist/**
-!younoya-web/dist/
-!younoya-web/dist/**
+!frontend/dist/
+!frontend/dist/**
 build/
 .next/
 out/
 storefront/public/
 *.tsbuildinfo
 .tmp/
+temp/
 .wrangler/
 
 # Environment variables & secrets
@@ -48,12 +49,8 @@ yarn-error.log*
 
 # Media and User Uploads
 /media/
-2026_09_09/
-New_Edited_Pics/
-Dewali_Kalash/
-Navratra/
-personal_pic/
-New_Products/
+rashi-data/source-rtfs/
+Check It/
 *.docx
 
 # OS / Editor Files
