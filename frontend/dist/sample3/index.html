@@ -279,23 +279,17 @@
       background: var(--line-subtle);
     }
 
-    /* ---------------- Morphing Fluid-Glass Header (Full-Width Hero -> Floating Pill) ---------------- */
+    /* ---------------- Architectural Floating Fluid-Glass Header (Wide -> Compact on Scroll) ---------------- */
     .nav-shell {
       position: fixed;
-      top: 0;
+      top: max(14px, env(safe-area-inset-top));
       left: 0;
       right: 0;
       z-index: 80;
       display: flex;
       justify-content: center;
-      padding: 0;
+      padding: 0 clamp(14px, 3vw, 32px);
       pointer-events: none;
-      transition: top 0.62s cubic-bezier(0.22, 1, 0.36, 1), padding 0.62s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .nav-shell.is-scrolled {
-      top: max(14px, env(safe-area-inset-top));
-      padding: 0 var(--gutter);
     }
 
     .nav-pill {
@@ -303,28 +297,26 @@
       overflow: hidden;
       pointer-events: auto;
       width: 100%;
-      max-width: 100%;
+      max-width: 1180px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1.25rem;
-      padding: max(14px, env(safe-area-inset-top)) clamp(20px, 4.5vw, 60px) 14px;
-      border-radius: 0;
+      gap: 1.5rem;
+      padding: 0.52rem 0.58rem 0.52rem 1.35rem;
+      border-radius: 16px;
       background:
         radial-gradient(240px 90px at 14% 0%, rgba(255, 250, 236, 0.24) 0%, transparent 72%),
         radial-gradient(260px 100px at 86% 100%, rgba(214, 176, 106, 0.16) 0%, transparent 70%),
         var(--nav-bg);
-      border: 0;
-      border-bottom: 1px solid var(--nav-border);
+      border: 1px solid var(--nav-border);
       box-shadow:
         var(--nav-shadow),
-        inset 0 1px 0 rgba(255, 252, 245, 0.28),
+        inset 0 1px 0 rgba(255, 252, 245, 0.30),
         inset 0 -1px 0 rgba(214, 176, 106, 0.16);
       -webkit-backdrop-filter: blur(28px) saturate(1.42);
       backdrop-filter: blur(28px) saturate(1.42);
       transition:
         max-width 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-        border-radius 0.65s cubic-bezier(0.22, 1, 0.36, 1),
         padding 0.65s cubic-bezier(0.22, 1, 0.36, 1),
         background-color 0.45s ease,
         border-color 0.45s ease,
@@ -332,10 +324,25 @@
     }
 
     .nav-shell.is-scrolled .nav-pill {
-      max-width: 980px;
-      padding: 0.48rem 0.6rem 0.48rem 1.25rem;
-      border-radius: 999px;
-      border: 1px solid var(--nav-border);
+      max-width: 760px;
+      padding: 0.42rem 0.5rem 0.42rem 1.1rem;
+    }
+
+    .nav-pill::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      width: calc(var(--scroll-p, 0) * 100%);
+      background: linear-gradient(90deg, var(--gold) 0%, var(--gold-bright) 100%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .nav-shell.is-scrolled .nav-pill::after {
+      opacity: 0.9;
     }
 
     .nav-pill::before {
@@ -379,17 +386,21 @@
 
     .brand-logo {
       display: block;
-      height: 44px;
+      height: 36px;
       width: auto;
       object-fit: contain;
       transition: height 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
     }
     .nav-shell.is-scrolled .brand-logo {
-      height: 32px;
+      height: 30px;
     }
-    @media (max-width: 780px) {
-      .brand-logo { height: 34px; }
-      .nav-shell.is-scrolled .brand-logo { height: 28px; }
+    @media (max-width: 819px) {
+      .nav-pill, .nav-shell.is-scrolled .nav-pill {
+        max-width: 100%;
+        padding: 0.42rem 0.5rem 0.42rem 1rem;
+      }
+      .brand-logo { height: 30px; }
+      .nav-shell.is-scrolled .brand-logo { height: 27px; }
     }
 
     .nav-sep {
@@ -421,6 +432,7 @@
     @media (min-width: 820px) {
       .nav-links {
         display: flex;
+        margin-left: auto;
       }
     }
 
@@ -471,9 +483,9 @@
       align-items: center;
       justify-content: center;
       gap: 0.45rem;
-      min-height: 44px;
-      padding: 0.55rem 1.1rem;
-      border-radius: 999px;
+      min-height: 40px;
+      padding: 0.5rem 1.05rem;
+      border-radius: 10px;
       background: var(--btn-bg);
       color: var(--btn-ink);
       font-size: 0.68rem;
