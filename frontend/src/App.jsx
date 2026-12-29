@@ -47,12 +47,18 @@ function JournalRedirect() {
 
 function StoreNavigation() {
   const { pathname } = useLocation()
-  const darkSurface = pathname === '/' || pathname === '/founder' || pathname === '/find-a-gift' || pathname.startsWith('/reveal') || pathname.startsWith('/unboxing')
+  const isReveal = pathname.startsWith('/reveal') || pathname.startsWith('/unboxing')
+  const darkSurface = pathname === '/' || pathname === '/founder' || pathname === '/find-a-gift' || isReveal
   const lightStorefront = !darkSurface && !pathname.startsWith('/admin')
+  const guideRoute = pathname === '/find-a-gift'
   useEffect(() => {
     document.documentElement.classList.toggle('store-light', lightStorefront)
     return () => document.documentElement.classList.remove('store-light')
   }, [lightStorefront])
+  useEffect(() => {
+    document.documentElement.classList.toggle('is-guide-route', guideRoute)
+    return () => document.documentElement.classList.remove('is-guide-route')
+  }, [guideRoute])
   if (pathname === '/' || pathname.startsWith('/admin')) return null
   return <><Navbar /><CartDrawer /></>
 }
