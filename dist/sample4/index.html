@@ -54,7 +54,15 @@
     html {
       scroll-behavior: smooth;
       background-color: var(--obsidian);
-      background-image: linear-gradient(180deg, #FAF6EE 0%, #FAF6EE 38%, #08060A 62%, #08060A 100%);
+      background-image: linear-gradient(
+        180deg,
+        #FAF6EE 0%,
+        #ECE3D6 22%,
+        #B6A188 46%,
+        #554233 70%,
+        #140E17 92%,
+        #08060A 100%
+      );
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
@@ -100,7 +108,7 @@
       cursor: pointer;
     }
 
-    /* Continuous Uninterrupted Light -> Dark Ombré Canvas */
+    /* Continuous Full-Page Silk Light -> Dark Ombré Canvas (Even 0% -> 100% Progression) */
     .ombre-canvas {
       position: absolute;
       top: 0;
@@ -114,30 +122,43 @@
       background-image: linear-gradient(
         180deg,
         #FAF6EE 0%,
-        #F2EADF 14%,
-        #EAE1D3 27%,
-        #CDB89B 36%,
-        #8E7354 42%,
-        #594331 47%,
-        #2F231B 52%,
-        #241A1B 64%,
-        #18111B 76%,
-        #0D0912 86%,
+        #F3ECE0 10%,
+        #E6DCCA 20%,
+        #CEBEA7 28%,
+        #A68F72 34%,
+        #786048 41%,
+        #534031 49%,
+        #392B22 59%,
+        #261C20 71%,
+        #18111B 82%,
+        #0E0A12 91%,
         #08060A 100%
       );
     }
 
-    /* Ambient Fixed Radial Ombré Blooms (Zero blur filter!) */
+    /* Living Color-Shifting Ambient Radial Blooms (Zero blur filter, GPU cheap!) */
     .celestial-backdrop {
       position: fixed;
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      background:
-        radial-gradient(ellipse 68% 46% at 78% 14%, rgba(250, 246, 238, 0.36), transparent 68%),
-        radial-gradient(ellipse 64% 48% at 18% 82%, rgba(142, 115, 84, 0.12), transparent 72%);
-      opacity: calc(0.85 - var(--scroll-p) * 0.85);
-      will-change: opacity;
+      background-image:
+        radial-gradient(ellipse 78% 60% at calc(78% - var(--scroll-p, 0) * 58%) calc(16% + var(--scroll-p, 0) * 52%), rgba(var(--s4-bloom-a, 240, 214, 168), var(--s4-bloom-a-op, 0.28)) 0%, transparent 72%),
+        radial-gradient(ellipse 70% 56% at calc(18% + var(--scroll-p, 0) * 60%) calc(82% - var(--scroll-p, 0) * 48%), rgba(var(--s4-bloom-b, 198, 152, 92), var(--s4-bloom-b-op, 0.16)) 0%, transparent 74%),
+        radial-gradient(ellipse 68% 54% at 50% calc(88% - var(--scroll-p, 0) * 70%), rgba(var(--s4-bloom-c, 132, 82, 126), var(--s4-bloom-c-op, 0.08)) 0%, transparent 72%);
+      opacity: 1;
+      will-change: background-image;
+    }
+
+    /* Smooth mid-tone contrast support across Honours corridor */
+    .act-honours h2,
+    .act-honours .section-sub,
+    .act-honours .act-kicker {
+      text-shadow: 0 2px 24px rgba(18, 12, 10, 0.42);
+    }
+    .act-honours .eyebrow {
+      color: #F6E6BE !important;
+      text-shadow: 0 1px 14px rgba(18, 12, 10, 0.52);
     }
 
     .celestial-grain {
@@ -215,69 +236,110 @@
     }
     .skip-link:focus { top: 16px; }
 
-    /* Adaptive Floating Glass Nav Pill */
+    /* Adaptive Morphing Fluid-Glass Header (Full-Width Hero -> Floating Pill) */
     .nav-shell {
       position: fixed;
-      top: max(14px, env(safe-area-inset-top));
+      top: 0;
       left: 0;
       right: 0;
       z-index: 90;
       display: flex;
       justify-content: center;
-      padding: 0 16px;
+      padding: 0;
       pointer-events: none;
+      transition: top 0.62s cubic-bezier(0.22, 1, 0.36, 1), padding 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-shell.is-scrolled {
+      top: max(14px, env(safe-area-inset-top));
+      padding: 0 16px;
     }
 
     .nav-pill {
+      position: relative;
+      overflow: hidden;
       pointer-events: auto;
       display: flex;
       align-items: center;
+      justify-content: space-between;
       gap: 24px;
-      padding: 8px 10px 8px 20px;
-      border-radius: 999px;
-      background: rgba(246, 240, 230, 0.72);
-      border: 1px solid rgba(28, 22, 17, 0.11);
-      backdrop-filter: blur(18px) saturate(1.2);
-      -webkit-backdrop-filter: blur(18px) saturate(1.2);
-      color: var(--ink-light);
-      box-shadow: 0 12px 34px -18px rgba(28, 22, 17, 0.24);
+      width: 100%;
+      max-width: 100%;
+      padding: max(14px, env(safe-area-inset-top)) clamp(20px, 4.5vw, 60px) 14px;
+      border-radius: 0;
+      background:
+        radial-gradient(260px 100px at 14% 0%, rgba(255, 252, 245, 0.56) 0%, transparent 72%),
+        radial-gradient(280px 110px at 86% 100%, rgba(226, 200, 146, 0.28) 0%, transparent 72%),
+        var(--s4-nav-bg, rgba(248, 243, 234, 0.68));
+      border: 0;
+      border-bottom: 1px solid var(--s4-nav-border, rgba(140, 105, 48, 0.16));
+      backdrop-filter: blur(28px) saturate(1.42);
+      -webkit-backdrop-filter: blur(28px) saturate(1.42);
+      color: var(--s4-ink, var(--ink-light));
+      box-shadow:
+        var(--s4-nav-shadow, 0 10px 30px -18px rgba(28, 22, 17, 0.18)),
+        inset 0 1px 0 rgba(255, 255, 255, 0.78),
+        inset 0 -1px 0 rgba(196, 158, 92, 0.18);
       transition:
-        background-color 0.65s var(--ease-silk),
-        border-color 0.65s var(--ease-silk),
-        color 0.65s var(--ease-silk),
-        box-shadow 0.65s var(--ease-silk);
-      max-width: min(100%, 820px);
+        max-width 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        border-radius 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        padding 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.45s ease,
+        box-shadow 0.55s ease;
     }
 
-    .nav-pill.is-dark {
-      background: rgba(16, 12, 20, 0.64);
-      border-color: rgba(250, 246, 238, 0.16);
-      color: var(--ink-dark);
-      box-shadow: 0 16px 42px -18px rgba(0, 0, 0, 0.65);
+    .nav-shell.is-scrolled .nav-pill {
+      max-width: 860px;
+      padding: 8px 10px 8px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--s4-nav-border, rgba(140, 105, 48, 0.18));
+    }
+
+    .nav-pill::before {
+      content: '';
+      position: absolute;
+      inset: -45% -25%;
+      pointer-events: none;
+      background:
+        radial-gradient(40% 95% at 20% 30%, rgba(255, 253, 248, 0.48) 0%, transparent 68%),
+        radial-gradient(36% 85% at 78% 72%, rgba(235, 206, 148, 0.30) 0%, transparent 70%);
+      animation: fluidGlassShift 11s ease-in-out infinite alternate;
+      will-change: transform;
+      z-index: 0;
+    }
+    .nav-pill > * {
+      position: relative;
+      z-index: 1;
+    }
+    @keyframes fluidGlassShift {
+      0% { transform: translate3d(-6%, -4%, 0) scale(1); }
+      100% { transform: translate3d(6%, 4%, 0) scale(1.07); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .nav-pill::before { animation: none; }
     }
 
     .nav-brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-family: var(--font-monument);
-      font-size: 13px;
-      letter-spacing: 0.24em;
-      font-weight: 500;
-      white-space: nowrap;
       padding-right: 4px;
+      white-space: nowrap;
     }
 
-    .nav-brand-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--gold-deep);
-      transition: background-color 0.65s var(--ease-silk);
+    .brand-logo {
+      display: block;
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+      filter: brightness(0.30) sepia(0.38) saturate(1.15);
+      transition: height 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
     }
-
-    .nav-pill.is-dark .nav-brand-dot {
-      background: var(--gold-luminous);
+    .nav-shell.is-scrolled .brand-logo {
+      height: 32px;
+    }
+    @media (max-width: 780px) {
+      .brand-logo { height: 34px; }
+      .nav-shell.is-scrolled .brand-logo { height: 28px; }
     }
 
     .nav-links {
@@ -328,22 +390,14 @@
       min-height: 44px;
       padding: 10px 20px;
       border-radius: 999px;
-      background: #1C1611;
-      color: #F6F0E6;
+      background: var(--s4-cta-bg, #1C1611);
+      color: var(--s4-cta-ink, #F6F0E6);
       font-size: 11px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       font-weight: 600;
       white-space: nowrap;
-      transition:
-        background-color 0.65s var(--ease-silk),
-        color 0.65s var(--ease-silk),
-        transform 0.3s var(--ease-out-expo);
-    }
-
-    .nav-pill.is-dark .nav-cta {
-      background: var(--gold-luminous);
-      color: #141016;
+      transition: transform 0.3s var(--ease-out-expo);
     }
 
     .nav-cta:hover {
@@ -447,7 +501,7 @@
       font-size: 20px;
     }
 
-    /* Right-Edge Act Progress Rail */
+    /* Right-Edge Act Progress Rail (Continuous Color Shift) */
     .act-rail {
       position: fixed;
       right: 20px;
@@ -458,12 +512,7 @@
       flex-direction: column;
       align-items: center;
       gap: 14px;
-      color: var(--ink-light);
-      transition: color 0.65s var(--ease-silk);
-    }
-
-    .act-rail.is-dark {
-      color: var(--ink-dark);
+      color: var(--s4-ink, var(--ink-light));
     }
 
     .act-rail-line {
@@ -471,7 +520,7 @@
       width: 1px;
       height: 76px;
       background: currentColor;
-      opacity: 0.18;
+      opacity: 0.22;
       overflow: hidden;
     }
 
@@ -481,14 +530,9 @@
       left: 0;
       width: 100%;
       height: 100%;
-      background: var(--gold-deep);
+      background: var(--s4-gold, var(--gold-deep));
       transform-origin: top center;
       transform: scaleY(var(--scroll-p));
-      transition: background-color 0.65s var(--ease-silk);
-    }
-
-    .act-rail.is-dark .act-rail-fill {
-      background: var(--gold-luminous);
     }
 
     .act-rail-btn {
@@ -1312,7 +1356,8 @@
       margin: 0;
       font-size: 16px;
       line-height: 1.72;
-      color: var(--ink-dark-muted);
+      color: rgba(250, 246, 238, 0.84);
+      text-shadow: 0 2px 18px rgba(18, 12, 10, 0.34);
       max-width: 46ch;
     }
 
@@ -2500,12 +2545,11 @@
   <div class="celestial-grain" aria-hidden="true"></div>
   <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
 
-  <!-- Adaptive Floating Glass Nav Pill -->
-  <header class="nav-shell">
+  <!-- Adaptive Morphing Fluid-Glass Header -->
+  <header class="nav-shell" id="navShell">
     <nav class="nav-pill" id="navPill" aria-label="Primary navigation">
-      <a class="nav-brand" href="/">
-        <span class="nav-brand-dot" aria-hidden="true"></span>
-        <span>YOUNOYA</span>
+      <a class="nav-brand" href="/" aria-label="YOUNOYA Home">
+        <img src="/brand-legacy.webp" alt="Younoya" width="115" height="60" class="brand-logo" />
       </a>
       <div class="nav-links">
         <a class="nav-link" href="#monograph" data-nav="monograph">About</a>
@@ -3245,41 +3289,24 @@
       const railBtns = Array.from(document.querySelectorAll('.act-rail-btn'));
       const navLinks = Array.from(document.querySelectorAll('[data-nav]'));
 
-      // Anchor exact shared YOUNOYA ombré stops to live section geometry
-      // so the silk gradient never breaks across viewports or filter states.
+      // Keep the continuous 13-stop silk gradient synced to full document height
+      // (never squeeze stops into a single section's padding!).
       function syncOmbreGradient() {
-        if (!ombreCanvas || !honoursSec || !broadcastSec || !disciplinesSec || !finaleSec) return;
+        if (!ombreCanvas) return;
         const total = Math.max(
           window.innerHeight || 900,
           document.documentElement.scrollHeight,
           document.body.scrollHeight,
           document.body.offsetHeight
         );
-        const topOf = (el) => el.getBoundingClientRect().top + window.scrollY;
-        const pct = (px) => `${Math.min(100, Math.max(0, (px / total) * 100)).toFixed(2)}%`;
-
         ombreCanvas.style.height = `${total}px`;
-
-        const hTop = topOf(honoursSec);
-        const hPad = parseFloat(getComputedStyle(honoursSec).paddingTop) || 160;
-        const pChampagne = pct(hTop - 40);
-        const pVeil = pct(hTop + hPad * 0.42);
-        const pBronze = pct(hTop + hPad * 1.02);
-        const pBronzeDeep = pct(topOf(broadcastSec) + 40);
-        const pPlum = pct(topOf(disciplinesSec) + disciplinesSec.offsetHeight * 0.25);
-        const pObsidian = pct(topOf(finaleSec) + finaleSec.offsetHeight * 0.35);
-
-        ombreCanvas.style.backgroundImage = `linear-gradient(180deg,
-          #FAF6EE 0%,
-          #F3ECE0 ${pct(Math.max(0, hTop * 0.45))},
-          #EAE1D3 ${pChampagne},
-          #8E7354 ${pVeil},
-          #2F231B ${pBronze},
-          #2A1F1A ${pBronzeDeep},
-          #18111B ${pPlum},
-          #0C0810 ${pObsidian},
-          #08060A 100%)`;
       }
+
+      const lerpS4 = (a, b, t) => a + (b - a) * t;
+      const clamp01S4 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+      const smoothS4 = (t) => t * t * (3 - 2 * t);
+      const rgbS4 = (r, g, b) => `rgb(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)})`;
+      const rgbaS4 = (r, g, b, a) => `rgba(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)}, ${a.toFixed(3)})`;
 
       syncOmbreGradient();
       if ('ResizeObserver' in window) {
@@ -3296,10 +3323,33 @@
         const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
         const y = window.scrollY;
         const p = Math.min(1, Math.max(0, y / maxScroll));
+        const rootEl = document.documentElement;
 
-        document.documentElement.style.setProperty('--scroll-p', p.toFixed(4));
+        rootEl.style.setProperty('--scroll-p', p.toFixed(4));
 
-        // Determine active act & adaptive light/dark chrome
+        // Crisp frosted-glass polarity curve so nav pill links & CTA never lose contrast mid-page
+        const dk = smoothS4(clamp01S4((p - 0.30) / 0.14));
+        const inkR = lerpS4(24, 250, dk);
+        const inkG = lerpS4(18, 246, dk);
+        const inkB = lerpS4(13, 238, dk);
+
+        rootEl.style.setProperty('--s4-ink', rgbS4(inkR, inkG, inkB));
+        rootEl.style.setProperty('--s4-gold', rgbS4(lerpS4(136, 228, dk), lerpS4(100, 196, dk), lerpS4(44, 134, dk)));
+        rootEl.style.setProperty('--s4-nav-bg', rgbaS4(lerpS4(250, 18, dk), lerpS4(246, 13, dk), lerpS4(238, 21, dk), lerpS4(0.84, 0.78, dk)));
+        rootEl.style.setProperty('--s4-nav-border', rgbaS4(lerpS4(140, 238, dk), lerpS4(105, 210, dk), lerpS4(48, 152, dk), lerpS4(0.22, 0.24, dk)));
+        rootEl.style.setProperty('--s4-nav-shadow', dk > 0.5 ? '0 16px 42px -18px rgba(0, 0, 0, 0.65)' : '0 12px 34px -18px rgba(28, 22, 17, 0.20)');
+        rootEl.style.setProperty('--s4-cta-bg', rgbS4(lerpS4(24, 228, dk), lerpS4(18, 196, dk), lerpS4(13, 134, dk)));
+        rootEl.style.setProperty('--s4-cta-ink', rgbS4(lerpS4(250, 20, dk), lerpS4(246, 16, dk), lerpS4(238, 22, dk)));
+
+        // Ambient radial blooms shift slowly from warm ivory/honey -> burnished amber -> royal plum/gold
+        rootEl.style.setProperty('--s4-bloom-a', `${Math.round(lerpS4(240, 146, p))}, ${Math.round(lerpS4(214, 94, p))}, ${Math.round(lerpS4(168, 138, p))}`);
+        rootEl.style.setProperty('--s4-bloom-a-op', lerpS4(0.28, 0.20, p).toFixed(3));
+        rootEl.style.setProperty('--s4-bloom-b', `${Math.round(lerpS4(198, 214, p))}, ${Math.round(lerpS4(152, 168, p))}, ${Math.round(lerpS4(92, 102, p))}`);
+        rootEl.style.setProperty('--s4-bloom-b-op', lerpS4(0.16, 0.16, p).toFixed(3));
+        rootEl.style.setProperty('--s4-bloom-c', `${Math.round(lerpS4(188, 128, p))}, ${Math.round(lerpS4(142, 74, p))}, ${Math.round(lerpS4(96, 126, p))}`);
+        rootEl.style.setProperty('--s4-bloom-c-op', lerpS4(0.08, 0.18, p).toFixed(3));
+
+        // Determine active act & adaptive light/dark rail polarity
         const probeY = y + window.innerHeight * 0.34;
         let currentAct = actSections[0];
         for (const sec of actSections) {
@@ -3308,7 +3358,13 @@
           }
         }
 
-        const isDark = currentAct ? currentAct.dataset.theme === 'dark' : false;
+        const isDark = dk > 0.52;
+        const navShellEl = document.getElementById('navShell');
+        if (navShellEl) navShellEl.classList.toggle('is-scrolled', y > 48);
+        const logoBrightness = lerpS4(0.30, 1, clamp01S4((dk - 0.30) / 0.40));
+        const logoSepia = lerpS4(0.38, 0, clamp01S4((dk - 0.30) / 0.40));
+        const s4Logo = navPill?.querySelector('.brand-logo');
+        if (s4Logo) s4Logo.style.filter = `brightness(${logoBrightness.toFixed(2)}) sepia(${logoSepia.toFixed(2)}) saturate(1.12)`;
         navPill.classList.toggle('is-dark', isDark);
         actRail.classList.toggle('is-dark', isDark);
         if (cursorRing) cursorRing.classList.toggle('is-dark', isDark);

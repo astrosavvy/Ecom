@@ -131,7 +131,7 @@
       border-radius: 4px;
     }
 
-    /* ---------------- Continuous Full-Page Ombré Canvas ---------------- */
+    /* ---------------- Continuous Full-Page Silk Ombré Canvas (Even 0% → 100% Progression) ---------------- */
     .ombre-canvas {
       position: absolute;
       inset: 0;
@@ -141,15 +141,15 @@
       background-image: linear-gradient(
         180deg,
         #08060A 0%,
-        #0F0B13 var(--stop-mid1, 10%),
-        #18111B var(--stop-act2, 22%),
-        #22191B var(--stop-mid2, 34%),
-        #2F231B var(--stop-act3, 46%),
-        #4E3D2E var(--stop-mid3, 56%),
-        #8E7354 var(--stop-taupe, 64%),
-        #CBBAA0 var(--stop-mid4, 70%),
-        #EAE1D3 var(--stop-act4, 75%),
-        #F3ECE2 var(--stop-bc, 86%),
+        #110B15 10%,
+        #1E151E 20%,
+        #31231E 30%,
+        #4F3C2F 38%,
+        #7B644D 45%,
+        #B5A188 52%,
+        #DFD3C1 60%,
+        #EFE7DA 72%,
+        #F7F2E9 86%,
         #FAF6EE 100%
       );
     }
@@ -161,8 +161,10 @@
       z-index: -2;
       pointer-events: none;
       background-image:
-        radial-gradient(ellipse 72% 58% at 18% 22%, rgba(var(--bloom-a, 132, 86, 126), var(--bloom-a-op, 0.14)) 0%, transparent 72%),
-        radial-gradient(ellipse 68% 54% at 84% 74%, rgba(var(--bloom-b, 201, 162, 91), var(--bloom-b-op, 0.12)) 0%, transparent 72%);
+        radial-gradient(ellipse 78% 62% at calc(16% + var(--scroll-p, 0) * 56%) calc(20% + var(--scroll-p, 0) * 44%), rgba(var(--bloom-a, 132, 86, 126), var(--bloom-a-op, 0.16)) 0%, transparent 72%),
+        radial-gradient(ellipse 72% 58% at calc(86% - var(--scroll-p, 0) * 52%) calc(78% - var(--scroll-p, 0) * 46%), rgba(var(--bloom-b, 201, 162, 91), var(--bloom-b-op, 0.14)) 0%, transparent 72%),
+        radial-gradient(ellipse 66% 52% at 50% calc(12% + var(--scroll-p, 0) * 76%), rgba(var(--bloom-c, 168, 118, 72), var(--bloom-c-op, 0.10)) 0%, transparent 74%);
+      will-change: background-image;
     }
 
     /* Section-locked contrast tokens so ivory & espresso ink stay razor sharp across the taupe veil */
@@ -277,52 +279,117 @@
       background: var(--line-subtle);
     }
 
-    /* ---------------- Floating Glass Nav Pill ---------------- */
+    /* ---------------- Morphing Fluid-Glass Header (Full-Width Hero -> Floating Pill) ---------------- */
     .nav-shell {
       position: fixed;
-      top: max(1rem, env(safe-area-inset-top));
+      top: 0;
       left: 0;
       right: 0;
       z-index: 80;
       display: flex;
       justify-content: center;
-      padding: 0 var(--gutter);
+      padding: 0;
       pointer-events: none;
+      transition: top 0.62s cubic-bezier(0.22, 1, 0.36, 1), padding 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-shell.is-scrolled {
+      top: max(14px, env(safe-area-inset-top));
+      padding: 0 var(--gutter);
     }
 
     .nav-pill {
+      position: relative;
+      overflow: hidden;
       pointer-events: auto;
-      width: min(100%, 1080px);
+      width: 100%;
+      max-width: 100%;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1rem;
-      padding: 0.52rem 0.6rem 0.52rem 1.25rem;
+      gap: 1.25rem;
+      padding: max(14px, env(safe-area-inset-top)) clamp(20px, 4.5vw, 60px) 14px;
+      border-radius: 0;
+      background:
+        radial-gradient(240px 90px at 14% 0%, rgba(255, 250, 236, 0.24) 0%, transparent 72%),
+        radial-gradient(260px 100px at 86% 100%, rgba(214, 176, 106, 0.16) 0%, transparent 70%),
+        var(--nav-bg);
+      border: 0;
+      border-bottom: 1px solid var(--nav-border);
+      box-shadow:
+        var(--nav-shadow),
+        inset 0 1px 0 rgba(255, 252, 245, 0.28),
+        inset 0 -1px 0 rgba(214, 176, 106, 0.16);
+      -webkit-backdrop-filter: blur(28px) saturate(1.42);
+      backdrop-filter: blur(28px) saturate(1.42);
+      transition:
+        max-width 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        border-radius 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        padding 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+        background-color 0.45s ease,
+        border-color 0.45s ease,
+        box-shadow 0.55s ease;
+    }
+
+    .nav-shell.is-scrolled .nav-pill {
+      max-width: 980px;
+      padding: 0.48rem 0.6rem 0.48rem 1.25rem;
       border-radius: 999px;
-      background: var(--nav-bg);
       border: 1px solid var(--nav-border);
-      box-shadow: var(--nav-shadow);
-      -webkit-backdrop-filter: blur(18px) saturate(135%);
-      backdrop-filter: blur(18px) saturate(135%);
-      transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .nav-pill::before {
+      content: "";
+      position: absolute;
+      inset: -40% -20%;
+      pointer-events: none;
+      background:
+        radial-gradient(42% 90% at 22% 38%, rgba(255, 250, 238, 0.28) 0%, transparent 70%),
+        radial-gradient(38% 85% at 78% 62%, rgba(228, 198, 137, 0.22) 0%, transparent 72%);
+      animation: fluidGlassDrift 11s ease-in-out infinite alternate;
+      will-change: transform;
+      z-index: 0;
+    }
+    .nav-pill > * {
+      position: relative;
+      z-index: 1;
+    }
+    @keyframes fluidGlassDrift {
+      0% { transform: translate3d(-6%, -4%, 0) scale(1); }
+      100% { transform: translate3d(6%, 4%, 0) scale(1.06); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .nav-pill::before { animation: none; }
     }
 
     .nav-brand-group {
       display: flex;
       align-items: center;
-      gap: 0.85rem;
+      gap: 0.9rem;
       min-width: 0;
     }
 
     .nav-brand {
-      font-family: var(--font-caps);
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
       color: var(--ink);
       white-space: nowrap;
       transition: color 0.3s ease;
+    }
+
+    .brand-logo {
+      display: block;
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+      transition: height 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
+    }
+    .nav-shell.is-scrolled .brand-logo {
+      height: 32px;
+    }
+    @media (max-width: 780px) {
+      .brand-logo { height: 34px; }
+      .nav-shell.is-scrolled .brand-logo { height: 28px; }
     }
 
     .nav-sep {
@@ -2554,11 +2621,13 @@
     <a href="#act-5" data-chapter-link="act-5" title="Act V — Explore">V</a>
   </nav>
 
-  <!-- Floating Glass Navigation Pill -->
-  <header class="nav-shell">
+  <!-- Morphing Fluid-Glass Navigation Header -->
+  <header class="nav-shell" id="navShell">
     <nav class="nav-pill" aria-label="Primary navigation">
       <div class="nav-brand-group">
-        <a href="/" class="nav-brand">Younoya</a>
+        <a href="/" class="nav-brand" aria-label="YOUNOYA Home">
+          <img src="/brand-legacy.webp" alt="Younoya" width="115" height="60" class="brand-logo" />
+        </a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="/shop" class="nav-back">Shop</a>
       </div>
@@ -3518,29 +3587,15 @@
         const bcY = topOf(sections.bc);
         const act5Y = topOf(sections.act5);
 
-        // Place the Soft Burnished Taupe veil cleanly inside the generous dawn corridor between Act III and Act IV
-        const taupeY = act4Y + Math.min(92, vh * 0.08);
-        const honoursHeadY = act4Y + Math.max(190, vh * 0.24);
-
-        // Bind continuous vertical ombré stops directly to live section positions
-        root.style.setProperty("--stop-mid1", pct(act2Y * 0.55));
-        root.style.setProperty("--stop-act2", pct(act2Y + vh * 0.18));
-        root.style.setProperty("--stop-mid2", pct(lerp(act2Y, act3Y, 0.65)));
-        root.style.setProperty("--stop-act3", pct(act3Y + vh * 0.12));
-        root.style.setProperty("--stop-mid3", pct(lerp(act3Y + sections.act3.offsetHeight * 0.78, taupeY, 0.55)));
-        root.style.setProperty("--stop-taupe", pct(taupeY));
-        root.style.setProperty("--stop-mid4", pct(lerp(taupeY, honoursHeadY, 0.52)));
-        root.style.setProperty("--stop-act4", pct(honoursHeadY + vh * 0.08));
-        root.style.setProperty("--stop-bc", pct(bcY + vh * 0.15));
-
+        // Evenly distributed full-page stops so the gradient shifts slowly & imperceptibly from top to bottom
         stops = [
-          { y: 0, ...PALETTE.act1 },
-          { y: Math.max(80, act2Y - vh * 0.35), ...PALETTE.act2 },
-          { y: act3Y - vh * 0.32, ...PALETTE.act3 },
-          { y: taupeY - vh * 0.45, ...PALETTE.taupe },
-          { y: honoursHeadY - vh * 0.38, ...PALETTE.act4 },
-          { y: bcY - vh * 0.42, ...PALETTE.bc },
-          { y: Math.min(maxScroll, act5Y - vh * 0.48), ...PALETTE.act5 },
+          { y: 0,                  bg: [8, 6, 10],      light: 0 },
+          { y: maxScroll * 0.18,   bg: [21, 14, 25],    light: 0 },
+          { y: maxScroll * 0.36,   bg: [41, 29, 26],    light: 0.08 },
+          { y: maxScroll * 0.54,   bg: [74, 56, 42],    light: 0.24 },
+          { y: maxScroll * 0.71,   bg: [130, 106, 81],  light: 0.52 },
+          { y: maxScroll * 0.86,   bg: [199, 182, 160], light: 0.84 },
+          { y: maxScroll,          bg: [250, 246, 238], light: 1 },
         ];
       }
 
@@ -3572,28 +3627,35 @@
 
         const bgHex = rgbStr(bgR, bgG, bgB);
         root.style.setProperty("--bg", bgHex);
-        // Subtle ambient radial bloom shift from dusk plum/amber to sunlit champagne
-        root.style.setProperty("--bloom-a", `${Math.round(lerp(138, 228, lm))}, ${Math.round(lerp(86, 206, lm))}, ${Math.round(lerp(128, 168, lm))}`);
-        root.style.setProperty("--bloom-a-op", lerp(0.14, 0.22, lm).toFixed(3));
-        root.style.setProperty("--bloom-b", `${Math.round(lerp(201, 214, lm))}, ${Math.round(lerp(162, 184, lm))}, ${Math.round(lerp(91, 134, lm))}`);
-        root.style.setProperty("--bloom-b-op", lerp(0.12, 0.16, lm).toFixed(3));
+        // Continuous whole-page ambient radial bloom shift: plum/gold -> bronze amber -> sunlit champagne
+        root.style.setProperty("--bloom-a", `${Math.round(lerp(142, 232, lm))}, ${Math.round(lerp(88, 210, lm))}, ${Math.round(lerp(132, 174, lm))}`);
+        root.style.setProperty("--bloom-a-op", lerp(0.18, 0.28, lm).toFixed(3));
+        root.style.setProperty("--bloom-b", `${Math.round(lerp(204, 218, lm))}, ${Math.round(lerp(158, 186, lm))}, ${Math.round(lerp(92, 136, lm))}`);
+        root.style.setProperty("--bloom-b-op", lerp(0.14, 0.20, lm).toFixed(3));
+        root.style.setProperty("--bloom-c", `${Math.round(lerp(122, 198, progress))}, ${Math.round(lerp(76, 152, progress))}, ${Math.round(lerp(112, 98, progress))}`);
+        root.style.setProperty("--bloom-c-op", lerp(0.10, 0.15, Math.sin(progress * Math.PI)).toFixed(3));
 
-        // Floating glass nav pill & chapter rail track the live ombré tone
-        const navLight = smoothstep(clamp01((lm - 0.35) / 0.45));
-        const chromeInkR = lerp(245, 28, navLight);
-        const chromeInkG = lerp(239, 22, navLight);
-        const chromeInkB = lerp(228, 17, navLight);
+        // Floating glass nav pill morphs from spacious full-width top bar to compact floating pill on scroll
+        const navShellEl = document.getElementById("navShell");
+        if (navShellEl) navShellEl.classList.toggle("is-scrolled", scrollY > 48);
+
+        const navLight = smoothstep(clamp01((progress - 0.41) / 0.14));
+        const logoFilter = navLight > 0.45 ? `brightness(${lerp(1, 0.28, clamp01((navLight - 0.45) / 0.35)).toFixed(2)}) sepia(${lerp(0, 0.38, clamp01((navLight - 0.45) / 0.35)).toFixed(2)}) saturate(1.15)` : "none";
+        document.querySelectorAll(".brand-logo").forEach((img) => { img.style.filter = logoFilter; });
+        const chromeInkR = lerp(245, 24, navLight);
+        const chromeInkG = lerp(239, 18, navLight);
+        const chromeInkB = lerp(228, 13, navLight);
 
         root.style.setProperty("--ink", rgbStr(chromeInkR, chromeInkG, chromeInkB));
-        root.style.setProperty("--ink-soft", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.76, 0.78, navLight)));
-        root.style.setProperty("--ink-muted", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.50, 0.56, navLight)));
-        root.style.setProperty("--line", rgbaStr(lerp(212, 140, navLight), lerp(175, 104, navLight), lerp(106, 48, navLight), lerp(0.24, 0.28, navLight)));
-        root.style.setProperty("--line-subtle", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.11, 0.13, navLight)));
-        root.style.setProperty("--gold", rgbStr(lerp(214, 140, navLight), lerp(176, 104, navLight), lerp(104, 48, navLight)));
-        root.style.setProperty("--gold-bright", rgbStr(lerp(228, 154, navLight), lerp(200, 118, navLight), lerp(137, 56, navLight)));
+        root.style.setProperty("--ink-soft", rgbaStr(chromeInkR, chromeInkG, chromeInkB, 0.80));
+        root.style.setProperty("--ink-muted", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.56, 0.58, navLight)));
+        root.style.setProperty("--line", rgbaStr(lerp(214, 136, navLight), lerp(178, 100, navLight), lerp(108, 44, navLight), lerp(0.28, 0.30, navLight)));
+        root.style.setProperty("--line-subtle", rgbaStr(chromeInkR, chromeInkG, chromeInkB, lerp(0.12, 0.14, navLight)));
+        root.style.setProperty("--gold", rgbStr(lerp(222, 136, navLight), lerp(186, 100, navLight), lerp(112, 44, navLight)));
+        root.style.setProperty("--gold-bright", rgbStr(lerp(236, 148, navLight), lerp(208, 112, navLight), lerp(146, 52, navLight)));
 
-        root.style.setProperty("--nav-bg", rgbaStr(lerp(16, 250, navLight), lerp(12, 246, navLight), lerp(18, 238, navLight), lerp(0.56, 0.78, navLight)));
-        root.style.setProperty("--nav-border", rgbaStr(lerp(228, 28, navLight), lerp(200, 22, navLight), lerp(137, 17, navLight), lerp(0.18, 0.12, navLight)));
+        root.style.setProperty("--nav-bg", rgbaStr(lerp(18, 250, navLight), lerp(13, 246, navLight), lerp(21, 238, navLight), lerp(0.78, 0.84, navLight)));
+        root.style.setProperty("--nav-border", rgbaStr(lerp(228, 136, navLight), lerp(200, 100, navLight), lerp(137, 44, navLight), lerp(0.22, 0.22, navLight)));
         root.style.setProperty("--nav-shadow", navLight > 0.5 ? "0 14px 36px rgba(28, 22, 17, 0.09)" : "0 18px 48px rgba(0, 0, 0, 0.42)");
 
         root.style.setProperty("--btn-bg", rgbStr(lerp(245, 28, navLight), lerp(239, 22, navLight), lerp(228, 17, navLight)));
