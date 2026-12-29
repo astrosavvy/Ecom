@@ -37,5 +37,5 @@ export const prefaces = [
   'Let’s put a name to this chapter.',
   'Tell me a little about the moment.',
   'Choose the intention behind your gift.',
-  'Birth details are completely optional.',
+  'Date of birth, time of birth, and city are required for your Vedic reading.',
 ]

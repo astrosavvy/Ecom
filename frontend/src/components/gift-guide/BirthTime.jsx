@@ -52,8 +52,8 @@ export default function BirthTime({ value, onChange }) {
     <footer className="guide-time-picker__actions"><button type="button" className="guide-time-picker__clear" onClick={() => { onChange(''); close() }}>Clear time</button><button type="button" className="guide-time-picker__confirm" onClick={confirm}>Use {draft.hour}:{pad(draft.minute)} {draft.period}</button></footer>
   )
   return <div className="guide-time">
-    <label htmlFor="guide-birth-time">Time of birth <span>Optional</span></label>
-    <button id="guide-birth-time" type="button" className="guide-calendar__trigger guide-time__trigger" aria-haspopup={isMobile ? 'listbox' : 'dialog'} aria-expanded={open}
+    <label htmlFor="guide-birth-time">Time of birth <span className="is-required">Required</span></label>
+    <button id="guide-birth-time" type="button" className="guide-calendar__trigger guide-time__trigger" aria-required="true" aria-haspopup={isMobile ? 'listbox' : 'dialog'} aria-expanded={open}
       onClick={() => { setDraft(draftFrom(value)); setUnit('hour'); setOpen(current => !current) }}>
       <span>{value ? display(value) : 'Select time'}</span><Clock3 size={18} />
     </button>

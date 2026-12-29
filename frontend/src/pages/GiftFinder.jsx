@@ -104,8 +104,13 @@ export default function GiftFinder() {
       setError(values.forWhom === 'other' ? 'Please enter their name and connection to continue.' : 'Please enter a name to continue.')
       return
     }
-    if (!values.dob && (values.tob || values.placeId)) {
-      setError('Please add a birth date, or clear the time and city to continue with your intention.')
+    if (!values.dob || !values.tob || !values.placeId || !values.placeData) {
+      const missing = [
+        !values.dob && 'date of birth',
+        !values.tob && 'time of birth',
+        (!values.placeId || !values.placeData) && 'city (selected from the search results)',
+      ].filter(Boolean)
+      setError(`Please add your ${missing.join(', ')} to continue.`)
       return
     }
     const payload = values.forWhom === 'self' ? { ...values, relation: '' } : values

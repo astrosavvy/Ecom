@@ -15,19 +15,18 @@ export default function useGuideLayout(main, screen) {
         root.style.removeProperty('--guide-stage-height')
         return
       }
-      const nav = root.querySelector('.guide-page__top')
-      const progress = root.querySelector('.guide-progress')
-      const available = root.clientHeight - nav.offsetHeight
-      const wide = root.clientWidth > 600
-      const minimum = viewportHeight < 550 ? 0 : wide ? 120 : 80
-      const maximum = Math.min(root.clientWidth * 392 / 480 + 38, 520)
-      const spacing = element => {
-        const css = getComputedStyle(element)
-        return ['paddingTop', 'paddingBottom', 'marginTop', 'marginBottom'].reduce((sum, key) => sum + (parseFloat(css[key]) || 0), 0)
+      // On mobile (< 960px), keep the top 60% of the viewport for the Aster hero stage
+      // so interactive buttons always start cleanly after 60%.
+      if (!conversation) {
+        root.style.removeProperty('--guide-stage-height')
+        return
       }
-      const needed = conversation ? progress.offsetHeight + spacing(conversation) + parseFloat(getComputedStyle(progress).marginBottom) + content.scrollHeight + 4 : available
-      const height = Math.max(minimum, Math.min(maximum, available - needed))
-      root.style.setProperty('--guide-stage-height', `${height}px`)
+      const nav = root.querySelector('.guide-page__top')
+      const pageStyle = getComputedStyle(page)
+      const topPad = parseFloat(pageStyle.paddingTop) || 0
+      const navHeight = nav ? nav.offsetHeight : 0
+      const heroTarget = Math.max(260, Math.round(viewportHeight * 0.60 - topPad - navHeight))
+      root.style.setProperty('--guide-stage-height', `${heroTarget}px`)
     }
     function schedule() { cancelAnimationFrame(frame); frame = requestAnimationFrame(measure) }
     const observer = new ResizeObserver(schedule)

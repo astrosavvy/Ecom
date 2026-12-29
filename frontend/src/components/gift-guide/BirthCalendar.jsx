@@ -44,8 +44,8 @@ export default function BirthCalendar({ value, onChange }) {
     </div>
   )
   return <div className="guide-calendar">
-    <label htmlFor="guide-birth-date">Date of birth <span>Optional</span></label>
-    <button id="guide-birth-date" type="button" className="guide-calendar__trigger" aria-haspopup={isMobile ? 'listbox' : 'dialog'} aria-expanded={open} onClick={() => setOpen(current => !current)}>
+    <label htmlFor="guide-birth-date">Date of birth <span className="is-required">Required</span></label>
+    <button id="guide-birth-date" type="button" className="guide-calendar__trigger" aria-required="true" aria-haspopup={isMobile ? 'listbox' : 'dialog'} aria-expanded={open} onClick={() => setOpen(current => !current)}>
       {value ? new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${value}T12:00:00`)) : 'Select a date'}
       <CalendarDays size={18} />
     </button>

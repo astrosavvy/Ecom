@@ -1880,6 +1880,253 @@
     body[data-phase="reveal"] .atmosphere {
       background: linear-gradient(180deg, #F3ECE2 0%, #FAF6EE 52%, #EFE5D3 100%) !important;
     }
+
+    /* Official YOUNOYA Logo Image */
+    .brand-logo {
+      display: block;
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+      transition: filter 0.85s var(--ease-lux), opacity 0.4s ease;
+    }
+    body[data-phase="flow"][data-step="3"] .brand-logo,
+    body[data-phase="flow"][data-step="4"] .brand-logo,
+    body[data-phase="converging"] .brand-logo,
+    body[data-phase="reveal"] .brand-logo {
+      filter: brightness(0.34) sepia(0.38) saturate(1.15);
+    }
+
+    /* Prevent double overlapping arrows on touch devices */
+    @media (hover: none), (pointer: coarse) {
+      .arrow-orb .arrow-enter {
+        display: none !important;
+      }
+      .arrow-orb .arrow-exit {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+
+    /* Crisp primary CTA text layout (zero awkward void or clipping) */
+    .primary-cta {
+      justify-content: center;
+      gap: 14px;
+    }
+    .primary-cta > span:first-child {
+      position: relative;
+      z-index: 2;
+      min-width: 0;
+      text-align: center;
+      white-space: normal;
+      line-height: 1.25;
+    }
+
+    /* Light-phase arrow & placeholder contrast fixes */
+    body[data-phase="flow"][data-step="3"] .capsule-choice .arrow-orb,
+    body[data-phase="flow"][data-step="4"] .capsule-choice .arrow-orb {
+      color: #6F5022 !important;
+      border-color: rgba(111, 80, 34, 0.36) !important;
+      background: rgba(111, 80, 34, 0.08) !important;
+    }
+    body[data-phase="flow"][data-step="3"] .capsule-choice:hover .arrow-orb,
+    body[data-phase="flow"][data-step="4"] .capsule-choice:hover .arrow-orb {
+      color: #FAF6EE !important;
+      background: #6F5022 !important;
+      border-color: #6F5022 !important;
+    }
+    body[data-phase="flow"][data-step="4"] .open-input::placeholder {
+      color: rgba(26, 21, 17, 0.50) !important;
+      opacity: 1 !important;
+    }
+    body[data-phase="flow"][data-step="4"] .open-field__label {
+      color: rgba(26, 21, 17, 0.68) !important;
+    }
+    body[data-phase="flow"][data-step="4"] .open-field__row {
+      border-bottom-color: rgba(111, 80, 34, 0.36) !important;
+    }
+    .open-field__label .req-badge {
+      font-size: 9.5px;
+      letter-spacing: 0.12em;
+      color: var(--champagne-bright);
+      margin-left: 6px;
+      opacity: 0.85;
+    }
+    body[data-phase="flow"][data-step="4"] .open-field__label .req-badge {
+      color: #8D6933;
+    }
+    .city-wrap {
+      position: relative;
+    }
+    .city-clear {
+      position: relative;
+      z-index: 2;
+      background: transparent;
+      border: 0;
+      color: var(--ivory-muted);
+      font-size: 18px;
+      line-height: 1;
+      padding: 4px 6px;
+      cursor: pointer;
+    }
+    .city-listbox {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      right: 0;
+      z-index: 60;
+      list-style: none;
+      margin: 0;
+      padding: 6px;
+      max-height: min(220px, 34dvh);
+      overflow-y: auto;
+      border-radius: 14px;
+      border: 1px solid rgba(111, 80, 34, 0.30);
+      background: #FAF6EE;
+      box-shadow: 0 18px 44px rgba(42, 28, 14, 0.18);
+    }
+    .city-listbox button {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border: 0;
+      border-radius: 9px;
+      background: transparent;
+      color: #1A1511;
+      font-size: 0.88rem;
+      line-height: 1.35;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .city-listbox button small {
+      color: rgba(26, 21, 17, 0.62);
+      font-size: 0.74rem;
+    }
+    .city-listbox button:hover,
+    .city-listbox button.is-active {
+      background: rgba(141, 105, 51, 0.14);
+    }
+    .city-status {
+      margin-top: 8px;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: rgba(26, 21, 17, 0.68);
+    }
+    .city-status--ok {
+      color: #526B3E;
+      font-weight: 500;
+    }
+    .city-status--warn {
+      color: #8C3B2B;
+      font-weight: 500;
+    }
+    .birth-hint {
+      margin-top: 12px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: rgba(26, 21, 17, 0.68);
+    }
+
+    /* Mobile 60% Top Hero Band — Buttons start strictly after 60svh */
+    @media (max-width: 959px) {
+      .masthead {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        padding: 14px 18px 28px;
+        z-index: 30;
+        background: linear-gradient(180deg, rgba(9, 7, 11, 0.56) 0%, rgba(9, 7, 11, 0.20) 58%, transparent 100%);
+      }
+      body[data-phase="flow"][data-step="3"] .masthead,
+      body[data-phase="flow"][data-step="4"] .masthead,
+      body[data-phase="converging"] .masthead,
+      body[data-phase="reveal"] .masthead {
+        background: linear-gradient(180deg, rgba(246, 239, 228, 0.78) 0%, rgba(246, 239, 228, 0.28) 58%, transparent 100%);
+      }
+      .brand-logo {
+        height: 30px;
+      }
+      body[data-phase="flow"] .aster-portal {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 60svh !important;
+        aspect-ratio: auto !important;
+        transform: none !important;
+        opacity: 1 !important;
+        filter: none !important;
+        z-index: 6 !important;
+      }
+      body[data-phase="flow"] .aster-portal__float {
+        animation: none !important;
+      }
+      body[data-phase="flow"] .aster-portal__halo,
+      body[data-phase="flow"] .aster-portal__arch-ring {
+        display: none !important;
+      }
+      body[data-phase="flow"] .aster-portal__frame {
+        border-radius: 0 0 28px 28px !important;
+        -webkit-mask-image: none !important;
+        mask-image: none !important;
+        box-shadow: 0 22px 48px rgba(0, 0, 0, 0.34) !important;
+      }
+      body[data-phase="flow"] .aster-portal__media,
+      body[data-phase="flow"] .aster-portal__fallback {
+        object-position: center 14% !important;
+      }
+      body[data-phase="flow"] .aster-portal__vignette {
+        background:
+          linear-gradient(to top, rgba(9, 7, 11, 0.62) 0%, rgba(9, 7, 11, 0.14) 24%, transparent 48%),
+          linear-gradient(to bottom, rgba(9, 7, 11, 0.32) 0%, transparent 22%) !important;
+      }
+      body[data-phase="flow"][data-step="3"] .aster-portal__vignette,
+      body[data-phase="flow"][data-step="4"] .aster-portal__vignette {
+        background:
+          linear-gradient(to top, rgba(234, 225, 211, 0.72) 0%, rgba(234, 225, 211, 0.16) 24%, transparent 48%),
+          linear-gradient(to bottom, rgba(246, 239, 228, 0.44) 0%, transparent 24%) !important;
+      }
+      body[data-phase="flow"] .aster-portal__tag {
+        bottom: 16px !important;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: rgba(12, 9, 14, 0.56);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(239, 224, 190, 0.24);
+        color: #FAF6EE !important;
+      }
+      /* Keep orbiting keepsakes strictly clipped inside the top 60% hero band */
+      body[data-phase="flow"] .keepsake-orbit {
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: auto !important;
+        height: 60svh !important;
+        border-radius: 0 0 28px 28px;
+        overflow: hidden !important;
+        z-index: 8 !important;
+        pointer-events: none !important;
+      }
+      body[data-phase="flow"] .orbit-piece {
+        width: 56px !important;
+        border-radius: 10px !important;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.36), 0 0 0 1px rgba(239, 224, 190, 0.32) !important;
+      }
+      body[data-phase="flow"] .orbital-rings {
+        top: 0;
+        bottom: auto;
+        height: 60svh;
+        overflow: hidden;
+      }
+      body[data-phase="flow"] .stage {
+        padding: calc(60svh + 20px) 20px 64px !important;
+        min-height: 100svh;
+      }
+    }
   </style>
 </head>
 <body data-phase="flow" data-step="0">
@@ -1938,8 +2185,7 @@
   <!-- Minimalist Masthead (top: 66px clearance for parent switcher pill) -->
   <header class="masthead">
     <button type="button" class="brand-mark" id="brandHome" aria-label="YOUNOYA — begin again">
-      <span class="brand-mark__gem" aria-hidden="true"></span>
-      <span>YOUNOYA</span>
+      <img src="/brand-legacy.webp" alt="Younoya" width="115" height="60" class="brand-logo" />
     </button>
     <div class="chapter-rail" aria-hidden="true">
       <div class="chapter-pips" id="chapterPips">
@@ -2146,7 +2392,7 @@
         'Let’s put a name to this chapter.',
         'Tell me a little about the moment.',
         'Choose the intention behind your gift.',
-        'Birth details are completely optional.',
+        'Date, time, and city are required for your Vedic reading.',
       ];
 
       /* 8 Real Keepsake Photo Plates Orbiting in 3D Space */
@@ -2293,6 +2539,8 @@
           birthDate: '',
           birthTime: '',
           birthCity: '',
+          placeId: null,
+          placeData: null,
         },
       };
 
@@ -2458,15 +2706,26 @@
 
           // Organic 3D sinusoidal elliptical trajectory
           const theta = p.angle + simTime * p.speed + swirlAngle * (1 + i * 0.03);
-          const baseRx = vw * (isMobile ? p.rx * 1.08 : p.rx) * radiusFactor;
-          const baseRy = vh * (isMobile ? p.ry * 1.18 : p.ry) * radiusFactor;
+          const inMobileHero = isMobile && state.phase === 'flow';
+          const baseRx = vw * (inMobileHero ? 0.42 : isMobile ? p.rx * 1.08 : p.rx) * radiusFactor;
+          const baseRy = inMobileHero
+            ? (vh * 0.60) * 0.30
+            : vh * (isMobile ? p.ry * 1.18 : p.ry) * radiusFactor;
 
-          const wobbleX = prefersReduced ? 0 : Math.sin(simTime * 0.55 + p.phase) * p.wobbleX;
-          const wobbleY = prefersReduced ? 0 : Math.cos(simTime * 0.48 + p.phase * 1.2) * p.wobbleY;
+          const wobbleX = prefersReduced ? 0 : Math.sin(simTime * 0.55 + p.phase) * (inMobileHero ? 10 : p.wobbleX);
+          const wobbleY = prefersReduced ? 0 : Math.cos(simTime * 0.48 + p.phase * 1.2) * (inMobileHero ? 10 : p.wobbleY);
 
           let tx = Math.cos(theta) * baseRx + wobbleX;
           let ty = Math.sin(theta) * baseRy + wobbleY;
           let tz = Math.sin(theta) * p.rz;
+
+          // Keep mobile hero keepsakes flanking Aster along the outer perimeter of the 60% hero band
+          if (inMobileHero) {
+            const sideSign = tx >= 0 ? 1 : -1;
+            const minSide = vw * 0.30;
+            if (Math.abs(tx) < minSide) tx = sideSign * minSide;
+            ty = Math.max(-(vh * 0.22), Math.min(vh * 0.16, ty));
+          }
 
           // Keep orbit centered slightly right of the headline on desktop for open breathing room
           if (!isMobile && state.phase === 'flow') {
@@ -2479,12 +2738,16 @@
           ty += pointer.smoothY * (14 + depthNorm * 28);
 
           // Scale, opacity, blur from z-depth
-          let tScale = isMobile
-            ? 0.52 + depthNorm * 0.3
-            : 0.62 + depthNorm * 0.44;
-          let tOpacity = isMobile
-            ? 0.14 + depthNorm * 0.22
-            : 0.24 + depthNorm * 0.54;
+          let tScale = inMobileHero
+            ? 0.72 + depthNorm * 0.24
+            : isMobile
+              ? 0.52 + depthNorm * 0.3
+              : 0.62 + depthNorm * 0.44;
+          let tOpacity = inMobileHero
+            ? 0.42 + depthNorm * 0.30
+            : isMobile
+              ? 0.14 + depthNorm * 0.22
+              : 0.24 + depthNorm * 0.54;
           let tBlur = (1 - depthNorm) * (isMobile ? 2.4 : 3.2);
 
           // Gentle 3D tilt following orbit tangent & cursor
@@ -2946,8 +3209,16 @@
           revealCapsules();
         }
 
-        /* ---------------- STEP 4: Optional Birth Details ---------------- */
+        /* ---------------- STEP 4: Mandatory Birth Details + Live City Search ---------------- */
         if (state.step === 4) {
+          const API_BASE = 'https://api.younoya.com';
+          const PUB_KEY = 'pk_d4577228b532cf8c81a5b63e898652da2dbaf9730acd3f8f449ccda1f8482c75';
+          let cityTimer = null;
+          let cityAbort = null;
+          let citySeq = 0;
+          let cityResults = [];
+          let cityActiveIdx = -1;
+
           const form = document.createElement('form');
           form.noValidate = true;
 
@@ -2955,54 +3226,254 @@
           grid.className = 'birth-grid';
           grid.innerHTML = `
             <div class="open-field">
-              <label class="open-field__label" for="birthDate">Date of birth</label>
+              <label class="open-field__label" for="birthDate">Date of birth <span class="req-badge">Required</span></label>
               <div class="open-field__row">
-                <input id="birthDate" class="open-input" type="date" value="${escapeAttr(state.values.birthDate)}" />
+                <input id="birthDate" class="open-input" type="date" required value="${escapeAttr(state.values.birthDate)}" />
               </div>
             </div>
             <div class="open-field">
-              <label class="open-field__label" for="birthTime">Time of birth</label>
+              <label class="open-field__label" for="birthTime">Time of birth <span class="req-badge">Required</span></label>
               <div class="open-field__row">
-                <input id="birthTime" class="open-input" type="time" value="${escapeAttr(state.values.birthTime)}" />
+                <input id="birthTime" class="open-input" type="time" required value="${escapeAttr(state.values.birthTime)}" />
               </div>
             </div>
-            <div class="open-field open-field--full">
-              <label class="open-field__label" for="birthCity">City of birth</label>
+            <div class="open-field open-field--full city-wrap" id="cityWrap">
+              <label class="open-field__label" for="birthCity">City of birth <span class="req-badge">Required</span></label>
               <div class="open-field__row">
-                <input id="birthCity" class="open-input" type="text" placeholder="Optional — for a deeper planetary reading" value="${escapeAttr(state.values.birthCity)}" />
+                <input
+                  id="birthCity"
+                  class="open-input"
+                  type="text"
+                  role="combobox"
+                  aria-required="true"
+                  aria-autocomplete="list"
+                  aria-expanded="false"
+                  aria-controls="s1CityList"
+                  autocomplete="off"
+                  placeholder="Type a city (3+ letters)"
+                  value="${escapeAttr(state.values.birthCity)}"
+                />
+                <button type="button" class="city-clear" id="cityClear" aria-label="Clear city" hidden>&times;</button>
               </div>
+              <ul class="city-listbox" id="s1CityList" role="listbox" hidden></ul>
+              <p class="city-status" id="cityStatus" role="status"></p>
             </div>
           `;
           form.appendChild(grid);
 
-          grid.querySelector('#birthDate').addEventListener('input', (e) => {
-            state.values.birthDate = e.target.value;
-          });
-          grid.querySelector('#birthTime').addEventListener('input', (e) => {
-            state.values.birthTime = e.target.value;
-          });
-          grid.querySelector('#birthCity').addEventListener('input', (e) => {
-            state.values.birthCity = e.target.value;
-          });
+          const bdInput = grid.querySelector('#birthDate');
+          const btInput = grid.querySelector('#birthTime');
+          const bcInput = grid.querySelector('#birthCity');
+          const cityClear = grid.querySelector('#cityClear');
+          const cityList = grid.querySelector('#s1CityList');
+          const cityStatus = grid.querySelector('#cityStatus');
 
           const row = document.createElement('div');
           row.className = 'cta-row';
-          const recipientName = self ? 'you' : state.values.name.trim() || 'them';
           const revealBtn = document.createElement('button');
           revealBtn.type = 'submit';
           revealBtn.className = 'primary-cta';
-          revealBtn.innerHTML = `<span>Find a piece for ${escapeHtml(recipientName)}</span>${ARROW_ORB}`;
+          revealBtn.id = 'sample1RevealBtn';
+          revealBtn.innerHTML = `<span>Reveal My Gift</span>${ARROW_ORB}`;
           attachMagnetic(revealBtn);
           row.appendChild(revealBtn);
           form.appendChild(row);
 
           const note = document.createElement('p');
-          note.className = 'quiet-note';
-          note.textContent = 'Leave blank if you prefer — your chosen intention already guides Aster’s selection.';
+          note.className = 'birth-hint';
+          note.id = 'birthHint';
           form.appendChild(note);
+
+          const isBirthComplete = () => Boolean(
+            state.values.birthDate &&
+            state.values.birthTime &&
+            state.values.placeId &&
+            state.values.placeData
+          );
+
+          const getMissingBirth = () => {
+            const m = [];
+            if (!state.values.birthDate) m.push('date of birth');
+            if (!state.values.birthTime) m.push('time of birth');
+            if (!state.values.placeId || !state.values.placeData) m.push('city (selected from search results)');
+            return m;
+          };
+
+          const syncRevealBtn = () => {
+            const ok = isBirthComplete();
+            revealBtn.disabled = !ok;
+            cityClear.hidden = !bcInput.value;
+            if (ok) {
+              note.textContent = 'All birth details confirmed — ready to reveal your curated keepsake.';
+              note.className = 'birth-hint city-status--ok';
+            } else {
+              note.textContent = `Please complete: ${getMissingBirth().join(', ')}.`;
+              note.className = 'birth-hint';
+            }
+          };
+
+          const closeList = () => {
+            cityResults = [];
+            cityActiveIdx = -1;
+            cityList.hidden = true;
+            cityList.innerHTML = '';
+            bcInput.setAttribute('aria-expanded', 'false');
+          };
+
+          const renderList = (places) => {
+            cityResults = places;
+            cityActiveIdx = -1;
+            if (!places.length) {
+              closeList();
+              return;
+            }
+            cityList.innerHTML = places.map((pl, idx) => `
+              <li role="option" aria-selected="false">
+                <button type="button" data-idx="${idx}">
+                  <span>${escapeHtml(pl.name)}</span>
+                  <small>${escapeHtml([pl.region, pl.country].filter(Boolean).join(', '))}</small>
+                </button>
+              </li>
+            `).join('');
+            cityList.hidden = false;
+            bcInput.setAttribute('aria-expanded', 'true');
+            cityList.querySelectorAll('button').forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const pl = cityResults[Number(btn.dataset.idx)];
+                if (!pl) return;
+                const label = [pl.name, pl.region, pl.country].filter(Boolean).join(', ');
+                state.values.birthCity = label;
+                state.values.placeId = pl.id;
+                state.values.placeData = pl;
+                bcInput.value = label;
+                closeList();
+                cityStatus.textContent = `Selected city: ${label}`;
+                cityStatus.className = 'city-status city-status--ok';
+                syncRevealBtn();
+              });
+            });
+          };
+
+          const setActiveOpt = (idx) => {
+            cityActiveIdx = idx;
+            cityList.querySelectorAll('button').forEach((b, i) => {
+              b.classList.toggle('is-active', i === idx);
+              b.parentElement?.setAttribute('aria-selected', String(i === idx));
+            });
+          };
+
+          const syncBD = (e) => {
+            state.values.birthDate = e.target.value;
+            syncRevealBtn();
+          };
+          const syncBT = (e) => {
+            state.values.birthTime = e.target.value;
+            syncRevealBtn();
+          };
+          bdInput.addEventListener('input', syncBD);
+          bdInput.addEventListener('change', syncBD);
+          btInput.addEventListener('input', syncBT);
+          btInput.addEventListener('change', syncBT);
+
+          cityClear.addEventListener('click', () => {
+            clearTimeout(cityTimer);
+            cityAbort?.abort();
+            bcInput.value = '';
+            state.values.birthCity = '';
+            state.values.placeId = null;
+            state.values.placeData = null;
+            closeList();
+            cityStatus.textContent = '';
+            cityStatus.className = 'city-status';
+            syncRevealBtn();
+          });
+
+          bcInput.addEventListener('input', (e) => {
+            const val = e.target.value;
+            state.values.birthCity = val;
+            state.values.placeId = null;
+            state.values.placeData = null;
+            syncRevealBtn();
+            clearTimeout(cityTimer);
+            cityAbort?.abort();
+            const q = val.trim();
+            if (q.length < 3) {
+              closeList();
+              cityStatus.textContent = q.length ? 'Type at least 3 letters and select a city from the results.' : '';
+              cityStatus.className = q.length ? 'city-status city-status--warn' : 'city-status';
+              return;
+            }
+            const seq = ++citySeq;
+            cityTimer = setTimeout(() => {
+              cityAbort = new AbortController();
+              cityStatus.textContent = 'Searching cities…';
+              cityStatus.className = 'city-status';
+              fetch(`${API_BASE}/store/gift-guide/places?q=${encodeURIComponent(q)}`, {
+                headers: { 'x-publishable-api-key': PUB_KEY },
+                signal: cityAbort.signal,
+              })
+                .then((res) => res.json().then((data) => ({ ok: res.ok, status: res.status, data })))
+                .then(({ ok, status, data }) => {
+                  if (seq !== citySeq) return;
+                  if (!ok) {
+                    closeList();
+                    cityStatus.textContent = status === 429
+                      ? 'Searching too quickly. Please pause and try again.'
+                      : 'City search is temporarily unavailable. Please try again shortly.';
+                    cityStatus.className = 'city-status city-status--warn';
+                    return;
+                  }
+                  const list = Array.isArray(data?.places) ? data.places : [];
+                  renderList(list);
+                  if (list.length) {
+                    cityStatus.textContent = 'Tap a city from the list above to confirm it.';
+                    cityStatus.className = 'city-status city-status--warn';
+                  } else {
+                    cityStatus.textContent = 'No matching cities found. Try a nearby major city.';
+                    cityStatus.className = 'city-status city-status--warn';
+                  }
+                })
+                .catch((err) => {
+                  if (seq !== citySeq || err?.name === 'AbortError') return;
+                  closeList();
+                  cityStatus.textContent = 'Could not load cities. Please check your connection.';
+                  cityStatus.className = 'city-status city-status--warn';
+                });
+            }, 300);
+          });
+
+          bcInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') { closeList(); return; }
+            if (!cityResults.length) return;
+            if (e.key === 'ArrowDown') {
+              e.preventDefault();
+              setActiveOpt((cityActiveIdx + 1) % cityResults.length);
+            } else if (e.key === 'ArrowUp') {
+              e.preventDefault();
+              setActiveOpt(cityActiveIdx <= 0 ? cityResults.length - 1 : cityActiveIdx - 1);
+            } else if (e.key === 'Enter' && cityActiveIdx >= 0) {
+              e.preventDefault();
+              cityList.querySelectorAll('button')[cityActiveIdx]?.click();
+            }
+          });
+
+          document.addEventListener('pointerdown', (e) => {
+            if (!grid.querySelector('#cityWrap')?.contains(e.target)) closeList();
+          });
+
+          if (state.values.placeId && state.values.placeData) {
+            cityStatus.textContent = `Selected city: ${state.values.birthCity}`;
+            cityStatus.className = 'city-status city-status--ok';
+          }
+          syncRevealBtn();
 
           form.addEventListener('submit', (e) => {
             e.preventDefault();
+            if (!isBirthComplete()) {
+              note.textContent = `Please complete: ${getMissingBirth().join(', ')}.`;
+              note.className = 'birth-hint city-status--warn';
+              return;
+            }
             startConvergenceCeremony();
           });
 
@@ -3168,6 +3639,8 @@
           birthDate: '',
           birthTime: '',
           birthCity: '',
+          placeId: null,
+          placeData: null,
         };
         goToStep(0);
       }

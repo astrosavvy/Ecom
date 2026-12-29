@@ -68,9 +68,9 @@ export default function BirthDetails({ values, setValues }) {
           if (err?.status === 429) {
             setError('Searching too quickly. Please pause a moment and try again.')
           } else if (err?.status === 503) {
-            setError('City search is temporarily unavailable. Continue with your date for a numerology-led choice.')
+            setError('City search is temporarily unavailable. Please try again shortly to select your city.')
           } else {
-            setError('Could not load cities. Check your connection or continue with your birth date only.')
+            setError('Could not load cities. Please check your connection and try again.')
           }
         })
         .finally(() => {
@@ -139,16 +139,17 @@ export default function BirthDetails({ values, setValues }) {
   const showList = places.length > 0
 
   return <div className="guide-birth">
-    <p>A date offers numerology. Include time and city for an astrology reading.</p>
+    <p>Enter your date of birth, time of birth, and choose a city from the search results to continue.</p>
     <BirthCalendar value={values.dob} onChange={dob => setValues(current => ({ ...current, dob }))} />
     <div className="guide-birth__more">
       <BirthTime value={values.tob} onChange={tob => setValues(current => ({ ...current, tob }))} />
       <div className="guide-place" ref={wrapperRef}>
-        <label htmlFor="guide-place-input">City of birth <span>Optional</span></label>
+        <label htmlFor="guide-place-input">City of birth <span className="is-required">Required</span></label>
         <div style={{ position: 'relative' }}>
           <input
             id="guide-place-input"
             role="combobox"
+            aria-required="true"
             aria-autocomplete="list"
             aria-expanded={showList}
             aria-controls="guide-place-listbox"
@@ -161,7 +162,7 @@ export default function BirthDetails({ values, setValues }) {
               setQuery(nextVal)
               setValues(current => ({ ...current, placeId: null, placeLabel: '', placeData: null }))
             }}
-            placeholder="Start typing a city (min. 3 letters)"
+            placeholder="Type a city (3+ letters)"
           />
           {query && (
             <button
@@ -204,7 +205,17 @@ export default function BirthDetails({ values, setValues }) {
         )}
         {!loading && searched && !showList && !error && query.trim().length >= 3 && !values.placeId && (
           <p className="guide-note" role="status" style={{ marginTop: 6, fontSize: '0.78rem' }}>
-            No matching cities found. Try a nearby major city or continue with your birth date.
+            No matching cities found. Try a nearby major city and select it from the list.
+          </p>
+        )}
+        {!loading && !values.placeId && query.trim().length > 0 && !showList && !searched && !error && (
+          <p className="guide-note guide-note--warn" role="status" style={{ marginTop: 6, fontSize: '0.78rem' }}>
+            Type at least 3 letters and select your city from the search results.
+          </p>
+        )}
+        {!loading && !values.placeId && showList && (
+          <p className="guide-note guide-note--warn" role="status" style={{ marginTop: 6, fontSize: '0.78rem' }}>
+            Tap a city from the list above to confirm it.
           </p>
         )}
       </div>
