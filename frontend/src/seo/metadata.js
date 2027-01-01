@@ -32,9 +32,9 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
   if (path === '/') return {
     path,
     noindex: storefrontMode === 'coming-soon',
-    title: 'YOUNOYA | Astrology-led gifting',
-    description: 'Gifts guided by birth details and the current dasha, for yourself or someone you care about.',
-    image: '/media/og-younoya-home.png',
+    title: storefrontMode === 'coming-soon' ? 'YOUNOYA — Coming Soon | Astrology-Backed Gifting' : 'YOUNOYA | Meaningful Gifts & Keepsakes',
+    description: storefrontMode === 'coming-soon' ? 'Younoya is preparing to open its doors. Astrology-backed gifting for every chapter.' : 'Explore the Younoya collection of meaningful keepsakes and considered gifts, with personal guidance for every chapter.',
+    image: '/media/diorama-arrival-desktop.webp',
     schema: [
       {
         '@context': 'https://schema.org',
@@ -66,7 +66,34 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
         '@type': 'WebSite',
         name: 'Younoya',
         url: absolute('/'),
-        description: 'Gifts guided by birth details and the current dasha, for yourself or someone you care about.',
+        description: 'Astrology-backed gifting, curated gift hampers, and consecrated keepsakes.',
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'Featured Younoya Keepsakes',
+        itemListElement: PRODUCTS.slice(0, 6).map((product, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: product.name,
+          url: absolute(`/product/${product.handle}`),
+        })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: PRODUCTS[0].displayName || PRODUCTS[0].name,
+        image: absolute(PRODUCTS[0].primaryImage),
+        description: PRODUCTS[0].intentionStory,
+        brand: { '@type': 'Brand', name: 'Younoya' },
+        url: absolute(`/product/${PRODUCTS[0].handle}`),
+        offers: {
+          '@type': 'Offer',
+          url: absolute(`/product/${PRODUCTS[0].handle}`),
+          priceCurrency: 'INR',
+          price: PRODUCTS[0].priceNum,
+          availability: 'https://schema.org/InStock',
+        },
       },
       {
         '@context': 'https://schema.org',
@@ -77,15 +104,15 @@ export function getSeo(pathname, storefrontMode = 'shop', posts = KNOWN_POSTS) {
             name: 'What does Younoya offer?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Younoya curates astrology-led gift boxes guided by birth details and the current dasha, with a keepsake chosen for the chart, an intention card, and a note on how to use it.',
+              text: 'Younoya curates astrology-backed gift hampers, ritual sets such as the Diwali Wealth Kalash and Money Amplifier & Protector Set, and symbolic brooches chosen with intention.',
             },
           },
           {
             '@type': 'Question',
-            name: 'How are birth details handled?',
+            name: 'Do you offer shipping across India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Your chart is calculated on your device. Birth details are not saved by Younoya; only the place name you search is sent to the map service.',
+              text: 'Yes. We offer free shipping to serviceable addresses in India, with dispatch within 24 hours of payment confirmation and estimated delivery in 3–5 working days.',
             },
           },
           {

@@ -31,33 +31,31 @@ export function renderMarkdownForRoute(path, { posts = [], post = null } = {}) {
   const normalized = path.replace(/\/+$/, '') || '/'
 
   if (normalized === '/') {
-    return `# YOUNOYA — Astrology-led gifting
+    const featured = PRODUCTS.slice(0, 6)
+      .map((p) => `- [${p.name}](${SITE_URL}/product/${p.handle}) — ${p.price}: ${p.tagline}`)
+      .join('\n')
+    return `# YOUNOYA — Meaningful Gifts & Keepsakes
 
-> Gifts guided by birth details and the current dasha, for yourself or someone you care about. Operated by ${BUSINESS.legalName}.
+> Astrology-backed gifting, curated gift hampers, and consecrated keepsakes for every chapter. Operated by ${BUSINESS.legalName}.
 
-## You choose who it's for. Their sky helps set the intention.
+## Explore
+- [Explore the Collection](${SITE_URL}/shop) (${PRODUCTS.length} keepsakes & ritual sets)
+- [About Younoya](${SITE_URL}/about)
+- [Founder — Savvy Singh](${SITE_URL}/founder)
+- [The Journal](${SITE_URL}/blog)
+- [Guided Gift Finder](${SITE_URL}/find-a-gift)
 
-## Read from the moment of birth
-- Birth details: date, time and place
-- Your chart: where the Moon stood
-- Current dasha: the planetary period running now
+## Featured Keepsakes
+${featured}
 
-## A gift for the phase you're in
-A signature box with a keepsake chosen for the chart, an intention card and a note on how to use it.
-
-> YOUNOYA products are thoughtfully curated for their craftsmanship, traditional symbolism and capacity to inspire reflection and intentional everyday rituals. Their symbolic associations do not guarantee health, emotional, financial or other outcomes.
-
-## Navigation
-- [About](${SITE_URL}/about)
-- [Founder](${SITE_URL}/founder)
-- [Journal](${SITE_URL}/blog)
-- [Shop](${SITE_URL}/shop)
-- [Contact](${SITE_URL}/contact)
-- [Terms](${SITE_URL}/terms-and-conditions)
-- [Privacy](${SITE_URL}/privacy-policy)
-- [Shipping](${SITE_URL}/shipping-policy)
-- [Refunds](${SITE_URL}/cancellation-and-refunds)
-- [${BUSINESS.supportEmail}](mailto:${BUSINESS.supportEmail})
+## Contact & Policies
+- Email: [${BUSINESS.supportEmail}](mailto:${BUSINESS.supportEmail})
+- Working hours: Monday – Sunday, 11:00 AM – 7:00 PM IST
+- [Contact Us](${SITE_URL}/contact)
+- [Shipping Policy](${SITE_URL}/shipping-policy)
+- [Cancellation and Refunds](${SITE_URL}/cancellation-and-refunds)
+- [Privacy Policy](${SITE_URL}/privacy-policy)
+- [Terms and Conditions](${SITE_URL}/terms-and-conditions)
 
 ## Machine-Readable Resources
 - [llms.txt](${SITE_URL}/llms.txt)

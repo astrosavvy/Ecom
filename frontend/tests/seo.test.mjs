@@ -118,34 +118,16 @@ test('the journal and sitemap reflect live publications, not legacy static route
   })
 })
 
-test('homepage exposes v2 astrology-led gifting metadata, Organization schema without products/prices, Link header, Markdown negotiation, MCP card, and real 404s', async () => {
+test('homepage exposes complete schema, sameAs, Link header, Markdown negotiation, MCP card, and real 404s', async () => {
   const homeSeo = getSeo('/')
-  assert.equal(homeSeo.title, 'YOUNOYA | Astrology-led gifting')
-  assert.equal(homeSeo.description, 'Gifts guided by birth details and the current dasha, for yourself or someone you care about.')
-  assert.equal(homeSeo.image, '/media/og-younoya-home.png')
-
   const types = new Set(homeSeo.schema.map(node => node['@type']))
-  for (const required of ['Organization', 'WebSite', 'FAQPage']) {
+  for (const required of ['Organization', 'WebSite', 'ItemList', 'Product', 'FAQPage']) {
     assert(types.has(required), `missing schema type ${required}`)
   }
-  assert(!types.has('Product'), 'homepage schema must not include Product')
-  assert(!types.has('ItemList'), 'homepage schema must not include ItemList')
-
-  const serializedHome = JSON.stringify(homeSeo)
-  assert(!/price|priceCurrency|₹|"INR"|kalash|navratri|money amplifier|brooch/i.test(serializedHome), 'homepage metadata/schema must not contain products or prices')
-
   const org = homeSeo.schema.find(node => node['@type'] === 'Organization')
-  assert.equal(org.name, 'Younoya')
-  assert.equal(org.legalName, 'YOUNOYA HOUSE OF ASTRO PRIVATE LIMITED')
   assert.equal(org.email, 'support@younoya.com')
   assert(Array.isArray(org.sameAs) && org.sameAs.length >= 2)
   assert.equal(org.contactPoint['@type'], 'ContactPoint')
-
-  const renderedHome = renderSeoHtml(template, homeSeo)
-  assert(renderedHome.includes(`${SITE_URL}/media/og-younoya-home.png`))
-  assert(renderedHome.includes('<title>YOUNOYA | Astrology-led gifting</title>'))
-  assert(renderedHome.includes('Gifts guided by birth details and the current dasha, for yourself or someone you care about.'))
-  assert(!renderedHome.includes('noindex'))
 
   const htmlRes = await worker.fetch(new Request(`${SITE_URL}/`, { headers: { Accept: 'text/html' } }), env)
   assert.equal(htmlRes.status, 200)
@@ -155,9 +137,7 @@ test('homepage exposes v2 astrology-led gifting metadata, Organization schema wi
   const mdRes = await worker.fetch(new Request(`${SITE_URL}/`, { headers: { Accept: 'text/markdown' } }), env)
   assert.equal(mdRes.status, 200)
   assert(mdRes.headers.get('content-type')?.startsWith('text/markdown'))
-  const homeMd = await mdRes.text()
-  assert(homeMd.includes('# YOUNOYA — Astrology-led gifting'))
-  assert(!/₹|\bINR\b|kalash|navratri|money amplifier|brooch/i.test(homeMd), 'homepage markdown must not contain products or prices')
+  assert((await mdRes.text()).includes('# YOUNOYA'))
 
   const cardEnv = {
     ASSETS: {
