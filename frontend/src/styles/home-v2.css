@@ -1,0 +1,884 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+@source "../components/home";
+@source "../components/form";
+@source "../components/three";
+@source "../pages/Home.jsx";
+
+/* YOUNOYA v2 Homepage — Cartier-grade editorial stillness & celestial dawn */
+
+html.yn-snap {
+  scroll-snap-type: y proximity;
+}
+
+.yn-page {
+  --yn-midnight: #070D24;
+  --yn-indigo: #16235A;
+  --yn-dusk: #33508F;
+  --yn-ivory: #FBF7EC;
+  --yn-ink: #14213D;
+  --yn-cream: #F8EDD0;
+  --yn-gold: #D9AE63;
+  --yn-gold-light: #F6E3B4;
+  --yn-font-serif: 'Source Serif 4', Georgia, serif;
+  --yn-font-sans: 'Mukta', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  overflow-x: clip;
+  background: var(--yn-ivory);
+  color: var(--yn-cream);
+  font-family: var(--yn-font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Single continuous midnight -> indigo -> dusk -> ivory gradient spanning all 3 screens + dawn horizon */
+.yn-screens {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  background: linear-gradient(
+    180deg,
+    #070D24 0%,
+    #070D24 30%,
+    #16235A 40%,
+    #33508F 62%,
+    #FBF7EC 76%,
+    #FBF7EC 100%
+  );
+}
+
+/* Fixed 3D canvas layer sitting over gradient and under HTML text/footer.
+   pointer-events: none lets Scene.tsx's own Screen 3 drag handle receive pointer events cleanly. */
+.yn-canvas-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.yn-content {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Clean atmospheric dawn breathing spacer between Screen 2 (0..56.8%) and Screen 3 heading (76.7%+) */
+.yn-dawn {
+  height: 52svh;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* =========================================================================
+   Header overlay (transparent, color adapts from cream on dark to ink on ivory)
+   ========================================================================= */
+.yn-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  pointer-events: none;
+  padding: max(14px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 14px max(20px, env(safe-area-inset-left));
+  color: var(--yn-cream);
+  transition: color 0.35s ease, background 0.35s ease;
+}
+
+.yn-header.is-light {
+  color: var(--yn-ink);
+  background: linear-gradient(180deg, rgba(251, 247, 236, 0.72) 0%, rgba(251, 247, 236, 0) 100%);
+}
+
+.yn-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.yn-header__wordmark {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-family: var(--yn-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.5rem;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  transition: opacity 0.25s ease;
+}
+
+.yn-header__wordmark:hover {
+  opacity: 0.8;
+}
+
+.yn-header__wordmark:focus-visible {
+  outline: 2px solid var(--yn-gold);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.yn-header__why {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 9999px;
+  border: 1px solid rgba(248, 237, 208, 0.34);
+  background: rgba(7, 13, 36, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: inherit;
+  font-family: var(--yn-font-sans);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.yn-header__why:hover {
+  border-color: var(--yn-gold);
+  background: rgba(217, 174, 99, 0.14);
+}
+
+.yn-header.is-light .yn-header__why {
+  border-color: rgba(20, 33, 61, 0.24);
+  background: rgba(251, 247, 236, 0.88);
+}
+
+.yn-header.is-light .yn-header__why:hover {
+  border-color: var(--yn-ink);
+  background: rgba(251, 247, 236, 0.96);
+}
+
+.yn-header__why:focus-visible {
+  outline: 2px solid var(--yn-gold);
+  outline-offset: 3px;
+}
+
+/* Accessible "Why astrology?" dialog */
+.yn-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(7, 13, 36, 0.62);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.yn-dialog {
+  width: 100%;
+  max-width: 30rem;
+  padding: 28px 28px 32px;
+  border-radius: 24px;
+  border: 1px solid rgba(217, 174, 99, 0.42);
+  background: var(--yn-ivory);
+  color: var(--yn-ink);
+  box-shadow: 0 24px 64px rgba(7, 13, 36, 0.32);
+}
+
+.yn-dialog__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.yn-dialog__title {
+  font-family: var(--yn-font-serif);
+  font-weight: 400;
+  font-size: 1.75rem;
+  line-height: 1.15;
+  color: var(--yn-ink);
+}
+
+.yn-dialog__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  border: 1px solid rgba(20, 33, 61, 0.16);
+  background: transparent;
+  color: var(--yn-ink);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.yn-dialog__close:hover {
+  border-color: var(--yn-ink);
+  background: rgba(20, 33, 61, 0.05);
+}
+
+.yn-dialog__close:focus-visible {
+  outline: 2px solid var(--yn-ink);
+  outline-offset: 2px;
+}
+
+.yn-dialog__body {
+  font-family: var(--yn-font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: rgba(20, 33, 61, 0.88);
+}
+
+/* =========================================================================
+   Screens (shared structure)
+   ========================================================================= */
+.yn-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100svh;
+  scroll-snap-align: start;
+  pointer-events: none;
+  padding-inline: max(20px, env(safe-area-inset-left));
+}
+
+.yn-screen__grid {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  pointer-events: none;
+}
+
+.yn-copy {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 34rem;
+  pointer-events: auto;
+}
+
+.yn-stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex: 1;
+  min-height: 220px;
+  pointer-events: none;
+}
+
+/* Typography */
+.yn-h1 {
+  font-family: var(--yn-font-serif);
+  font-weight: 400;
+  font-size: clamp(3rem, 13vw, 7rem);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  color: var(--yn-cream);
+}
+
+.yn-h2 {
+  font-family: var(--yn-font-serif);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 8vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.yn-h2--cream {
+  color: var(--yn-cream);
+}
+
+.yn-h2--ink {
+  color: var(--yn-ink);
+}
+
+.yn-kicker {
+  margin-top: 8px;
+  font-family: var(--yn-font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.125rem, 3.2vw, 1.45rem);
+  line-height: 1.3;
+  color: var(--yn-gold-light);
+}
+
+.yn-body {
+  margin-top: 12px;
+  font-family: var(--yn-font-sans);
+  font-weight: 400;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  max-width: 32rem;
+}
+
+.yn-body--cream {
+  color: rgba(248, 237, 208, 0.9);
+}
+
+.yn-body--ink {
+  color: rgba(20, 33, 61, 0.88);
+}
+
+/* Actions & buttons */
+.yn-actions {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.yn-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 2rem;
+  border: 0;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #F6E3B4 0%, #D9AE63 100%);
+  color: #14213D;
+  font-family: var(--yn-font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  box-shadow: 0 10px 28px rgba(20, 33, 61, 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.yn-btn-primary:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgba(20, 33, 61, 0.18);
+}
+
+.yn-btn-primary:active {
+  transform: translateY(0);
+}
+
+.yn-btn-primary:focus-visible {
+  outline: 2px solid var(--yn-ink);
+  outline-offset: 3px;
+}
+
+.yn-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 9999px;
+  border: 1px solid rgba(217, 174, 99, 0.56);
+  background: rgba(7, 13, 36, 0.36);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--yn-cream);
+  font-family: var(--yn-font-sans);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.2s ease;
+}
+
+.yn-btn-ghost:hover {
+  border-color: var(--yn-gold-light);
+  background: rgba(217, 174, 99, 0.16);
+}
+
+.yn-btn-ghost:active {
+  transform: scale(0.98);
+}
+
+.yn-btn-ghost:focus-visible {
+  outline: 2px solid var(--yn-gold-light);
+  outline-offset: 3px;
+}
+
+/* =========================================================================
+   Screen 1 — Who
+   Tighter top padding below 1024px so "Shuffle the deck" clears the Zodiac ring on 768×1024 & 360×800
+   ========================================================================= */
+.yn-screen--who {
+  padding-top: clamp(74px, 9svh, 92px);
+  padding-bottom: max(18px, env(safe-area-inset-bottom));
+}
+
+.yn-scroll-cue {
+  pointer-events: auto;
+  position: relative;
+  z-index: 3;
+  align-self: center;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 6px 16px;
+  margin-top: auto;
+  border: 0;
+  background: transparent;
+  color: rgba(248, 237, 208, 0.78);
+  font-family: var(--yn-font-sans);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  transition: color 0.25s ease;
+}
+
+.yn-scroll-cue:hover {
+  color: var(--yn-gold-light);
+}
+
+.yn-scroll-cue:focus-visible {
+  outline: 2px solid var(--yn-gold);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.yn-scroll-cue__icon {
+  color: var(--yn-gold);
+  animation: yn-bob 2s ease-in-out infinite;
+}
+
+.yn-scroll-cue.is-static .yn-scroll-cue__icon {
+  animation: none;
+}
+
+@keyframes yn-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
+/* =========================================================================
+   Screen 2 — How (ends at ~56.8% of .yn-screens, well above the 62% band)
+   ========================================================================= */
+.yn-screen--how {
+  padding-top: clamp(68px, 8.5svh, 96px);
+  padding-bottom: clamp(32px, 5svh, 56px);
+}
+
+.yn-connectors {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.yn-connectors--desktop {
+  display: none;
+}
+
+/* In-flow mobile/tablet connector fan strictly BELOW the planet pill */
+.yn-mobile-connectors {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 10px;
+  pointer-events: none;
+}
+
+.yn-mobile-connectors__svg {
+  width: min(260px, 72vw);
+  height: 52px;
+  display: block;
+}
+
+.yn-callouts {
+  list-style: none;
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 30rem;
+}
+
+.yn-callout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 6px 14px;
+  border-radius: 12px;
+  background: rgba(7, 13, 36, 0.24);
+  border: 1px solid rgba(217, 174, 99, 0.24);
+}
+
+.yn-callout__index {
+  flex-shrink: 0;
+  font-family: var(--yn-font-serif);
+  font-size: 0.875rem;
+  color: var(--yn-gold-light);
+  font-variant-numeric: tabular-nums;
+}
+
+.yn-callout__rule {
+  flex-shrink: 0;
+  width: 18px;
+  height: 1px;
+  background: var(--yn-gold);
+}
+
+.yn-callout__text {
+  font-size: 0.96875rem;
+  line-height: 1.4;
+  color: rgba(248, 237, 208, 0.94);
+}
+
+.yn-planet-pill {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  border: 1px solid rgba(217, 174, 99, 0.52);
+  background: rgba(7, 13, 36, 0.42);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--yn-cream);
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
+
+.yn-planet-pill__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: var(--yn-gold);
+  box-shadow: 0 0 10px rgba(217, 174, 99, 0.8);
+}
+
+.yn-planet-pill__tag {
+  color: var(--yn-gold-light);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.yn-planet-pill__sep {
+  color: rgba(248, 237, 208, 0.5);
+}
+
+.yn-planet-pill__name {
+  font-family: var(--yn-font-serif);
+  font-size: 1rem;
+  color: var(--yn-cream);
+}
+
+/* =========================================================================
+   Screen 3 — Get
+   Combined with .yn-dawn (52svh), heading starts at (252 + 18) / 352 = 76.7%
+   on pure ivory at 360×800, 768×1024, AND 1440×900, leaving lower 55% clear for GiftBox!
+   ========================================================================= */
+.yn-screen--get {
+  padding-top: 18svh;
+  padding-bottom: clamp(24px, 4svh, 48px);
+  color: var(--yn-ink);
+}
+
+.yn-stage--get {
+  min-height: 44svh;
+}
+
+/* Separate opaque ivory strip sitting strictly BELOW the 3D GiftBox canvas area */
+.yn-get-meta {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  background: var(--yn-ivory);
+  color: var(--yn-ink);
+  padding: 28px max(20px, env(safe-area-inset-right)) 32px max(20px, env(safe-area-inset-left));
+}
+
+.yn-get-meta__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.yn-legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 24px;
+}
+
+.yn-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9375rem;
+  color: rgba(20, 33, 61, 0.86);
+}
+
+.yn-legend__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  border: 1px solid rgba(217, 174, 99, 0.55);
+  background: rgba(217, 174, 99, 0.12);
+  color: var(--yn-ink);
+}
+
+.yn-disclaimer {
+  max-width: 44rem;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: rgba(20, 33, 61, 0.68);
+}
+
+/* =========================================================================
+   Footer (seamless ivory continuation)
+   ========================================================================= */
+.yn-footer {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  background: var(--yn-ivory);
+  color: var(--yn-ink);
+  border-top: 1px solid rgba(20, 33, 61, 0.1);
+  padding: 28px max(20px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+}
+
+.yn-footer__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.yn-footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.yn-footer__wordmark {
+  font-family: var(--yn-font-serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--yn-ink);
+}
+
+.yn-footer__legal {
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: rgba(20, 33, 61, 0.64);
+}
+
+.yn-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 18px;
+}
+
+.yn-footer__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 6px;
+  font-size: 0.9375rem;
+  color: rgba(20, 33, 61, 0.84);
+  transition: color 0.2s ease;
+}
+
+.yn-footer__link:hover {
+  color: var(--yn-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--yn-gold);
+  text-underline-offset: 4px;
+}
+
+.yn-footer__link:focus-visible {
+  outline: 2px solid var(--yn-ink);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.yn-footer__link--email {
+  color: var(--yn-ink);
+  font-weight: 600;
+}
+
+/* =========================================================================
+   Desktop two-column stage (lg >= 1024px)
+   ========================================================================= */
+@media (min-width: 1024px) {
+  .yn-screen {
+    padding-inline: clamp(48px, 6vw, 88px);
+  }
+
+  .yn-screen__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: 48px;
+  }
+
+  .yn-screen__grid--how {
+    align-items: start;
+  }
+
+  .yn-screen__grid--get {
+    align-items: center;
+  }
+
+  .yn-copy {
+    align-items: flex-start;
+    text-align: left;
+    max-width: 34rem;
+  }
+
+  .yn-actions,
+  .yn-legend {
+    justify-content: flex-start;
+  }
+
+  .yn-kicker {
+    margin-top: 14px;
+  }
+
+  .yn-body {
+    margin-top: 18px;
+  }
+
+  .yn-actions {
+    margin-top: 24px;
+  }
+
+  .yn-connectors--desktop {
+    display: block;
+  }
+
+  .yn-mobile-connectors {
+    display: none;
+  }
+
+  .yn-callout {
+    background: transparent;
+    border: 0;
+    padding: 4px 0;
+  }
+
+  .yn-callout__rule {
+    width: 28px;
+  }
+
+  .yn-stage {
+    min-height: 360px;
+  }
+
+  .yn-screen--who {
+    padding-top: 104px;
+  }
+
+  .yn-screen--how {
+    padding-top: 14svh;
+  }
+
+  .yn-screen--get {
+    padding-top: 20svh;
+    padding-bottom: 12svh;
+  }
+
+  .yn-get-meta {
+    padding: 36px clamp(48px, 6vw, 88px) 36px;
+  }
+
+  .yn-get-meta__inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 32px;
+  }
+
+  .yn-disclaimer {
+    max-width: 34rem;
+    text-align: right;
+  }
+
+  .yn-footer__inner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .yn-footer__brand {
+    align-items: flex-start;
+  }
+
+  .yn-footer__nav {
+    justify-content: flex-end;
+    gap: 0 20px;
+  }
+}
+
+/* Honor reduced motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html.yn-snap {
+    scroll-snap-type: none;
+  }
+  .yn-scroll-cue__icon {
+    animation: none;
+  }
+  .yn-header,
+  .yn-btn-primary,
+  .yn-btn-ghost {
+    transition: none;
+  }
+}

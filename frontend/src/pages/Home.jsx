@@ -1,223 +1,232 @@
-import { useEffect, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion'
-import { ArrowUpRight, ShoppingBag, Sparkles } from 'lucide-react'
-import '../styles/HomeHero.css'
+import { Component, Suspense, lazy, useCallback, useEffect, useRef, useState } from 'react'
+import { useScroll } from 'framer-motion'
+import Header from '../components/home/Header'
+import ScreenWho from '../components/home/ScreenWho'
+import ScreenHow from '../components/home/ScreenHow'
+import ScreenGet, { ScreenGetNotes } from '../components/home/ScreenGet'
+import Footer from '../components/home/Footer'
+import Fallback from '../components/three/Fallback'
+import BirthSheet from '../components/form/BirthSheet'
+import '../styles/home-v2.css'
 
-const DESKTOP_QUERY = '(min-width: 760px) and (min-aspect-ratio: 4/3)'
-const FILMS = {
-  desktop: {
-    src: '/media/younoya-diorama-film-desktop.mp4',
-    poster: '/media/diorama-arrival-desktop.webp',
-  },
-  mobile: {
-    src: '/media/younoya-diorama-film-mobile.mp4',
-    poster: '/media/diorama-arrival.webp',
-  },
-}
+const LazyScene = lazy(() => import('../components/three/Scene'))
 
-function useStillExperience() {
-  const [still, setStill] = useState(
-    () => window.matchMedia('(prefers-reduced-motion: reduce)').matches || Boolean(navigator.connection?.saveData),
-  )
-
-  useEffect(() => {
-    const query = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const update = () => setStill(query.matches || Boolean(navigator.connection?.saveData))
-    query.addEventListener('change', update)
-    navigator.connection?.addEventListener('change', update)
-    return () => {
-      query.removeEventListener('change', update)
-      navigator.connection?.removeEventListener('change', update)
-    }
-  }, [])
-
-  return still
-}
-
-function useFilmVariant() {
-  const [variant, setVariant] = useState(() => (window.matchMedia(DESKTOP_QUERY).matches ? 'desktop' : 'mobile'))
-
-  useEffect(() => {
-    const query = window.matchMedia(DESKTOP_QUERY)
-    const update = () => setVariant(query.matches ? 'desktop' : 'mobile')
-    query.addEventListener('change', update)
-    return () => query.removeEventListener('change', update)
-  }, [])
-
-  return variant
-}
-
-function FloatingHeroPill({ to, variantClass = '', eyebrow, title, icon: Icon, index = 0 }) {
-  const reducedMotion = useReducedMotion()
-  const ref = useRef(null)
-  const rawX = useMotionValue(0)
-  const rawY = useMotionValue(0)
-  const x = useSpring(rawX, { stiffness: 240, damping: 18, mass: 0.45 })
-  const y = useSpring(rawY, { stiffness: 240, damping: 18, mass: 0.45 })
-
-  const handlePointerMove = (event) => {
-    if (reducedMotion || event.pointerType === 'touch' || window.matchMedia('(pointer: coarse)').matches) return
-    const bounds = ref.current?.getBoundingClientRect()
-    if (!bounds) return
-    const dx = (event.clientX - (bounds.left + bounds.width / 2)) / (bounds.width / 2)
-    const dy = (event.clientY - (bounds.top + bounds.height / 2)) / (bounds.height / 2)
-    rawX.set(dx * 10)
-    rawY.set(dy * 8)
+function detectStaticMode() {
+  if (typeof window === 'undefined') return true
+  if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return true
+  if (navigator.connection?.saveData === true) return true
+  if (typeof navigator.deviceMemory === 'number' && navigator.deviceMemory <= 2) return true
+  try {
+    const canvas = document.createElement('canvas')
+    const gl =
+      canvas.getContext('webgl2') ||
+      canvas.getContext('webgl') ||
+      canvas.getContext('experimental-webgl')
+    if (!gl) return true
+  } catch {
+    return true
   }
+  return false
+}
 
-  const handlePointerLeave = () => {
-    rawX.set(0)
-    rawY.set(0)
+class SceneErrorBoundary extends Component {
+  constructor(props) {
+    super(props)
+    this.state = { hasError: false }
   }
-
-  return (
-    <div className={`home-hero__float-wrap${variantClass ? ` home-hero__float-wrap--${variantClass}` : ''}`}>
-      <motion.div
-        ref={ref}
-        className="home-hero__magnetic"
-        style={reducedMotion ? undefined : { x, y }}
-        initial={reducedMotion ? false : { opacity: 0, y: 20, scale: 0.96 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={{ duration: reducedMotion ? 0 : 0.72, delay: reducedMotion ? 0 : 0.14 + index * 0.1, ease: [0.22, 1, 0.36, 1] }}
-        whileHover={reducedMotion ? undefined : { scale: 1.03 }}
-        whileTap={reducedMotion ? undefined : { scale: 0.96 }}
-        onPointerMove={handlePointerMove}
-        onPointerLeave={handlePointerLeave}
-      >
-        <Link className={`home-hero__pill${variantClass ? ` home-hero__pill--${variantClass}` : ''}`} to={to}>
-          <span className="home-hero__pill-lead">
-            <span className="home-hero__pill-orb" aria-hidden="true">
-              <Icon size={18} strokeWidth={1.7} />
-            </span>
-            <span className="home-hero__pill-copy">
-              <small className="home-hero__pill-eyebrow">{eyebrow}</small>
-              <span className="home-hero__pill-title">{title}</span>
-            </span>
-          </span>
-          <span className="home-hero__pill-arrow" aria-hidden="true">
-            <ArrowUpRight size={18} strokeWidth={1.8} />
-          </span>
-        </Link>
-      </motion.div>
-    </div>
-  )
+  static getDerivedStateFromError() {
+    return { hasError: true }
+  }
+  componentDidCatch() {
+    this.props.onError?.()
+  }
+  render() {
+    if (this.state.hasError) return null
+    return this.props.children
+  }
 }
 
 export default function Home() {
-  const still = useStillExperience()
-  const variant = useFilmVariant()
-  const reducedMotion = useReducedMotion()
-  const [videoReady, setVideoReady] = useState(false)
-  const [videoFailed, setVideoFailed] = useState(false)
-  const videoRef = useRef(null)
-  const film = FILMS[variant]
+  const screensRef = useRef(null)
+  const beginBtnRef = useRef(null)
+  const progressRef = useRef(0)
+
+  const [staticMode, setStaticMode] = useState(() => detectStaticMode())
+  const [sceneFailed, setSceneFailed] = useState(false)
+  const [sceneRequested, setSceneRequested] = useState(false)
+  const [isHeaderLight, setIsHeaderLight] = useState(false)
+  const [shuffleKey, setShuffleKey] = useState(0)
+  const [activePlanet, setActivePlanet] = useState(null)
+  const [cyclingPlanet, setCyclingPlanet] = useState('Sun')
+  const [calloutAnchors, setCalloutAnchors] = useState(null)
+  const [sheetOpen, setSheetOpen] = useState(false)
+
+  const isExample = activePlanet === null
+  const displayedPlanet = activePlanet ?? cyclingPlanet
+  const useLiveScene = !staticMode && !sceneFailed
+
+  // Monitor reduced-motion preference live
+  useEffect(() => {
+    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)')
+    if (!mq) return
+    const handleChange = () => setStaticMode(detectStaticMode())
+    mq.addEventListener('change', handleChange)
+    return () => mq.removeEventListener('change', handleChange)
+  }, [])
+
+  // Enable native scroll-snap-type: y proximity on / only when not in static mode
+  useEffect(() => {
+    document.documentElement.classList.toggle('yn-snap', !staticMode)
+    return () => document.documentElement.classList.remove('yn-snap')
+  }, [staticMode])
+
+  // Lazy-load the 3D Scene AFTER first paint so LCP text paints immediately
+  useEffect(() => {
+    if (!useLiveScene) return
+    let cancelled = false
+    let timerId
+    let idleId
+    const start = () => {
+      if (!cancelled) setSceneRequested(true)
+    }
+    if (typeof window.requestIdleCallback === 'function') {
+      idleId = window.requestIdleCallback(start, { timeout: 240 })
+    } else {
+      timerId = window.setTimeout(start, 80)
+    }
+    return () => {
+      cancelled = true
+      if (idleId !== undefined && typeof window.cancelIdleCallback === 'function') {
+        window.cancelIdleCallback(idleId)
+      }
+      if (timerId !== undefined) window.clearTimeout(timerId)
+    }
+  }, [useLiveScene])
+
+  // Drive progressRef directly from Framer Motion useScroll without re-rendering per frame
+  const { scrollYProgress } = useScroll({
+    target: screensRef,
+    offset: ['start start', 'end end'],
+  })
 
   useEffect(() => {
-    setVideoReady(false)
-    setVideoFailed(false)
-    const video = videoRef.current
-    if (!video || still) return
-    video.play()?.catch(() => {
-      /* Autoplay can resume safely after media buffers or user gesture; poster remains visible cleanly. */
+    const sync = (value) => {
+      progressRef.current = value
+      const nextLight = value >= 0.85
+      setIsHeaderLight((prev) => (prev === nextLight ? prev : nextLight))
+    }
+    sync(scrollYProgress.get())
+    return scrollYProgress.on('change', sync)
+  }, [scrollYProgress])
+
+  const handleShuffle = useCallback(() => {
+    setShuffleKey((k) => k + 1)
+  }, [])
+
+  const handlePlanetCycle = useCallback((planet) => {
+    setCyclingPlanet((prev) => (prev === planet ? prev : planet))
+  }, [])
+
+  const handleCalloutAnchors = useCallback((anchors) => {
+    if (!Array.isArray(anchors) || anchors.length < 3) return
+    setCalloutAnchors((prev) => {
+      if (
+        prev &&
+        prev.length === anchors.length &&
+        prev.every((p, i) => Math.abs(p.x - anchors[i].x) < 0.8 && Math.abs(p.y - anchors[i].y) < 0.8)
+      ) {
+        return prev
+      }
+      return anchors
     })
-  }, [variant, still])
+  }, [])
+
+  const handleBirthResult = useCallback((payload) => {
+    const outcome = payload?.outcome
+    if (!outcome || outcome.status === 'needs-time') return
+    setActivePlanet(outcome.maha)
+  }, [])
+
+  const handleSheetClose = useCallback(() => {
+    setSheetOpen(false)
+    requestAnimationFrame(() => {
+      if (document.activeElement === document.body) {
+        beginBtnRef.current?.focus()
+      }
+    })
+  }, [])
+
+  const showFallback = !useLiveScene || !sceneRequested
 
   return (
-    <>
-    <section className="home-hero" aria-label="Younoya interactive sanctuary">
-      <div className={`home-hero__media${videoReady && !videoFailed && !still ? ' is-ready' : ''}`} aria-hidden="true">
-        <img
-          src={film.poster}
-          alt=""
-          className="home-hero__poster"
-          fetchPriority="high"
-        />
-        {!still && !videoFailed && (
-          <video
-            key={variant}
-            ref={videoRef}
-            className="home-hero__video"
-            src={film.src}
-            poster={film.poster}
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="auto"
-            onLoadedData={() => setVideoReady(true)}
-            onCanPlay={() => setVideoReady(true)}
-            onError={() => setVideoFailed(true)}
-          />
+    <div className="yn-page">
+      <Header isLight={isHeaderLight} staticMode={staticMode} />
+
+      <div ref={screensRef} className="yn-screens">
+        {useLiveScene && sceneRequested && (
+          <div className="yn-canvas-layer" aria-hidden="true">
+            <SceneErrorBoundary onError={() => setSceneFailed(true)}>
+              <Suspense fallback={null}>
+                <LazyScene
+                  progressRef={progressRef}
+                  activePlanet={activePlanet}
+                  isExample={isExample}
+                  shuffleKey={shuffleKey}
+                  onPlanetCycle={handlePlanetCycle}
+                  onCalloutAnchors={handleCalloutAnchors}
+                />
+              </Suspense>
+            </SceneErrorBoundary>
+          </div>
         )}
-      </div>
 
-      <div className="home-hero__scrim" aria-hidden="true" />
-
-      <div className="home-hero__content">
-        <motion.div
-          className="home-hero__eyebrow"
-          initial={reducedMotion ? false : { opacity: 0, y: 14 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: reducedMotion ? 0 : 0.65, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <span className="home-hero__crest" aria-hidden="true">✦</span>
-          <span>YOUNOYA • ASTROLOGY-BACKED GIFTING</span>
-        </motion.div>
-
-        <motion.h1
-          className="home-hero__title"
-          initial={reducedMotion ? false : { opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: reducedMotion ? 0 : 0.75, delay: reducedMotion ? 0 : 0.06, ease: [0.22, 1, 0.36, 1] }}
-        >
-          Keepsakes aligned with <em>every chapter.</em>
-        </motion.h1>
-
-        <motion.p
-          className="home-hero__subtitle"
-          initial={reducedMotion ? false : { opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: reducedMotion ? 0 : 0.75, delay: reducedMotion ? 0 : 0.12, ease: [0.22, 1, 0.36, 1] }}
-        >
-          Step inside the collection or begin a personalized Vedic birth reading for considered gift curation.
-        </motion.p>
-
-        <nav className="home-hero__dock" aria-label="Primary homepage actions">
-          <FloatingHeroPill
-            to="/shop"
-            eyebrow="Browse all 19 keepsakes"
-            title="Explore the Shop"
-            icon={ShoppingBag}
-            index={0}
+        <div className="yn-content">
+          <ScreenWho
+            onShuffle={handleShuffle}
+            staticMode={staticMode}
+            fallback={
+              showFallback ? (
+                <Fallback screen="who" shuffleKey={shuffleKey} />
+              ) : null
+            }
           />
-          <FloatingHeroPill
-            to="/find-a-gift"
-            variantClass="prosperity"
-            eyebrow="Name & birth chart curation"
-            title="Prosperity Guide"
-            icon={Sparkles}
-            index={1}
-          />
-        </nav>
-      </div>
-    </section>
 
-    <footer className="home-footer" aria-label="Younoya information and contact">
-      <div className="home-footer__inner">
-        <span className="home-footer__brand">YOUNOYA · House of Astro Pvt. Ltd.</span>
-        <nav className="home-footer__links" aria-label="Footer">
-          <Link to="/about">About</Link>
-          <Link to="/founder">Founder</Link>
-          <Link to="/blog">Journal</Link>
-          <Link to="/contact">Contact</Link>
-          <Link to="/shipping-policy">Shipping</Link>
-          <Link to="/privacy-policy">Privacy</Link>
-          <Link to="/terms-and-conditions">Terms</Link>
-          <a href="mailto:support@younoya.com">support@younoya.com</a>
-        </nav>
+          <ScreenHow
+            activePlanet={displayedPlanet}
+            isExample={isExample}
+            staticMode={staticMode}
+            calloutAnchors={useLiveScene && sceneRequested ? calloutAnchors : null}
+            fallback={
+              showFallback ? (
+                <Fallback screen="how" activePlanet={displayedPlanet} />
+              ) : null
+            }
+          />
+
+          <div className="yn-dawn" aria-hidden="true" />
+
+          <ScreenGet
+            ref={beginBtnRef}
+            onBegin={() => setSheetOpen(true)}
+            staticMode={staticMode}
+            fallback={
+              showFallback ? (
+                <Fallback screen="get" activePlanet={activePlanet} />
+              ) : null
+            }
+          />
+        </div>
       </div>
-    </footer>
-    </>
+
+      <ScreenGetNotes />
+
+      <Footer />
+
+      <BirthSheet
+        open={sheetOpen}
+        onClose={handleSheetClose}
+        onResult={handleBirthResult}
+      />
+    </div>
   )
 }

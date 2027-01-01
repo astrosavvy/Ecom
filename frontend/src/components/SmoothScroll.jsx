@@ -5,7 +5,7 @@ import Lenis from 'lenis'
 export default function SmoothScroll({ children }) {
   const { pathname } = useLocation()
   useEffect(() => {
-    if (pathname.startsWith('/admin')) {
+    if (pathname === '/' || pathname.startsWith('/admin')) {
       window.__lenis?.destroy()
       delete window.__lenis
       return
