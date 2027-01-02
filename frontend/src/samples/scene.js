@@ -174,7 +174,6 @@ const cards = ['ask-like', 'ask-everything', 'ask-feel'].map((name) => {
 /* ------------------------------------------------ the box, lid hinged at the back. Its print comes from the look */
 const BW = 3, BH = 1.12, TOP = BH / 2 + .075;
 const KX = -1.13, KZ = 1.04;
-const inside = []; /* the envelope and paper, put away while the box is empty */
 const gift = new T.Group(), hinge = new T.Group(), bow = new T.Group(); scene.add(gift);
 (() => {
   const flipped = (t, flip) => { if (flip) { t.wrapS = T.RepeatWrapping; t.repeat.x = -1; } return t; }, B = look.box;
@@ -192,7 +191,7 @@ const gift = new T.Group(), hinge = new T.Group(), bow = new T.Group(); scene.ad
   /* an envelope fixed inside the lid; the two cards slide down behind its front */
   const back2 = mesh(new T.PlaneGeometry(2.0, 1.16), new T.MeshStandardMaterial({ color: '#4A0A15', roughness: .9 }), 0, -.040, 1.22), frontMap = photo('envelope');
   const pocket = mesh(new T.PlaneGeometry(2.04, 1.326), new T.MeshStandardMaterial({ map: frontMap, alphaTest: .5, roughness: .8, emissive: '#ffffff', emissiveMap: frontMap, emissiveIntensity: .22 }), 0, -.115, 1.30);
-  for (const q of [back2, pocket]) { q.rotation.x = Math.PI / 2; hinge.add(q); inside.push(q); }
+  for (const q of [back2, pocket]) { q.rotation.x = Math.PI / 2; hinge.add(q); }
   if (B.line) { const q = new T.LineSegments(new T.EdgesGeometry(new T.PlaneGeometry(BW - .4, BW - .4)), new T.LineBasicMaterial({ color: B.line })); q.rotation.x = Math.PI / 2; q.position.set(0, -.038, h); hinge.add(q); }
   cast(gift); cast(hinge); gift.add(hinge);
 })();
@@ -231,12 +230,23 @@ function tieBow(t, undo = 0) {
     lay(m, (q, o) => place(q * len, o), (q, n, o) => { o.copy(N).lerp(F, smooth(run - b, run + b, q * len)); o.cross(n); }, (q) => .17 + .11 * q, .16, .05);
   });
 }
-/* shredded paper, so things land on something soft */
+/* shredded paper: very thin strips that arch off the floor and lie across one another, each crinkled and bent its own way.
+   The ones underneath are a shade deeper, which gives the little heap its depth */
 (() => {
-  const g = new T.PlaneGeometry(.62, .055, 7, 1), a = g.attributes.position; for (let i = 0; i < a.count; i++) { const x = a.getX(i); a.setXYZ(i, x, a.getY(i) + .05 * Math.sin(x * 9), .05 * Math.cos(x * 14)); } g.computeVertexNormals();
-  const n = 190, m = new T.InstancedMesh(g, new T.MeshStandardMaterial({ side: T.DoubleSide, roughness: .75 }), n), q = new T.Object3D(), tint = look.shred.map((c) => new T.Color(c));
-  for (let i = 0; i < n; i++) { q.position.set((rnd() - .5) * 2.35, -.45 + rnd() * .13, (rnd() - .5) * 2.35); q.rotation.set(-Math.PI / 2 + (rnd() - .5) * .9, (rnd() - .5) * .7, rnd() * 6.3); q.updateMatrix(); m.setMatrixAt(i, q.matrix); m.setColorAt(i, tint[i % 9 === 0 ? 4 : i % 4]); }
-  m.receiveShadow = true; gift.add(m); inside.push(m);
+  const side_ = 10, each = side_ * side_ / 4, q = new T.Object3D(), c_ = new T.Color(), tint = look.shred.map((c) => new T.Color(c)), paper = new T.MeshStandardMaterial({ side: T.DoubleSide, roughness: .9, envMapIntensity: 1.5 }), dim = new T.MeshBasicMaterial({ color: '#3A1C10', transparent: true, opacity: .20, depthWrite: false, side: T.DoubleSide });
+  const spot = (k) => ((k + rnd()) / side_ - .5) * 2.5, cells = Array.from({ length: side_ * side_ }, (_, i) => i).sort(() => rnd() - .5);
+  for (const [bend, curl, arch, folds] of [[.20, .03, .10, 34], [-.26, .09, .15, 29], [.36, -.07, .12, 38], [-.14, -.12, .19, 31]]) {
+    const g = new T.PlaneGeometry(.84, .022, 56, 1), a = g.attributes.position;
+    for (let i = 0; i < a.count; i++) { const x = a.getX(i), u = x / .42; a.setXYZ(i, x * (1 - .12 * u * u), a.getY(i) + bend * (u * u - .4) * .5 + curl * Math.sin(u * 2.6), arch * (1 - u * u) * (1 + .5 * u) + .011 * Math.sin(x * folds * 1.5)); }
+    g.computeVertexNormals(); const m = new T.InstancedMesh(g, paper, each), under = new T.InstancedMesh(g, dim, each); /* and a faint flat shadow of each on the floor */
+    for (let i = 0; i < each; i++) {
+      const c = cells.pop(), h = i / each, x = spot(c % side_), z = spot(Math.floor(c / side_)), out = Math.max(Math.abs(x), Math.abs(z));
+      q.position.set(x, -.475 + h * .13 * (1 - out * .45), z); q.rotation.set(-Math.PI / 2 + (rnd() - .5) * .5, (rnd() - .5) * .3, rnd() * 6.3);
+      q.scale.set(clamp((1.40 - out) / .46, .25, .60 + rnd() * .5), 1, .6 + rnd() * .6); q.updateMatrix(); m.setMatrixAt(i, q.matrix); m.setColorAt(i, c_.copy(tint[Math.floor(rnd() * tint.length)]).multiplyScalar(.62 + .38 * h));
+      q.position.set(x + .035, -.484, z + .03); q.rotation.x = -Math.PI / 2; q.rotation.y = 0; q.scale.y = 1.9; q.scale.z = .01; q.updateMatrix(); under.setMatrixAt(i, q.matrix);
+    }
+    m.receiveShadow = true; gift.add(under, m);
+  }
 })();
 
 /* ------------------------------------------------ the sheet, and the table the last two scenes are set on */
@@ -440,7 +450,7 @@ function compose(time) {
   const heft = Math.max(raise[0], raise[1]) * .16 * S;
   boxPos.copy(table.position).addScaledVector(UP, BH / 2 * GS * grown * (1 - squeeze * .035) + .02 + heft).addScaledVector(FWD, slide * (wide ? .45 : .30)).addScaledVector(sealSpot, 1 - here);
   gift.position.copy(boxPos); gift.scale.set(GS * (1 + squeeze * .012), GS * (1 - squeeze * .035), GS * (1 + squeeze * .012)).multiplyScalar(grown);
-  gift.rotation.set(TILT - raise[1] * .05, YAW + jolt * .006, raise[0] * .045); inside.forEach((o) => { o.visible = p > 1.5; });
+  gift.rotation.set(TILT - raise[1] * .05, YAW + jolt * .006, raise[0] * .045);
   const swing = clamp((sec - LID[0]) / (LID[1] - LID[0])), since = Math.max(0, sec - LID[1]);
   hinge.rotation.x = -1.92 * (1 - Math.pow(swing, 2.7)) - (swing >= 1 ? .15 * Math.exp(-9 * since) * Math.abs(Math.sin(14 * since)) : 0);
   gift.updateMatrixWorld(true);
@@ -468,7 +478,7 @@ function compose(time) {
         /* comes down on its feet, gives a little hop and settles back into the shredded paper */
         const a = REST[n].lean + (past > 0 ? .16 * Math.exp(-6 * past) * Math.sin(15 * past) : 0), hop = past > 0 && past < .24 ? Math.sin(past / .24 * Math.PI) * .10 : 0;
         tmp.q = tmp.q || new T.Quaternion(); tilt.setFromAxisAngle(Yup, REST[n].turn); tmp.q.setFromAxisAngle(Xup, -a); tilt.multiply(tmp.q); aim.copy(gift.quaternion).multiply(tilt);
-        axis.copy(Yup).applyQuaternion(tilt); tmp.set(REST[n].x, -.40 + hop, REST[n].z + .45).addScaledVector(axis, it.tall * REST[n].w / 2).applyMatrix4(home);
+        axis.copy(Yup).applyQuaternion(tilt); tmp.set(REST[n].x, -.30 + hop, REST[n].z + .45).addScaledVector(axis, it.tall * REST[n].w / 2).applyMatrix4(home);
       }
       dir.set(0, card ? 0 : 1, card ? 1 : 0).transformDirection(home);
       if (card) {
@@ -508,11 +518,11 @@ function compose(time) {
 }
 
 /* ------------------------------------------------ the opening: a gift comes undone, and there is nothing in it
-   Seconds from the start. The tied box arrives; the bow opens; the ribbon runs off the way it was tied on and glides round
-   the box with the seal ahead of it; the lid lifts on an empty box, which draws away into the screen; the ribbon sweeps into
+   Seconds from the start. The tied box arrives; the bow opens; the ribbon runs off the way it was tied on and sweeps once
+   past the front of it with the seal beside it; the lid lifts on paper strands and an empty card holder; the box draws away into the screen; the ribbon sweeps into
    the question and the seal drops on the spot where the box went, as the dot. */
-const OPEN = { bow: [.75, 1.15], seal: [.70, 1.60], run: [1.00, 2.05], lid: [1.85, 2.50], away: [2.75, 3.55], form: [3.22, 4.20], dot: [3.60, 4.28], end: 4.60 };
-const within = ([a, b], s) => clamp((s - a) / (b - a)), REACH = .55, ROUND_ = 2.42, TURN = 5.5;
+const OPEN = { bow: [.70, 1.08], seal: [.66, 1.50], run: [.95, 1.90], lid: [1.60, 2.25], away: [2.75, 3.50], form: [3.00, 3.95], dot: [3.38, 4.05], end: 4.35 };
+const within = ([a, b], s) => clamp((s - a) / (b - a)), REACH = .55, ROUND_ = 2.42, TURN = 3.0;
 let openT = still ? OPEN.end : 0, openRate = 1;
 const O = { a: V(), b: V(), c: V(), n: V(), from: V(), m: new T.Matrix4(), q: new T.Quaternion(), s: V() };
 /* places round the box are kept as an angle, a distance and a height, in the box's own space. Angles run on without a seam */
@@ -521,16 +531,16 @@ function opening(s, time) {
   if (s >= OPEN.end) { gift.visible = false; return; } /* from here the page's own ribbon and seal take over */
   const F = first, near = (DIST - F.z) / DIST, arrive = 1 - Math.pow(1 - clamp(s / .75), 3), lower = smooth(0, 1, within([1.55, 2.45], s)), far = within(OPEN.away, s), gone = far * far * (3 - 2 * far);
   const dot = opening.dot = seal.position.clone(), turned = seal.rotation.clone();
-  ribbon.visible = false; gift.visible = far < 1; inside.forEach((o) => { o.visible = false; });
+  ribbon.visible = false; gift.visible = far < 1;
   const lid = within(OPEN.lid, s); hinge.rotation.x = -1.92 * (lid < 1 ? back(lid) : 1); tieBow(9, smooth(0, 1, within(OPEN.bow, s)));
   /* the space round the box stays put while the box itself draws away */
   gift.rotation.set(TILT + py * .05, YAW + px * .08, 0); gift.position.set(F.x * near, (F.y + F.lift * (1 - lower)) * near, F.z); gift.scale.setScalar(F.s * lerp(.45, 1, arrive)); gift.updateMatrixWorld(true); O.m.copy(gift.matrixWorld);
   gift.scale.multiplyScalar(Math.max(.001, 1 - gone)); gift.position.lerp(O.a.set(dot.x, dot.y, .15), gone); gift.updateMatrixWorld(true);
 
   const run = within(OPEN.run, s), U = (run * .55 + smooth(0, 1, run) * .45) * (1 + REACH), L = ROUTE.length, D = (u) => lerp(L - .01, ROUTE.knot, clamp(u));
-  const spin = 2.3 + 1.75 * Math.max(0, s - OPEN.run[0]), ring = (u) => spin + (1 - u) * TURN, level = (u) => lerp(-.35, .95, 1 - u) + Math.sin(u * 7 - s * 3) * .14;
+  const spin = 2.35 - .22 * Math.max(0, s - OPEN.run[0]), ring = (u) => spin - (1 - u) * TURN, level = (u) => lerp(-.35, .95, 1 - u) + Math.sin(u * 7 - s * 3) * .14;
   const r0 = onBox(D(U), 0, 99, 0), a0 = angleOf(r0.p), d0 = Math.hypot(r0.p.x, r0.p.z), y0 = r0.p.y; O.from.copy(r0.n);
-  const form = within(OPEN.form, s), free = [], shaped = [];
+  const form = within(OPEN.form, s), free = [], shaped = []; let turnBy = Math.PI / 2;
   lead.visible = true; lead.joined = lead.tied = false; portion(lead, 0, 1);
   lay(lead, (u, o) => {
     const i = Math.round(u * LEAD), a = U - u, w = a <= 0 ? 0 : smooth(0, REACH, a), e = smooth(0, 1, form * 1.45 - u * .45); free[i] = w; shaped[i] = e;
@@ -543,21 +553,21 @@ function opening(s, time) {
     if (!w) O.n.copy(onBox(D(u), 0, 99, 0).n); else { const an = lerp(a0, ring(u), w); O.n.set(Math.cos(an), .25, Math.sin(an)).lerp(O.from, 1 - smooth(0, .5, w)); }
     O.a.copy(O.n).transformDirection(O.m).cross(tn); if (!e) { o.copy(O.a); return; }
     O.a.addScaledVector(tn, -O.a.dot(tn)).normalize(); O.b.crossVectors(tn, LOOK).normalize().multiplyScalar(Math.cos(mark[i].tw)).addScaledVector(LOOK, Math.sin(mark[i].tw)); O.b.addScaledVector(tn, -O.b.dot(tn)).normalize();
-    /* turn about its own length from one facing to the other, always the same way round, so it never pinches */
-    O.c.crossVectors(tn, O.a); let t = Math.atan2(O.b.dot(O.c), O.b.dot(O.a)); if (t < -Math.PI / 2) t += Math.PI * 2; t *= smooth(0, .95, e);
+    /* turn about its own length from one facing to the other, each row following on from the last, so it never creases */
+    O.c.crossVectors(tn, O.a); let t = Math.atan2(O.b.dot(O.c), O.b.dot(O.a)); t += Math.PI * 2 * Math.round((turnBy - t) / (Math.PI * 2)); turnBy = t; t *= smooth(0, .95, e);
     o.copy(O.a).multiplyScalar(Math.cos(t)).addScaledVector(O.c, Math.sin(t));
   }, (u) => { const i = Math.round(u * LEAD); return lerp(F.s * lerp(.30, .40, free[i]), mark[i].w, shaped[i]); }, 0, .05, [.14 * (1 - form), lerp(.14, .45 * mark[LEAD].w, smooth(.5, 1, form)), 60]);
 
   /* the seal lifts off the knot, goes round ahead of the ribbon, then drops in as the dot */
   const pop = within(OPEN.seal, s), w = smooth(0, 1, pop), fall = within(OPEN.dot, s), drop = fall * fall * (3 - 2 * fall), after_ = s - OPEN.dot[1];
-  O.b.set(KX, 0, KZ); const an = lerp(angleOf(O.b), ring(-.09), w), r = lerp(Math.hypot(KX, KZ), ROUND_ + .62, smooth(0, .6, w));
+  O.b.set(KX, 0, KZ); const an = lerp(angleOf(O.b), ring(1.16), w), r = lerp(Math.hypot(KX, KZ), ROUND_ + .62, smooth(0, .6, w));
   O.b.set(Math.cos(an) * r, lerp(TOP + .31, 1.05, w) + Math.sin(pop * Math.PI) * .8, Math.sin(an) * r).applyMatrix4(O.m);
-  const reach_ = (HX - .55) * (DIST - O.b.z) / DIST; O.b.x = clamp(O.b.x, -reach_, reach_); /* never off the side of a narrow screen */
+  const reach_ = (HX - .62) * (DIST - O.b.z) / DIST; O.b.x = clamp(O.b.x, -reach_, reach_); /* never off the side of a narrow screen */
   const arc = Math.sin(drop * Math.PI) * 1.2; seal.position.copy(O.b).lerp(dot, drop); seal.position.z += arc; if (after_ > 0) seal.position.y += .16 * Math.exp(-9 * after_) * Math.abs(Math.sin(13 * after_));
   seal.scale.setScalar(lerp(.80 * F.s * lerp(.45, 1, arrive), gap / 1.12, drop));
-  O.q.copy(gift.quaternion).multiply(seal.quaternion.setFromEuler(new T.Euler(-Math.PI / 2 + .16, -.06, 0))); seal.quaternion.setFromEuler(turned); seal.quaternion.copy(O.q.slerp(seal.quaternion, smooth(0, .8, w))); seal.rotateZ(-spin * w * (1 - drop) * .8);
+  O.q.copy(gift.quaternion).multiply(seal.quaternion.setFromEuler(new T.Euler(-Math.PI / 2 + .16, -.06, 0))); seal.quaternion.setFromEuler(turned); seal.quaternion.copy(O.q.slerp(seal.quaternion, smooth(0, .8, w))); seal.rotateZ((spin - 2.9) * w * (1 - drop));
 }
-opening.seen = () => lead.pts ? { gap: Math.max(...lead.pts.slice(1).map((o, i) => o.distanceTo(lead.pts[i]))), off: Math.max(...lead.pts.map((o, i) => o.distanceTo(mark[i].p))), dot: opening.dot ? opening.dot.distanceTo(seal.position) : 0, box: gift.visible, lid: hinge.rotation.x, empty: inside.every((o) => !o.visible) } : {};
+opening.seen = () => lead.pts ? { gap: Math.max(...lead.pts.slice(1).map((o, i) => o.distanceTo(lead.pts[i]))), off: Math.max(...lead.pts.map((o, i) => o.distanceTo(mark[i].p))), dot: opening.dot ? opening.dot.distanceTo(seal.position) : 0, box: gift.visible, lid: hinge.rotation.x, empty: items.every((o) => !o.visible) } : {};
 
 /* ------------------------------------------------ four stops: one gesture, one scene */
 const stops = [...document.querySelectorAll('.scene')];

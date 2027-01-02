@@ -6,11 +6,11 @@ export const LOOKS = {
   5: {
     ...midnight, tortoise: 'tortoise-galaxy', tortoiseRatio: 1.4317,
     box: { name: 'galaxy', top: 'box-galaxy-top', front: 'box-galaxy-front', board: '#17151A', line: '#C79A52' },
-    shred: ['#14213F', '#1D2E57', '#0C1530', '#C79A52', '#9A1A28'],
+    shred: ['#C4202F', '#E2A93F', '#2F62C9', '#F0DDB8', '#E8702E', '#1E9C97', '#D9597B'],
   },
   6: {
     ...ivory, tortoise: 'tortoise-ivory', tortoiseRatio: 1.4525,
     box: { name: 'ivory', top: 'box-top', front: 'box-front', foil: true, board: '#EBDCC2' },
-    shred: ['#F3E6CB', '#EBD6B0', '#F7EEDC', '#D9B98A', '#9A1A28'],
+    shred: ['#B01E2C', '#DDA23A', '#F0C3BD', '#F8EDD6', '#2F4C86', '#7FA088', '#E58A52'],
   },
 };
